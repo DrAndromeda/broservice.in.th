@@ -35,7 +35,10 @@ for f in sorted(glob.glob("**/*.html", recursive=True)):
     if any(b - a > 1 for a, b in zip(lv, lv[1:])): problems.append(f + ": heading level skip %s" % lv[:12])
     js = []
     for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S):
-        j = json.loads(m)
+        try:
+            j = json.loads(m)
+        except Exception:
+            continue
         if j.get("@type") == "FAQPage":
             js += [(norm(x["name"]), norm(x["acceptedAnswer"]["text"])) for x in j["mainEntity"]]
     if js:

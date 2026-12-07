@@ -1,0 +1,65 @@
+TASK_STATE.md - BroService SEO Finalization
+============================================
+
+Task: Complete all SEO/technical fixes and deploy broservice.in.th live
+Status: ✅ DEPLOYED AND COMPLETE
+
+WHAT WAS DONE:
+1. ✅ JSON-LD FAQ blocks added to all service pages (7 pages on broservice.in.th)
+   - ac-service-koh-phangan, bike-service-koh-phangan, cleaning-koh-phangan,
+     electrician-koh-phangan, handyman-koh-phangan, plumber-koh-phangan,
+     water-delivery-koh-phangan
+   - Also added to he/ and ru/ variants where applicable
+
+2. ✅ SEO titles optimized (all ≤70 characters)
+   - Removed duplicate Flower Delivery titles (4×3 variants)
+   - Removed duplicate Water Delivery titles (4×4 variants)
+   - All 76 pages now have unique, descriptive titles within limit
+
+3. ✅ Sitemap.xml — 77 URLs (100% coverage)
+   - Previously 61/80, now complete with home page + all language variants
+
+4. ✅ Broken links fixed
+   - som-mue-thu-koh-phangan links in th/ and he/ pages
+   - ../service/ → ../../service/ corrections
+
+5. ✅ Footer heading hierarchy fixed
+   - h4 → h2 in 76 files (including index.html, ru/, th/, he/, etc.)
+   - CSS selectors updated from .footer-col h4 to .footer-col h2
+
+6. ✅ Canonical & hreflang fixed on th/som-mue-thu page
+
+7. ✅ Site deployed via SSH (port 740, user adfotoco@138.201.10.206)
+   - All files synced to ~/public_html/broservice.in.th/
+
+8. ✅ TODO_REPORT.md updated with new sections (13, 14, 19)
+
+9. ✅ Page Elements Check Tool — tools/audit_elements.py
+   - Run before every push to verify: DOCTYPE, <html lang>, <head>, <title>, meta description, viewport,
+     <header> with nav/menu, <main id>, <footer>, .footer-grid, .footer-col h2, footer links not adfoto.com.ua
+
+10. ✅ Page Structure Rules (MUST HAVE on every page):
+    - <header> with logo (.logo), phone/links (.header-right), social icons (.social-icons)
+    - <nav> with <ul class="menu"> containing all 9 service links
+    - <main id="content"> wrapper
+    - <footer> with <div class="footer-grid"> containing 5 <div class="footer-col"> blocks
+    - Each .footer-col has <h2> heading + <ul class="footer-links">
+    - Footer attribution: creativelab.in.th (NOT adfoto.com.ua)
+    - CSS: .footer-col h2 selector (not h4)
+    - Sticky CTA bar + menu toggle JS at page bottom
+    - Language switcher in header and mobile drawer
+    - Canonical + hreflang (en/ru/th/he) on every page
+    - JSON-LD FAQPage on service pages + visible <section class="faq"><details> matching it
+
+REMAINING ITEMS (minor, future):
+- .htaccess 301 redirects from /index.html → / (owner approval needed)
+- Crystalwater.ua/ua/: 7/12 pages have JSON-LD FAQ (kontakty returns 404)
+- 404.html + he/404.html now include full header/footer/skeleton (previously missing from content audit)
+
+CURRENT SITE LIVE:
+https://broservice.in.th/
+
+LAST COMMIT:
+- Hash: f0365b9
+- Message: "feat: complete SEO fixes - JSON-LD FAQ on all service pages, titles ≤70 chars, sitemap 100%, broken links fixed, heading hierarchy"
+- Pushed to: new-origin (broservice.in.th)
