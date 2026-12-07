@@ -63,3 +63,12 @@ LAST COMMIT:
 - Hash: f0365b9
 - Message: "feat: complete SEO fixes - JSON-LD FAQ on all service pages, titles ≤70 chars, sitemap 100%, broken links fixed, heading hierarchy"
 - Pushed to: new-origin (broservice.in.th)
+## Info directory redesign — current work
+1. Verified: old script produced 41 destinations × 4 locale files, but copied unrelated services into article bodies and changed existing services/blog indexes. Do not rerun it.
+2. Live: EN hub renders; localized hubs currently show directory listings. Sample /info/shops/ paths return 404 for all locales; nested /info/info/shops/ paths return 403. Prior SCP retry was stopped after RU and TH copy messages; no HE completion. Do not retry recursive SCP or remove server files without approval.
+3. Active: localized hub UI, source audit, and clean landing-page generation from localized editorial data. No deployment in this step.
+4. Next: validate hub-to-category-to-item navigation and content in all four languages; only deploy a verified batch after separate authorization.
+5. Verified locally: preserved old generated category files in a temporary backup; restored eight overwritten Services/Blog files to pre-generator git state. Original humidity and glossary drafts now render in 8 files (both topics × four locales), with tested internal links, canonical, hreflang and RTL; kept noindex.
+6. In progress: localized hubs, six category indexes per locale, six more original topic drafts, and source research (separate concurrent work; no production writes).
+7. Live verification: EN hub returns the generated hub, RU/TH/HE hubs return directory listings (not pages); all four /info/shops/ and /info/information/ return 404. Prior recursive copies wrote generated files under unwanted nested info/info and those files are mode 600 (403). No cleanup or server-side permissions changed pending approval. Source phangan.ru humidity and glossary pages fetched and paraphrased independently; glossary is community language, not purely Thai slang.
+8. Responsive article sample (RU humidity): Chrome checked 360, 390, 1440 px, no horizontal document overflow after styling fix; breadcrumb visible in all viewport sizes. Further browser checks pending after hub/category files arrive.
