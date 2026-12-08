@@ -1,76 +1,336 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
 <title>Koh Phangan Info - Visas - BroService</title>
 <meta name="description" content="Comprehensive guide for visas on Koh Phangan.">
-<link rel="icon" href="./assets/images/favicon.ico">
-<link rel="stylesheet" href"./assets/css/tpl-72fb22a3.css">
-<link rel="stylesheet" href"./assets/css/common.css">
+    <meta name="robots" content="index,follow">
+<link rel="icon" href="../../assets/images/favicon.ico">
+<style> :root {
+--primary: #e88800;
+--primary-dark: #c47000;
+--dark: #1a1414;
+--dark2: #2b2424;
+--darker: #1f1919;
+--bg: #edeef0;
+--text-light: #8f8b8c;
+--white: #fff;
+}
+html, body { width: 100%; height: 100%; padding: 0; margin: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.65; color: #000; min-width: 100%; background: #1a1414; }
+.main { max-width: 960px; margin: auto; }
+.wrap { overflow: hidden; position: relative; max-width: 961px; margin: auto; }
+a { text-decoration: none; cursor: pointer; }
+a:hover { text-decoration: none; }
+.lang-switch { display: flex; justify-content: center; gap: 8px; padding: 2px 0; font-size: 12px; position: relative; z-index: 100; background: none; }
+.lang-switch a { color: #888; text-decoration: none; padding: 5px 12px; }
+.lang-switch a.active { color: #e88800; border: 2px solid #e88800; border-radius: 4px; font-weight: 700; padding: 5px 12px; }
+a.button { background: #e88800; border-bottom: #000 1px solid; color: #fff; font-size: 12px; line-height: 15px; padding: 12px 30px; display: inline-block; border-radius: 6px; }
+a.button:hover { background: #1f1919; }
+a.link { color: #e88800; }
+.color-1 { font-size: 18px; line-height: 24px; color: #e37700; }
+.top-1 { margin-top: 24px; }
+h1 { font-size: 35px; line-height: 45px; color: #1f1919; font-weight: normal; letter-spacing: -2px; }
+h2 { font-size: 28px; line-height: 36px; color: #1f1919; font-weight: normal; }
+h3 { font-size: 22px; line-height: 30px; color: #e88800; font-weight: normal; }
+ul { margin: 0; padding: 0; }
+ul li { list-style-position: inside; margin-left: 25px; padding: 3px 0; }
+header { width: 100%; background: linear-gradient(180deg, #2b2424, #1f1919); margin: 0 auto; z-index: 100; }
+.linkblock { float: left; margin: 16px 0 10px; font-size: 269%; color: #e98400; font-weight: bold; text-shadow: 1px 1px 2px #555; }
+.linkblock a { color: #d3d3d3; }
+.slogan { font-size: 18px; line-height: 22px; color: #d3d3d3; float: left; border-left: #2f2b2b 1px solid; margin: 14px 0 0 12px; padding: 10px 0 8px 16px; }
+.tooltips { float: right; margin: 20px 30px 0 0; display: flex; gap: 6px; align-items: center; }
+.tooltips a { display: inline-block; }
+.tooltips a:hover { opacity: 0.8; }
+.tooltips a svg { width: 28px; height: 28px; border-radius: 50%; }
+.nav-shadow { padding-top: 10px; margin: 12px 0 0; position: relative; z-index: 100; }
+.nav-shadow > div { background: linear-gradient(180deg, #e57c00, #c47000); border-radius: 7px; box-shadow: 0 3px 2px #201a1a; }
+nav { border-radius: 7px; }
+ul.menu { overflow: hidden; text-align: center; padding: 8px 2px; display: flex; flex-wrap: nowrap; justify-content: center; list-style: none; }
+ul.menu li { display: inline-block; line-height: 18px; margin: 2px 1px; padding: 5px 7px; border-radius: 6px; transition: background 0.2s; }
+ul.menu li:hover { background: rgba(0,0,0,0.1); }
+ul.menu li a { font-size: 14px; line-height: 18px; color: #1f1919; font-weight: bold; white-space: nowrap; }
+ul.menu li a:hover { color: #fff; }
+ul.menu li.active a { color: #e88800; font-weight: 700; }
+#content { background: #edeef0; width: 100%; padding: 0; }
+.content-subpages { padding-top: 18px !important; }
+.header-content { width: 100%; background: #edeef0; margin: 0 auto; position: relative; z-index: 99; padding-bottom: 25px; }
+.img-radius { border-radius: 7px; }
+#content > div { width: 76%; margin: 0 auto; }
+img { max-width: 100%; height: auto; border-radius: 7px; aspect-ratio: auto; }
+.justifyfull { text-align: justify; }
+footer > .container { max-width: 960px; margin: 0 auto; }
+footer { background: var(--darker); color: #e88800; text-align: center; padding: 20px 0; }
+footer a { color: #e88800; }
+footer a:hover { text-decoration: underline; }
+.footer-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; text-align: left; margin-bottom: 20px; }
+.footer-col h2 { color: #e88800; margin-bottom: 10px; font-size: 15px; }
+.footer-col p, .footer-col li { color: #ccc; font-size: 13px; line-height: 1.8; list-style: none; }
+.footer-col ul { list-style: none; padding: 0; }
+.footer-col ul li a { color: #ccc; font-size: 13px; }
+.footer-col ul li a:hover { color: #e88800; }
+.footer-social { display: flex; gap: 6px; margin-top: 8px; }
+.footer-social a svg { width: 22px; height: 22px; border-radius: 50%; display: block; }
+.footer-bottom { border-top: 1px solid #333; padding-top: 15px; margin-top: 15px; font-size: 12px; color: #888; }
+/* Center content */
+#content { text-align: center; }
+#content p, #content li, #content .justifyfull { text-align: left; max-width: 700px; margin: 10px auto; }
+#content ul { display: inline-block; text-align: left; max-width: 600px; padding-left: 35px; }
+#content h2 { text-align: center; }
+#content h3 { text-align: center; }
+#content table { margin: 15px auto !important; }
+#content .faq-item { text-align: left; max-width: 700px; margin: 0 auto; }
+.logo a { text-decoration: none; color: inherit; }
+.block-1 { color: #333; width: 32%; margin: 6px 0.5%; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.10); display: inline-block; vertical-align: top; text-align: center; overflow: hidden; transition: transform .18s ease, box-shadow .18s ease; }
+.block-1:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+.block-1 img { width: 100%; height: 170px; object-fit: cover; display:block; }
+.block-1 .border-1 { padding: 16px 16px 20px; }
+.block-1 .color-1 { font-size: 18px; font-weight: 700; color: #1f1919; margin: 0 0 8px; display: block; text-align: center; }
+.block-1 p { font-size: 14px; line-height: 1.5; color: #555; margin: 4px 0 12px; text-align: center; min-height: 42px; }
+.block-1 .button { display: inline-block; background: var(--primary); color: #fff; padding: 9px 22px; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight:700; margin-top: 6px; transition: background .15s; }
+.block-1 .button:hover { background: var(--primary-dark); text-decoration:none; }
+.areas-covered { max-width: 700px; margin: 15px auto; text-align: left; font-size: 14px; line-height: 1.8; color: #555; }
+@media only screen and (max-width: 768px) {
+
+
+
+
+.linkblock { float: none; font-size: 180%; text-align: center; margin: 15px 0 5px; }
+.slogan { float: none; border-left: none; margin: 10px 0; padding: 10px 15px; text-align: center; }
+.tooltips { float: none; margin: 10px 0; display: flex; justify-content: center; gap: 6px; }
+.nav-shadow { margin-top: 8px !important; padding-top: 0 !important; }
+.footer-grid { grid-template-columns: 1fr; padding: 0 10px; }
+#content > div { width: 95%; max-width: 100%; }
+.block-1 { width: 100%; margin: 10px 0; }
+.block-1 img { width: 100%; height: auto; max-height: 200px; object-fit: cover; }
+h1 { font-size: 170%; }
+.lang-switch { font-size: 11px; }
+}
+
+.usp-bar { display:flex; flex-wrap:wrap; justify-content:center; gap:10px 22px; background:#fff; padding:12px 15px; margin:0; border-bottom:3px solid var(--primary); font-size:13px; color:#333; font-weight:600; }
+.usp-bar span { display:flex; align-items:center; gap:6px; white-space:nowrap; }
+.sticky-cta-bar { display:none; }
+@media only screen and (max-width: 768px) {
+    .sticky-cta-bar { display:flex; position:fixed; bottom:0; left:0; right:0; z-index:200; box-shadow:0 -2px 12px rgba(0,0,0,0.18); }
+    .sticky-cta-bar a { flex:1; text-align:center; padding:13px 0; font-size:14px; font-weight:700; text-decoration:none; display:flex; align-items:center; justify-content:center; gap:6px; }
+    .sticky-cta-bar .cta-whatsapp { background:#25D366; color:#fff; }
+    .sticky-cta-bar .cta-telegram { background:#0088cc; color:#fff; }
+    body { padding-bottom: 52px; }
+    .usp-bar { font-size:11px; gap:6px 12px; padding:8px 10px; }
+}
+.related-services { max-width:960px; margin:0 auto; padding:25px 15px; background:var(--bg); }
+.related-services h2 { font-family: Inter, sans-serif; font-size:20px; font-weight:600; color:#1f1919; text-align:center; margin-bottom:14px; }
+.related-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+.related-grid a { display:block; background:#fff; border-radius:8px; padding:16px 10px; text-align:center; box-shadow:0 1px 4px rgba(0,0,0,0.08); color:#1f1919; font-weight:600; font-size:14px; transition:transform .15s; }
+.related-grid a:hover { transform:translateY(-3px); text-decoration:none; box-shadow:0 4px 10px rgba(0,0,0,0.12); }
+.related-grid .emoji { display:block; font-size:26px; margin-bottom:6px; }
+@media only screen and (max-width:768px) { .related-grid { grid-template-columns:1fr 1fr; } }
+
+.menu-toggle { display:none; }
+.mobile-drawer, .drawer-overlay { display:none; }
+@media only screen and (max-width: 768px) {
+    nav { display:none; }
+    .menu-toggle { display:flex; align-items:center; justify-content:center; background:none; border:none; color:#fff; font-size:26px; cursor:pointer; padding:4px 8px; }
+    .drawer-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:299; }
+    .drawer-overlay.open { display:block; }
+    .mobile-drawer { display:block; position:fixed; top:0; right:-82%; width:78%; max-width:320px; height:100%; background:var(--darker); z-index:300; transition:right .25s ease; box-shadow:-4px 0 18px rgba(0,0,0,0.35); overflow-y:auto; }
+    .mobile-drawer.open { right:0; }
+    .drawer-close { text-align:right; padding:14px 18px 0; }
+    .drawer-close button { background:none; border:none; color:#fff; font-size:30px; cursor:pointer; line-height:1; }
+    .mobile-drawer ul { list-style:none; padding:6px 22px 24px; margin:0; }
+    .mobile-drawer ul li { padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.09); }
+    .mobile-drawer ul li a { color:#fff; font-size:16px; font-weight:600; display:block; }
+    .mobile-drawer ul li.active a { color:var(--primary); }
+    .mobile-drawer .drawer-lang { padding:16px 22px; display:flex; gap:14px; font-size:14px; }
+    .mobile-drawer .drawer-lang a { color:#aaa; font-weight:600; }
+    .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
+}
+</style>
+
+<script>function goHome(){window.location.href="./";}</script>
+<link rel="canonical" href="https://broservice.in.th/">
+<meta property="og:title" content="Home Services on Koh Phangan | BroService">
+<meta property="og:description" content="Plumber, electrician, AC service, cleaning, water delivery, bike repair and handyman services on Koh Phangan. Fast response and island-wide service.">
+<meta property="og:url" content="https://broservice.in.th/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BroService.in.th">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Home Services on Koh Phangan | BroService">
+<meta name="twitter:description" content="Plumber, electrician, AC service, cleaning, water delivery, bike repair and handyman services on Koh Phangan. Fast response and island-wide service.">
+    <meta property="og:image" content="https://broservice.in.th/../../assets/images/water-delivery.jpg">
+    <meta name="twitter:image" content="https://broservice.in.th/../../assets/images/water-delivery.jpg">
+<link rel="alternate" hreflang="en" href="https://broservice.in.th/">
+<link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/">
+<link rel="alternate" hreflang="th" href="https://broservice.in.th/th/">
+<link rel="alternate" hreflang="he" href="https://broservice.in.th/he/">
+<link rel="alternate" hreflang="x-default" href="https://broservice.in.th/">
+
+<script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body>
 <header>
 <div class="main">
 <div class="wrap">
-<div class="linkblock" onclick="location.href='./';">
+<div class="linkblock" onclick="location.href='index.html';">
 <a><b style="color:#e0e0e0;">Bro</b><span style="color:#e88800;">Service.in.th</span></a>
 </div>
-<div class="slogan">Koh Phangan Information Hub.<br>
+<div class="slogan">One local team. Every everyday job. Done right.<br>
 <a id="tel" href="https://t.me/BroService_kpg_bot" style="color:#e88800;">✈️ @BroService_kpg_bot</a>
 </div>
-<div class="lang-switch">
-<a href="../../he/info/visas/" class="">EN</a>
-<a href="../../ru/info/visas/" class="">RU</a>
-<a href="../../th/info/visas/" class="">TH</a>
-<a href="../../he/info/visas/" class="active">HE</a>
+<div class="tooltips">
+<a href="https://wa.me/+66808705704" target="_blank" title="WhatsApp">
+<svg viewBox="0 0 32 32" width="32" height="32"><circle cx="16" cy="16" r="15" fill="#25D366"/><path fill="#FFF" d="M22.5 11.5c-3.6-3.6-9.4-3.6-13 0s-3.6 9.4 0 13c1.5 1.5 3.5 2.5 5.7 2.8l1.9.4.4-1.9c.3-1.5 1-2.9 2.1-4 1.4-1.4 3.3-2.3 5.3-2.5 2.1-.2 4.2.3 5.9 1.5 1.1.8 2 1.9 2.6 3.2.6 1.3.8 2.7.6 4.1-.2 1.4-.9 2.7-2 3.7-1.1 1-2.5 1.6-4 1.8-2.2.3-4.5-.1-6.4-1.1-.9-.5-1.7-1.1-2.4-1.8l-4.3 2.2c.9 1.3 2.1 2.4 3.4 3.2 2.6 1.7 5.7 2.4 8.8 1.8 3.1-.6 5.9-2.4 7.9-5 .6-.8 1.1-1.7 1.4-2.7.3-1 .4-2 .2-3-.2-1-.7-1.9-1.4-2.7-1.6-1.8-3.8-3-6.3-3.3-2.7-.3-5.4.4-7.6 2.1-1.1.8-2 1.8-2.7 3-.7 1.2-1.1 2.5-1.2 3.8-.1 1.4.2 2.8.8 4 .5 1.1 1.3 2 2.3 2.8l.1.1-1.9 1c-.9-.9-1.6-1.9-2.1-3.1-1.1-2.5-1.1-5.4 0-7.9s3.1-4.6 5.6-5.7c2.5-1.1 5.4-1.1 7.9 0s4.6 3.1 5.7 5.6c1.1 2.5 1.1 5.4 0 7.9-1.1 2.5-3.1 4.6-5.6 5.7-2.2 1-4.7 1.2-7 .6l-.1-.1c-.4-.1-.8-.3-1.2-.5l-4.3 2.2c.6.4 1.3.7 1.9.9 1.5.5 3 .7 4.6.6 1.9-.1 3.7-.7 5.3-1.7 1.5-1 2.8-2.3 3.7-3.9.9-1.6 1.4-3.3 1.5-5.1.1-1.8-.3-3.6-1.1-5.2-.8-1.6-2-2.9-3.5-3.9-1.5-1-3.3-1.6-5.1-1.7-1.8-.1-3.6.3-5.2 1.1-1.6.8-2.9 2-3.9 3.5-1 1.5-1.6 3.3-1.7 5.1 0 1.2.2 2.5.7 3.6.4.9 1 1.8 1.7 2.5l-2.3 1.2c-1-1.2-1.7-2.6-2.2-4.1-.9-2.7-.9-5.6 0-8.3.9-2.7 2.7-5 5.1-6.6 2.4-1.6 5.2-2.4 8.1-2.3s5.7 1 8 2.8z"/></svg>
+</a>
+<a href="https://t.me/BroService_kpg_bot" target="_blank" title="Telegram">
+<svg viewBox="0 0 32 32" width="32" height="32"><circle cx="16" cy="16" r="15" fill="#26A5E4"/><path fill="#FFF" d="M22.6 10.2l-2.8 13.3c-.2.9-.7 1.1-1.4.7l-3.9-2.9-1.9 1.8c-.2.2-.4.4-.7.4l.3-4 7.2-6.5c.3-.3-.1-.5-.5-.2L12 18.4l-4-1.3c-.9-.3-.9-.9.2-1.3l15.6-6c.8-.3 1.5.2 1.2 1.3z"/></svg>
+</a>
+<a href="https://line.me/ti/p/@broservice" target="_blank" title="LINE">
+<svg viewBox="0 0 32 32" width="32" height="32"><circle cx="16" cy="16" r="15" fill="#00C300"/><path fill="#FFF" d="M23.4 12.5c-.3-1.7-1.7-3-3.4-3.3-2.6-.5-5.3-.5-7.9 0-1.7.3-3.1 1.6-3.4 3.3-.5 2.6-.5 5.3 0 7.9.3 1.7 1.7 3 3.4 3.3 2.6.5 5.3.5 7.9 0 1.7-.3 3.1-1.6 3.4-3.3.5-2.6.5-5.3 0-7.9zm-4.8 5.9l-2.6 2.6c-.2.2-.5.2-.7 0l-2.6-2.6c-.6-.6-1-1.3-1-2.2 0-1.6 1.3-2.9 2.9-2.9 1.6 0 2.9 1.3 2.9 2.9 0 .9-.4 1.7-1 2.2z"/></svg>
+</a>
+<a href="https://facebook.com/broservice.kohphangan" target="_blank" title="Facebook">
+<svg viewBox="0 0 32 32" width="32" height="32"><circle cx="16" cy="16" r="15" fill="#1877F2"/><path fill="#FFF" d="M21.8 11.2h-2.5c-1.4 0-1.7.7-1.7 1.6v2.1h3.3l-.4 3.3h-2.9v8.5h-3.4v-8.5h-2.8v-3.3h2.8v-2.5c0-2.8 1.7-4.3 4.2-4.3 1.2 0 2.2.1 2.5.2v2.9z"/></svg>
+</a>
+<a href="https://instagram.com/broservice_kohphangan" target="_blank" title="Instagram">
+<svg viewBox="0 0 32 32" width="32" height="32"><circle cx="16" cy="16" r="15" fill="#E4405F"/><path fill="#FFF" d="M20.5 11.5h-9c-2.5 0-4.5 2-4.5 4.5v9c0 2.5 2 4.5 4.5 4.5h9c2.5 0 4.5-2 4.5-4.5v-9c0-2.5-2-4.5-4.5-4.5zm-4.5 12c-3.3 0-6-2.7-6-6s2.7-6 6-6 6 2.7 6 6-2.7 6-6 6zm6-10.5c-.8 0-1.5-.7-1.5-1.5s.7-1.5 1.5-1.5 1.5.7 1.5 1.5-.7 1.5-1.5 1.5z"/></svg>
+</a>
+</div>
 </div>
 <div class="nav-shadow">
 <div>
+<button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-close"><button id="drawerClose" aria-label="Close menu">×</button></div>
+        <ul>
+<li class="active"><a href="./" title="🏠 Services">🏠 Services</a></li>
+<li><a href="./info/" title="📖 Info">📖 Info</a></li>
+<li><a href="water-delivery-koh-phangan/" title="🚰 Water">🚰 Water</a></li>
+<li><a href="bike-service-koh-phangan/" title="🛵 Bike">🛵 Bike</a></li>
+<li><a href="cleaning-koh-phangan/" title="🧹 Cleaning">🧹 Cleaning</a></li>
+<li><a href="ac-service-koh-phangan/" title="❄️ AC">❄️ AC</a></li>
+<li><a href="plumber-koh-phangan/" title="🔧 Plumber">🔧 Plumber</a></li>
+<li><a href="electrician-koh-phangan/" title="⚡ Electric">⚡ Electric</a></li>
+<li><a href="handyman-koh-phangan/" title="🔨 Handyman">🔨 Handyman</a></li>
+<li><a href="contacts/" title="✉️ Contacts">✉️ Contacts</a></li>
+</ul>
+        <div class="drawer-lang"><a href="./" class="active">EN</a><a href="ru/">RU</a><a href="th/">TH</a><a href="he/">HE</a></div>
+    </div>
 <nav>
 <ul class="menu">
-<li><a href="./">Services</a></li>
-<li class="active"><a href="../">Info Hub</a></li>
-<li><a href="./contacts/">Contacts</a></li>
+<li class="active"><a href="./" title="🏠 Services">🏠 Services</a></li>
+<li><a href="./info/" title="📖 Info">📖 Info</a></li>
+<li><a href="water-delivery-koh-phangan/" title="🚰 Water">🚰 Water</a></li>
+<li><a href="bike-service-koh-phangan/" title="🛵 Bike">🛵 Bike</a></li>
+<li><a href="cleaning-koh-phangan/" title="🧹 Cleaning">🧹 Cleaning</a></li>
+<li><a href="ac-service-koh-phangan/" title="❄️ AC">❄️ AC</a></li>
+<li><a href="plumber-koh-phangan/" title="🔧 Plumber">🔧 Plumber</a></li>
+<li><a href="electrician-koh-phangan/" title="⚡ Electric">⚡ Electric</a></li>
+<li><a href="handyman-koh-phangan/" title="🔨 Handyman">🔨 Handyman</a></li>
+<li><a href="contacts/" title="✉️ Contacts">✉️ Contacts</a></li>
 </ul>
 </nav>
 </div>
 </div>
 </div>
+<div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="./">EN</a> <a href="ru/">RU</a> <a href="th/">TH</a> <a href="he/">HE</a></div></header>
+<main id="content" class="content-subpages">
+<div class="wrap" style="padding: 30px 15px; text-align: left;">
+<h1>Koh Phangan Info - Visas - BroService</h1><p>Comprehensive guide for visas on Koh Phangan.</p>
 </div>
-</header>
-<div id="content">
-<div class="main content-subpages" style="padding: 30px 20px;">
-<div style="margin-bottom: 20px;">
-<a href="../visas/" style="color: #e88800; font-weight: bold;">← Back to Info Hub</a>
-</div>
-<h1>Visas on Koh Phangan</h1>
-    <p class="lead" style="font-size: 1.15rem; margin-bottom: 2rem; color: #4a5568;">Comprehensive guide and professional services for ויזות וריצות גבול on Koh Phangan.</p>
-<div style="text-align: center; margin: 20px 0;">
-<img src="./assets/images/property-rental.jpg" alt="visas" class="img-radius" style="max-height: 350px; width: 100%; object-fit: cover; onerror="this.style.display='none'">
-</div>
-<div class="justifyfull" style="margin-top: 20px;">
-<h3>Koh Phangan Expert Guide</h3>
-<p>Welcome to our comprehensive guide dedicated to <strong>visas</strong> on Koh Phangan. BroService provides verified local information, transparent pricing, and 24/7 assistance across the island.</p>
-<p>This guide provides detailed, verified information about <strong>visas</strong> on Koh Phangan. Our goal is to provide travelers and expats with accurate, up-to-date information about local services, pricing, and best practices. We've researched multiple sources including local businesses, traveler reviews, and official guides to bring you the most reliable information available.</p>
-<ul style="list-style: disc; margin-left: 20px; text-align: left;">
-<li>Verified island insights and practical recommendations based on local knowledge.</li>
-<li>Professional English, Russian, and Thai speaking support team available for assistance.</li>
-<li>Direct instant bookings through our official Telegram bot for immediate service requests.</li>
-<li>Transparent pricing information with typical cost ranges for services on Koh Phangan.</li>
-<li>Comparison of different service providers and options available on the island.</li>
-<li>Tips for avoiding common scams or issues when using these services.</li>
-<li>Opening hours and seasonal variations for different services.</li>
-<li>Location maps and contact information where available.</li>
-</ul>
-<p>We continuously update our guides to reflect the latest information and user feedback. For the most current pricing and availability, we recommend contacting service providers directly or checking our Telegram bot @BroService_kpg_bot for real-time assistance.</p>
-</div>
-</div>
-</div>
+</main>
 <footer>
-<div class="container">
-<p>© 2026 BroService.in.th · Koh Phangan, Thailand</p>
+<div class="wrap">
+<div class="footer-grid">
+<div class="footer-col">
+<h2>BroService.in.th</h2>
+<p>Your Local Service Team on Koh Phangan.</p>
+<div class="footer-social">
+<a href="https://wa.me/+66808705704" target="_blank"><svg viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="16" r="15" fill="#25D366"/><path fill="#FFF" d="M10 16c0 3.3 2.7 6 6 6c1.3 0 2.6-.4 3.7-1.1l2.1 1.1l-.8-2.1c.6-1 .9-2.1.9-3.2c0-3.3-2.7-6-6-6s-6 2.7-6 6zm9.1 3.3l-.5-.3c-1-.5-1.8-.4-2.5.2l-.4.3c-.5.4-.9.8-1.6.8c-.7 0-1.5-.5-2.2-1.2c-1.1-1-1.8-2.4-1.9-3.7c-.1-1.4.6-2.7 1.7-3.5l.4-.3c.7-.5.8-1.3.2-2.2l-.4-.7c-.5-.8-1.3-1.3-2.2-1.3c-1 0-1.8.6-2.3 1.3c-.8 1.1-1.2 2.5-1.2 3.9c0 3 1.6 5.7 4.1 7.2c2 1.2 4.4 1.8 6.8 1.5c1.3-.2 2.5-.7 3.6-1.5c.8-.6 1.5-1.4 2-2.3c.5-.9.6-1.9.3-2.9c-.3-.9-1-1.6-1.9-1.9c-.8-.3-1.6 0-2.3.5z"/></svg></a>
+<a href="https://t.me/BroService_kpg_bot" target="_blank"><svg viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="16" r="15" fill="#26A5E4"/><path fill="#FFF" d="M22.6 10.2l-2.8 13.3c-.2.9-.7 1.1-1.4.7l-3.9-2.9l-1.9 1.8c-.2.2-.4.4-.7.4l.3-4 7.2-6.5c.3-.3-.1-.5-.5-.2L12 18.4l-4-1.3c-.9-.3-.9-.9.2-1.3l15.6-6c.8-.3 1.5.2 1.2 1.3z"/></svg></a>
+<a href="https://line.me/ti/p/@broservice" target="_blank"><svg viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="16" r="15" fill="#00C300"/><path fill="#FFF" d="M23.4 12.5c-.3-1.7-1.7-3-3.4-3.3c-2.6-.5-5.3-.5-7.9 0c-1.7.3-3.1 1.6-3.4 3.3c-.5 2.6-.5 5.3 0 7.9c.3 1.7 1.7 3 3.4 3.3c2.6.5 5.3.5 7.9 0c1.7-.3 3.1-1.6 3.4-3.3c.5-2.6.5-5.3 0-7.9zm-4.8 5.9l-2.6 2.6c-.2.2-.5.2-.7 0l-2.6-2.6c-.6-.6-1-1.3-1-2.2c0-1.6 1.3-2.9 2.9-2.9c1.6 0 2.9 1.3 2.9 2.9c0 .9-.4 1.7-1 2.2z"/></svg></a>
+<a href="https://facebook.com/broservice.kohphangan" target="_blank"><svg viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="16" r="15" fill="#1877F2"/><path fill="#FFF" d="M21.8 11.2h-2.5c-1.4 0-1.7.7-1.7 1.6v2.1h3.3l-.4 3.3h-2.9v8.5h-3.4v-8.5h-2.8v-3.3h2.8v-2.5c0-2.8 1.7-4.3 4.2-4.3c1.2 0 2.2.1 2.5.2v2.9z"/></svg></a>
+<a href="https://instagram.com/broservice_kohphangan" target="_blank"><svg viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="16" r="15" fill="#E4405F"/><path fill="#FFF" d="M20.5 11.5h-9c-2.5 0-4.5 2-4.5 4.5v9c0 2.5 2 4.5 4.5 4.5h9c2.5 0 4.5-2 4.5-4.5v-9c0-2.5-2-4.5-4.5-4.5zm-4.5 12c-3.3 0-6-2.7-6-6s2.7-6 6-6 6 2.7 6 6-2.7 6-6 6zm6-10.5c-.8 0-1.5-.7-1.5-1.5s.7-1.5 1.5-1.5 1.5.7 1.5 1.5-.7 1.5-1.5 1.5z"/></svg></a>
 </div>
-</footer>
+</div>
+<div class="footer-col">
+<h2>Services</h2>
+<ul class="footer-links">
+<li><a href="water-delivery-koh-phangan/">🚰 Water Delivery</a></li>
+<li><a href="cleaning-koh-phangan/">🧹 Cleaning</a></li>
+<li><a href="plumber-koh-phangan/">🔧 Plumber</a></li>
+<li><a href="ac-service-koh-phangan/">❄️ AC Service</a></li>
+<li><a href="bike-service-koh-phangan/">🛵 Bike Service</a></li>
+<li><a href="flower-delivery-koh-phangan/" style="color:#e88800;font-weight:600;">🌸 Flower Delivery</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h2>Contact</h2>
+<ul class="footer-links">
+<li><a href="https://t.me/BroService_kpg_bot">✈️ @BroService_kpg_bot</a></li>
+<li><a href="mailto:info@broservice.in.th">✉️ <span class="__cf_email__" data-cfemail="ee87808881ae8c9c819d8b9c98878d8bc08780c09a86">[email&#160;protected]</span></a></li>
+<li><a href="https://wa.me/+66808705704">💬 WhatsApp</a></li>
+<li><a href="https://t.me/BroService_kpg_bot">✈️ Telegram</a></li>
+<li><a href="contacts/">📋 Contact page</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h2>Info</h2>
+<ul class="footer-links">
+<li><a href="./">🏠 Services</a></li>
+<li><a href="contacts/">✉️ Contacts</a></li>
+<li><a href="sitemap.xml" target="_blank">🗺️ Sitemap</a></li>
+<li><span style="color: #888;">⚡ Available 8AM-8PM</span></li>
+<li><span style="color: #888;">🌴 Koh Phangan, Thailand</span></li>
+</ul>
+</div>
+                <div class="footer-col">
+                    <h2>Areas We Serve</h2>
+                    <ul class="footer-links">
+                        <li><a href="thong-sala-koh-phangan/">📍 Thong Sala</a></li>
+                        <li><a href="srithanu-koh-phangan/">📍 Srithanu</a></li>
+                        <li><a href="haad-rin-koh-phangan/">📍 Haad Rin</a></li>
+                        <li><a href="baan-tai-koh-phangan/">📍 Baan Tai</a></li>
+                        <li><a href="chaloklum-koh-phangan/">📍 Chaloklum</a></li>
+                    </ul>
+                </div>
+            </div>
+<div class="footer-bottom">
+<p>© 2026 <a href="./">BroService.in.th</a> · All rights reserved</p>
+</div>
+</div>
+</footer><div class="sticky-cta-bar" id="stickyCta">
+    <a href="https://wa.me/+66808705704" class="cta-whatsapp">💬 WhatsApp</a>
+    <a href="https://t.me/BroService_kpg_bot" class="cta-telegram">✈️ Telegram</a>
+</div>
+<script data-cfasync="false" src=""></script><script>
+(function(){
+  var bar = document.getElementById('stickyCta');
+  var ftr = document.querySelector('footer');
+  if (!bar || !ftr) return;
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ bar.style.display = e.isIntersecting ? 'none' : ''; });
+  }, {threshold: 0});
+  obs.observe(ftr);
+})();
+</script>
+
+<script>
+(function(){
+  var btn = document.getElementById('menuToggle');
+  var drawer = document.getElementById('mobileDrawer');
+  var overlay = document.getElementById('drawerOverlay');
+  var closeBtn = document.getElementById('drawerClose');
+  if (!btn || !drawer || !overlay) return;
+  function openDrawer(){ drawer.classList.add('open'); overlay.classList.add('open'); }
+  function closeDrawer(){ drawer.classList.remove('open'); overlay.classList.remove('open'); }
+  btn.addEventListener('click', openDrawer);
+  overlay.addEventListener('click', closeDrawer);
+  if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+  drawer.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeDrawer); });
+})();
+</script>
 </body>
+</html>
+
 </html>
