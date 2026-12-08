@@ -1,748 +1,117 @@
 <!DOCTYPE html>
-
-<html lang="en" dir="ltr">
-
+<html lang="en">
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-
-    <title>Koh Phangan Information & Services Hub — Koh Phangan Info Hub | BroService</title>
-
+    <title>Koh Phangan Information & Services Hub — BroService</title>
     <meta name="description" content="Explore all services, emergency numbers, party schedules, beaches, and expat guides.">
-
     <link rel="icon" href="../../en/info/assets/images/favicon.ico">
-
     <link rel="stylesheet" href="../../en/info/assets/css/tpl-72fb22a3.css">
-
     <link rel="stylesheet" href="../../en/info/assets/css/common.css">
-
     <script src="https://cdn.tailwindcss.com"></script>
-
 </head>
 
 <body class="bg-slate-50 text-slate-800 antialiased">
 
-<header>
-<div class="main">
-<div class="wrap">
-<div class="linkblock" onclick="location.href='.'">
-<a><b style="color:#e0e0e0;">Bro</b><span style="color:#e88800;">Service.in.th</span></a>
-</div>
-<div class="slogan">Koh Phangan Information Hub.<br>
-<a id="tel" href="https://t.me/BroService_kpg_bot" style="color:#e88800;">✈️ @BroService_kpg_bot</a>
-</div>
-<div class="lang-switch">
-<a href="./" class="active">EN</a>
-<a href="../ru/info/" class="">RU</a>
-<a href="../th/info/" class="">TH</a>
-<a href="../he/info/" class="">HE</a>
-</div>
-<div class="nav-shadow">
-<div>
-<nav>
-<ul class="menu">
-<li><a href="./">Services</a></li>
-<li class="active"><a href="./">Info Hub</a></li>
-<li><a href="./contacts/">Contacts</a></li>
-</ul>
-</nav>
-</div>
-</div>
-</div>
-</header>
     <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
-
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-
             <div class="flex items-center gap-8">
-
-                <div class="text-2xl font-black text-emerald-700 cursor-pointer" onclick="window.location='../../en/info/'"><span>Bro</span>Service</div>
-
+                <div class="text-2xl font-black text-emerald-700 cursor-pointer" onclick="window.location='../../'"><span>Bro</span>Service</div>
                 <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-600">
-
-                    <a href="../../en/info/" class="hover:text-emerald-600">Home</a>
-
+                    <a href="../../" class="hover:text-emerald-600">Home</a>
                     <a href="./" class="text-emerald-600 border-b-2 border-emerald-600 pb-1">Info Hub</a>
-
                     <a href="../contacts/" class="hover:text-emerald-600">Contacts</a>
-
                 </nav>
-
             </div>
-
             <div class="flex items-center gap-4">
-
                 <a href="https://t.me/BroService_kpg_bot" target="_blank" class="bg-sky-500 text-white px-4 py-2 rounded-xl text-sm font-bold shadow">Telegram Bot</a>
-
             </div>
-
         </div>
-
     </header>
 
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-
-        <div class="bg-gradient-to-r from-emerald-800 to-teal-900 text-white rounded-3xl p-8 sm:p-12 mb-10 shadow-xl">
-
-            <h1 class="text-3xl sm:text-4xl font-black mb-3">Koh Phangan Information & Services Hub</h1>
-
-        <!-- Featured Snippet Direct Answer Box -->
-        <div class="bg-emerald-50 border-l-4 border-emerald-600 p-6 rounded-2xl mb-8 shadow-sm">
-            <h3 class="text-lg font-bold text-emerald-900 mb-2">⚡ Quick Summary / Featured Answer</h3>
-            <p class="text-emerald-800 text-base leading-relaxed">Everything you need to know about this topic on Koh Phangan updated for 2026. Verified local insights, pricing, official contacts, and expert recommendations curated by BroService.</p>
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="text-center max-w-4xl mx-auto mb-16">
+            <h1 class="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight mb-4">Koh Phangan Island Guide & Info Hub</h1>
+            <p class="text-lg text-slate-600 leading-relaxed">Your ultimate insider guide to Koh Phangan. Explore verified information on transport, beaches, parties, housing, visas, and essential local services for 2026.</p>
         </div>
 
-            <p class="text-emerald-100 text-lg max-w-2xl">Explore all services, emergency numbers, party schedules, beaches, and expat guides.</p>
-
+        <!-- Responsive Grid of Category Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+            <a href="bike-rental/" class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition group">
+                <div class="text-3xl mb-3">🛵</div>
+                <h3 class="text-xl font-bold text-slate-900 group-hover:text-emerald-600 transition mb-2">Bike & Scooter Rental</h3>
+                <p class="text-slate-600 text-sm">Honda Scoopy, PCX, helmet, full insurance and island delivery.</p>
+            </a>
+            <a href="car-rental/" class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition group">
+                <div class="text-3xl mb-3">🚗</div>
+                <h3 class="text-xl font-bold text-slate-900 group-hover:text-emerald-600 transition mb-2">Car & SUV Rental</h3>
+                <p class="text-slate-600 text-sm">Reliable Toyota and Honda cars for safe family island exploration.</p>
+            </a>
+            <a href="housing-rental/" class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition group">
+                <div class="text-3xl mb-3">🏠</div>
+                <h3 class="text-xl font-bold text-slate-900 group-hover:text-emerald-600 transition mb-2">Housing & Villas</h3>
+                <p class="text-slate-600 text-sm">Long-term villas, tropical pool houses and cozy bungalows.</p>
+            </a>
+            <a href="parties/" class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition group">
+                <div class="text-3xl mb-3">🎉</div>
+                <h3 class="text-xl font-bold text-slate-900 group-hover:text-emerald-600 transition mb-2">Parties & Nightlife</h3>
+                <p class="text-slate-600 text-sm">Full Moon Party dates, Jungle Experience, beach clubs and safety tips.</p>
+            </a>
+            <a href="beaches/" class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition group">
+                <div class="text-3xl mb-3">🏖️</div>
+                <h3 class="text-xl font-bold text-slate-900 group-hover:text-emerald-600 transition mb-2">Best Beaches</h3>
+                <p class="text-slate-600 text-sm">Haad Rin, Thong Nai Pan, Srithanu, Mae Haad and quiet coves.</p>
+            </a>
+            <a href="visas/" class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition group">
+                <div class="text-3xl mb-3">🛂</div>
+                <h3 class="text-xl font-bold text-slate-900 group-hover:text-emerald-600 transition mb-2">Visas & Border Runs</h3>
+                <p class="text-slate-600 text-sm">Latest rules, extensions, 90-day reporting and paperwork assistance.</p>
+            </a>
+            <a href="emergency/" class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition group">
+                <div class="text-3xl mb-3">🚨</div>
+                <h3 class="text-xl font-bold text-slate-900 group-hover:text-emerald-600 transition mb-2">Emergency Contacts</h3>
+                <p class="text-slate-600 text-sm">Tourist police, hospitals, rescue services and embassy numbers.</p>
+            </a>
+            <a href="currency-exchange/" class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition group">
+                <div class="text-3xl mb-3">💱</div>
+                <h3 class="text-xl font-bold text-slate-900 group-hover:text-emerald-600 transition mb-2">Currency & Crypto</h3>
+                <p class="text-slate-600 text-sm">Best exchange rates, USDT-THB cash delivery and ATM guide.</p>
+            </a>
+            <a href="cafes/" class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition group">
+                <div class="text-3xl mb-3">☕</div>
+                <h3 class="text-xl font-bold text-slate-900 group-hover:text-emerald-600 transition mb-2">Cafes & Restaurants</h3>
+                <p class="text-slate-600 text-sm">Top brunch spots, specialty coffee, vegan eateries and seafood.</p>
+            </a>
         </div>
 
-        
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-
-
-            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 flex flex-col justify-between">
-
+        <!-- Additional categories row for mobile -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+            <a href="save-equipment/" class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm hover:shadow-md transition flex items-center group">
+                <div class="text-2xl mr-3">🛠️</div>
                 <div>
-
-                    <h3 class="text-xl font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Services & Rentals</h3>
-
-                    <ul class="space-y-3 mb-6">
-
-                        <li>
-
-                            <a href="currency-exchange/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Currency Exchange</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Secure rates, crypto & cash exchange on Koh Phangan</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="bike-rental/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Bike Rental</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Top scooters & motorbikes delivered to your villa</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="car-rental/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Car Rental</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Reliable cars & SUVs for island adventures</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="housing-rental/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Housing Rental</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Long & short term villas, bungalows & apartments</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="real-estate/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Real Estate</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Buy property & land investments on Koh Phangan</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="visa-assistance/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Visa Document Assistance</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Professional paperwork support & visa runs</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="coworking/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Coworking Space</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">High-speed internet, ergonomic desks at Centerpoint</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="studio-rental/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Studio Rental</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Music, photo & video production studios</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="art-center/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Art Center</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Creative workshops, painting & pottery classes</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="gaming-zone/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Gaming Zone</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">PC & console gaming tournaments and lounge</p>
-
-                            </a>
-
-                        </li>
-
-                    </ul>
-
+                    <h4 class="font-bold text-slate-900 group-hover:text-emerald-600 transition">Equipment Care</h4>
+                    <p class="text-slate-500 text-xs">How to protect laptops, cameras from tropical humidity.</p>
                 </div>
-
-                <div class="pt-4 border-t border-slate-100 text-right">
-
-                    <a href="./" class="text-xs font-bold text-slate-400 hover:text-emerald-600">← Back to Info Hub</a>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 flex flex-col justify-between">
-
+            </a>
+            <a href="services/" class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm hover:shadow-md transition flex items-center group">
+                <div class="text-2xl mr-3">⚡</div>
                 <div>
-
-                    <h3 class="text-xl font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Important & Essentials</h3>
-
-                    <ul class="space-y-3 mb-6">
-
-                        <li>
-
-                            <a href="emergency/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Emergency Help</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Police, tourist police, medical & rescue contacts</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="ferries/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Ferry Schedule</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Seatran, Lomprayah & Raja ferry times & piers</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="telegram-chats/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Telegram Chats</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Active community & expat chat groups</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="money-exchange/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Money & Exchange</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">ATMs, banks & exchange bureaus</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="sim-cards/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">SIM Cards & Mobile</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">AIS, True & DTAC tourist SIM packages</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="visas/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Visa Information</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Immigration rules, extensions & requirements</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="taxi/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Taxi & Transport</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Songthaews, private drivers & island routes</p>
-
-                            </a>
-
-                        </li>
-
-                    </ul>
-
+                    <h4 class="font-bold text-slate-900 group-hover:text-emerald-600 transition">All Services</h4>
+                    <p class="text-slate-500 text-xs">Complete list of every BroService category.</p>
                 </div>
-
-                <div class="pt-4 border-t border-slate-100 text-right">
-
-                    <a href="./" class="text-xs font-bold text-slate-400 hover:text-emerald-600">← Back to Info Hub</a>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 flex flex-col justify-between">
-
+            </a>
+            <a href="useful/" class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm hover:shadow-md transition flex items-center group">
+                <div class="text-2xl mr-3">ℹ️</div>
                 <div>
-
-                    <h3 class="text-xl font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Interesting & Nightlife</h3>
-
-                    <ul class="space-y-3 mb-6">
-
-                        <li>
-
-                            <a href="parties/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Parties & Nightlife</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Full Moon Party, Jungle Party & Half Moon</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="party-schedule/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Party Schedule</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Upcoming party dates & line-ups</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="places/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Interesting Places</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Temples, viewpoints & hidden landmarks</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="beaches/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Beaches</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Thong Nai Pan, Haad Rin, Srithanu & more</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="water-activities/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Water Activities</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Snorkeling, diving, SUP & boat charters</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="sports-games/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Sports & Games</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Muay Thai camps, tennis & football</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="massage-spa/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Massage & SPA</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Traditional Thai massage & herbal saunas</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="calendar/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Event Calendar</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Festivals, workshops & community events</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="cameras/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Online Cameras</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Live island webcams & beach views</p>
-
-                            </a>
-
-                        </li>
-
-                    </ul>
-
+                    <h4 class="font-bold text-slate-900 group-hover:text-emerald-600 transition">Useful Info</h4>
+                    <p class="text-slate-500 text-sm">Quick answers to top island questions.</p>
                 </div>
-
-                <div class="pt-4 border-t border-slate-100 text-right">
-
-                    <a href="./" class="text-xs font-bold text-slate-400 hover:text-emerald-600">← Back to Info Hub</a>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 flex flex-col justify-between">
-
-                <div>
-
-                    <h3 class="text-xl font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Useful & Practical</h3>
-
-                    <ul class="space-y-3 mb-6">
-
-                        <li>
-
-                            <a href="cafes/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Cafes & Restaurants</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Best brunch spots, local food & beach bars</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="services/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Local Services</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Plumbers, AC maintenance, cleaners & water delivery</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="shops/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Shops & Markets</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Supermarkets, night markets & organic stores</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="faq/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">FAQ & Questions</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Everything you need to know about island life</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="kids/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Kids & Family</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">International schools, playgrounds & nurseries</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="insurance/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Health Insurance</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Clinics, hospitals & medical coverage</p>
-
-                            </a>
-
-                        </li>
-
-                    </ul>
-
-                </div>
-
-                <div class="pt-4 border-t border-slate-100 text-right">
-
-                    <a href="./" class="text-xs font-bold text-slate-400 hover:text-emerald-600">← Back to Info Hub</a>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 flex flex-col justify-between">
-
-                <div>
-
-                    <h3 class="text-xl font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Blog & Articles</h3>
-
-                    <ul class="space-y-3 mb-6">
-
-                        <li>
-
-                            <a href="blog/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">All Articles</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Latest island news, guides & expat stories</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="save-equipment/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Protect Equipment</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">How to save your gadgets from tropical humidity</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="pangan-dictionary/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Pangan Dictionary</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Essential Thai & island slang words</p>
-
-                            </a>
-
-                        </li>
-
-                    </ul>
-
-                </div>
-
-                <div class="pt-4 border-t border-slate-100 text-right">
-
-                    <a href="./" class="text-xs font-bold text-slate-400 hover:text-emerald-600">← Back to Info Hub</a>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 flex flex-col justify-between">
-
-                <div>
-
-                    <h3 class="text-xl font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Information & Project</h3>
-
-                    <ul class="space-y-3 mb-6">
-
-                        <li>
-
-                            <a href="centerpoint/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Centerpoint Hub</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Our main community & service base in Thong Sala</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="whats-new/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Project News</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Updates, improvements & milestone announcements</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="investments/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Investments</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Lucrative investment projects on Koh Phangan</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="donation/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Support Project</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Help us keep community services running</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="advertising/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Advertising</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Promote your business with BroService</p>
-
-                            </a>
-
-                        </li>
-
-                        <li>
-
-                            <a href="../contacts/" class="group block">
-
-                                <span class="font-bold text-emerald-700 group-hover:underline">Contacts</span>
-
-                                <p class="text-xs text-slate-500 mt-0.5">Get in touch with our team directly</p>
-
-                            </a>
-
-                        </li>
-
-                    </ul>
-
-                </div>
-
-                <div class="pt-4 border-t border-slate-100 text-right">
-
-                    <a href="./" class="text-xs font-bold text-slate-400 hover:text-emerald-600">← Back to Info Hub</a>
-
-                </div>
-
-            </div>
-
-
-
+            </a>
         </div>
-
     </main>
 
     <footer class="bg-slate-900 text-slate-400 py-10 mt-20 text-center text-sm">
-
         <p>© 2026 BroService.in.th · Koh Phangan, Thailand</p>
-
     </footer>
-
 </body>
-
-<footer>
-<div class="container">
-<p>© 2026 BroService.in.th · Koh Phangan, Thailand</p>
-</div>
-</footer>
 </html>
