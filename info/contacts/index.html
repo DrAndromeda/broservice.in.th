@@ -215,48 +215,5 @@
                         <p class="text-xs text-slate-500">Verified local services, transport, housing, and 24/7 assistance via <a href="https://t.me/BroService_kpg_bot" target="_blank" class="text-amber-500 hover:underline">@BroService_kpg_bot</a></p>
                     </div>
                 </footer>
-                
-<div class="sticky-cta-bar" id="stickyCta">
-    <a href="https://wa.me/+66808705704" class="cta-whatsapp">💬 WhatsApp</a>
-    <a href="https://t.me/BroService_kpg_bot" class="cta-telegram">✈️ Telegram</a>
-</div>
-<script>
-(function(){
-  var bar = document.getElementById('stickyCta');
-  var ftr = document.querySelector('footer');
-  if (!bar || !ftr) return;
-  var obs = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){ bar.style.display = e.isIntersecting ? 'none' : ''; });
-  }, {threshold: 0});
-  obs.observe(ftr);
-})();
-</script>
-<script>
-(function(){
-  var btn = document.getElementById('menuToggle');
-  var drawer = document.getElementById('mobileDrawer');
-  var overlay = document.getElementById('drawerOverlay');
-  var closeBtn = document.getElementById('drawerClose');
-  if (!btn || !drawer || !overlay) return;
-  function openDrawer(){ drawer.classList.add('open'); overlay.classList.add('open'); }
-  function closeDrawer(){ drawer.classList.remove('open'); overlay.classList.remove('open'); }
-  btn.addEventListener('click', openDrawer);
-  overlay.addEventListener('click', closeDrawer);
-  if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
-  drawer.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeDrawer); });
-})();
-</script>
-<script src="../../assets/js/config.js"></script>
-<script src="../../assets/js/consent-analytics.js" defer></script>
-<script src="../../assets/js/a11y.js" defer></script>
-<div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 my-8">
-    <h3 class="text-lg font-bold text-slate-900 mb-2">🛡️ BroService 
-
-            
-
-Quality Assurance</h3>
-    <p class="text-slate-700 mb-3">All BroService providers undergo a rigorous vetting process before being included in our guide. This includes verification of business licenses, insurance coverage, staff qualifications, and customer review analysis. We maintain a strict 4.0+ star rating minimum for all listed providers and continuously monitor feedback to ensure ongoing quality standards are met.</p>
-    <p class="text-slate-700">Our 24/7 Telegram support (<a href="https://t.me/BroService_kpg_bot" target="_blank" class="text-amber-600 font-bold hover:underline">@BroService_kpg_bot</a>) is available for any questions, issues, or feedback regarding any BroService-listed service. We stand behind all providers with a full service warranty and money-back guarantee for confirmed bookings.</p>
-</div>
 </body>
 </html>
