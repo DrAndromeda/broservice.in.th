@@ -80,7 +80,14 @@ def generate_multilingual_hub():
                 </nav>
             </div>
             <div class="flex items-center gap-4">
-                <a href="https://t.me/BroService_kpg_bot" target="_blank" class="bg-sky-500 text-white px-4 py-2 rounded-xl text-sm font-bold shadow">Telegram Bot</a>
+                <a href="https://t.me/BroService_kpg_bot" target="_blank" class="bg-sky-500 text-white px-4 py-2 rounded-xl text-sm font-bold shadow">Tele
+            <!-- Language switcher -->
+            <div class="lang-switch mb-2">
+                <a href="../../" class="active">EN</a>
+                <a href="../ru/" class="">RU</a>
+                <a href="../th/" class="">TH</a>
+                <a href="../he/" class="">HE</a>
+            </div>gram Bot</a>
             </div>
         </div>
     </header>
