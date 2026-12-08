@@ -1,0 +1,150 @@
+{
+ "title": "Protecting Electronics in Tropical Humidity — BroService",
+ "description": "How to protect laptops, phones and cameras from Koh Phangan humidity: dry storage, silica gel, air-conditioning habits and what to do if a device gets wet.",
+ "h1": "Protecting electronics in tropical humidity",
+ "direct_answer": [
+  "Humidity damages electronics even when they never get rained on: moisture creeps into ports and boards, corrodes contacts, and grows mould inside lenses. The fix is simple — store unused devices in a sealed box with desiccant, run air-conditioning or a dehumidifier in the room where gear lives, and let sealed containers warm to room temperature before opening them.",
+  "If a device gets wet, power it off, dry it with silica gel, and do not charge it until it is fully dry or checked by a repair professional."
+ ],
+ "sections": [
+  {
+   "h2": "Why humidity is the island's quiet killer of electronics",
+   "paras": [
+    "Koh Phangan's rainy season keeps relative humidity above 80% for weeks. Warm, wet air enters every unsealed bag and drawer. Inside a laptop or camera, that moisture condenses on cooler metal parts when air-conditioning cycles on and off, corrodes fine copper traces, and oxidises battery contacts. Lenses and viewfinders grow fungus that permanently etches the glass. Fans pull salty sea air across motherboards in beachfront rooms.",
+    "The damage is slow and cumulative: a phone that 'mysteriously' stops charging, a laptop keyboard with sticky keys, a camera with cloudy elements. None of it is covered by warranty, and repair on the island is limited to screens, batteries and phones — board-level work means sending gear to the mainland."
+   ],
+   "h3s": [
+    {
+     "h3": "The three enemies: condensation, salt and mould",
+     "bullets": [
+      "Condensation forms when a cold device meets warm humid air — e.g. taking a camera from an air-conditioned room into sea air, or opening a sealed box that is still cool.",
+      "Salt air corrodes exposed contacts and charging ports, especially within a kilometre of the beach.",
+      "Mould grows on leather cases, lens elements and sensor filters — invisible at first, expensive later."
+     ],
+     "paras": []
+    }
+   ]
+  },
+  {
+   "h2": "Storage that actually works",
+   "paras": [
+    "Buy one sealed plastic storage box (the kind with rubber gasket lids) large enough for your laptop, camera body, lenses and cables. Put a rechargeable silica-gel desiccant pack inside and keep the lid closed except when swapping gear. Recharge or replace the pack monthly during the rainy season. This single habit prevents most humidity damage.",
+    "Silica gel turns from orange/blue to pink/clear when saturated — a visual reminder to recharge it in a low oven or in direct sun per its instructions. Loose rice is a poor substitute: it absorbs little and leaves dust in ports.",
+    "Keep the box off the floor and away from exterior walls, which sweat in the wet season. A wardrobe shelf in an air-conditioned room is ideal; a bathroom cabinet is the worst choice on the island."
+   ],
+   "h3s": [
+    {
+     "h3": "For cameras and lenses specifically",
+     "paras": [
+      "Store lenses with the desiccant box, caps on. Wipe external glass with a dry microfibre cloth weekly in the rainy season. If you see white web-like spots inside a lens, isolate that lens in its own sealed bag with desiccant immediately and take it to a professional when you next reach the mainland — home cleaning usually spreads fungus rather than removing it."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Daily habits on the island",
+   "paras": [
+    "Run the air-conditioning or a small dehumidifier in the room where you work and store gear; a room held near 50% humidity protects everything in it. If you leave for weeks, either keep that room dehumidified or seal all electronics in desiccant boxes before departure.",
+    "After beach days, wipe devices with a dry cloth before putting them away; salt spray is invisible until contacts oxidise. Keep phones in a waterproof pouch at the beach, but remove them from the pouch at night — trapped humid air inside a pouch grows mould too.",
+    "Transport rule: never open a sealed dry box the moment you bring it from cold transport into humid air. Let the closed box sit 20–30 minutes to reach room temperature first. The same rule applies to laptops moving between an air-conditioned villa and a hot car."
+   ]
+  },
+  {
+   "h2": "If a device gets wet",
+   "paras": [
+    "Step one: switch it off and unplug everything. Do not try to 'see if it still works'. Step two: blot external surfaces with a dry cloth, remove the battery or SIM tray if your model allows it, and place the device in a sealed container with plenty of fresh desiccant (or, failing that, uncooked rice changed daily) for at least 48 hours. Step three: charge only when fully dry, and if the device was soaked in sea water, skip home revival entirely and go straight to a repair shop — salt water corrodes boards within days even after drying.",
+    "Back up religiously. Humidity plus a single failing SSD is how photographers lose a season. Keep two copies: one on the island, one backed up to the cloud over island Wi-Fi."
+   ]
+  },
+  {
+   "h2": "Seasonal rhythm: what changes between dry and rainy months",
+   "paras": [
+    "From roughly February to April the island is at its driest and gear can relax in an open room. May brings the first humid build-up, and June to November is the season when desiccant boxes earn their keep: check indicator colours weekly, wipe lenses every few days, and keep the AC room running for stored equipment even when you are out most days.",
+    "December and January sit in between — cooler nights, occasional rain squalls, and the highest mould risk for gear stored in closed beachfront bungalows. If you store a drone or camera between trips, assume it needs the sealed box whenever the room feels damp to the touch.",
+    "A simple monthly routine prevents almost all losses: inspect silica-gel indicators, dry-wipe every lens and contact, charge stored batteries to about 60% and rotate them, and power on idle laptops for ten minutes to keep fans and drives exercised."
+   ],
+   "h3s": [
+    {
+     "h3": "Moving house on the island?",
+     "paras": [],
+     "bullets": []
+    }
+   ]
+  },
+  {
+   "h2": "What BroService can help with",
+   "paras": [
+    "We help residents and long-stay guests set up humidity-safe storage, find desiccant and sealed boxes locally, and route broken phones or laptops to reliable repair on Samui or the mainland. If you are moving to the island for a season, ask us for a pre-arrival checklist so your gear survives its first rainy season intact."
+   ]
+  }
+ ],
+ "table": {
+  "caption": "Humidity protection by device type",
+  "head": [
+   "Device",
+   "Storage",
+   "Extra care"
+  ],
+  "rows": [
+   [
+    "Laptop",
+    "Sealed box + desiccant; AC room",
+    "Warm to room temp before opening box"
+   ],
+   [
+    "Phone",
+    "Dry pouch on beach; dry room at night",
+    "Never charge after rain until dry"
+   ],
+   [
+    "Camera & lenses",
+    "Box with desiccant, caps on",
+    "Weekly dry wipe; isolate any fungus"
+   ],
+   [
+    "Audio / drones",
+    "Sealed box + desiccant",
+    "Dry fully after sea flights before storage"
+   ]
+  ]
+ },
+ "faq": [
+  {
+   "q": "Is rice good for drying a wet phone?",
+   "a": "Rice absorbs a little surface moisture but leaves dust in ports and does not dry internal boards. Silica gel in a sealed container for 48 hours is far better; a repair professional is better still if the device got wet in salt water."
+  },
+  {
+   "q": "How often should I recharge silica gel packs?",
+   "a": "When the indicator colour changes — typically every 3–6 weeks in the rainy season. Recharge in a low oven or direct sun exactly as the pack's instructions say."
+  },
+  {
+   "q": "Will air-conditioning alone protect my gear?",
+   "a": "Mostly, if it runs daily in the storage room. AC cycles and power cuts let humidity spike; sealed desiccant boxes protect gear even then, so use both."
+  },
+  {
+   "q": "Can island shops repair water-damaged laptops?",
+   "a": "Phones and screens yes; motherboard-level laptop repair usually has to go to Samui or Bangkok. Preventing damage with storage is cheaper and faster."
+  }
+ ],
+ "related": [
+  {
+   "href": "../useful/",
+   "label": "Useful island basics for residents"
+  },
+  {
+   "href": "../cameras/",
+   "label": "Island webcams and keeping gear safe outdoors"
+  },
+  {
+   "href": "../services/",
+   "label": "BroService help for long-stay residents"
+  }
+ ],
+ "images": [
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "alt": "Thong Sala electronics shops area",
+   "caption": "Thong Sala — where to find sealed boxes, desiccant and phone accessories."
+  }
+ ]
+}

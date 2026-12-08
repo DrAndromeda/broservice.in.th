@@ -1,0 +1,157 @@
+{
+ "title": "What's New in BroService — BroService Koh Phangan",
+ "description": "BroService updates: new guides, services and island changes — what's fresh on the site and around Koh Phangan, refreshed seasonally.",
+ "h1": "What's New in BroService",
+ "direct_answer": [
+  "This page tracks what is new: fresh guides in the info hub, expanded services, seasonal condition reports and island changes worth knowing before you travel or book.",
+  "If you read one BroService page per season, read this one — it is where the island's changes and the site's additions meet."
+ ],
+ "sections": [
+  {
+   "h2": "Guides: the info hub grows",
+   "paras": [
+    "The info hub has been rebuilt guide by guide: all forty-five topics now carry full, structured articles — ferries, visas, beaches, transport, money, housing, parties, emergencies and the everyday systems between them. Each guide follows the same quality standard: one clear answer up front, deep sections, a comparison table, honest FAQs and current-season notes.",
+    "Localization follows the English rebuild language by language — Russian, Thai and Hebrew editions are being rewritten to the same standard rather than machine-translated, because island advice reads differently in every language community here."
+   ]
+  },
+  {
+   "h2": "Services: what BroService does now",
+   "paras": [
+    "The service menu covers the island's daily needs: cleaning and turnover care for villas and rentals, handyman repairs, air-conditioning service, scooter maintenance, and flower, water and gas deliveries. Coordination help — bookings, translations, urgent requests — runs through Telegram (@BroService_kpg_bot) at any hour.",
+    "Property support has grown with the owner community: inspections, rental management and contractor coordination for absentee owners, with photo reporting. The being-on-the-island layer is the service; everything else is paperwork."
+   ],
+   "h3s": [
+    {
+     "h3": "Seasonal service pushes",
+     "paras": [
+      "Before the rainy season we push roof, drain and AC programmes; before December crowds, turnover and scooter-service schedules fill. Booking the seasonal basics early is the island's oldest money-saving trick."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Island changes worth knowing",
+   "paras": [
+    "Ferries adjust schedules with seasons and demand; pier works periodically reroute departures; visa rules tighten and loosen without much warning; party dates shift with the lunar calendar and Buddhist observances. The blog's field notes track these changes as they happen.",
+    "Infrastructure moves too: road works on the ring road, ATM relocations, new supermarket hours. Small changes, island-scale consequences — a closed pier lane can add an hour to a ferry day."
+   ]
+  },
+  {
+   "h2": "Corrections and the readers who keep us honest",
+   "paras": [
+    "A page maintained from one island needs many eyes. Readers' corrections — a pier moved, a price jumped, a beach renamed on the signs — arrive weekly and go live between seasonal rewrites. The what's-new log records them so returning readers can see the record change, not just trust it.",
+    "If you spot an error anywhere on the site, one Telegram message with the page and the fact fixes it for everyone who follows. Island knowledge stays current the same way island roads stay passable: because enough people use them and report the potholes."
+   ],
+   "h3s": []
+  },
+  {
+   "h2": "Coming next: localization completion and deeper field notes",
+   "paras": [
+    "The roadmap is plain: finish the Russian, Thai and Hebrew rewrites to the English standard, refresh the service pages with current-season photography, and deepen the blog's condition reporting — ferry reliability by month, beach states after storms, price indices for the weekly shop.",
+    "Each addition follows the same discipline: verify on the island, write it plainly, log it here. Returning readers will find the hub steadier, the services clearer and the field notes closer to the month they are travelling in."
+   ],
+   "h3s": []
+  },
+  {
+   "h2": "Seasonal announcements: what to watch this year",
+   "paras": [
+    "Four recurrences structure every island year, and this page flags each as it comes due: monsoon ferry reliability (roughly November to January), dry-season booking pressure (December to April), party-calendar shifts (monthly, lunar), and pre-rain maintenance windows (May to June).",
+    "Watching this page plus the blog's field notes is the cheapest insurance a trip can buy. When in doubt, ask — a current answer from the pier beats a perfect memory of last season."
+   ],
+   "h3s": []
+  },
+  {
+   "h2": "Site mechanics: audits, structure and keeping pages valid",
+   "paras": [
+    "Behind the writing sits the maintenance nobody sees: structural audits of every page (one H1, clean heading order, matching FAQ schema), link checks across four languages, image optimisation, and hreflang/canonical hygiene. The what's-new log notes the bigger passes so search engines — and readers — can trust the pages they land on.",
+    "These passes run with every seasonal rebuild. A guide can be brilliantly written and still fail its readers through a broken internal link or a mismatched language tag; the audit layer exists to make sure neither happens."
+   ],
+   "h3s": []
+  },
+  {
+   "h2": "Reading the log: how to use this page across a season",
+   "paras": [
+    "Treat this page as the hub's changelog. Before a trip, scan the season's entries for ferry, visa and party-calendar changes. Residents scan for service expansions and audit completions. Returning readers compare the log against their last visit's memory — the differences are exactly the island's year made visible.",
+    "Entries are short because the changes are specific: a guide rebuilt, a service extended, a condition flagged. The depth lives in the linked pages; this log's job is to make sure you never miss the change that matters to your dates."
+   ],
+   "h3s": []
+  },
+  {
+   "h2": "How to stay current",
+   "paras": [
+    "Three habits keep you current: check this page and the latest blog field notes before trips; join the island chat groups for your area (conditions move there first); and ask BroService directly when a plan matters — a two-line Telegram exchange beats a week of stale web search.",
+    "Guides carry 'confirmed for the season' standards rather than false precision: prices as honest ranges, schedules as patterns with confirm-before-travel notes. The island changes; the writing changes with it.",
+    "Suggest what belongs in the next entry — a guide you need, a service you cannot find, a condition you want tracked. The log grows from the same reader questions as the guides themselves."
+   ]
+  }
+ ],
+ "table": {
+  "caption": "What's new, by area",
+  "head": [
+   "Area",
+   "Recent change",
+   "Where to see it"
+  ],
+  "rows": [
+   [
+    "Info hub",
+    "45 guides rebuilt in full, structured articles",
+    "Info hub pages"
+   ],
+   [
+    "Localization",
+    "RU/TH/HE editions rewritten to same standard",
+    "Language versions rolling out"
+   ],
+   [
+    "Services",
+    "Property support, storm roster, photo reporting",
+    "Service pages + Telegram"
+   ],
+   [
+    "Field notes",
+    "Seasonal conditions reporting from the island",
+    "Blog"
+   ]
+  ]
+ },
+ "faq": [
+  {
+   "q": "How often is this page updated?",
+   "a": "Seasonally, whenever guides, services or island conditions materially change. Blog field notes carry the finer month-to-month updates."
+  },
+  {
+   "q": "Are the rebuilt guides replacing older content everywhere?",
+   "a": "The English hub is rebuilt in full; Russian, Thai and Hebrew editions follow to the same standard. Each language gets a proper rewrite, not a machine translation."
+  },
+  {
+   "q": "How do I hear about urgent changes (ferries, storms)?",
+   "a": "Island chat groups move first, then BroService's Telegram. For travel-critical plans, message @BroService_kpg_bot before booking — we check current conditions daily."
+  },
+  {
+   "q": "Can I request a topic or correction?",
+   "a": "Yes — send a Telegram message. Reader reports from the island keep prices, schedules and warnings honest between seasonal rewrites."
+  }
+ ],
+ "related": [
+  {
+   "href": "../blog/",
+   "label": "Blog & field notes"
+  },
+  {
+   "href": "../services/",
+   "label": "Services guide"
+  },
+  {
+   "href": "../calendar/",
+   "label": "Seasonal calendar"
+  }
+ ],
+ "images": [
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "alt": "Thong Sala Koh Phangan updates",
+   "caption": "Thong Sala — where island changes show up first."
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "title": "Services & Broker Solutions on Koh Phangan — BroService",
+ "description": "Island services explained: how BroService works, what local services cost and cover, and how to get things done on Koh Phangan without the usual island friction.",
+ "h1": "BroService — Island Services Guide",
+ "direct_answer": [
+  "BroService is the island's fix-it layer: cleaning, handyman repairs, bike service, air-conditioning work, flower and water delivery, and coordination help for bookings, documents and urgent requests — run by people who live on the island they serve.",
+  "One Telegram message (@BroService_kpg_bot) scopes the job, prices it honestly, and routes it to the right local crew — or tells you plainly when a lawyer, agent or boat captain is the better call."
+ ],
+ "sections": [
+  {
+   "h2": "What BroService does, service by service",
+   "paras": [
+    "Home services anchor the offer: scheduled and one-off cleaning for villas, houses and rentals; handyman repairs from leaking taps to furniture assembly; air-conditioning servicing and repairs in a climate where AC is infrastructure, not luxury. Crews are local, vetted and managed — the difference between a phone number from a noticeboard and a service that answers at 9 p.m.",
+    "Deliveries cover the island's daily rhythms: bottled water and gas to the point of use, flowers for villas, events and apologies, grocery and market runs for arrivals. Bike service keeps the island's transport lifeline rolling — tyres, brakes, chains and the mysterious electrical noises scooters develop in salt air.",
+    "Coordination is the quiet core: bookings that fell through, landlords who vanished, translations for offices, drivers and boats arranged at odd hours. When a task exceeds our crew — legal structuring, immigration cases, major construction — we say so and point to the right professional."
+   ]
+  },
+  {
+   "h2": "How island services actually run",
+   "paras": [
+    "Island service culture is relationship-first: the person who answers promptly, shows up when promised and fixes it properly becomes your person for everything. BroService formalises that culture — scoped quote first, arrival window agreed, work photographed on completion for absent owners.",
+    "Payment flows match island reality: cash for small jobs, transfer for recurring arrangements, receipts always. Owners away from the island get photo reports and meter readings; residents get a standing weekly rhythm — cleaning day, garden day, delivery day — that makes houses run themselves.",
+    "Season matters: dry-season demand stretches every crew on the island, while rainy season brings availability and the best maintenance windows. Booking recurring services before December beats queueing in January."
+   ],
+   "h3s": [
+    {
+     "h3": "Urgent requests and the midnight rule",
+     "paras": [
+      "Lockouts, breakdowns, cancelled boats and leaking roofs in storms: message @BroService_kpg_bot any hour. We triage honestly — immediate dispatch where crews can roll, first-light solutions where they cannot, and emergency services directed instantly when the situation needs them."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Using services well: preparing the job",
+   "paras": [
+    "Clear access, describe the problem with photos, and state the deadline honestly — island crews plan routes around the ring road, and a precise brief saves a second trip. For rentals, leave the meter readings and fuse box locations findable; for villas, a one-page house manual (water shutoff, breaker panel, gate codes) is the highest-value document staff can inherit.",
+    "Recurring arrangements beat one-offs: the same cleaner, the same handyman, the same delivery window build the knowledge that prevents problems. Landlords and property managers on the island run their portfolios exactly this way."
+   ]
+  },
+  {
+   "h2": "Fair prices and island value",
+   "paras": [
+    "Island service prices reflect boat-and-road logistics, salt-air wear and small-team overheads: fair, transparent, and quoted before work starts. The expensive service is the one that has to be redone — cheapest-quote roulette costs more in repeat visits than a professional first fix.",
+    "BroService quotes in writing (message thread counts), itemises parts separately from labour, and leaves the old parts for inspection on request. That paperwork habit is what turns a job into a relationship."
+   ]
+  },
+  {
+   "h2": "Seasonal service planning: before the rains, before the crowds",
+   "paras": [
+    "Island services follow two calendars: the weather's and the visitors'. Before the rainy season (roughly May–June), roofs, drains, pumps and AC deep-cleans belong on every house list; before December's crowds, every rental wants its turnover crews booked and its scooters serviced. Residents who schedule by season never queue behind somebody else's emergency.",
+    "Storm weeks test the system: fallen branches, tripped breakers, boats that stall in swell. BroService keeps a storm roster — generators, emergency repairs, house checks for absentee owners — activated by one message when the weather turns.",
+    "New arrivals should book four foundations in week one: a cleaning rhythm, a handyman contact, a water/gas delivery arrangement, and a scooter service cadence. Everything else on the island gets easier once those four run themselves."
+   ],
+   "h3s": []
+  },
+  {
+   "h2": "Quality control: photos, checklists and accountability",
+   "paras": [
+    "Absent owners cannot watch work happen, so BroService builds accountability into the job: before-and-after photos, meter readings with every visit, a one-line report per task, and a monthly statement that reconciles cash, transfers and parts. The same discipline serves resident clients who prefer paperwork to surprises.",
+    "Checklists run the recurring work: turnover cleans photograph fridge contents and linen counts; garden visits log water levels and pest sightings; AC services record temperatures before and after. Island houses fail slowly — leaks, mould, salt corrosion — and checklists catch the slow failures while they are cheap.",
+    "If a job disappoints, the report trail makes the remedy simple: a return visit, a corrected invoice, or a different crew. Accountability is not bureaucracy on an island; it is how a service earns its next season."
+   ],
+   "h3s": []
+  },
+  {
+   "h2": "Beyond the service menu",
+   "paras": [
+    "Many island problems are really introductions: the dive school that fits your dates, the orchard that hosts lunches, the immigration agent for a complicated renewal, the boat captain for a dawn crossing. BroService's local network is the product as much as the crews are.",
+    "Send the situation, not just the task: 'villa guests arriving Friday, house needs everything' scopes better than a parts list. One message starts most island solutions; the rest is follow-through."
+   ]
+  }
+ ],
+ "table": {
+  "caption": "BroService island services at a glance",
+  "head": [
+   "Service",
+   "Covers",
+   "Best booked"
+  ],
+  "rows": [
+   [
+    "Cleaning",
+    "Villas, houses, rental turnovers",
+    "Recurring weekly; turnovers a day ahead"
+   ],
+   [
+    "Handyman & repairs",
+    "Plumbing, furniture, minor works",
+    "Photo brief by message; urgent triage same day"
+   ],
+   [
+    "AC service & repair",
+    "Split systems, deep cleans, faults",
+    "Before hot season; faults on first symptoms"
+   ],
+   [
+    "Bike service",
+    "Scooters: tyres, brakes, electrics",
+    "Monthly check rhythm for residents"
+   ],
+   [
+    "Water, gas & flowers",
+    "Deliveries island-wide",
+    "Standing orders beat storm-week queues"
+   ]
+  ]
+ },
+ "faq": [
+  {
+   "q": "How do I book BroService?",
+   "a": "Message @BroService_kpg_bot on Telegram with the task, location and timing. We scope, quote in writing, and dispatch local crews — or redirect you honestly if a specialist is needed."
+  },
+  {
+   "q": "Do you help with urgent problems at night?",
+   "a": "Yes — lockouts, breakdowns and storm damage are triaged around the clock. Genuine emergencies go straight to island emergency services (1669/191) with our coordination behind them."
+  },
+  {
+   "q": "Can you manage my rental while I'm away?",
+   "a": "Yes — cleaning, inspections, repairs, deliveries and guest logistics with photo reports. Recurring owners get weekly rhythms and one monthly statement instead of a dozen phone calls."
+  },
+  {
+   "q": "Are prices quoted before work starts?",
+   "a": "Always. Scope and price are confirmed in the message thread, parts itemised separately from labour, and completion photographed for absent owners."
+  }
+ ],
+ "related": [
+  {
+   "href": "../advertising/",
+   "label": "Working with BroService as a business"
+  },
+  {
+   "href": "../donation/",
+   "label": "Supporting the project"
+  },
+  {
+   "href": "../contacts/",
+   "label": "Contacts & booking"
+  }
+ ],
+ "images": [
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "alt": "Thong Sala services town Koh Phangan",
+   "caption": "Thong Sala — crews, workshops and coordination centre."
+  }
+ ]
+}

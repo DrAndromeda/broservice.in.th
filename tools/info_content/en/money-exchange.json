@@ -1,0 +1,153 @@
+{
+ "title": "Money, ATMs & Currency Exchange Guide — BroService",
+ "description": "Practical money guide for Koh Phangan: cash vs cards, ATMs and fees, exchange booths, banking, transfers and paying rent — what works on the island in 2026.",
+ "h1": "Money, ATMs & Currency Exchange Guide",
+ "direct_answer": [
+  "Baht cash still runs island life: markets, songthaews, beach bars and many landlords expect it. Cards work at supermarkets, hotels and bigger restaurants; ATMs charge about 220 THB per foreign-card withdrawal; and the main exchange booths sit in Thong Sala and Haad Rin.",
+  "Arrive with USD or EUR, withdraw once on arrival, decline ATM conversion rates, and keep exchange receipts — the island's money system is simple once you stop fighting it."
+ ],
+ "sections": [
+  {
+   "h2": "Cash first: how island payments actually work",
+   "paras": [
+    "Koh Phangan runs on three payment speeds. Cash (baht) settles everything, everywhere, instantly — the market stall, the boat captain, the massage therapist. Cards work in the formal layer: Big C, Makro, hotels, dive shops, car rentals. PromptPay QR codes increasingly bridge the two for residents with Thai accounts.",
+    "Visitors who plan around cash have the smoothest stays: withdraw enough for several days, keep small notes for daily spending, and treat card acceptance as a bonus rather than the system. The island's power cuts and the pier's weekend queues both punish card-only travellers."
+   ]
+  },
+  {
+   "h2": "ATMs: fees, limits and the conversion trick",
+   "paras": [
+    "Foreign-card withdrawals at Thai ATMs typically cost a flat 220 THB platform fee plus your home bank's charges, with per-transaction limits around 20,000–30,000 THB. The screen will offer conversion into your home currency at a marked-up rate — decline it every time and let your own bank convert near the market rate; the savings on a 20,000 THB withdrawal are real.",
+    "ATM placement matters: machines attached to banks and inside supermarkets are safest and most reliable. During Full Moon weeks and storms, machines empty and queues form — planning withdrawals around the island calendar is a resident skill worth adopting on day one."
+   ],
+   "h3s": [
+    {
+     "h3": "Which banks are where",
+     "paras": [
+      "Kasikornbank (green), Bangkok Bank (blue), SCB (purple) and Krungsri (yellow) machines cover every village; branches concentrate in Thong Sala. 7-Eleven and Big C locations add late-night access island-wide."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Exchange booths and the rate game",
+   "paras": [
+    "Licensed booths in Thong Sala and Haad Rin exchange USD, EUR, GBP and a few regional currencies at rates that beat bank counters for walk-in cash. Rates move daily and weekends can freeze the board; large clean notes (50s and 100s) get the best quotes.",
+    "Rubber, rubles and most exotic currencies do not exchange on the island at any booth — convert before arrival or use ATMs. Always count cash at the counter, keep the receipt, and avoid unlicensed changers for anything beyond pocket money: the savings are imaginary and the risks are not."
+   ]
+  },
+  {
+   "h2": "Banking, transfers and paying big bills",
+   "paras": [
+    "Long-stay residents open Thai accounts in Thong Sala (passport, visa, address proof; requirements vary by branch). Receiving salary via Wise into a Thai account is usually the cheapest reliable route; landlords happily accept transfers with receipts that double as deposit evidence.",
+    "Big payments — villa deposits, vehicle purchases, business invoices — belong in bank transfers with written agreements, confirmed receipt before handover, and no same-day cash-and-crypto improvisation. BroService helps plan payment routes for property and long-stay arrangements."
+   ]
+  },
+  {
+   "h2": "Seasonal money: party weeks, storms and cash logistics",
+   "paras": [
+    "Island money has a calendar. Full Moon weeks drain ATMs at Haad Rin and swell exchange queues; storm weeks cut power and card machines together; low season empties the booths' boards. Residents plan cash like fuel: topped up before weekends and party nights, never improvised at midnight.",
+    "Scams follow the same calendar: unlicensed changers appear at piers in peak weeks offering rates that exist only in their heads. The defence is boring and total — licensed booths, bank ATMs, receipts kept, cash counted at the counter.",
+    "Long-stay residents add a monthly rhythm: salary in, rent out by transfer, 90-day paperwork filed, insurance renewed before expiry. BroService helps newcomers set the rhythm up in their first week so money stops being a weekly surprise."
+   ],
+   "h3s": []
+  },
+  {
+   "h2": "Crypto on the island: practical limits",
+   "paras": [
+    "Crypto on Koh Phangan is possible but narrow. Regulated Thai exchanges (Bitkub, Satang Pro) serve residents with full KYC; visitor peer-to-peer cash deals exist but liquidity is thin, spreads are wide and protection is nil. Rent, boats and services still settle in baht — plan crypto conversions on the mainland schedule, not the island's.",
+    "Residents who hold crypto treat the Thailand wallet like a local account: convert in tranches, keep records for tax, and never let a same-day cash deal carry a month's rent. BroService outlines safe cash-out logistics for specific amounts and dates."
+   ],
+   "h3s": []
+  },
+  {
+   "h2": "Records that protect you: receipts, contracts, screenshots",
+   "paras": [
+    "Island money disputes settle on paper. Exchange receipts prove rates, transfer confirmations prove rent, LINE messages prove agreements — the residents who keep screenshots of every payment argue once and move on. Photograph cash handover with the recipient's phone visible in frame; it ends most deposit debates before they start.",
+    "For anything above a month's rent, write it down: parties, amount, currency, date, what the payment is for. BroService reviews payment agreements and structures deposits for property, boat and vehicle deals so the paperwork matches the handshake."
+   ],
+   "h3s": []
+  },
+  {
+   "h2": "Tipping, costs and island price sense",
+   "paras": [
+    "Tipping in Thailand is small and appreciated: round up bills, leave 20–50 THB for good service, more for guides and drivers on long days. Service charges (often 10%) appear on bigger restaurant bills and replace tipping there.",
+    "Island prices follow a simple logic: local produce and services at market rates, imports and party-week everything at a premium. The money-exchange companion page compares channels by amount; this guide's rule remains the island's: cash for daily life, cards for convenience, transfers for anything that matters."
+   ]
+  }
+ ],
+ "table": {
+  "caption": "Getting and using money on Koh Phangan",
+  "head": [
+   "Method",
+   "Best for",
+   "Cost notes"
+  ],
+  "rows": [
+   [
+    "ATM withdrawal",
+    "Daily baht cash",
+    "~220 THB fee + home bank fee; decline conversion"
+   ],
+   [
+    "Exchange booth",
+    "USD/EUR/GBP cash conversion",
+    "Best walk-in rates; keep receipt"
+   ],
+   [
+    "Cards",
+    "Supermarkets, hotels, rentals",
+    "Contactless common; carry backup cash"
+   ],
+   [
+    "Wise → Thai bank",
+    "Salary, rent, transfers",
+    "Low % fee; same/next business day"
+   ],
+   [
+    "PromptPay QR",
+    "Residents with Thai accounts",
+    "Markets and shops increasingly QR-friendly"
+   ]
+  ]
+ },
+ "faq": [
+  {
+   "q": "How much cash should I bring?",
+   "a": "Enough baht for the first days plus a card backup. Withdraw 10,000–20,000 THB on arrival for cash-only expenses; markets and songthaews expect cash."
+  },
+  {
+   "q": "Should I accept the ATM currency conversion offer?",
+   "a": "No. Decline it and let your home bank convert — the ATM's rate includes a markup. You still pay the ~220 THB ATM fee plus your bank's charges."
+  },
+  {
+   "q": "Can I exchange rubles or other exotic currencies?",
+   "a": "Not on the island. Convert to USD or EUR before arrival, or withdraw baht via ATM with a foreign card."
+  },
+  {
+   "q": "How do residents pay rent?",
+   "a": "Usually by bank transfer or PromptPay to the landlord, with receipts kept. Cash is common for small village rentals; always get a receipt or a LINE confirmation."
+  }
+ ],
+ "related": [
+  {
+   "href": "../currency-exchange/",
+   "label": "Currency exchange & crypto deep-dive"
+  },
+  {
+   "href": "../housing-rental/",
+   "label": "Paying rent & deposits"
+  },
+  {
+   "href": "../shops/",
+   "label": "Shops, markets & prices"
+  }
+ ],
+ "images": [
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "alt": "Thong Sala banks and exchange booths",
+   "caption": "Thong Sala — the island's banking and exchange centre."
+  }
+ ]
+}
