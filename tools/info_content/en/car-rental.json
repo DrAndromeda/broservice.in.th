@@ -11,7 +11,7 @@
    "h2": "When a car is the right call",
    "paras": [
     "Families with small children, travellers with surfboards and checked luggage, and groups of four who split one rental all reach the same conclusion: the per-person cost of a car can undercut separate scooters while removing the helmet, rain and hill problems entirely. Remote workers on a monthly house stay use a car for the weekly Big C and Makro run to Thong Sala that a scooter handles badly with a crate of groceries.",
-    "Rain changes the arithmetic fastest. From May to October a sudden tropical downpour turns a scooter ride across the island into a wet hour, while the laterite tracks to Bottle Beach and parts of the north-east become genuinely difficult below a vehicle's clearance. If your week is forecast wet, a car is not a luxury upgrade — it is the difference between seeing the island and watching it from a cafe window."
+    "Rain changes the arithmetic fastest. On the Gulf side the wettest months run roughly October to December, but whenever a sudden tropical downpour hits, a scooter ride across the island turns into a wet hour, while the laterite tracks to Bottle Beach and parts of the north-east become genuinely difficult below a vehicle's clearance. If your week is forecast wet, a car is not a luxury upgrade — it is the difference between seeing the island and watching it from a cafe window."
    ]
   },
   {
@@ -71,29 +71,86 @@
  ],
  "table": {
   "caption": "Car classes for Koh Phangan — which rental fits the trip",
-  "head": ["Vehicle", "Best for", "Island watch-out"],
+  "head": [
+   "Vehicle",
+   "Best for",
+   "Island watch-out"
+  ],
   "rows": [
-   ["Compact automatic", "Couples, town errands, ring road", "Low clearance on broken lanes and beach tracks"],
-   ["SUV", "Families, hillside houses, luggage", "Tight parking at Thong Sala pier and market"],
-   ["Pickup", "Roommates, supplies, house projects", "Open load area; secure anything valuable"],
-   ["Monthly rental", "Long-stay residents", "Service, substitute car and notice in writing"],
-   ["Driver hire for a day", "Full Moon nights, long mixed routes", "Book early in peak weeks; agree hours up front"]
+   [
+    "Compact automatic",
+    "Couples, town errands, ring road",
+    "Low clearance on broken lanes and beach tracks"
+   ],
+   [
+    "SUV",
+    "Families, hillside houses, luggage",
+    "Tight parking at Thong Sala pier and market"
+   ],
+   [
+    "Pickup",
+    "Roommates, supplies, house projects",
+    "Open load area; secure anything valuable"
+   ],
+   [
+    "Monthly rental",
+    "Long-stay residents",
+    "Service, substitute car and notice in writing"
+   ],
+   [
+    "Driver hire for a day",
+    "Full Moon nights, long mixed routes",
+    "Book early in peak weeks; agree hours up front"
+   ]
   ]
  },
  "faq": [
-  {"q": "Is a car better than a scooter on Koh Phangan?", "a": "For families, groups, luggage runs and rainy weeks, yes. For a solo traveller on a budget staying near Thong Sala, a scooter is cheaper and easier to park. The right answer depends on who is travelling and when."},
-  {"q": "What licence do I need to rent a car here?", "a": "A driving licence valid for cars in Thailand, generally your home licence plus an International Driving Permit. Every driver should be named in the rental agreement or they fall outside the insurance."},
-  {"q": "Can I take a Koh Phangan rental car to Koh Samui?", "a": "Only if the agreement explicitly allows the car-ferry crossing and states the return point. Most island rentals are for use on Koh Phangan; confirm in writing before you board, not at the pier."},
-  {"q": "What deposit should I expect?", "a": "It varies by operator and vehicle class, as cash or a card hold. Check the current amount and the hold-release timing for your dates at booking, and photograph existing damage at pickup."},
-  {"q": "Do rental cars come with full insurance?", "a": "Cover varies: collision with a deductible is typical, with tyres and underbody often excluded. Ask for the excess figure and the assistance arrangement before you pay, and keep the agreement with your documents while driving."}
+  {
+   "q": "Is a car better than a scooter on Koh Phangan?",
+   "a": "For families, groups, luggage runs and rainy weeks, yes. For a solo traveller on a budget staying near Thong Sala, a scooter is cheaper and easier to park. The right answer depends on who is travelling and when."
+  },
+  {
+   "q": "What licence do I need to rent a car here?",
+   "a": "A driving licence valid for cars in Thailand, generally your home licence plus an International Driving Permit. Every driver should be named in the rental agreement or they fall outside the insurance."
+  },
+  {
+   "q": "Can I take a Koh Phangan rental car to Koh Samui?",
+   "a": "Only if the agreement explicitly allows the car-ferry crossing and states the return point. Most island rentals are for use on Koh Phangan; confirm in writing before you board, not at the pier."
+  },
+  {
+   "q": "What deposit should I expect?",
+   "a": "It varies by operator and vehicle class, as cash or a card hold. Check the current amount and the hold-release timing for your dates at booking, and photograph existing damage at pickup."
+  },
+  {
+   "q": "Do rental cars come with full insurance?",
+   "a": "Cover varies: collision with a deductible is typical, with tyres and underbody often excluded. Ask for the excess figure and the assistance arrangement before you pay, and keep the agreement with your documents while driving."
+  }
  ],
  "related": [
-  {"href": "../bike-rental/", "label": "Scooter rental: licences, hills and deposits"},
-  {"href": "../taxi/", "label": "Taxis and hired drivers across the island"},
-  {"href": "../housing-rental/", "label": "Long-stay housing and neighbourhood choice"}
+  {
+   "href": "../bike-rental/",
+   "label": "Scooter rental: licences, hills and deposits"
+  },
+  {
+   "href": "../taxi/",
+   "label": "Taxis and hired drivers across the island"
+  },
+  {
+   "href": "../housing-rental/",
+   "label": "Long-stay housing and neighbourhood choice"
+  }
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "Main junction area in Thong Sala, Koh Phangan", "caption": "Thong Sala is the pickup point for most car rentals — confirm parking and handover details in advance."},
-  {"src": "../../assets/images/srithanu-loc.webp", "alt": "Quiet road near Srithanu on Koh Phangan", "caption": "West-coast lanes toward Srithanu reward decent ground clearance and fresh tyres."}
- ]
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "alt": "Main junction area in Thong Sala, Koh Phangan",
+   "caption": "Thong Sala is the pickup point for most car rentals — confirm parking and handover details in advance."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "alt": "Quiet road near Srithanu on Koh Phangan",
+   "caption": "West-coast lanes toward Srithanu reward decent ground clearance and fresh tyres."
+  }
+ ],
+ "last_checked": "2026-12-09"
 }

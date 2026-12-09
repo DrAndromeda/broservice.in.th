@@ -40,17 +40,17 @@
   {
    "h2": "Deposits, prices and monthly deals",
    "paras": [
-    "Daily rates in high season can be double low-season rates, deposits are commonly several thousand baht in cash or an equivalent card hold, and Full Moon weeks tighten supply around Haad Rin first. Any number in an article ages within a season, so treat published ranges as orientation only and confirm the current rate, deposit type and what happens on a late return before you ride away.",
+    "Daily rates in high season run noticeably above low-season rates (one local guide puts December–March about 10–30% higher, more around Full Moon), deposits are commonly several thousand baht in cash or an equivalent card hold, and Full Moon weeks tighten supply around Haad Rin first. Any number in an article ages within a season, so treat published ranges as orientation only and confirm the current rate, deposit type and what happens on a late return before you ride away.",
     "Monthly agreements usually reduce the daily rate substantially and often include a tyre or oil service if the bike is theirs for the month — but get the inclusions in writing. Ask who pays for a puncture, how many kilometres are expected, whether a second rider is named in the agreement, and what notice period ends the rental when you leave the island. A cheap month that converts into four disputed scratch charges is not cheap."
    ],
    "h3s": [
     {
      "h3": "The handover photograph ritual",
      "bullets": [
-        "Photograph every panel, both wheels and the dashboard with the fuel gauge visible.",
-        "Note the odometer reading and the exact fuel level in the agreement.",
-        "Keep a copy of the agreement and the shop's phone number on your phone.",
-        "Return by daylight if you can; disputes are easier to settle with light and photos."
+      "Photograph every panel, both wheels and the dashboard with the fuel gauge visible.",
+      "Note the odometer reading and the exact fuel level in the agreement.",
+      "Keep a copy of the agreement and the shop's phone number on your phone.",
+      "Return by daylight if you can; disputes are easier to settle with light and photos."
      ]
     }
    ]
@@ -81,29 +81,86 @@
  ],
  "table": {
   "caption": "Scooter rental choices on Koh Phangan — matching bike to plan",
-  "head": ["Plan", "Sensible choice", "Key check"],
+  "head": [
+   "Plan",
+   "Sensible choice",
+   "Key check"
+  ],
   "rows": [
-   ["Weekend based in Thong Sala", "125cc automatic, good tyres", "Passport copy + deposit type agreed in writing"],
-   ["Two-up touring, hills and luggage", "150cc class with fresh brakes", "Test both brakes on a slope before leaving"],
-   ["Monthly stay", "Shop's own serviced scooter", "Puncture, service and notice terms written down"],
-   ["Haad Rin party week", "Any scooter, taxi home planned", "Never ride after drinking; helmet strap fastened"],
-   ["Bottle Beach and the north-east", "Larger scooter or boat from Chaloklum", "Dry weather only for the track; full tank"]
+   [
+    "Weekend based in Thong Sala",
+    "125cc automatic, good tyres",
+    "Passport copy + deposit type agreed in writing"
+   ],
+   [
+    "Two-up touring, hills and luggage",
+    "150cc class with fresh brakes",
+    "Test both brakes on a slope before leaving"
+   ],
+   [
+    "Monthly stay",
+    "Shop's own serviced scooter",
+    "Puncture, service and notice terms written down"
+   ],
+   [
+    "Haad Rin party week",
+    "Any scooter, taxi home planned",
+    "Never ride after drinking; helmet strap fastened"
+   ],
+   [
+    "Bottle Beach and the north-east",
+    "Larger scooter or boat from Chaloklum",
+    "Dry weather only for the track; full tank"
+   ]
   ]
  },
  "faq": [
-  {"q": "Do I need a motorcycle licence for a scooter on Koh Phangan?", "a": "Yes. You need a motorcycle-category permit valid in Thailand — an International Driving Permit with the motorcycle endorsement or a Thai licence. A car-only licence does not cover a scooter, and insurance commonly excludes unlicensed riders."},
-  {"q": "Should I leave my passport with the rental shop?", "a": "Offer a passport copy plus the deposit instead. Reputable shops accept that. If a shop insists on holding the original passport, choose another shop."},
-  {"q": "How much is the deposit?", "a": "It varies by shop, bike and season, from small cash deposits to a card hold of several thousand baht. Confirm the type, amount and refund timing in writing before you ride away, and check the current rate for your dates."},
-  {"q": "Can I ride to Bottle Beach and around the hills?", "a": "In dry weather with a suitable bike and a full tank, yes — but the track is rough and slippery when wet. Riding there after dark or in heavy rain is a bad idea; take the boat from Chaloklum instead."},
-  {"q": "What happens if the scooter breaks down?", "a": "Call the rental shop first and describe where you are. Their mechanic knows the bike, and the agreement usually expects that call before outside repairs are authorised."}
+  {
+   "q": "Do I need a motorcycle licence for a scooter on Koh Phangan?",
+   "a": "Yes. You need a motorcycle-category permit valid in Thailand — an International Driving Permit with the motorcycle endorsement or a Thai licence. A car-only licence does not cover a scooter, and insurance commonly excludes unlicensed riders."
+  },
+  {
+   "q": "Should I leave my passport with the rental shop?",
+   "a": "Offer a passport copy plus the deposit instead. Reputable shops accept that. If a shop insists on holding the original passport, choose another shop."
+  },
+  {
+   "q": "How much is the deposit?",
+   "a": "It varies by shop, bike and season, from small cash deposits to a card hold of several thousand baht. Confirm the type, amount and refund timing in writing before you ride away, and check the current rate for your dates."
+  },
+  {
+   "q": "Can I ride to Bottle Beach and around the hills?",
+   "a": "In dry weather with a suitable bike and a full tank, yes — but the track is rough and slippery when wet. Riding there after dark or in heavy rain is a bad idea; take the boat from Chaloklum instead."
+  },
+  {
+   "q": "What happens if the scooter breaks down?",
+   "a": "Call the rental shop first and describe where you are. Their mechanic knows the bike, and the agreement usually expects that call before outside repairs are authorised."
+  }
  ],
  "related": [
-  {"href": "../car-rental/", "label": "Car and SUV rental for groups and wet weeks"},
-  {"href": "../taxi/", "label": "Taxis and songthaews when you should not ride"},
-  {"href": "../insurance/", "label": "Insurance and the motorcycle exclusion explained"}
+  {
+   "href": "../car-rental/",
+   "label": "Car and SUV rental for groups and wet weeks"
+  },
+  {
+   "href": "../taxi/",
+   "label": "Taxis and songthaews when you should not ride"
+  },
+  {
+   "href": "../insurance/",
+   "label": "Insurance and the motorcycle exclusion explained"
+  }
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "Street parking in Thong Sala, Koh Phangan", "caption": "Thong Sala is where most scooter rentals start — photograph the bike before you ride off."},
-  {"src": "../../assets/images/chaloklum-loc.webp", "alt": "Coastal road near Chaloklum on Koh Phangan", "caption": "The north-east roads reward a healthy bike, fresh tyres and a dry morning."}
- ]
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "alt": "Street parking in Thong Sala, Koh Phangan",
+   "caption": "Thong Sala is where most scooter rentals start — photograph the bike before you ride off."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "alt": "Coastal road near Chaloklum on Koh Phangan",
+   "caption": "The north-east roads reward a healthy bike, fresh tyres and a dry morning."
+  }
+ ],
+ "last_checked": "2026-12-09"
 }

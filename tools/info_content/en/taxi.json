@@ -3,7 +3,7 @@
  "description": "Taxis on Koh Phangan in 2027: pier pickups, island fares, songthaews, airport-style private transfers and late-night options around Full Moon.",
  "h1": "Taxi & Transfers on Koh Phangan",
  "direct_answer": [
-  "Koh Phangan taxis are unmetered cars and songthaews; fares are agreed per vehicle before departure and rise on Full Moon nights and rough-sea days when boats are late. Thong Sala pier has taxis waiting for most arrivals.",
+  "Koh Phangan taxis are unmetered cars and songthaews: shared songthaew fares are per person, private cars per vehicle — agree the total before departure. Fares rise on Full Moon nights and rough-sea days when boats are late. Grab and Bolt do not operate on Koh Phangan, so pre-book or arrange by phone or WhatsApp. Thong Sala pier has taxis waiting for most arrivals.",
   "For late flights, big groups or night arrivals, pre-book a private transfer with a confirmed pickup point and fare. Always agree the price — and the exact destination — before the vehicle moves."
  ],
  "sections": [
@@ -91,28 +91,81 @@
  ],
  "table": {
   "caption": "Ground transport options on Koh Phangan compared",
-  "head": ["Option", "Pricing", "Best for"],
+  "head": [
+   "Option",
+   "Pricing",
+   "Best for"
+  ],
   "rows": [
-   ["Private taxi car", "Per vehicle, agreed before departure", "Pier pickups, groups, late arrivals"],
-   ["Pre-booked transfer", "Confirmed all-in fare in advance", "Delayed boats, Full Moon, luggage-heavy trips"],
-   ["Songthaew (shared)", "Per person on set routes", "Daytime village-to-village hops"],
-   ["Rental scooter", "Daily/weekly rental + fuel", "Confident riders with valid licence"],
-   ["Walking in Haad Rin", "Free; often fastest at night", "Short event-night trips in peak crowds"]
+   [
+    "Private taxi car",
+    "Per vehicle, agreed before departure",
+    "Pier pickups, groups, late arrivals"
+   ],
+   [
+    "Pre-booked transfer",
+    "Confirmed all-in fare in advance",
+    "Delayed boats, Full Moon, luggage-heavy trips"
+   ],
+   [
+    "Songthaew (shared)",
+    "Per person on set routes",
+    "Daytime village-to-village hops"
+   ],
+   [
+    "Rental scooter",
+    "Daily/weekly rental + fuel",
+    "Confident riders with valid licence"
+   ],
+   [
+    "Walking in Haad Rin",
+    "Free; often fastest at night",
+    "Short event-night trips in peak crowds"
+   ]
   ]
  },
  "faq": [
-  {"q": "How much is a taxi from Thong Sala pier?", "a": "Fares are per vehicle and agreed before departure. Short Thong Sala trips cost much less than cross-island rides to Haad Rin or the north coast — confirm the total price and exact destination before loading."},
-  {"q": "Do taxis on Koh Phangan use meters?", "a": "Most island taxis do not run meters. Agree the all-in fare in advance, especially for remote beaches where the driver returns empty. Pre-booked transfers confirm the fare in writing."},
-  {"q": "Is a pre-booked transfer worth it?", "a": "Yes for late or delayed boats, groups, heavy luggage and Full Moon nights. The driver waits at the correct pier, tracks delays, and the fare is fixed before you travel."},
-  {"q": "Are songthaews available at night?", "a": "Songthaew schedules thin out after dark and may stop entirely on quiet routes. For night travel, book a private car or arrange a pickup in advance."},
-  {"q": "Can I rent a scooter instead of taxis?", "a": "Yes — with a valid licence and helmet, and confidence on steep wet roads. Many visitors mix both: scooter by day, taxi after dark or in rain."}
+  {
+   "q": "How much is a taxi from Thong Sala pier?",
+   "a": "As of late 2026, typical shared songthaew fares from Thong Sala are roughly 100–150 THB per person to Haad Rin by day (a private car is about 300–500 THB per vehicle), about 200 THB per person to Srithanu or Chaloklum, and about 300 THB per person to Thong Nai Pan. Expect more after dark and on Full Moon nights. These are orientation figures checked in December 2026 — always agree the total before loading."
+  },
+  {
+   "q": "Do taxis on Koh Phangan use meters?",
+   "a": "Most island taxis do not run meters. Agree the all-in fare in advance, especially for remote beaches where the driver returns empty. Pre-booked transfers confirm the fare in writing."
+  },
+  {
+   "q": "Is a pre-booked transfer worth it?",
+   "a": "Yes for late or delayed boats, groups, heavy luggage and Full Moon nights. The driver waits at the correct pier, tracks delays, and the fare is fixed before you travel."
+  },
+  {
+   "q": "Are songthaews available at night?",
+   "a": "Songthaew schedules thin out after dark and may stop entirely on quiet routes. For night travel, book a private car or arrange a pickup in advance."
+  },
+  {
+   "q": "Can I rent a scooter instead of taxis?",
+   "a": "Yes — with a valid licence and helmet, and confidence on steep wet roads. Many visitors mix both: scooter by day, taxi after dark or in rain."
+  }
  ],
  "related": [
-  {"href": "../ferries/", "label": "Ferry routes, piers and rough-sea planning"},
-  {"href": "../housing-rental/", "label": "Choosing a base: village access and transfer times"},
-  {"href": "../useful/", "label": "Everyday services and contacts around the island"}
+  {
+   "href": "../ferries/",
+   "label": "Ferry routes, piers and rough-sea planning"
+  },
+  {
+   "href": "../housing-rental/",
+   "label": "Choosing a base: village access and transfer times"
+  },
+  {
+   "href": "../useful/",
+   "label": "Everyday services and contacts around the island"
+  }
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "Taxis waiting near Thong Sala pier on Koh Phangan", "caption": "Thong Sala pier — taxis meet most ferry arrivals at the main gates."}
- ]
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "alt": "Taxis waiting near Thong Sala pier on Koh Phangan",
+   "caption": "Thong Sala pier — taxis meet most ferry arrivals at the main gates."
+  }
+ ],
+ "last_checked": "2026-12-09"
 }
