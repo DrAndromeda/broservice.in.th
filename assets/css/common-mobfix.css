@@ -195,3 +195,41 @@ footer .footer-bottom p { color: #b5b5b5; }
 .ps-badge--schedule_unconfirmed, .ps-badge--needs_verification, .ps-badge--unconfirmed { background: #f1f5f9; color: #64748b; }
 .ps-badge--renamed { background: #fae8ff; color: #86198f; }
 .ps-badge--temporarily_closed, .ps-badge--permanently_closed { background: #fee2e2; color: #991b1b; }
+
+/* bs-blocks-wrap: gallery/stats/CTA injected before </main> must sit in the content column,
+   not stretch edge-to-edge (2026-12-10, ac-service audit). .container has no padding on
+   home/hub pages, so give the wrapper its own gutters; min-width:0 keeps grids shrinkable. */
+.bs-blocks-wrap { width: 100%; max-width: 960px; margin-inline: auto; padding-inline: 15px; box-sizing: border-box; min-width: 0; }
+.bs-blocks-wrap > * { min-width: 0; }
+.bs-blocks-wrap img { max-width: 100%; height: auto; }
+@media (max-width: 640px) {
+  .bs-blocks-wrap { padding-inline: 10px; }
+  /* keep the CTA button comfortably tappable on small screens */
+  .bs-blocks-wrap .my-12 a { max-width: 100%; box-sizing: border-box; }
+}
+
+/* No-Tailwind fallback for the injected blocks on pages without the Tailwind CDN
+   (info hubs): .grid etc. are dead classes there, so lay out gallery/stats/CTA
+   with plain CSS. On pages WITH Tailwind these rules lose to utilities where it
+   matters (same specificity, utilities generated at runtime come later in cascade
+   order only if later in DOM — Tailwind CDN injects <style> at end of head, before
+   mobfix link? mobfix is loaded after the CDN script, so to avoid fighting utilities
+   we scope strictly to .bs-blocks-wrap and reset display only for .grid children
+   containers that would otherwise collapse to block — Tailwind .grid sets display:grid
+   with equal specificity and later stylesheet order wins; mobfix loads last, so our
+   display:grid matches Tailwind's anyway. Grid template columns differ per breakpoint:
+   use our own media queries mirroring the utility classes used (1 / sm:2 / md:4). */
+.bs-blocks-wrap .grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+.bs-blocks-wrap .grid > * { min-width: 0; }
+.bs-blocks-wrap .infographic-stats { display: grid; gap: 24px; grid-template-columns: 1fr; margin-top: 40px; margin-bottom: 40px; }
+@media (min-width: 640px) { .bs-blocks-wrap .grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 768px) {
+  .bs-blocks-wrap .grid { grid-template-columns: repeat(4, 1fr); }
+  .bs-blocks-wrap .infographic-stats { grid-template-columns: repeat(3, 1fr); }
+}
+.bs-blocks-wrap .overflow-hidden { overflow: hidden; }
+.bs-blocks-wrap img.h-48, .bs-blocks-wrap img[class*="h-48"] { height: 12rem; object-fit: cover; width: 100%; }
+
+/* RU home blocks carry max-w-[1100px] but sit in the 960px content column now:
+   never wider than the wrapper (prevents 64px overhang at <=1440px). */
+.bs-blocks-wrap .my-10, .bs-blocks-wrap .my-12 { max-width: 100%; }
