@@ -11,7 +11,7 @@
    "h2": "Rental types and typical terms",
    "paras": [
     "Bungalow resorts rent by the night with cleaning and reception included — convenient for arrival weeks, expensive as permanent housing. Private houses and villas rent monthly or yearly, usually unfurnished or part-furnished, with water and electricity billed separately. Long-term contracts in Thailand commonly run one year, with monthly rentals more flexible for seasonal residents.",
-    "A standard monthly arrangement asks for the first month plus a deposit (often one month) refundable at the end if the property is left undamaged and bills are settled. Electricity on Phangan is frequently charged above the government tariff by landlords using sub-meters, and water is either included or billed by unit. Ask for the exact per-unit rates in writing before signing — utilities are the most common source of end-of-contract disputes."
+    "A standard monthly arrangement asks for the first month plus a deposit — usually one to two months' rent — refundable at the end if the property is left undamaged and bills are settled. Since September 2025, landlords letting three or more units are under consumer-protection rules: deposit plus advance capped at three months in total, the deposit returned promptly, and utilities charged at the official tariff; owners of one or two houses sit outside those rules, so for them the written contract is the protection. Electricity on Phangan is frequently charged above the government tariff by landlords using sub-meters, and water is either included or billed by unit. Ask for the exact per-unit rates in writing before signing — utilities are the most common source of end-of-contract disputes."
    ],
    "h3s": [
     {
@@ -25,7 +25,7 @@
   {
    "h2": "Choosing your area",
    "paras": [
-    "Thong Sala is the practical centre: pier, immigration, hospitals, supermarkets and the Saturday walking street. Srithanu on the west coast suits quiet-coast living with yoga and cafe culture, but its roads flood in heavy rain. Chaloklum in the north offers fishing-village calm and the island's best sunset-side anchor roads, with fewer late-night options.",
+    "Thong Sala is the practical centre: pier, immigration, hospitals, supermarkets and the Saturday walking street. Srithanu on the west coast suits quiet-coast living with yoga and cafe culture, but low spots on its access roads can flood and turn sandy in heavy rain. Chaloklum in the north offers fishing-village calm and the island's best sunset-side anchor roads, with fewer late-night options.",
     "Haad Rin is the party base — vivid during Full Moon week, noisy and crowded then, and quieter between events. The east coast around Thong Nai Pan suits resort-style privacy with longer transfer times. Visit your candidate area at night and in rain before signing: noise, access roads, lighting and mobile signal differ enormously between neighbouring bays."
    ],
    "h3s": [
@@ -46,7 +46,7 @@
    "h2": "Contracts, deposits and TM30",
    "paras": [
     "Thai rental contracts may be in Thai only or bilingual. Read the English version carefully and ensure both versions match on rent, deposit, term, utility rates and notice period. Keep a signed copy and photograph every page. Verbal promises about repairs or rate-freeze periods are worthless unless written into the contract.",
-    "Hosts are expected to file TM30 address notifications for foreign tenants. Ask for the receipt at move-in and again if you extend. A landlord who refuses paperwork is signalling how disputes will go later. For yearly leases over the legal threshold, registration requirements can apply in some cases — a professional agent will flag this rather than leaving it to chance."
+    "Hosts must file TM30 address notifications for foreign tenants within 24 hours of arrival. Ask for the receipt at move-in and again if you extend. A landlord who refuses paperwork is signalling how disputes will go later. For yearly leases over the legal threshold, registration requirements can apply in some cases — a professional agent will flag this rather than leaving it to chance."
    ],
    "h3s": [
     {
@@ -96,29 +96,86 @@
  ],
  "table": {
   "caption": "Koh Phangan rental types compared",
-  "head": ["Type", "Typical billing", "Watch for"],
+  "head": [
+   "Type",
+   "Typical billing",
+   "Watch for"
+  ],
   "rows": [
-   ["Bungalow / resort room", "Per night, cleaning included", "Party-week noise; short stays only"],
-   ["Monthly house", "Per month + deposit + utilities", "Electricity rate per unit; road access in rain"],
-   ["Villa with pool", "Monthly premium + service costs", "Pool/garden fees; water pressure"],
-   ["Yearly lease", "Monthly rent, longer commitment", "Contract language; TM30; exit terms"],
-   ["Co-living / long-stay eco", "Monthly with shared facilities", "House rules; power and water reliability"]
+   [
+    "Bungalow / resort room",
+    "Per night, cleaning included",
+    "Party-week noise; short stays only"
+   ],
+   [
+    "Monthly house",
+    "Per month + deposit + utilities",
+    "Electricity rate per unit; road access in rain"
+   ],
+   [
+    "Villa with pool",
+    "Monthly premium + service costs",
+    "Pool/garden fees; water pressure"
+   ],
+   [
+    "Yearly lease",
+    "Monthly rent, longer commitment",
+    "Contract language; TM30; exit terms"
+   ],
+   [
+    "Co-living / long-stay eco",
+    "Monthly with shared facilities",
+    "House rules; power and water reliability"
+   ]
   ]
  },
  "faq": [
-  {"q": "How much deposit is normal on Koh Phangan?", "a": "Monthly rentals commonly ask for the first month plus a deposit of about one month, refundable if the property is undamaged and bills are settled. Get refund terms and utility rates in writing."},
-  {"q": "Are utilities included in monthly rent?", "a": "Often not. Electricity is frequently billed per unit above the government tariff and water by unit or included — ask for exact per-unit rates and photograph meter readings at handover."},
-  {"q": "Who files TM30 for a rental?", "a": "The host is expected to file the TM30 address notification for foreign tenants. Ask for the receipt at move-in and keep it with your passport documents."},
-  {"q": "Should I view the property in person?", "a": "Yes whenever possible. Test water, air-conditioning and signal; ride the access road; photograph condition at handover. Listings rarely show party noise, flooding or steep approaches."},
-  {"q": "Can I pay rent by bank transfer?", "a": "Transfers are preferred because they create a record. For cash rent, insist on a signed receipt each month stating amount, property and period covered."}
+  {
+   "q": "How much deposit is normal on Koh Phangan?",
+   "a": "Monthly rentals commonly ask for the first month plus a deposit of one to two months' rent, refundable if the property is undamaged and bills are settled. Landlords with three or more units are bound by the September 2025 consumer-protection rules (deposit plus advance capped at three months total, prompt return, utilities at the official tariff); smaller private landlords are outside them — rely on your written contract. Get refund terms and utility rates in writing."
+  },
+  {
+   "q": "Are utilities included in monthly rent?",
+   "a": "Often not. Electricity is frequently billed per unit above the government tariff and water by unit or included — ask for exact per-unit rates and photograph meter readings at handover."
+  },
+  {
+   "q": "Who files TM30 for a rental?",
+   "a": "The host must file the TM30 address notification for foreign tenants within 24 hours of arrival. Ask for the receipt at move-in and keep it with your passport documents."
+  },
+  {
+   "q": "Should I view the property in person?",
+   "a": "Yes whenever possible. Test water, air-conditioning and signal; ride the access road; photograph condition at handover. Listings rarely show party noise, flooding or steep approaches."
+  },
+  {
+   "q": "Can I pay rent by bank transfer?",
+   "a": "Transfers are preferred because they create a record. For cash rent, insist on a signed receipt each month stating amount, property and period covered."
+  }
  ],
  "related": [
-  {"href": "../taxi/", "label": "Getting to viewings: taxis and island transfers"},
-  {"href": "../visa-assistance/", "label": "Visa paperwork: TM30, contracts and extensions"},
-  {"href": "../currency-exchange/", "label": "Paying rent: transfers, deposits and receipts"}
+  {
+   "href": "../taxi/",
+   "label": "Getting to viewings: taxis and island transfers"
+  },
+  {
+   "href": "../visa-assistance/",
+   "label": "Visa paperwork: TM30, contracts and extensions"
+  },
+  {
+   "href": "../currency-exchange/",
+   "label": "Paying rent: transfers, deposits and receipts"
+  }
  ],
  "images": [
-  {"src": "../../assets/images/property-rental.webp", "alt": "House available for rent on Koh Phangan", "caption": "View in person where possible and photograph condition at handover."},
-  {"src": "../../assets/images/srithanu-loc.webp", "alt": "Srithanu area on the west coast of Koh Phangan", "caption": "Srithanu — quiet-coast living with strong cafe and yoga culture."}
- ]
+  {
+   "src": "../../assets/images/property-rental.webp",
+   "alt": "House available for rent on Koh Phangan",
+   "caption": "View in person where possible and photograph condition at handover."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "alt": "Srithanu area on the west coast of Koh Phangan",
+   "caption": "Srithanu — quiet-coast living with strong cafe and yoga culture."
+  }
+ ],
+ "last_checked": "2026-12-09"
 }

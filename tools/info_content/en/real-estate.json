@@ -10,15 +10,15 @@
   {
    "h2": "How foreigners hold property in Thailand",
    "paras": [
-    "Thai law restricts land ownership to Thai nationals. Foreign buyers access island land through three main structures: a long registered lease (up to 30 years, renewable by contract) over land owned by a Thai party; a Thai limited company owning the land with the foreigner holding legal shares and control documents; or condominium ownership for units in qualifying foreign-quota projects (rare on Koh Phangan). Buildings themselves can be foreign-owned when the land rights are properly separated.",
-    "Each structure trades control against complexity. Leases are simple but expire; companies grant more durable control but attract compliance obligations and periodic legal scrutiny; sloppy hybrids — nominee arrangements without substance — expose everyone. The right choice depends on stay length, exit plans and risk tolerance, and belongs in a lawyer's office, not a beach bar."
+    "Thai law restricts land ownership to Thai nationals. Foreign buyers access island land through three main structures: a long registered lease (up to 30 years, renewable by contract) over land owned by a Thai party; a genuinely Thai-majority limited company owning the land — nominee shareholders or 'control documents' that hide foreign ownership are a criminal offence in Thailand, and in 2026 Koh Phangan saw an enforcement sweep of land-holding companies with disposal orders issued; or condominium ownership for units in qualifying foreign-quota projects — foreigners may hold at most 49% of a building's saleable floor area, and registered condos are rare on Koh Phangan. Buildings themselves can be foreign-owned when the land rights are properly separated.",
+    "Each structure trades control against complexity. Leases are simple but expire; a genuine Thai-majority company can hold land durably but attracts compliance obligations and legal scrutiny — in 2026 officials examined land-holding companies across Koh Phangan and issued disposal orders where foreign control hid behind Thai names. Nominee arrangements are a criminal offence, not a paperwork trick. Beware '99-year leases' too: that proposal was shelved in September 2025 — the registered term is still 30 years. The right choice depends on stay length, exit plans and risk tolerance, and belongs in a lawyer's office, not a beach bar. One more 2025 change: under environmental rules for Samui and Phangan, slopes over 50% are no-build and building high on steep hillsides is tightly restricted — check slope and elevation before buying a hillside plot."
    ]
   },
   {
    "h2": "Land titles and due diligence",
    "paras": [
     "Koh Phangan land carries titles of very different strength. Chanote (Nor Sor 4 Jor) is full ownership title with surveyed boundaries — the gold standard. Nor Sor 3 Gor marks surveyed land with documented rights; older declarations (Sor Kor 1,ใบจอง) and occupation papers carry weaker claims, and residual Por Bor Tor 5 tax papers are not titles at all.",
-    "Due diligence means visiting the Land Office (on Samui for Koh Phangan records) to verify the title type, owner, encumbrances and boundary coordinates; walking the plot with a surveyor; checking road access rights in writing; and confirming the land is not inside national-park or protected zones. Island views hide zoning limits — east-coast jungle plots in particular reward paperwork over enthusiasm.",
+    "Due diligence means visiting the Land Office (Koh Phangan Land Office branch in the government area at Ban Nai Suan, north-east of Thong Sala) to verify the title type, owner, encumbrances and boundary coordinates; walking the plot with a surveyor; checking road access rights in writing; and confirming the land is not inside national-park or protected zones. Island views hide zoning limits — east-coast jungle plots in particular reward paperwork over enthusiasm.",
     "Water, power and road access decide buildability more than views do. A plot without deeded road access or with a neighbour's track 'everyone uses' becomes a negotiation you will lose slowly."
    ],
    "h3s": [
@@ -88,8 +88,8 @@
    ],
    [
     "Thai company ownership",
-    "Company holds land; foreigner controls via shares",
-    "Compliance, nominee scrutiny, accounting duties"
+    "Only with genuine Thai majority owners",
+    "Nominee structures are criminal; 2026 Phangan enforcement — take legal advice"
    ],
    [
     "Building-only ownership",
@@ -110,7 +110,7 @@
   },
   {
    "q": "What is a chanote title?",
-   "a": "Nor Sor 4 Jor (chanote) is the strongest Thai land title with surveyed boundaries. Weaker documents (Nor Sor 3, Sor Kor 1, tax papers) carry less protection — verify at the Land Office before paying anything."
+   "a": "Nor Sor 4 Jor (chanote) is the strongest Thai land title with surveyed boundaries. Weaker documents carry less protection: Nor Sor 3 needs careful checks, while Sor Kor 1 possession papers cannot legally be sold or leased at all — and tax receipts (Por Bor Tor 5) are not titles. Verify at the Koh Phangan Land Office before paying anything."
   },
   {
    "q": "Should I register a long house lease?",
@@ -141,5 +141,6 @@
    "alt": "Srithanu hillside houses Koh Phangan",
    "caption": "Srithanu hillsides — where legal structuring matters as much as the view."
   }
- ]
+ ],
+ "last_checked": "2026-12-09"
 }
