@@ -155,5 +155,74 @@
    "alt": "Haad Rin sea Koh Phangan",
    "caption": "Haad Rin — dive boats and party nights share the same pier."
   }
+ ],
+ "stats": [
+  {
+   "v": "Feb–Sep",
+   "k": "Calm months for Sail Rock diving; whale sharks most reported Mar–May (never guaranteed)"
+  },
+  {
+   "v": "Chaloklum boats",
+   "k": "Day boats to Sail Rock and the north pinnacle depart the north coast"
+  },
+  {
+   "v": "Walk-in",
+   "k": "Koh Ma sandbar — walk at low tide, snorkel at high; reef-safe practices"
+  },
+  {
+   "v": "Buffer day",
+   "k": "Rough-sea months (Nov–Jan): never chain boat day to a flight"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Choose by season",
+   "d": "Dry/calm Feb–Sep for open-sea diving; wet months favour sheltered west bays."
+  },
+  {
+   "t": "Book the boat day",
+   "d": "Sail Rock day boats from Chaloklum; east-coast days with confirmed return pickup."
+  },
+  {
+   "t": "Snorkel the sandbar",
+   "d": "Koh Ma at high tide; SUP/kayak on calm mornings (Srithanu/Chaloklum/Mae Haad)."
+  },
+  {
+   "t": "Protect the reef",
+   "d": "No-touch coral, reef-safe sunscreen, fins up in shallows."
+  }
+ ],
+ "checklist": [
+  "Season/sea state checked",
+  "Return pickup confirmed in writing",
+  "Reef-safe sunscreen packed",
+  "Buffer day before flights (Nov–Jan)",
+  "Dry bag for valuables on speedboats"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/chaloklum-loc.webp",
+  "jpg": "../../assets/images/chaloklum-loc.jpg",
+  "alt": "Dive and tour boats at Chaloklum pier, Koh Phangan",
+  "caption": "Chaloklum pier — day boats to Sail Rock and Bottle Beach."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Longtail boat leaving Haad Rin pier, Koh Phangan",
+   "caption": "Haad Rin pier — east-coast boat days and Samui hops."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "SUP and kayak on Srithanu bay, Koh Phangan",
+   "caption": "Srithanu calm bays — SUP, kayak and freediving schools."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Longtail boat on the Ban Tai coast, Koh Phangan",
+   "caption": "Ban Tai — sunset boat trips along the south coast."
+  }
  ]
 }

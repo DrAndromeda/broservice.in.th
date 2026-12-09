@@ -187,5 +187,74 @@
    "alt": "Srithanu coast and viewpoint area Koh Phangan",
    "caption": "The west coast near Srithanu — Phaeng viewpoint above, sunset coast below."
   }
+ ],
+ "stats": [
+  {
+   "v": "~630 m",
+   "k": "Khao Ra — island's highest viewpoint; closed 15 May–15 Nov yearly"
+  },
+  {
+   "v": "15–30 min",
+   "k": "Domsila viewpoint hike above Phaeng; park ticket covers falls + view"
+  },
+  {
+   "v": "20–80 THB",
+   "k": "Paradise Waterfall ~20–30 THB; Chinese Temple ~40–80 THB entry/donation (audited)"
+  },
+  {
+   "v": "Viewpoint only",
+   "k": "Wat Khao Tham — meditation centre closed 2024; drive-up view to Samui"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Waterfalls first",
+   "d": "Than Sadet / Wang Sai / Paradise — seasonal flow; slippery rocks after rain."
+  },
+  {
+   "t": "Viewpoints early",
+   "d": "Khao Ra at dawn with water; Domsila before park close (~16:30)."
+  },
+  {
+   "t": "Temples as day-trip",
+   "d": "Chinese Temple + Wat Pa Saeng Tham pair; Wat Maduea Wan free with Phaeng falls."
+  },
+  {
+   "t": "Respect closures",
+   "d": "Wat Khao Tham is viewpoint-only — no retreats; check seasonal closures."
+  }
+ ],
+ "checklist": [
+  "Water carried for summit hikes",
+  "Seasonal flow checked (falls)",
+  "Park close ~16:30 noted",
+  "Entry/donation cash ready",
+  "Temple dress + quiet-zone respected"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/srithanu-loc.webp",
+  "jpg": "../../assets/images/srithanu-loc.jpg",
+  "alt": "Phaeng viewpoint above Srithanu, Koh Phangan",
+  "caption": "Phaeng viewpoint — short hike, island-spanning views."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum bay from the north coast, Koh Phangan",
+   "caption": "Chaloklum coast — Chinese Temple terraces above the bay."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Ban Tai hill road toward Wat Khao Tham, Koh Phangan",
+   "caption": "Wat Khao Tham (Ban Tai hill) — viewpoint only since 2024."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin headland view, Koh Phangan",
+   "caption": "South-east headlands — sunrise side of the island."
+  }
  ]
 }

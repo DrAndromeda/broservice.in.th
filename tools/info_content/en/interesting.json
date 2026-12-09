@@ -141,5 +141,74 @@
    "alt": "Chaloklum fishing village Koh Phangan",
    "caption": "Chaloklum — the fishing village that still runs on dawn boats."
   }
+ ],
+ "stats": [
+  {
+   "v": "East coast",
+   "k": "Than Sadet — the ‘Beach’ film waterfall area; trail pools above (seasonal)"
+  },
+  {
+   "v": "Dawn at pier",
+   "k": "Chaloklum fishing-village sunrise; catch of the day for lunch"
+  },
+  {
+   "v": "Island interior",
+   "k": "Coconut & rubber economy along interior roads with local guides"
+  },
+  {
+   "v": "No lights",
+   "k": "Zero traffic lights — scooter etiquette is the traffic system"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Waterfall by road",
+   "d": "Than Sadet entrance by road; pools above are seasonal — check flow."
+  },
+  {
+   "t": "Summits at dawn",
+   "d": "Khao Ra early or with a guide for dawn views over the spine."
+  },
+  {
+   "t": "Village mornings",
+   "d": "Chaloklum pier at sunrise; orchard roads with a local guide."
+  },
+  {
+   "t": "Ride the etiquette",
+   "d": "Slow is safe here — mirrors, horns and patience run the roads."
+  }
+ ],
+ "checklist": [
+  "Seasonal flow checked (falls)",
+  "Guide booked for summit hikes",
+  "Early start for dawn views",
+  "Water + sun protection on trails",
+  "Slow-riding etiquette on interior roads"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/chaloklum-loc.webp",
+  "jpg": "../../assets/images/chaloklum-loc.jpg",
+  "alt": "Chaloklum fishing pier at dawn, Koh Phangan",
+  "caption": "Chaloklum dawn — fishing boats land the catch of the day."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Jungle interior road, Koh Phangan",
+   "caption": "Interior roads — coconut and rubber economy under canopy."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Than Sadet east-coast bay, Koh Phangan",
+   "caption": "Than Sadet — east-coast waterfall country."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Ban Tai hillside road, Koh Phangan",
+   "caption": "Island spine roads between the bays."
+  }
  ]
 }

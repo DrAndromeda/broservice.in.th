@@ -112,31 +112,170 @@
  ],
  "table": {
   "caption": "Family life on Koh Phangan — quick reference by area and need",
-  "head": ["Area / need", "Best for", "Watch out", "Practical note"],
+  "head": [
+   "Area / need",
+   "Best for",
+   "Watch out",
+   "Practical note"
+  ],
   "rows": [
-   ["Srithanu", "Preschool groups, cafes, calm evenings", "Weekend traffic; rainy-season tracks", "Many family rentals within scooter reach of the beach"],
-   ["Thong Sala", "Schools, clinics, supermarkets, ferries", "Busy pier traffic; working waterfront", "Easiest base for daily logistics and referrals"],
-   ["Chaloklum", "Shallow bay, fishing-village life", "Longer run to town and hospital", "Check tide; good sand-play beach in calm weather"],
-   ["Baan Tai", "Sunsets, long sandy walks", "Conditions vary along the stretch", "Choose entry point carefully; check tide times"],
-   ["Haad Rin", "Short visitor stays, events", "Nightlife noise; steep roads", "Most full-time families with young kids live elsewhere"],
-   ["Clinics & transfers", "Everyday care in Thong Sala", "Specialist care usually off-island", "Keep records, insurance and referral plan ready"]
+   [
+    "Srithanu",
+    "Preschool groups, cafes, calm evenings",
+    "Weekend traffic; rainy-season tracks",
+    "Many family rentals within scooter reach of the beach"
+   ],
+   [
+    "Thong Sala",
+    "Schools, clinics, supermarkets, ferries",
+    "Busy pier traffic; working waterfront",
+    "Easiest base for daily logistics and referrals"
+   ],
+   [
+    "Chaloklum",
+    "Shallow bay, fishing-village life",
+    "Longer run to town and hospital",
+    "Check tide; good sand-play beach in calm weather"
+   ],
+   [
+    "Baan Tai",
+    "Sunsets, long sandy walks",
+    "Conditions vary along the stretch",
+    "Choose entry point carefully; check tide times"
+   ],
+   [
+    "Haad Rin",
+    "Short visitor stays, events",
+    "Nightlife noise; steep roads",
+    "Most full-time families with young kids live elsewhere"
+   ],
+   [
+    "Clinics & transfers",
+    "Everyday care in Thong Sala",
+    "Specialist care usually off-island",
+    "Keep records, insurance and referral plan ready"
+   ]
   ]
  },
  "faq": [
-  {"q": "Are there international schools on Koh Phangan?", "a": "There are small international, bilingual and nursery settings, mainly around Thong Sala and the west coast, plus Thai schools. Places, curricula and current terms change yearly, so visit settings, ask current parents, and confirm admissions criteria directly before relocating."},
-  {"q": "Which beaches are safest for small children?", "a": "Calm-weather stretches around Srithanu, Hin Kong and Chaloklum are usually easiest for shallow paddling and sand play. Conditions change with season, wind and tide, so check entry, currents and jellyfish warnings locally and always supervise in the water."},
-  {"q": "Can we manage without a car with kids?", "a": "Many families manage with a mix of walking, songthaews, school transport and occasional car hire, but scooter riding with small children on steep wet roads is risky. If you drive, bring proper child seats from home and check current rental terms."},
-  {"q": "What healthcare is available for children on the island?", "a": "Thong Sala has clinics, pharmacies, dentists and the island hospital for everyday and emergency care. Specialist paediatrics, advanced imaging and surgery usually require transfer to Koh Samui or the mainland, so arrange suitable insurance and keep records handy."},
-  {"q": "Is ferry travel with kids difficult?", "a": "Daytime passenger ferries from Koh Samui or Surat Thani are routine for families who arrive early with snacks, spare clothes and motion-sickness remedies prepared. Wind and rain can delay or roughen crossings, so build slack into arrival-day plans."},
-  {"q": "What do families do on rainy days?", "a": "Covered terraces, cafes, play spaces, baking, games and supervised pool time when thunder is absent fill wet weeks. Plan a stocked rainy-day routine at home rather than promising boat trips the weather may cancel."}
+  {
+   "q": "Are there international schools on Koh Phangan?",
+   "a": "There are small international, bilingual and nursery settings, mainly around Thong Sala and the west coast, plus Thai schools. Places, curricula and current terms change yearly, so visit settings, ask current parents, and confirm admissions criteria directly before relocating."
+  },
+  {
+   "q": "Which beaches are safest for small children?",
+   "a": "Calm-weather stretches around Srithanu, Hin Kong and Chaloklum are usually easiest for shallow paddling and sand play. Conditions change with season, wind and tide, so check entry, currents and jellyfish warnings locally and always supervise in the water."
+  },
+  {
+   "q": "Can we manage without a car with kids?",
+   "a": "Many families manage with a mix of walking, songthaews, school transport and occasional car hire, but scooter riding with small children on steep wet roads is risky. If you drive, bring proper child seats from home and check current rental terms."
+  },
+  {
+   "q": "What healthcare is available for children on the island?",
+   "a": "Thong Sala has clinics, pharmacies, dentists and the island hospital for everyday and emergency care. Specialist paediatrics, advanced imaging and surgery usually require transfer to Koh Samui or the mainland, so arrange suitable insurance and keep records handy."
+  },
+  {
+   "q": "Is ferry travel with kids difficult?",
+   "a": "Daytime passenger ferries from Koh Samui or Surat Thani are routine for families who arrive early with snacks, spare clothes and motion-sickness remedies prepared. Wind and rain can delay or roughen crossings, so build slack into arrival-day plans."
+  },
+  {
+   "q": "What do families do on rainy days?",
+   "a": "Covered terraces, cafes, play spaces, baking, games and supervised pool time when thunder is absent fill wet weeks. Plan a stocked rainy-day routine at home rather than promising boat trips the weather may cancel."
+  }
  ],
  "related": [
-  {"href": "../beaches/", "label": "Beaches by coast, season and swim conditions"},
-  {"href": "../housing-rental/", "label": "Renting a family house: contracts, deposits and checks"},
-  {"href": "../ferries/", "label": "Ferries to Koh Phangan with children and luggage"}
+  {
+   "href": "../beaches/",
+   "label": "Beaches by coast, season and swim conditions"
+  },
+  {
+   "href": "../housing-rental/",
+   "label": "Renting a family house: contracts, deposits and checks"
+  },
+  {
+   "href": "../ferries/",
+   "label": "Ferries to Koh Phangan with children and luggage"
+  }
  ],
  "images": [
-  {"src": "../../assets/images/srithanu-loc.webp", "alt": "Srithanu beach and village on Koh Phangan", "caption": "Srithanu — preschool groups, cafes and calm west-coast evenings suit many families."},
-  {"src": "../../assets/images/chaloklum-loc.webp", "alt": "Chaloklum bay on the north coast of Koh Phangan", "caption": "Chaloklum — a long bay with shallow water in calm weather, popular for sand play."}
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "alt": "Srithanu beach and village on Koh Phangan",
+   "caption": "Srithanu — preschool groups, cafes and calm west-coast evenings suit many families."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "alt": "Chaloklum bay on the north coast of Koh Phangan",
+   "caption": "Chaloklum — a long bay with shallow water in calm weather, popular for sand play."
+  }
+ ],
+ "stats": [
+  {
+   "v": "Srithanu / Thong Sala",
+   "k": "Nursery + small international preschools; larger Thai/bilingual near town"
+  },
+  {
+   "v": "Shallow bays",
+   "k": "West + north coasts: Chaloklum shallows, gentle entries — check tide"
+  },
+  {
+   "v": "Off-island specialists",
+   "k": "Serious/specialist care usually Samui/mainland — keep referral + records ready"
+  },
+  {
+   "v": "Slow routine",
+   "k": "Cafés, calmer evenings, scooter-reach family rentals in Srithanu"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Base near services",
+   "d": "Thong Sala for schools/clinics/ferries; Srithanu for calm evenings + preschools."
+  },
+  {
+   "t": "Choose swimmable bays",
+   "d": "Chaloklum + west-coast shallows; check tide for sand-play windows."
+  },
+  {
+   "t": "Sort documents early",
+   "d": "School/enrolment papers, TM30, insurance with evacuation + clinic registration."
+  },
+  {
+   "t": "Plan referrals",
+   "d": "Records folder + insurer line ready before you need Samui transfers."
+  }
+ ],
+ "checklist": [
+  "School/preschool catchment checked",
+  "TM30/host paperwork ready",
+  "Insurance incl. evacuation active",
+  "Medical records folder packed",
+  "Tide-checked family beach routine"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/srithanu-loc.webp",
+  "jpg": "../../assets/images/srithanu-loc.jpg",
+  "alt": "Family beach morning in Srithanu, Koh Phangan",
+  "caption": "Srithanu — calm evenings and preschool groups by the café coast."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Children playing in Chaloklum shallows, Koh Phangan",
+   "caption": "Chaloklum — shallow bay, fishing-village pace."
+  },
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "jpg": "../../assets/images/thong-sala-loc.jpg",
+   "alt": "Thong Sala town with schools and clinics, Koh Phangan",
+   "caption": "Thong Sala — daily logistics hub for families."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Long sandy walk at Ban Tai, Koh Phangan",
+   "caption": "Ban Tai — long family walks; choose the tide window."
+  }
  ]
 }

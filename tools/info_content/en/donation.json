@@ -159,5 +159,73 @@
    "alt": "Chaloklum village Koh Phangan community",
    "caption": "Chaloklum — an island community that runs on reciprocity."
   }
+ ],
+ "stats": [
+  {
+   "v": "Free guides",
+   "k": "Info hub stays free for readers; services — not ads — fund the writing"
+  },
+  {
+   "v": "Field checks",
+   "k": "Pier checks, storm walks, price rounds keep guides true to this season"
+  },
+  {
+   "v": "4-lang standard",
+   "k": "Human RU/TH/HE rewrites keep all editions at one quality bar"
+  },
+  {
+   "v": "Small = current",
+   "k": "A small donation keeps pages fast, valid and corrected"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Read free, always",
+   "d": "Guides carry no paywall and no ad walls — services fund the project."
+  },
+  {
+   "t": "Support if it saved you",
+   "d": "A ferry mistake avoided, a visa headache skipped — chip in on Telegram."
+  },
+  {
+   "t": "Money goes to checks",
+   "d": "Field verification, localization, platform + audits."
+  },
+  {
+   "t": "Pages stay current",
+   "d": "Corrections land between rewrites from reader messages."
+  }
+ ],
+ "checklist": [
+  "Use a guide freely",
+  "Donate only if it helped",
+  "Telegram is the support channel",
+  "Corrections welcome anytime"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/chaloklum-loc.webp",
+  "jpg": "../../assets/images/chaloklum-loc.jpg",
+  "alt": "Chaloklum fishing village at work, Koh Phangan",
+  "caption": "Field verification starts at village level — piers, storms, price rounds."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "jpg": "../../assets/images/thong-sala-loc.jpg",
+   "alt": "Thong Sala pier during a price round, Koh Phangan",
+   "caption": "Price rounds at the pier keep fares honest."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu readers and writers, Koh Phangan",
+   "caption": "Reader support funds localization and audits."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin in changing weather, Koh Phangan",
+   "caption": "Storm walks verify what guides promise after the wind."
+  }
  ]
 }

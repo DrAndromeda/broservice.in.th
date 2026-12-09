@@ -143,5 +143,74 @@
    "alt": "Srithanu café community Koh Phangan",
    "caption": "Srithanu cafés — where chat plans become island friendships."
   }
+ ],
+ "stats": [
+  {
+   "v": "First week",
+   "k": "Joining housing/rides/events groups in week one is the fastest local onboarding"
+  },
+  {
+   "v": "Budget + dates",
+   "k": "Housing posts that state budget/dates/area get answered; vague posts scroll past"
+  },
+  {
+   "v": "Pin + price",
+   "k": "Rides: pin location, agree price/costs upfront before anyone moves"
+  },
+  {
+   "v": "Never prepay",
+   "k": "Buy/sell: meet in person; never prepay strangers in island groups"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Join by need",
+   "d": "Housing boards, rides & boats, events, buy/sell, village groups — one per job."
+  },
+  {
+   "t": "Post complete info",
+   "d": "Budget, dates, area, pin — complete posts get replies within the hour."
+  },
+  {
+   "t": "Check pins + rules",
+   "d": "Event pins carry times/places; announcement rules keep groups usable."
+  },
+  {
+   "t": "Meet + verify",
+   "d": "In-person handover for purchases; driver repeats destination back."
+  }
+ ],
+ "checklist": [
+  "Budget/dates/area in housing posts",
+  "Location pin shared for rides",
+  "Price agreed upfront",
+  "No prepay to strangers",
+  "Village-group etiquette respected"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/srithanu-loc.webp",
+  "jpg": "../../assets/images/srithanu-loc.jpg",
+  "alt": "Residents meeting at a Srithanu café, Koh Phangan",
+  "caption": "Village groups run on the same faces you meet at cafés and piers."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "jpg": "../../assets/images/thong-sala-loc.jpg",
+   "alt": "Thong Sala pier notice boards, Koh Phangan",
+   "caption": "Pier boards and chat boards mirror each other."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Event posters on Haad Rin street, Koh Phangan",
+   "caption": "Events & parties chats carry the pins behind the posters."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum village notice corner, Koh Phangan",
+   "caption": "Village groups handle roads, water days, lost & found."
+  }
  ]
 }

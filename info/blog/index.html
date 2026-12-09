@@ -228,12 +228,45 @@ h1 { font-size: 170%; }
 <div class="mb-6"><a href="../" class="text-xs font-bold text-emerald-600 hover:underline">← Info Hub</a></div>
 <article class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-12 mb-10">
 <h1 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight mb-4">Koh Phangan Island Blog &amp; Articles</h1>
+<style>
+.iv2-hero{margin:0 0 16px}
+.iv2-hero-img{width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;border-radius:14px;display:block}
+.iv2-cap{font-size:.85rem;color:#64748b;margin:.4rem 0 0}
+.iv2-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0 4px}
+.iv2-stat{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:12px 14px;text-align:center}
+.iv2-stat-v{font-size:1.35rem;font-weight:900;color:#9a3412;line-height:1.15}
+.iv2-stat-k{font-size:.8rem;font-weight:700;color:#431407;margin-top:2px;line-height:1.35}
+@media(max-width:820px){.iv2-stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:420px){.iv2-stats{grid-template-columns:1fr}}
+.iv2-steps{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:14px 0 6px}
+.iv2-step{flex:1 1 140px;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:10px;padding:10px 12px}
+.iv2-step-n{font-size:.78rem;font-weight:900;color:#065f46}
+.iv2-step-t{font-weight:900;color:#0f172a;font-size:.92rem;margin:2px 0}
+.iv2-step-d{font-size:.82rem;color:#334155;line-height:1.4}
+.iv2-arrow{align-self:center;font-weight:900;color:#059669;font-size:1.1rem}
+@media(max-width:700px){.iv2-arrow{transform:rotate(90deg);width:100%;text-align:center}}
+.iv2-check{list-style:none;padding:0;margin:10px 0 4px}
+.iv2-check li{position:relative;padding:.35rem .5rem .35rem 1.9rem;border-bottom:1px solid #f1f5f9;line-height:1.45}
+.iv2-check li:before{content:'☐';position:absolute;inset-inline-start:.4rem;top:.3rem;color:#059669;font-weight:900}
+.iv2-note{font-size:.82rem;color:#64748b;font-style:italic;margin:6px 0 0}
+table.iv2-table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+table.iv2-table th{background:#e88800;color:#fff;padding:10px;text-align:left}
+table.iv2-table td{padding:9px 10px;border-top:1px solid #f1f5f9;vertical-align:top}
+.iv2-table-wrap{overflow-x:auto}
+.iv2-h2{font-size:1.25rem;font-weight:800;color:#0f172a;margin:28px 0 10px}
+article h1{font-weight:900!important;letter-spacing:-.02em}
+article h2{font-weight:800!important}
+article h3{font-weight:700!important}
+</style>
+<figure class="iv2-hero"><picture><source srcset="../../assets/images/srithanu-loc.webp?v=2" type="image/webp"><img class="iv2-hero-img" src="../../assets/images/srithanu-loc.jpg?v=2" alt="Field notes writing spot in Srithanu, Koh Phangan" width="800" height="533" loading="eager" fetchpriority="high" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Field notes from the café coast — conditions move faster than guides.</figcaption></figure>
 <div class="bg-emerald-50 border-l-4 border-emerald-600 p-6 rounded-2xl mb-8 shadow-sm">
 <h2 style="font-size:1.15rem" class="text-lg font-bold text-emerald-900 mb-2">⚡ Quick Answer</h2>
 <p class="text-emerald-800 text-base leading-relaxed mb-2">The BroService blog is where island knowledge goes deeper than the guide pages: seasonal field notes, long-form stories, price-and-conditions reports, and the practical thinking behind the guides in this info hub.</p>
 <p class="text-emerald-800 text-base leading-relaxed mb-2">Returning visitors use it to watch the island change month by month; residents use it to check conditions before guests arrive. Start with the seasonal notes, then wander.</p>
 </div>
 <nav class="toc" aria-label="On this page"><h2 style="font-size:1.1rem">On this page</h2><ul class="list-disc pl-5 space-y-1">
+<li><a href="#iv2-stats">Key figures</a></li>
+<li><a href="#iv2-steps">How it works</a></li>
 <li><a href="#s1">What the blog covers</a></li>
 <li><a href="#s2">Seasonal reading: matching articles to your dates</a></li>
 <li><a href="#s3">Stories from the working island</a></li>
@@ -243,7 +276,43 @@ h1 { font-size: 170%; }
 <li><a href="#s7">The archive as an island diary</a></li>
 <li><a href="#s8">Contributors: the island writes back</a></li>
 <li><a href="#s9">Following along</a></li>
+<li><a href="#iv2-checklist">Checklist</a></li>
 </ul></nav>
+<div class="ps-gallery">
+<figure class="ps-gallery-item">
+<picture><source srcset="../../assets/images/thong-sala-loc.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/thong-sala-loc.jpg?v=2" alt="Thong Sala pier in changing weather, Koh Phangan" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Pier notes — ferries, sea state and price rounds.</figcaption>
+</figure>
+<figure class="ps-gallery-item">
+<picture><source srcset="../../assets/images/chaloklum-loc.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/chaloklum-loc.jpg?v=2" alt="Chaloklum dawn boats, Koh Phangan" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Village notes — fishing mornings and market prices.</figcaption>
+</figure>
+<figure class="ps-gallery-item">
+<picture><source srcset="../../assets/images/haad-rin-loc.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/haad-rin-loc.jpg?v=2" alt="Haad Rin in Full Moon week, Koh Phangan" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Party-week notes — crowds, fares and boat queues.</figcaption>
+</figure>
+</div>
+<section id="iv2-stats">
+<h2 class="iv2-h2">Key figures</h2>
+<div class="iv2-stats">
+<div class="iv2-stat"><div class="iv2-stat-v">Guides vs notes</div><div class="iv2-stat-k">Guides = structure/steps; blog field notes = this month&#x27;s live conditions</div></div>
+<div class="iv2-stat"><div class="iv2-stat-v">Dated updates</div><div class="iv2-stat-k">Seasonal round-ups beat static pages when prices/conditions move</div></div>
+<div class="iv2-stat"><div class="iv2-stat-v">Long-form</div><div class="iv2-stat-k">Stories explain why the island works the way it does</div></div>
+<div class="iv2-stat"><div class="iv2-stat-v">Corrections loop</div><div class="iv2-stat-k">Reader messages on Telegram become guide corrections between rewrites</div></div>
+</div>
+</section>
+<section id="iv2-steps">
+<h2 class="iv2-h2">How it works</h2>
+<div class="iv2-steps">
+<div class="iv2-step"><div class="iv2-step-n">1.</div><div class="iv2-step-t">‘How does X work?’</div><div class="iv2-step-d">Read the info guide first — structure, steps, standards.</div></div>
+<div class="iv2-arrow" aria-hidden="true">→</div>
+<div class="iv2-step"><div class="iv2-step-n">2.</div><div class="iv2-step-t">‘How is X now?’</div><div class="iv2-step-d">Recent field notes for live prices, sea state and changes.</div></div>
+<div class="iv2-arrow" aria-hidden="true">→</div>
+<div class="iv2-step"><div class="iv2-step-n">3.</div><div class="iv2-step-t">‘Why is it like this?’</div><div class="iv2-step-d">Long-form stories for context, people and working reality.</div></div>
+<div class="iv2-arrow" aria-hidden="true">→</div>
+<div class="iv2-step"><div class="iv2-step-n">4.</div><div class="iv2-step-t">Spot an error?</div><div class="iv2-step-d">Message Telegram — corrections land between scheduled rewrites.</div></div>
+</div>
+</section>
 <section id="s1"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">What the blog covers</h2>
 <p class="text-slate-700 leading-relaxed mb-4">The blog runs on a simple editorial rule: write what changed, what we learned, and what we would tell a friend arriving next week. Seasonal condition reports (sea state, ferry reliability, beach erosion after storms), price realities (what the weekly shop costs now, which ATMs empty first), and service notes (which tracks flood, which boat captains run in weather) form the backbone.</p>
 <p class="text-slate-700 leading-relaxed mb-4">Long-form pieces dig into the island&#x27;s working life: how a ferry day actually unfolds, what a visa run involves in 2027, how the coconut harvest pays, why the east coast stays quiet. Stories sit beside checklists — the island&#x27;s knowledge is both.</p>
@@ -284,6 +353,15 @@ h1 { font-size: 170%; }
 <section id="s9"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">Following along</h2>
 <p class="text-slate-700 leading-relaxed mb-4">New posts announce through the island&#x27;s chat groups and BroService&#x27;s Telegram channel (@BroService_kpg_bot). Seasonal readers check the month&#x27;s field notes before trips; residents skim for conditions that affect houses, boats and bookings.</p>
 <p class="text-slate-700 leading-relaxed mb-4">Whether you read one article or a hundred, the blog&#x27;s promise holds: written on the island, checked against the island, and updated when the island changes its mind — which, seasonally, it always does.</p>
+</section>
+<section id="iv2-checklist">
+<h2 class="iv2-h2">Checklist</h2>
+<ul class="iv2-check">
+<li>Guide read before travel planning</li>
+<li>Recent notes checked for live changes</li>
+<li>Seasonal round-up consulted</li>
+<li>Correction sent via Telegram if outdated</li>
+</ul>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Blog vs guides: which to read when</h2>
 <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">

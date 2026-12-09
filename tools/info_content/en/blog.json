@@ -151,5 +151,73 @@
    "alt": "Srithanu island life Koh Phangan",
    "caption": "Srithanu — where much of the blog's field reporting happens."
   }
+ ],
+ "stats": [
+  {
+   "v": "Guides vs notes",
+   "k": "Guides = structure/steps; blog field notes = this month's live conditions"
+  },
+  {
+   "v": "Dated updates",
+   "k": "Seasonal round-ups beat static pages when prices/conditions move"
+  },
+  {
+   "v": "Long-form",
+   "k": "Stories explain why the island works the way it does"
+  },
+  {
+   "v": "Corrections loop",
+   "k": "Reader messages on Telegram become guide corrections between rewrites"
+  }
+ ],
+ "steps": [
+  {
+   "t": "‘How does X work?’",
+   "d": "Read the info guide first — structure, steps, standards."
+  },
+  {
+   "t": "‘How is X now?’",
+   "d": "Recent field notes for live prices, sea state and changes."
+  },
+  {
+   "t": "‘Why is it like this?’",
+   "d": "Long-form stories for context, people and working reality."
+  },
+  {
+   "t": "Spot an error?",
+   "d": "Message Telegram — corrections land between scheduled rewrites."
+  }
+ ],
+ "checklist": [
+  "Guide read before travel planning",
+  "Recent notes checked for live changes",
+  "Seasonal round-up consulted",
+  "Correction sent via Telegram if outdated"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/srithanu-loc.webp",
+  "jpg": "../../assets/images/srithanu-loc.jpg",
+  "alt": "Field notes writing spot in Srithanu, Koh Phangan",
+  "caption": "Field notes from the café coast — conditions move faster than guides."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "jpg": "../../assets/images/thong-sala-loc.jpg",
+   "alt": "Thong Sala pier in changing weather, Koh Phangan",
+   "caption": "Pier notes — ferries, sea state and price rounds."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum dawn boats, Koh Phangan",
+   "caption": "Village notes — fishing mornings and market prices."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin in Full Moon week, Koh Phangan",
+   "caption": "Party-week notes — crowds, fares and boat queues."
+  }
  ]
 }

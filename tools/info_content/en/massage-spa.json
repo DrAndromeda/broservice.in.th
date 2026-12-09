@@ -155,5 +155,74 @@
    "alt": "Srithanu wellness area Koh Phangan",
    "caption": "Srithanu — the island's wellness and massage circuit."
   }
+ ],
+ "stats": [
+  {
+   "v": "From 200 THB",
+   "k": "Beach foot rubs start around 200 baht; therapeutic work priced by session"
+  },
+  {
+   "v": "Sen lines",
+   "k": "Traditional Thai massage: pressure, stretching, joint mobilisation on mats"
+  },
+  {
+   "v": "Drop-in OK",
+   "k": "Orion (Srithanu) + Samma Karuna (Haad Chao Phao) — Wonderland is retreat-guests only"
+  },
+  {
+   "v": "Since 2011",
+   "k": "C&M Vocational School (Srithanu) — 3-hour taster to month-long courses"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Pick the type",
+   "d": "Thai mat work for tension; oil table for sleep; foot reflexology for evenings."
+  },
+  {
+   "t": "Book therapeutic properly",
+   "d": "Injury/posture work at wellness centres — drop-in timetables Dec 2026 listed."
+  },
+  {
+   "t": "Add recovery",
+   "d": "Sauna/ice bath around Srithanu training circuit after sessions."
+  },
+  {
+   "t": "Learn it (optional)",
+   "d": "C&M School seasonal intensives — check dates; small groups."
+  }
+ ],
+ "checklist": [
+  "Type matched to goal (pain vs relaxation)",
+  "Drop-in vs retreat-only confirmed (Wonderland)",
+  "Session length + price agreed",
+  "Course dates checked (C&M)",
+  "Hydrate; eat light before deep work"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/srithanu-loc.webp",
+  "jpg": "../../assets/images/srithanu-loc.jpg",
+  "alt": "Massage shala terrace in Srithanu, Koh Phangan",
+  "caption": "Srithanu wellness circuit — from 200 THB beach rubs to therapeutic bodywork."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Beachfront foot massage, Haad Rin, Koh Phangan",
+   "caption": "Haad Rin foot reflexology — 30–60 min evening staple."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Sunset oil massage terrace, Ban Tai, Koh Phangan",
+   "caption": "Sunset oil massage along the south-west coast."
+  },
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "jpg": "../../assets/images/thong-sala-loc.jpg",
+   "alt": "Thai massage shop, Thong Sala, Koh Phangan",
+   "caption": "Town massage shops — mat work, loose clothes, stretching."
+  }
  ]
 }

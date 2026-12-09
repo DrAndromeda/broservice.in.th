@@ -144,5 +144,74 @@
    "alt": "Thong Sala services town Koh Phangan",
    "caption": "Thong Sala — crews, workshops and coordination centre."
   }
+ ],
+ "stats": [
+  {
+   "v": "5 core",
+   "k": "Cleaning · handyman · AC · bike service · deliveries — one Telegram brief"
+  },
+  {
+   "v": "Photo brief",
+   "k": "Send a photo + village; urgent triage same day for repairs"
+  },
+  {
+   "v": "Island-wide",
+   "k": "Villas, houses, rental turnovers — Thong Sala to Bottle Beach runs"
+  },
+  {
+   "v": "Standing order",
+   "k": "Recurring cleaning/water beats storm-week queues"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Brief by photo",
+   "d": "Telegram @BroService_kpg_bot: photo, village, access notes, photos of the fault."
+  },
+  {
+   "t": "Quote + timing",
+   "d": "Scope, price and arrival window confirmed before anyone rides out."
+  },
+  {
+   "t": "Work + photo report",
+   "d": "Before/after photos sent from site; issues escalated same day."
+  },
+  {
+   "t": "Settle + recur",
+   "d": "Pay, then lock the recurring rhythm (weekly clean, monthly bike check)."
+  }
+ ],
+ "checklist": [
+  "Photo of the job/fault sent",
+  "Village + landmark + access notes",
+  "Urgent vs routine stated",
+  "Access (gate code/key) arranged",
+  "Before/after photos requested"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/handyman.webp",
+  "jpg": "../../assets/images/handyman.jpg",
+  "alt": "Handyman at work on Koh Phangan",
+  "caption": "Handyman & repairs — photo brief on Telegram, same-day triage for urgent faults."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/cleaning.webp",
+   "jpg": "../../assets/images/cleaning.jpg",
+   "alt": "Villa cleaning service on Koh Phangan",
+   "caption": "Cleaning — villas, houses and rental turnovers."
+  },
+  {
+   "src": "../../assets/images/ac-service.webp",
+   "jpg": "../../assets/images/ac-service.jpg",
+   "alt": "Air-conditioning service on Koh Phangan",
+   "caption": "AC service — book before hot season; faults on first symptoms."
+  },
+  {
+   "src": "../../assets/images/bike-service.webp",
+   "jpg": "../../assets/images/bike-service.jpg",
+   "alt": "Scooter service on Koh Phangan",
+   "caption": "Bike service — tyres, brakes, electrics on a monthly rhythm."
+  }
  ]
 }

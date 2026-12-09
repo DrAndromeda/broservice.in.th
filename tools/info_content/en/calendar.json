@@ -150,5 +150,74 @@
    "alt": "Haad Rin beach before Full Moon Party",
    "caption": "Haad Rin Nok — the Full Moon Party beach."
   }
+ ],
+ "stats": [
+  {
+   "v": "Lunar month",
+   "k": "Full Moon weeks peak monthly; quiet weeks sit either side of the cycle"
+  },
+  {
+   "v": "Feb–Apr",
+   "k": "Dry season — calm sea, full wellness circuit; diving + trainings shine"
+  },
+  {
+   "v": "Jun–Nov",
+   "k": "Rainy season — green island, quieter prices, residents' pace, waterfalls"
+  },
+  {
+   "v": "Nov–Jan edge",
+   "k": "Monsoon edge — rough seas, ferry disruption risk; buffer days essential"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Anchor on the moon",
+   "d": "Full Moon week = peak energy + crowds; book early or dodge deliberately."
+  },
+  {
+   "t": "Pick your season job",
+   "d": "Dry Feb–Apr for sea/training; Jun–Nov for deep work + lower prices."
+  },
+  {
+   "t": "Respect the monsoon edge",
+   "d": "Nov–Jan: flexible tickets, buffer nights before flights."
+  },
+  {
+   "t": "Sync bookings",
+   "d": "Beds, boats and rentals move together in peak weeks — confirm all three."
+  }
+ ],
+ "checklist": [
+  "Full Moon dates checked",
+  "Season job chosen (sea/work/quiet)",
+  "Buffer day before flights (Nov–Jan)",
+  "Beds+boats+rental synced",
+  "Flexible tickets in rough months"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/haad-rin-loc.webp",
+  "jpg": "../../assets/images/haad-rin-loc.jpg",
+  "alt": "Full Moon night over Haad Rin, Koh Phangan",
+  "caption": "The lunar calendar — Full Moon weeks anchor every island month."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/calendar-loc.webp",
+   "jpg": "../../assets/images/calendar-loc.jpg",
+   "alt": "Island calendar events board, Koh Phangan",
+   "caption": "Monthly rhythm — parties, trainings and quiet weeks."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Dry-season wellness week, Srithanu, Koh Phangan",
+   "caption": "Feb–Apr — calm seas, full training circuit."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Green rainy-season hills, Ban Tai, Koh Phangan",
+   "caption": "Jun–Nov — waterfalls run; prices soften."
+  }
  ]
 }

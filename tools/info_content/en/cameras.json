@@ -107,29 +107,160 @@
  ],
  "table": {
   "caption": "Koh Phangan webcam spots — what each view tells you",
-  "head": ["Camera area", "Best for checking", "Coast & light", "Watch out for"],
+  "head": [
+   "Camera area",
+   "Best for checking",
+   "Coast & light",
+   "Watch out for"
+  ],
   "rows": [
-   ["Thong Sala pier", "Sky, sea state, ferry and boat movement", "West coast; sunset over the Gulf", "View is pier-centred, not a swimming beach"],
-   ["Baan Tai", "Sunset horizon and calm-water evenings", "South-west coast; faces the setting sun", "Long beach — conditions vary along it"],
-   ["Srithanu", "Quiet west-coast swimming and sunset bars", "West coast; faces the setting sun", "Shallow at low tide on parts of the bay"],
-   ["Haad Rin", "Sunrise, surf and party-night beach state", "East coast; faces the rising sun", "East coast takes north-east monsoon weather first"],
-   ["Chaloklum", "Sheltered bay, fishing village and north pier boats", "North coast; all-day light", "Bay calm may not reflect open-sea conditions"]
+   [
+    "Thong Sala pier",
+    "Sky, sea state, ferry and boat movement",
+    "West coast; sunset over the Gulf",
+    "View is pier-centred, not a swimming beach"
+   ],
+   [
+    "Baan Tai",
+    "Sunset horizon and calm-water evenings",
+    "South-west coast; faces the setting sun",
+    "Long beach — conditions vary along it"
+   ],
+   [
+    "Srithanu",
+    "Quiet west-coast swimming and sunset bars",
+    "West coast; faces the setting sun",
+    "Shallow at low tide on parts of the bay"
+   ],
+   [
+    "Haad Rin",
+    "Sunrise, surf and party-night beach state",
+    "East coast; faces the rising sun",
+    "East coast takes north-east monsoon weather first"
+   ],
+   [
+    "Chaloklum",
+    "Sheltered bay, fishing village and north pier boats",
+    "North coast; all-day light",
+    "Bay calm may not reflect open-sea conditions"
+   ]
   ]
  },
  "faq": [
-  {"q": "Where can I watch live beach cameras on Koh Phangan?", "a": "Search for the beach name plus 'live cam' or 'webcam'. Hotels, beach clubs and pier operators publish the most reliable streams for Thong Sala, Haad Rin, Srithanu, Chaloklum and Baan Tai. Check that the feed shows movement or a current timestamp before trusting it."},
-  {"q": "Which coast is best for sunset on Koh Phangan?", "a": "The west and south-west coasts — Thong Sala, Baan Tai and Srithanu — face the setting sun over the Gulf of Thailand. Check a west-coast camera in the late afternoon: a clear western horizon means colour, a solid dark cloud band over the water usually means the sun sets behind cloud."},
-  {"q": "Can a webcam tell me if it is safe to swim today?", "a": "It gives a strong first answer. Whitecaps, heavy breakers and nobody in the water mean rough conditions at that beach. It cannot show currents, jellyfish or water quality, so combine the picture with the forecast and local advice, and choose a sheltered bay when the open coast is rough."},
-  {"q": "Why do the two coasts look so different on the same day?", "a": "Wind direction drives Koh Phangan weather. North-east monsoon winds hit the east coast first while west-coast bays stay calm; south-west winds do the reverse and the north coast around Chaloklum is often sheltered. Always check the camera on the coast you plan to visit."},
-  {"q": "What should I do if a camera feed is frozen or dark?", "a": "Treat it as no information, not as good weather. Streams fail in storms and power cuts are common in heavy rain. Check a second camera on another coast, look at the forecast, and, for boats and ferries, trust what the operators are actually running at the pier."}
+  {
+   "q": "Where can I watch live beach cameras on Koh Phangan?",
+   "a": "Search for the beach name plus 'live cam' or 'webcam'. Hotels, beach clubs and pier operators publish the most reliable streams for Thong Sala, Haad Rin, Srithanu, Chaloklum and Baan Tai. Check that the feed shows movement or a current timestamp before trusting it."
+  },
+  {
+   "q": "Which coast is best for sunset on Koh Phangan?",
+   "a": "The west and south-west coasts — Thong Sala, Baan Tai and Srithanu — face the setting sun over the Gulf of Thailand. Check a west-coast camera in the late afternoon: a clear western horizon means colour, a solid dark cloud band over the water usually means the sun sets behind cloud."
+  },
+  {
+   "q": "Can a webcam tell me if it is safe to swim today?",
+   "a": "It gives a strong first answer. Whitecaps, heavy breakers and nobody in the water mean rough conditions at that beach. It cannot show currents, jellyfish or water quality, so combine the picture with the forecast and local advice, and choose a sheltered bay when the open coast is rough."
+  },
+  {
+   "q": "Why do the two coasts look so different on the same day?",
+   "a": "Wind direction drives Koh Phangan weather. North-east monsoon winds hit the east coast first while west-coast bays stay calm; south-west winds do the reverse and the north coast around Chaloklum is often sheltered. Always check the camera on the coast you plan to visit."
+  },
+  {
+   "q": "What should I do if a camera feed is frozen or dark?",
+   "a": "Treat it as no information, not as good weather. Streams fail in storms and power cuts are common in heavy rain. Check a second camera on another coast, look at the forecast, and, for boats and ferries, trust what the operators are actually running at the pier."
+  }
  ],
  "related": [
-  {"href": "../beaches/", "label": "Koh Phangan beaches — which coast, when"},
-  {"href": "../ferries/", "label": "Ferries & piers — crossings in rough weather"},
-  {"href": "../water-activities/", "label": "Water activities — swimming, boats & sea days"}
+  {
+   "href": "../beaches/",
+   "label": "Koh Phangan beaches — which coast, when"
+  },
+  {
+   "href": "../ferries/",
+   "label": "Ferries & piers — crossings in rough weather"
+  },
+  {
+   "href": "../water-activities/",
+   "label": "Water activities — swimming, boats & sea days"
+  }
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "Thong Sala pier and waterfront on Koh Phangan", "caption": "Thong Sala — the west-coast pier view most residents check first for sky and sea state."},
-  {"src": "../../assets/images/haad-rin-loc.webp", "alt": "Haad Rin beach on the east coast of Koh Phangan", "caption": "Haad Rin — the east-coast camera for sunrise, surf and monsoon weather."}
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "alt": "Thong Sala pier and waterfront on Koh Phangan",
+   "caption": "Thong Sala — the west-coast pier view most residents check first for sky and sea state."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "alt": "Haad Rin beach on the east coast of Koh Phangan",
+   "caption": "Haad Rin — the east-coast camera for sunrise, surf and monsoon weather."
+  }
+ ],
+ "stats": [
+  {
+   "v": "5 views",
+   "k": "Thong Sala pier · Baan Tai · Srithanu · Haad Rin · Chaloklum — live checks"
+  },
+  {
+   "v": "West faces sun",
+   "k": "Srithanu + Ban Tai face the setting sun; Haad Rin faces sunrise"
+  },
+  {
+   "v": "Pier-centred",
+   "k": "Thong Sala cam shows sky/sea/boats — not a swimming beach"
+  },
+  {
+   "v": "Sheltered bay",
+   "k": "Chaloklum calm may not reflect open-sea conditions offshore"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Open the coast view",
+   "d": "Pick the camera for your coast: west sunsets, east sunrise/surf."
+  },
+  {
+   "t": "Read sky + sea state",
+   "d": "Ferry movement at Thong Sala tells you about Gulf conditions now."
+  },
+  {
+   "t": "Cross-check your bay",
+   "d": "Local cam + tide time before swimming/snorkelling decisions."
+  },
+  {
+   "t": "Plan around weather",
+   "d": "Boat days and east-coast trips rechecked morning-of."
+  }
+ ],
+ "checklist": [
+  "Correct coast camera opened",
+  "Tide time cross-checked",
+  "Ferry/boat movement watched",
+  "Sunrise vs sunset side noted",
+  "Morning-of recheck before boat days"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/thong-sala-loc.webp",
+  "jpg": "../../assets/images/thong-sala-loc.jpg",
+  "alt": "Thong Sala pier live view point, Koh Phangan",
+  "caption": "Thong Sala pier cam — sky, sea state and ferry movement at a glance."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin beach live view point, Koh Phangan",
+   "caption": "Haad Rin cam — sunrise, surf and party-night beach state."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu beach live view point, Koh Phangan",
+   "caption": "Srithanu cam — quiet west-coast swimming and sunsets."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum bay live view point, Koh Phangan",
+   "caption": "Chaloklum cam — sheltered bay and north pier boats."
+  }
  ]
 }

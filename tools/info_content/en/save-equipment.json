@@ -146,5 +146,74 @@
    "alt": "Thong Sala electronics shops area",
    "caption": "Thong Sala — where to find sealed boxes, desiccant and phone accessories."
   }
+ ],
+ "stats": [
+  {
+   "v": "Sealed box",
+   "k": "Unused devices + desiccant in a sealed box; AC room beats open shelves"
+  },
+  {
+   "v": "Warm before open",
+   "k": "Cold box → warm to room temp before opening (condensation control)"
+  },
+  {
+   "v": "Caps on lenses",
+   "k": "Camera/lens caps on; weekly dry wipe; isolate any fungus spot"
+  },
+  {
+   "v": "Never charge wet",
+   "k": "Phone charged only when fully dry after rain/spray"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Dry at the door",
+   "d": "Wipe salt spray off on arrival; no charging until fully dry."
+  },
+  {
+   "t": "Box what you don't use",
+   "d": "Sealed box + desiccant; AC room for laptops between work sessions."
+  },
+  {
+   "t": "Beach-day pouches",
+   "d": "Dry pouch for phone on sand/boat days; valuables in the day bag."
+  },
+  {
+   "t": "Inspect weekly",
+   "d": "Contacts, ports, lens elements — dry wipe, isolate fungus early."
+  }
+ ],
+ "checklist": [
+  "Sealed box + desiccant ready",
+  "Devices dry before charging",
+  "Pouch for beach/boat days",
+  "Weekly lens/port inspection",
+  "AC-room storage for laptops"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/thong-sala-loc.webp",
+  "jpg": "../../assets/images/thong-sala-loc.jpg",
+  "alt": "Electronics repair counter, Thong Sala, Koh Phangan",
+  "caption": "Thong Sala repair shops — humidity damage is the island standard case."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/phone-repair.webp",
+   "jpg": "../../assets/images/phone-repair.jpg",
+   "alt": "Phone repair bench, Koh Phangan",
+   "caption": "Corroded contacts from humid storage — preventable with a box + desiccant."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Laptop workspace in Srithanu, Koh Phangan",
+   "caption": "AC-room desks slow moisture creep into boards."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Camera on Haad Rin beach, Koh Phangan",
+   "caption": "Beach cams — pouch on sand days, dry wipe after."
+  }
  ]
 }

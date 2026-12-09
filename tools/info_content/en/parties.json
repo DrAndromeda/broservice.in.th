@@ -134,5 +134,74 @@
    "alt": "Haad Rin beach Koh Phangan party venue",
    "caption": "Haad Rin Nok — home of the Full Moon Party."
   }
+ ],
+ "stats": [
+  {
+   "v": "Monthly lunar",
+   "k": "Full Moon Party, Haad Rin Nok — book beds and boats early; cash essential"
+  },
+  {
+   "v": "Ban Tai hills",
+   "k": "Jungle parties in between-weeks — smaller, resident-led; pre-book rides"
+  },
+  {
+   "v": "West-coast clubs",
+   "k": "Srithanu–Thong Sala beach clubs: relaxed, acoustic, family-friendly"
+  },
+  {
+   "v": "Village bars",
+   "k": "Karaoke locals' living rooms — the island's social layer"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Anchor on Full Moon",
+   "d": "Check the party-schedule dates first; beds/boats sell out that week."
+  },
+  {
+   "t": "Fill the in-between",
+   "d": "Jungle nights near Ban Tai + west-coast clubs on other weekends."
+  },
+  {
+   "t": "Plan the return",
+   "d": "Pre-booked driver or group songthaew — never ride after drinking."
+  },
+  {
+   "t": "Carry cash",
+   "d": "Beach bars and jungle gates run on baht; small notes for queues."
+  }
+ ],
+ "checklist": [
+  "Full Moon date checked (schedule page)",
+  "Beds + boats booked early",
+  "Return ride pre-booked",
+  "Cash + small notes carried",
+  "Quiet-week alternative chosen if crowds bother you"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/haad-rin-loc.webp",
+  "jpg": "../../assets/images/haad-rin-loc.jpg",
+  "alt": "Haad Rin beach party night, Koh Phangan",
+  "caption": "Haad Rin Nok — the monthly Full Moon anchor; jungle nights fill the gaps."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Ban Tai jungle party entrance, Koh Phangan",
+   "caption": "Ban Tai hills — jungle parties between full moons."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "West-coast beach club at dusk, Koh Phangan",
+   "caption": "Srithanu–Thong Sala clubs — sunset sessions, acoustic sets."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Village bar evening, Chaloklum, Koh Phangan",
+   "caption": "Village bars — locals' karaoke living rooms."
+  }
  ]
 }

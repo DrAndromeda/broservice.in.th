@@ -72,30 +72,160 @@
  ],
  "table": {
   "caption": "Koh Phangan beaches compared",
-  "head": ["Beach / area", "Best for", "Access & notes"],
+  "head": [
+   "Beach / area",
+   "Best for",
+   "Access & notes"
+  ],
   "rows": [
-   ["Haad Rin", "Parties, nightlife, hostels", "Pier + road; busy on Full Moon week"],
-   ["Srithanu / west coast", "Residents, cafés, sunsets, coworking", "Flat roads, fibre internet, daily services"],
-   ["Chaloklum & Malibu (north)", "Children, calm shallow swimming", "Tide-dependent shallows; boat hub"],
-   ["Mae Haad & Koh Ma", "Beginner snorkelling", "Sandbar at low-mid tide; protect coral"],
-   ["Zen Beach (Srithanu)", "Sunset, Friday drum circle, yoga base", "Shallow at low tide — swim mid/high tide"],
-   ["Haad Salad (NW)", "Calm, clear family swimming & snorkelling", "West/north coasts calmest Oct–Dec"],
-   ["Haad Yuan, Haad Tien, Bottle Beach", "Quiet coves, jungle stays", "Boat or rough track; plan supplies and cash"]
+   [
+    "Haad Rin",
+    "Parties, nightlife, hostels",
+    "Pier + road; busy on Full Moon week"
+   ],
+   [
+    "Srithanu / west coast",
+    "Residents, cafés, sunsets, coworking",
+    "Flat roads, fibre internet, daily services"
+   ],
+   [
+    "Chaloklum & Malibu (north)",
+    "Children, calm shallow swimming",
+    "Tide-dependent shallows; boat hub"
+   ],
+   [
+    "Mae Haad & Koh Ma",
+    "Beginner snorkelling",
+    "Sandbar at low-mid tide; protect coral"
+   ],
+   [
+    "Zen Beach (Srithanu)",
+    "Sunset, Friday drum circle, yoga base",
+    "Shallow at low tide — swim mid/high tide"
+   ],
+   [
+    "Haad Salad (NW)",
+    "Calm, clear family swimming & snorkelling",
+    "West/north coasts calmest Oct–Dec"
+   ],
+   [
+    "Haad Yuan, Haad Tien, Bottle Beach",
+    "Quiet coves, jungle stays",
+    "Boat or rough track; plan supplies and cash"
+   ]
   ]
  },
  "faq": [
-  {"q": "Which beach is best for families with small children?", "a": "Chaloklum in the north has the calmest shallow water and a village feel. The west coast around Srithanu also suits families for services and gentle evenings, with tide timing for swimming."},
-  {"q": "Where is the Full Moon Party beach?", "a": "Haad Rin Nok in the south-east. The party follows the full-moon lunar date each month; expect a crowded beach, higher prices and all-night transport arrangements."},
-  {"q": "Can I reach Bottle Beach by road?", "a": "The roads are rough tracks; most visitors arrive by longtail boat from Chaloklum. In rough season boats may not run, so check conditions before setting out and always agree a return pickup."},
-  {"q": "When is the sea calmest?", "a": "The east coast is calmest in the dry season, roughly February to April. During the November to January monsoon the east roughens while the north and west usually stay swimmable."}
+  {
+   "q": "Which beach is best for families with small children?",
+   "a": "Chaloklum in the north has the calmest shallow water and a village feel. The west coast around Srithanu also suits families for services and gentle evenings, with tide timing for swimming."
+  },
+  {
+   "q": "Where is the Full Moon Party beach?",
+   "a": "Haad Rin Nok in the south-east. The party follows the full-moon lunar date each month; expect a crowded beach, higher prices and all-night transport arrangements."
+  },
+  {
+   "q": "Can I reach Bottle Beach by road?",
+   "a": "The roads are rough tracks; most visitors arrive by longtail boat from Chaloklum. In rough season boats may not run, so check conditions before setting out and always agree a return pickup."
+  },
+  {
+   "q": "When is the sea calmest?",
+   "a": "The east coast is calmest in the dry season, roughly February to April. During the November to January monsoon the east roughens while the north and west usually stay swimmable."
+  }
  ],
  "related": [
-  {"href": "../places/", "label": "Interesting places & landmarks"},
-  {"href": "../water-activities/", "label": "Diving, snorkelling & boat trips"},
-  {"href": "../parties/", "label": "Parties at Haad Rin & beyond"}
+  {
+   "href": "../places/",
+   "label": "Interesting places & landmarks"
+  },
+  {
+   "href": "../water-activities/",
+   "label": "Diving, snorkelling & boat trips"
+  },
+  {
+   "href": "../parties/",
+   "label": "Parties at Haad Rin & beyond"
+  }
  ],
  "images": [
-  {"src": "../../assets/images/haad-rin-loc.webp", "alt": "Haad Rin beach Koh Phangan", "caption": "Haad Rin — the island's party beach in the south-east."},
-  {"src": "../../assets/images/chaloklum-loc.webp", "alt": "Chaloklum bay north Koh Phangan", "caption": "Chaloklum in the north — calm shallows and fishing-village rhythm."}
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "alt": "Haad Rin beach Koh Phangan",
+   "caption": "Haad Rin — the island's party beach in the south-east."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "alt": "Chaloklum bay north Koh Phangan",
+   "caption": "Chaloklum in the north — calm shallows and fishing-village rhythm."
+  }
+ ],
+ "stats": [
+  {
+   "v": "7 coasts",
+   "k": "Party SE · café west · family north · quiet east coves — not interchangeable"
+  },
+  {
+   "v": "Oct–Dec calm",
+   "k": "West/north coasts calmest in the wet-season months; east takes monsoon first"
+  },
+  {
+   "v": "Low↔high tide",
+   "k": "Koh Ma sandbar: walk at low tide, snorkel at high; Zen Beach swims mid/high"
+  },
+  {
+   "v": "Boat or track",
+   "k": "Haad Yuan / Haaad Tien / Bottle Beach — boat or rough track; plan cash + supplies"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Pick by mood",
+   "d": "Haad Rin parties; Srithanu residents/sunsets; Chaloklum shallow family water."
+  },
+  {
+   "t": "Check the tide",
+   "d": "Shallows expose at low tide (Zen, Chaloklum) — time swims mid/high."
+  },
+  {
+   "t": "Snorkel right",
+   "d": "Mae Haad/Koh Ma beginners' sandbar; west/north calm Oct–Dec; protect coral."
+  },
+  {
+   "t": "Plan east-coast logistics",
+   "d": "Boat times or 4WD track; return pickup + cash arranged before you go."
+  }
+ ],
+ "checklist": [
+  "Tide time checked for shallows",
+  "Boat return confirmed (east coves)",
+  "Sunset side vs sunrise side chosen",
+  "Cash + water for track beaches",
+  "Coral-safe sunscreen (reef areas)"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/haad-rin-loc.webp",
+  "jpg": "../../assets/images/haad-rin-loc.jpg",
+  "alt": "Haad Rin beach, Koh Phangan",
+  "caption": "Haad Rin — the party beach; quiet coves lie north by boat."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Zen Beach at sunset, Srithanu, Koh Phangan",
+   "caption": "Zen Beach — Friday drum circle; swim at mid/high tide."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Malibu Beach shallows, Chaloklum, Koh Phangan",
+   "caption": "Chaloklum/Malibu — calm shallows for children."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Ban Tai beach at sunset, Koh Phangan",
+   "caption": "Ban Tai — long sunset walks on the south coast."
+  }
  ]
 }

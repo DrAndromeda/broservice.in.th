@@ -147,5 +147,74 @@
    "alt": "Srithanu village Koh Phangan resident life",
    "caption": "Srithanu — where much of the island's long-stay community lives."
   }
+ ],
+ "stats": [
+  {
+   "v": "Legal stay",
+   "k": "Right visa route + TM30 copy; 90-day reports before expiry dates"
+  },
+  {
+   "v": "Thai bank",
+   "k": "Open in Thong Sala; keep clean transfer/income records"
+  },
+  {
+   "v": "Evacuation cover",
+   "k": "Health insurance incl. boat/helicopter evacuation, renewed on time"
+  },
+  {
+   "v": "Licence match",
+   "k": "Driving licence category = vehicle ridden; helmet habit always"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Stay legal first",
+   "d": "Visa route chosen, TM30 filed, extension dates diarised."
+  },
+  {
+   "t": "Bank + records",
+   "d": "Thai account opened; transfer records kept clean and offline."
+  },
+  {
+   "t": "Insurance + clinic",
+   "d": "Evacuation cover active; clinic registration + document copies stored offline."
+  },
+  {
+   "t": "Home paperwork",
+   "d": "Written contract, move-in photos, meter readings, deposit receipts."
+  }
+ ],
+ "checklist": [
+  "Visa route + TM30 copy filed",
+  "90-day report dates diarised",
+  "Thai bank account + records",
+  "Evacuation insurance active",
+  "Contract + move-in photos kept"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/srithanu-loc.webp",
+  "jpg": "../../assets/images/srithanu-loc.jpg",
+  "alt": "Resident life on the Srithanu coast, Koh Phangan",
+  "caption": "Long-stay systems — boring paperwork makes island life work."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "jpg": "../../assets/images/thong-sala-loc.jpg",
+   "alt": "Banks and immigration quarter, Thong Sala, Koh Phangan",
+   "caption": "Thong Sala gov quarter — banks + immigration in one ride."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Resident houses at Ban Tai, Koh Phangan",
+   "caption": "Homes — contracts, meters and TM30 receipts kept."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Family village life, Chaloklum, Koh Phangan",
+   "caption": "Villages — clinic registrations and school paperwork."
+  }
  ]
 }

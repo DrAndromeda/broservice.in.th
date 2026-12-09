@@ -159,5 +159,74 @@
    "alt": "Thong Sala shopping streets Koh Phangan",
    "caption": "Thong Sala — supermarkets, banks and the daily market."
   }
+ ],
+ "stats": [
+  {
+   "v": "3 layers",
+   "k": "Big supermarkets (Thong Sala) · fresh markets · village minimarts + 7-Eleven"
+  },
+  {
+   "v": "05:00–21:30",
+   "k": "Thong Sala Fresh Market daily — morning produce and seafood, cash"
+  },
+  {
+   "v": "Mon/Wed/Fri",
+   "k": "Big C evening market 16:00–21:00 — takeaway curries by the supermarket"
+  },
+  {
+   "v": "Small cash",
+   "k": "Markets and minimarts run on baht notes; cards at the big stores"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Weekly bulk in Thong Sala",
+   "d": "Big C / Makro / Lotus's for household + bulk; expect import premiums."
+  },
+  {
+   "t": "Fresh daily at markets",
+   "d": "Fish, fruit, veg — carry small cash; seasons rule prices."
+  },
+  {
+   "t": "Village top-ups",
+   "d": "Minimarts for daily essentials; ask — stock often exists out back."
+  },
+  {
+   "t": "Night needs at 7-Eleven",
+   "d": "Hot food, bills, ATM — chain prices with small island variations."
+  }
+ ],
+ "checklist": [
+  "Small baht notes for markets",
+  "Cash for fresh markets (05:00–21:30)",
+  "Ask minimarts for back stock",
+  "7-Eleven for night/bills/ATM",
+  "Season prices checked at the stall"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/thong-sala-loc.webp",
+  "jpg": "../../assets/images/thong-sala-loc.jpg",
+  "alt": "Thong Sala market street, Koh Phangan",
+  "caption": "Thong Sala — supermarkets, fresh market and minimarts in one town."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu village shops, Koh Phangan",
+   "caption": "Srithanu — Mama Market evening stalls from ~16:00."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum fishing village shops, Koh Phangan",
+   "caption": "Chaloklum — morning fish where the boats land."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin walking street shops, Koh Phangan",
+   "caption": "Haad Rin — party-week shops; prices peak with crowds."
+  }
  ]
 }

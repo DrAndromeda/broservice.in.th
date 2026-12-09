@@ -145,5 +145,74 @@
    "alt": "Srithanu property area Koh Phangan",
    "caption": "West-coast property — where year-round rental demand actually lives."
   }
+ ],
+ "stats": [
+  {
+   "v": "Operators win",
+   "k": "Proven themes: long-stay rentals, hospitality, wellness, structured land"
+  },
+  {
+   "v": "Presence matters",
+   "k": "Management quality decides yield — remote absentee models underperform"
+  },
+  {
+   "v": "Paperwork first",
+   "k": "Titles, licences, work permits before money moves"
+  },
+  {
+   "v": "Seasonal peaks",
+   "k": "Hospitality margins peak high season; monsoon gaps are real"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Pick operator theme",
+   "d": "Rentals / hospitality / wellness services — resident demand year-round for services."
+  },
+  {
+   "t": "Verify structure",
+   "d": "Title, access, zoning, licensing — counsel before deposits (nominees are criminal)."
+  },
+  {
+   "t": "Staff + permits",
+   "d": "Work permits and retention planned; seasonal staffing modelled honestly."
+  },
+  {
+   "t": "Manage on-island",
+   "d": "Local management rhythm turns occupancy into yield."
+  }
+ ],
+ "checklist": [
+  "Title/access/zoning verified",
+  "Licences + permits mapped",
+  "Management plan on-island",
+  "Seasonal cash-flow modelled",
+  "Legal counsel engaged early"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/srithanu-loc.webp",
+  "jpg": "../../assets/images/srithanu-loc.jpg",
+  "alt": "West-coast rental villas above Srithanu, Koh Phangan",
+  "caption": "Long-stay rental stock — management quality decides the yield."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "jpg": "../../assets/images/thong-sala-loc.jpg",
+   "alt": "Hospitality businesses in Thong Sala, Koh Phangan",
+   "caption": "Town hospitality — seasonal peaks, year-round logistics."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "North-coast family rentals, Chaloklum, Koh Phangan",
+   "caption": "Family-rental villages — resident demand beyond party weeks."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Ban Tai wellness businesses, Koh Phangan",
+   "caption": "Wellness services — residents + visitors, all year."
+  }
  ]
 }

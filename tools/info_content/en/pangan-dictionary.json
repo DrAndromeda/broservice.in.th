@@ -138,5 +138,74 @@
    "alt": "Haad Rin beach sign area",
    "caption": "Haad = beach: Haad Rin is literally 'Rin Beach'."
   }
+ ],
+ "stats": [
+  {
+   "v": "Koh = island",
+   "k": "Koh Phangan, Koh Tao — ‘Koh’ prefixes every island name here"
+  },
+  {
+   "v": "Haad = beach",
+   "k": "Haad Rin = Rin Beach; haad names anchor every taxi ride"
+  },
+  {
+   "v": "Songthaew",
+   "k": "Shared pickup taxi with benches — Thong Sala → Haad Rin staple"
+  },
+  {
+   "v": "Talad",
+   "k": "Market — talad mornings set the island's food rhythm"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Learn place words",
+   "d": "Koh (island), Haad (beach), Talad (market) — say them and locals orient you instantly."
+  },
+  {
+   "t": "Name landmarks",
+   "d": "Temple, school, big banyan — drivers repeat destinations back better with landmarks."
+  },
+  {
+   "t": "Use courtesy words",
+   "d": "Sabaai dee (‘I'm fine’) opens conversations; numbers + pin finish the job."
+  },
+  {
+   "t": "Ask, don't guess",
+   "d": "Village names repeat — confirm with a pin whenever words alone could mislead."
+  }
+ ],
+ "checklist": [
+  "Haad/Koh/Talad understood",
+  "Landmark names ready for drivers",
+  "Destination repeated back by driver",
+  "Pin shared when names repeat",
+  "Sabaai dee in the toolkit"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/haad-rin-loc.webp",
+  "jpg": "../../assets/images/haad-rin-loc.jpg",
+  "alt": "Beach sign at Haad Rin, Koh Phangan",
+  "caption": "Haad Rin — ‘Haad’ means beach; the name is the directions."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "jpg": "../../assets/images/thong-sala-loc.jpg",
+   "alt": "Thong Sala walking street market, Koh Phangan",
+   "caption": "Talad — Thong Sala walking-street market mornings."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu village sign, Koh Phangan",
+   "caption": "Village names repeat — always add a landmark or pin."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum fishing village sign, Koh Phangan",
+   "caption": "Chaloklum — north-coast names worth saying slowly."
+  }
  ]
 }

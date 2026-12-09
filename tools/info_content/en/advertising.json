@@ -69,10 +69,10 @@
     {
      "h3": "Before you pay anyone",
      "bullets": [
-        "Get the placement, dates and price in writing, and check the current rate rather than relying on a number quoted last season.",
-        "Never pay a cash deposit to a stranger who cannot show you where your listing will appear.",
-        "Keep your own copies of photos and text so you can reuse them and spot outdated copies left online.",
-        "Agree who removes seasonal posters and old event posts, and by when."
+      "Get the placement, dates and price in writing, and check the current rate rather than relying on a number quoted last season.",
+      "Never pay a cash deposit to a stranger who cannot show you where your listing will appear.",
+      "Keep your own copies of photos and text so you can reuse them and spot outdated copies left online.",
+      "Agree who removes seasonal posters and old event posts, and by when."
      ]
     }
    ]
@@ -80,29 +80,160 @@
  ],
  "table": {
   "caption": "Where island businesses get found — choosing the channel",
-  "head": ["Channel", "Best for", "Watch out for", "Notes"],
+  "head": [
+   "Channel",
+   "Best for",
+   "Watch out for",
+   "Notes"
+  ],
   "rows": [
-   ["BroService info listing", "Rentals, services, practical guides", "Listing must stay accurate", "Readers arrive with a specific need"],
-   ["Local social groups", "Events, second-hand offers, staff wanted", "Posts drown within a day", "Pin terms; repost on a schedule"],
-   ["Pier and hotel boards", "Arrivals needing a same-day service", "Permission and dated materials", "QR code plus phone number, not text walls"],
-   ["In-venue QR and cards", "Repeat guests and walkers-by", "Cards running out unnoticed", "Restock weekly in high season"],
-   ["Walking street Saturday market", "Food stalls and local products", "Stall fees and weather", "Thong Sala; arrive early for a good pitch"]
+   [
+    "BroService info listing",
+    "Rentals, services, practical guides",
+    "Listing must stay accurate",
+    "Readers arrive with a specific need"
+   ],
+   [
+    "Local social groups",
+    "Events, second-hand offers, staff wanted",
+    "Posts drown within a day",
+    "Pin terms; repost on a schedule"
+   ],
+   [
+    "Pier and hotel boards",
+    "Arrivals needing a same-day service",
+    "Permission and dated materials",
+    "QR code plus phone number, not text walls"
+   ],
+   [
+    "In-venue QR and cards",
+    "Repeat guests and walkers-by",
+    "Cards running out unnoticed",
+    "Restock weekly in high season"
+   ],
+   [
+    "Walking street Saturday market",
+    "Food stalls and local products",
+    "Stall fees and weather",
+    "Thong Sala; arrive early for a good pitch"
+   ]
   ]
  },
  "faq": [
-  {"q": "How much does advertising with BroService cost?", "a": "Rates depend on placement and season, and they change. Ask BroService for the current rate card with the dates you want to run, rather than budgeting from a figure quoted for a previous season."},
-  {"q": "Can I advertise only for Full Moon week?", "a": "Yes, short flights around peak weeks are common. Book early, as the best placements go first, and make sure prices, stock and staffing are confirmed before the week starts."},
-  {"q": "What should my listing include?", "a": "Real daylight photos including your entrance, the area and street name, opening days, a price range or a note to check the current rate, and one contact number or message link that is answered quickly."},
-  {"q": "Do you advertise new businesses with no reviews yet?", "a": "Yes. New businesses mainly need clear photos, honest terms and a fast first reply. The first month of enquiries is the trial period for both sides."},
-  {"q": "How do I know the advertising worked?", "a": "Use one contact route for advertised offers and ask callers how they found you. Judge after a few weeks on paid bookings, not on how many people merely saw the listing."}
+  {
+   "q": "How much does advertising with BroService cost?",
+   "a": "Rates depend on placement and season, and they change. Ask BroService for the current rate card with the dates you want to run, rather than budgeting from a figure quoted for a previous season."
+  },
+  {
+   "q": "Can I advertise only for Full Moon week?",
+   "a": "Yes, short flights around peak weeks are common. Book early, as the best placements go first, and make sure prices, stock and staffing are confirmed before the week starts."
+  },
+  {
+   "q": "What should my listing include?",
+   "a": "Real daylight photos including your entrance, the area and street name, opening days, a price range or a note to check the current rate, and one contact number or message link that is answered quickly."
+  },
+  {
+   "q": "Do you advertise new businesses with no reviews yet?",
+   "a": "Yes. New businesses mainly need clear photos, honest terms and a fast first reply. The first month of enquiries is the trial period for both sides."
+  },
+  {
+   "q": "How do I know the advertising worked?",
+   "a": "Use one contact route for advertised offers and ask callers how they found you. Judge after a few weeks on paid bookings, not on how many people merely saw the listing."
+  }
  ],
  "related": [
-  {"href": "../shops/", "label": "Shops and island services directory"},
-  {"href": "../places/", "label": "Places worth visiting on Koh Phangan"},
-  {"href": "../party-schedule/", "label": "Party calendar and peak-week timing"}
+  {
+   "href": "../shops/",
+   "label": "Shops and island services directory"
+  },
+  {
+   "href": "../places/",
+   "label": "Places worth visiting on Koh Phangan"
+  },
+  {
+   "href": "../party-schedule/",
+   "label": "Party calendar and peak-week timing"
+  }
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "Street in Thong Sala, Koh Phangan", "caption": "Thong Sala around the pier and main junction carries the heaviest foot traffic for local businesses."},
-  {"src": "../../assets/images/haad-rin-loc.webp", "alt": "Haad Rin beachfront on Koh Phangan", "caption": "Haad Rin fills around Full Moon week — the busiest advertising window of the month."}
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "alt": "Street in Thong Sala, Koh Phangan",
+   "caption": "Thong Sala around the pier and main junction carries the heaviest foot traffic for local businesses."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "alt": "Haad Rin beachfront on Koh Phangan",
+   "caption": "Haad Rin fills around Full Moon week — the busiest advertising window of the month."
+  }
+ ],
+ "stats": [
+  {
+   "v": "Need-first readers",
+   "k": "Visitors arrive with a specific job: scooter tomorrow, room for a month"
+  },
+  {
+   "v": "Answers in seconds",
+   "k": "Clear photos + price + contact beat text walls at the pier"
+  },
+  {
+   "v": "Accurate listings",
+   "k": "Info listings must stay true — stale prices kill trust fast"
+  },
+  {
+   "v": "Saturday pitch",
+   "k": "Thong Sala walking-street market — food stalls early for a good pitch"
+  }
+ ],
+ "steps": [
+  {
+   "t": "List where need is",
+   "d": "Info listing for services/rentals with photos, price and contact."
+  },
+  {
+   "t": "Post where speed matters",
+   "d": "Social groups for events/second-hand/staff — posts drown in a day; repost on schedule."
+  },
+  {
+   "t": "Boards with QR",
+   "d": "Pier/hotel boards: permission + dated material + QR and number, not text walls."
+  },
+  {
+   "t": "Restock in venues",
+   "d": "Cards/QR in-venue; restock weekly in high season."
+  }
+ ],
+ "checklist": [
+  "Photos + price + contact complete",
+  "Listing accuracy maintained",
+  "QR + phone on boards",
+  "Repost schedule for groups",
+  "Cards restocked weekly (peak)"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/thong-sala-loc.webp",
+  "jpg": "../../assets/images/thong-sala-loc.jpg",
+  "alt": "Thong Sala walking street businesses, Koh Phangan",
+  "caption": "Walking-street Saturday — where island businesses get found face to face."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin street businesses, Koh Phangan",
+   "caption": "Party-week footfall — same-day services win pier boards."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu café businesses, Koh Phangan",
+   "caption": "Café coast — repeat guests find you in-venue."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum village businesses, Koh Phangan",
+   "caption": "Village businesses — neighbour trust beats ads."
+  }
  ]
 }

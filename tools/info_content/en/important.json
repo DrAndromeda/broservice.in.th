@@ -91,29 +91,154 @@
  ],
  "table": {
   "caption": "Key emergency and safety contacts for Koh Phangan",
-  "head": ["Need", "Contact", "Notes"],
+  "head": [
+   "Need",
+   "Contact",
+   "Notes"
+  ],
   "rows": [
-   ["Police", "191", "National emergency line"],
-   ["Medical emergency / ambulance", "1669", "Serious cases transfer to Samui or mainland"],
-   ["Tourist police", "1155", "English-speaking assistance for visitors"],
-   ["Island hospital", "Koh Phangan Hospital, Thong Sala", "Stabilisation; specialist care off-island"],
-   ["Insurer assistance", "Number on your policy", "Call early — evacuation needs authorisation"]
+   [
+    "Police",
+    "191",
+    "National emergency line"
+   ],
+   [
+    "Medical emergency / ambulance",
+    "1669",
+    "Serious cases transfer to Samui or mainland"
+   ],
+   [
+    "Tourist police",
+    "1155",
+    "English-speaking assistance for visitors"
+   ],
+   [
+    "Island hospital",
+    "Koh Phangan Hospital, Thong Sala",
+    "Stabilisation; specialist care off-island"
+   ],
+   [
+    "Insurer assistance",
+    "Number on your policy",
+    "Call early — evacuation needs authorisation"
+   ]
   ]
  },
  "faq": [
-  {"q": "What are the emergency numbers in Thailand?", "a": "Police 191, medical emergency/ambulance 1669, tourist police 1155. Save the island hospital and your insurer's assistance number too, with village names attached."},
-  {"q": "Do I need a licence to ride a scooter on Phangan?", "a": "Yes — the motorcycle category from your home licence or an IDP endorsed for motorcycles, plus a helmet. Riding without one voids insurance cover and checkpoints are routine."},
-  {"q": "How dangerous are the ferries in rough season?", "a": "From about November to January seas can force delays and cancellations, especially for small boats. Larger Don Sak ferries sail longest. Never pressure crews to sail in refused conditions."},
-  {"q": "What should I know about Full Moon safety?", "a": "Drink responsibly, watch your drinks, keep valuables secure, ride nothing after drinking, and pre-book transport. Thailand's drug laws are severe — avoid all illegal offers at the party."},
-  {"q": "What happens in a serious medical emergency?", "a": "Island clinics stabilise, then transfer serious cases to Koh Samui or the mainland by boat or air. Evacuation insurance and early notification to your assistance line make that transfer possible."}
+  {
+   "q": "What are the emergency numbers in Thailand?",
+   "a": "Police 191, medical emergency/ambulance 1669, tourist police 1155. Save the island hospital and your insurer's assistance number too, with village names attached."
+  },
+  {
+   "q": "Do I need a licence to ride a scooter on Phangan?",
+   "a": "Yes — the motorcycle category from your home licence or an IDP endorsed for motorcycles, plus a helmet. Riding without one voids insurance cover and checkpoints are routine."
+  },
+  {
+   "q": "How dangerous are the ferries in rough season?",
+   "a": "From about November to January seas can force delays and cancellations, especially for small boats. Larger Don Sak ferries sail longest. Never pressure crews to sail in refused conditions."
+  },
+  {
+   "q": "What should I know about Full Moon safety?",
+   "a": "Drink responsibly, watch your drinks, keep valuables secure, ride nothing after drinking, and pre-book transport. Thailand's drug laws are severe — avoid all illegal offers at the party."
+  },
+  {
+   "q": "What happens in a serious medical emergency?",
+   "a": "Island clinics stabilise, then transfer serious cases to Koh Samui or the mainland by boat or air. Evacuation insurance and early notification to your assistance line make that transfer possible."
+  }
  ],
  "related": [
-  {"href": "../insurance/", "label": "Insurance: evacuation cover and scooter exclusions"},
-  {"href": "../useful/", "label": "Clinics, services and everyday contacts"},
-  {"href": "../ferries/", "label": "Boat safety and rough-season crossings"}
+  {
+   "href": "../insurance/",
+   "label": "Insurance: evacuation cover and scooter exclusions"
+  },
+  {
+   "href": "../useful/",
+   "label": "Clinics, services and everyday contacts"
+  },
+  {
+   "href": "../ferries/",
+   "label": "Boat safety and rough-season crossings"
+  }
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "Thong Sala main junction on Koh Phangan", "caption": "Thong Sala — hospital, immigration and services in one practical hub."},
-  {"src": "../../assets/images/haad-rin-loc.webp", "alt": "Haad Rin beach during the day on Koh Phangan", "caption": "Haad Rin is calm by day — Full Moon nights demand extra care."}
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "alt": "Thong Sala main junction on Koh Phangan",
+   "caption": "Thong Sala — hospital, immigration and services in one practical hub."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "alt": "Haad Rin beach during the day on Koh Phangan",
+   "caption": "Haad Rin is calm by day — Full Moon nights demand extra care."
+  }
+ ],
+ "stats": [
+  {
+   "v": "191 / 1669",
+   "k": "Police / medical ambulance — save both before boat days"
+  },
+  {
+   "v": "1155",
+   "k": "Tourist Police — English-speaking visitor assistance and reports"
+  },
+  {
+   "v": "Call early",
+   "k": "Insurer authorisation BEFORE evacuation (boat/helicopter) transfers"
+  },
+  {
+   "v": "Save 5 numbers",
+   "k": "Hospital, insurer, landlord, taxi driver, BroService — before you need them"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Save the five",
+   "d": "191, 1669, 1155, insurer line, hospital — in phone and offline copy."
+  },
+  {
+   "t": "Brief your host",
+   "d": "Landlord/hotel contact + island hospital location confirmed at check-in."
+  },
+  {
+   "t": "Call in the right order",
+   "d": "Ambulance/police first; insurer in parallel; message BroService for logistics."
+  },
+  {
+   "t": "Keep papers together",
+   "d": "Passport copies, policy and clinic registration travel together on boat days."
+  }
+ ],
+ "checklist": [
+  "191 + 1669 + 1155 saved",
+  "Insurer assistance number saved",
+  "Hospital location known (Thong Sala)",
+  "Landlord/hotel number saved",
+  "Offline copies of key documents"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/thong-sala-loc.webp",
+  "jpg": "../../assets/images/thong-sala-loc.jpg",
+  "alt": "Thong Sala emergency services area, Koh Phangan",
+  "caption": "Thong Sala — hospital, police and pier services in one town."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin pier and clinic area, Koh Phangan",
+   "caption": "Haad Rin — 24h clinic covers Full Moon nights."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu village clinic road, Koh Phangan",
+   "caption": "Serious cases transfer to Samui/mainland — authorise early."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum village road, Koh Phangan",
+   "caption": "North-coast villages — know your nearest clinic before you go."
+  }
  ]
 }

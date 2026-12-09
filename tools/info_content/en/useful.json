@@ -192,5 +192,74 @@
    "alt": "Thong Sala town centre on Koh Phangan",
    "caption": "Thong Sala concentrates hospital, immigration, banks and services."
   }
+ ],
+ "stats": [
+  {
+   "v": "100–4,100 THB",
+   "k": "Coworking day→month pass range (Inner Space, Beachub, Remote&Digital, H24, Hustle Club)"
+  },
+  {
+   "v": "Thong Sala hub",
+   "k": "Hospital north of town; banks, immigration, print shops in one ride"
+  },
+  {
+   "v": "~4 km N pier",
+   "k": "Koh Phangan Hospital in Thong Sala; clinics also Baan Tai / Srithanu / Haad Rin"
+  },
+  {
+   "v": "Order ahead",
+   "k": "Bottled water + services book out in dry-season peaks — order early"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Route by hub",
+   "d": "Thong Sala for hospital/banks/immigration/photos; Srithanu for cafés/coworking."
+  },
+  {
+   "t": "Combine errands",
+   "d": "Print spares by immigration; pharmacy + clinic in one trip north of town."
+  },
+  {
+   "t": "Book the perishable",
+   "d": "Water delivery, deep clean, repair slot — reserve before weekends/peaks."
+  },
+  {
+   "t": "Keep copies",
+   "d": "Insurer number with passport copies; receipts photographed."
+  }
+ ],
+ "checklist": [
+  "Insurer number saved with passport copies",
+  "Print spares made near immigration",
+  "Water ordered ahead in dry season",
+  "Repair price agreed before work starts",
+  "Coworking pass dates confirmed"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/phone-repair.webp",
+  "jpg": "../../assets/images/phone-repair.jpg",
+  "alt": "Phone and laptop repair shop, Thong Sala, Koh Phangan",
+  "caption": "Thong Sala service row — repair, print and photo shops by immigration."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "jpg": "../../assets/images/thong-sala-loc.jpg",
+   "alt": "Thong Sala town centre, Koh Phangan",
+   "caption": "Thong Sala — the island's service capital."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu café coast, Koh Phangan",
+   "caption": "Srithanu — coworkers, cafés and clinics."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin town, Koh Phangan",
+   "caption": "Haad Rin — 24h clinic and party-week services."
+  }
  ]
 }

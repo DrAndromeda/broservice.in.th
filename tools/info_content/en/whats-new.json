@@ -153,5 +153,73 @@
    "alt": "Thong Sala Koh Phangan updates",
    "caption": "Thong Sala — where island changes show up first."
   }
+ ],
+ "stats": [
+  {
+   "v": "45 guides",
+   "k": "Info hub rebuilt in full as structured, visual articles"
+  },
+  {
+   "v": "4 languages",
+   "k": "RU/TH/HE editions rewritten to the same standard as EN"
+  },
+  {
+   "v": "Field notes",
+   "k": "Seasonal condition + price reporting from the island"
+  },
+  {
+   "v": "Storm roster",
+   "k": "Property support + photo reporting between rewrites"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Guides refreshed",
+   "d": "Info hub pages carry current structure, prices and checks."
+  },
+  {
+   "t": "Languages aligned",
+   "d": "RU/TH/HE roll out to the same standard page by page."
+  },
+  {
+   "t": "Services expanded",
+   "d": "Property support and photo reporting via Telegram."
+  },
+  {
+   "t": "Notes published",
+   "d": "Seasonal reports flag what changed since last season."
+  }
+ ],
+ "checklist": [
+  "Hub page checked for updates",
+  "Language edition compared (RU/TH/HE)",
+  "Field notes read before travel",
+  "Telegram followed for corrections"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/thong-sala-loc.webp",
+  "jpg": "../../assets/images/thong-sala-loc.jpg",
+  "alt": "Thong Sala town in the current season, Koh Phangan",
+  "caption": "This season on the island — guides and notes updated in place."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu recent developments, Koh Phangan",
+   "caption": "West-coast changes tracked in field notes."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin current-season scene, Koh Phangan",
+   "caption": "Party-week updates — fares, boats and queues."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum current season, Koh Phangan",
+   "caption": "North-coast notes — boats, markets and roads."
+  }
  ]
 }

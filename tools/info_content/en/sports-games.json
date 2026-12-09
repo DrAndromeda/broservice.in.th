@@ -174,5 +174,74 @@
    "alt": "Srithanu training and wellness Koh Phangan",
    "caption": "Srithanu — gyms, shalas and freediving schools share the calm coast."
   }
+ ],
+ "stats": [
+  {
+   "v": "400 THB",
+   "k": "Bouldering day pass, Upside Gym (checked 19 Nov 2026), ~09:00–21:00 daily"
+  },
+  {
+   "v": "800 / 1,200 THB",
+   "k": "Muay Thai fight night std / ringside — Dec 2026 cards, confirm locally"
+  },
+  {
+   "v": "2× daily",
+   "k": "Muay Thai camp sessions island-wide — fighters and beginners together"
+  },
+  {
+   "v": "Srithanu bays",
+   "k": "Freediving courses beginner→instructor in calm west-coast water"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Train Muay Thai",
+   "d": "Open-air camps twice daily; small-stadium fight nights rotate (Sep-Dec cards listed)."
+  },
+  {
+   "t": "Lift + condition",
+   "d": "Gyms/CrossFit Thong Sala & Srithanu — monthly memberships, coached classes."
+  },
+  {
+   "t": "Breathe + dive",
+   "d": "Freediving in Srithanu bays; silent Vipassana at Indriya (donation-based, Dec dates listed)."
+  },
+  {
+   "t": "Move daily",
+   "d": "Yoga shalas + beach sessions island-wide; SUP/kayak/kite by season."
+  }
+ ],
+ "checklist": [
+  "Camp session times confirmed (2× daily)",
+  "Fight-night date + ticket class checked",
+  "Bouldering kids-zone hours noted",
+  "Freediving medical/ear-equalisation ready",
+  "Retreat dates + donation terms confirmed"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/srithanu-loc.webp",
+  "jpg": "../../assets/images/srithanu-loc.jpg",
+  "alt": "Open-air training ground by Srithanu beach, Koh Phangan",
+  "caption": "Srithanu training coast — Muay Thai, freedive and yoga bases."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "jpg": "../../assets/images/thong-sala-loc.jpg",
+   "alt": "Gyms and small stadiums in Thong Sala, Koh Phangan",
+   "caption": "Thong Sala — gyms, CrossFit and fight-night stadiums."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Beach volleyball court, Haad Rin, Koh Phangan",
+   "caption": "Haad Rin — beach games in party week."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Ban Tai coast training runs, Koh Phangan",
+   "caption": "Ban Tai — fight nights rotate here too; confirm the card."
+  }
  ]
 }
