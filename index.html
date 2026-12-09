@@ -82,13 +82,13 @@ footer a:hover { text-decoration: underline; }
 #content table { margin: 15px auto !important; }
 #content .faq-item { text-align: left; max-width: 700px; margin: 0 auto; }
 .logo a { text-decoration: none; color: inherit; }
-.block-1 { color: #333; width: 32%; margin: 6px 0.5%; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.10); display: inline-block; vertical-align: top; text-align: center; overflow: hidden; transition: transform .18s ease, box-shadow .18s ease; }
+.block-1 { color: #333; width: 32%; display:inline-flex; flex-direction:column; margin: 6px 0.5%; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.10); vertical-align: top; text-align: center; overflow: hidden; transition: transform .18s ease, box-shadow .18s ease; }
 .block-1:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
 .block-1 img { width: 100%; height: 170px; object-fit: cover; display:block; }
-.block-1 .border-1 { padding: 16px 16px 20px; }
+.block-1 .border-1 { padding: 16px 16px 20px; display:flex; flex-direction:column; flex:1; }
 .block-1 .color-1 { font-size: 18px; font-weight: 700; color: #1f1919; margin: 0 0 8px; display: block; text-align: center; }
 .block-1 p { font-size: 14px; line-height: 1.5; color: #555; margin: 4px 0 12px; text-align: center; min-height: 42px; }
-.block-1 .button { display: inline-block; background: var(--primary); color: #fff; padding: 9px 22px; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight:700; margin-top: 6px; transition: background .15s; }
+.block-1 .button { display: inline-block; background: var(--primary); color: #fff; padding: 9px 22px; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight:700; margin-top:auto; align-self:center; margin-top: 6px; transition: background .15s; }
 .block-1 .button:hover { background: var(--primary-dark); text-decoration:none; }
 .areas-covered { max-width: 700px; margin: 15px auto; text-align: left; font-size: 14px; line-height: 1.8; color: #555; }
 @media only screen and (max-width: 768px) {
@@ -102,7 +102,7 @@ footer a:hover { text-decoration: underline; }
 .nav-shadow { margin-top: 8px !important; padding-top: 0 !important; }
 .footer-grid { grid-template-columns: 1fr; padding: 0 10px; }
 #content > div { width: 95%; max-width: 100%; }
-.block-1 { width: 100%; margin: 10px 0; }
+.block-1 { width: 100%; margin: 10px 0; display:flex; flex-direction:column; }
 .block-1 img { width: 100%; height: auto; max-height: 200px; object-fit: cover; }
 h1 { font-size: 170%; }
 .lang-switch { font-size: 11px; }
@@ -264,7 +264,7 @@ h1 { font-size: 170%; }
 <h2 style="font-size:20px;">Everything You Need for Life on Koh Phangan</h2>
 <p style="font-size:14px;color:#666;margin:0 0 14px;">One local team for the essential services you need at your villa, condo or property.</p>
 
-<div style="display:flex;flex-wrap:wrap;justify-content:center;margin:0 auto;max-width:1000px;">
+<div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;margin:0 auto;max-width:1000px;">
 
 <div class="block-1 service-card">
 <img src="assets/images/water-delivery.jpg?v=2" alt="Water delivery" class="img-radius" width="800" height="533">
@@ -330,37 +330,16 @@ h1 { font-size: 170%; }
 </div>
 
 <div class="block-1 service-card">
-<img src="assets/images/flower-delivery.jpg" alt="Fresh hand-arranged flowers delivered on Koh Phangan" class="img-radius" width="900" height="600" loading="lazy" decoding="async">
+<img src="assets/images/flower-delivery.jpg?v=2" alt="Fresh hand-arranged flowers delivered on Koh Phangan" class="img-radius" width="800" height="533">
 <div class="border-1">
 <p class="color-1 p2">🌸 Flower Delivery</p>
 <p>Fresh bouquets and tropical arrangements, delivered island-wide.</p>
-<a href="flower-delivery-koh-phangan/" style="color:#e88800;font-weight:600;">🌸 Flower Delivery</a> <a href="flower-delivery-koh-phangan/" class="button top-1">View Service →</a>
+<a href="flower-delivery-koh-phangan/" class="button top-1">View Service →</a>
 </div>
 </div>
 
 </div>
-<script>
-(function() {
-  var cards = document.querySelectorAll('.service-card');
-  if (!cards.length) return;
-  var total = cards.length;
-  var shown = 3;
 
-  function showRandom() {
-    var idx = [];
-    while (idx.length < shown) {
-      var r = Math.floor(Math.random() * total);
-      if (idx.indexOf(r) === -1) idx.push(r);
-    }
-    for (var i = 0; i < total; i++) {
-      cards[i].style.display = (idx.indexOf(i) !== -1) ? '' : 'none';
-    }
-  }
-
-  showRandom();
-  setInterval(showRandom, 7000);
-})();
-</script>
 <h2 style="font-size:20px;">Why Choose BroService?</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:0 0 24px;">
 <div style="background:#fff;border-left:4px solid #e88800;padding:12px 14px;border-radius:6px;">
@@ -488,76 +467,14 @@ h1 { font-size: 170%; }
 <p style="background:#fff;border:1px solid #e0d8d0;border-radius:6px;padding:10px 14px;margin:0 0 6px;"><strong>❓ What languages do you speak?</strong><br><span style="font-size:13px;color:#666;">English, Russian and Thai.</span></p>
 </div>
 
+<div class="my-10 p-6 bg-slate-50 dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm"><h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-3"><span class="p-2 bg-orange-100 text-[#e88800] rounded-xl">📸</span> Ko Phangan Visual Gallery & Highlights</h3><div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4"><div class="overflow-hidden rounded-2xl shadow-md group"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80" alt="Ko Phangan Tropical Beach" loading="lazy" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300"><div class="p-3 bg-white dark:bg-slate-800 text-sm font-medium text-slate-700 dark:text-slate-200">Tropical Coastline</div></div><div class="overflow-hidden rounded-2xl shadow-md group"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Phangan Sunset View" loading="lazy" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300"><div class="p-3 bg-white dark:bg-slate-800 text-sm font-medium text-slate-700 dark:text-slate-200">Breathtaking Sunset</div></div><div class="overflow-hidden rounded-2xl shadow-md group"><img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80" alt="Island Palm Trees" loading="lazy" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300"><div class="p-3 bg-white dark:bg-slate-800 text-sm font-medium text-slate-700 dark:text-slate-200">Island Nature</div></div><div class="overflow-hidden rounded-2xl shadow-md group"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Traditional Longtail Boat" loading="lazy" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300"><div class="p-3 bg-white dark:bg-slate-800 text-sm font-medium text-slate-700 dark:text-slate-200">Crystal Waters</div></div></div></div><div class="my-10 infographic-stats grid grid-cols-1 md:grid-cols-3 gap-6"><div class="p-6 bg-gradient-to-br from-orange-500 to-amber-600 text-white rounded-3xl shadow-lg"><div class="text-3xl font-black mb-1">24/7</div><div class="text-orange-100 font-medium">Instant Support & Assistance</div><p class="text-xs mt-3 text-orange-200">Always available via Telegram bot & local hotline.</p></div><div class="p-6 bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-3xl shadow-lg"><div class="text-3xl font-black mb-1">100%</div><div class="text-slate-300 font-medium">Verified Island Info</div><p class="text-xs mt-3 text-slate-400">Regularly updated prices, maps, and schedules.</p></div><div class="p-6 bg-gradient-to-br from-blue-600 to-indigo-700 text-white rounded-3xl shadow-lg"><div class="text-3xl font-black mb-1">#1</div><div class="text-blue-100 font-medium">Expat & Tourist Hub</div><p class="text-xs mt-3 text-blue-200">Trusted by thousands of visitors in Ko Phangan.</p></div></div><div class="my-12 p-8 bg-gradient-to-r from-orange-500 via-amber-500 to-[#e88800] text-white rounded-3xl shadow-2xl text-center relative overflow-hidden"><div class="absolute -right-10 -bottom-10 w-40 h-40 bg-white/10 rounded-full blur-2xl"></div><h3 class="text-3xl font-black mb-3 drop-shadow">🚀 Experience Ko Phangan with BroService</h3><p class="mb-6 text-white/90 text-lg max-w-2xl mx-auto">Get instant answers, book services, rent bikes, or ask anything through our official 24/7 Telegram assistant.</p><a href="https://t.me/BroService_kpg_bot" target="_blank" class="inline-flex items-center gap-3 bg-white text-slate-900 font-bold px-10 py-4 rounded-full shadow-xl hover:bg-orange-50 transition transform hover:-scale-105"><span>✈️ Open Telegram Assistant</span></a></div>
+
 <!-- 8. CTA -->
-<div style="background:linear-gradient(135deg,#e88800,#c47000);color:#fff;padding:28px 20px;border-radius:10px;text-align:center;margin:24px 0;">
-<h2 style="color:#fff !important;font-size:22px !important;border:none !important;padding:0 !important;margin:0 0 6px !important;">Need a Service on Koh Phangan?</h2>
-<p style="color:rgba(255,255,255,.95);margin:0 0 12px;">Send a message, photo or video. Tell us what you need.</p>
-<div style="margin:10px 0;"><a href="https://t.me/BroService_kpg_bot" style="color:#fff;font-size:20px;text-decoration:none;font-weight:700;">✈️ @BroService_kpg_bot</a></div>
-<div><a href="https://wa.me/66808705704" style="background:#25D366;color:#fff;padding:10px 24px;border-radius:6px;display:inline-block;font-weight:700;text-decoration:none;">💬 WhatsApp</a> <a href="https://t.me/BroService_kpg_bot" style="background:#229ED9;color:#fff;padding:10px 24px;border-radius:6px;display:inline-block;font-weight:700;text-decoration:none;margin-left:8px;">✈️ Telegram</a></div>
-</div>
+
 
 
 </div>
 </div>
-
-
-
-
-
-
-            <div class="my-10 p-6 bg-slate-50 dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm">
-                <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-3">
-                    <span class="p-2 bg-orange-100 text-[#e88800] rounded-xl">📸</span> Ko Phangan Visual Gallery & Highlights
-                </h3>
-                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
-                    <div class="overflow-hidden rounded-2xl shadow-md group">
-                        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80" alt="Ko Phangan Tropical Beach" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
-                        <div class="p-3 bg-white dark:bg-slate-800 text-sm font-medium text-slate-700 dark:text-slate-200">Tropical Coastline</div>
-                    </div>
-                    <div class="overflow-hidden rounded-2xl shadow-md group">
-                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Phangan Sunset View" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
-                        <div class="p-3 bg-white dark:bg-slate-800 text-sm font-medium text-slate-700 dark:text-slate-200">Breathtaking Sunset</div>
-                    </div>
-                    <div class="overflow-hidden rounded-2xl shadow-md group">
-                        <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80" alt="Island Palm Trees" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
-                        <div class="p-3 bg-white dark:bg-slate-800 text-sm font-medium text-slate-700 dark:text-slate-200">Island Nature</div>
-                    </div>
-                    <div class="overflow-hidden rounded-2xl shadow-md group">
-                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Traditional Longtail Boat" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
-                        <div class="p-3 bg-white dark:bg-slate-800 text-sm font-medium text-slate-700 dark:text-slate-200">Crystal Waters</div>
-                    </div>
-                </div>
-            </div>
-
-
-            <div class="my-10 infographic-stats grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="p-6 bg-gradient-to-br from-orange-500 to-amber-600 text-white rounded-3xl shadow-lg">
-                    <div class="text-3xl font-black mb-1">24/7</div>
-                    <div class="text-orange-100 font-medium">Instant Support & Assistance</div>
-                    <p class="text-xs mt-3 text-orange-200">Always available via Telegram bot & local hotline.</p>
-                </div>
-                <div class="p-6 bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-3xl shadow-lg">
-                    <div class="text-3xl font-black mb-1">100%</div>
-                    <div class="text-slate-300 font-medium">Verified Island Info</div>
-                    <p class="text-xs mt-3 text-slate-400">Regularly updated prices, maps, and schedules.</p>
-                </div>
-                <div class="p-6 bg-gradient-to-br from-blue-600 to-indigo-700 text-white rounded-3xl shadow-lg">
-                    <div class="text-3xl font-black mb-1">#1</div>
-                    <div class="text-blue-100 font-medium">Expat & Tourist Hub</div>
-                    <p class="text-xs mt-3 text-blue-200">Trusted by thousands of visitors in Ko Phangan.</p>
-                </div>
-            </div>
-
-
-            <div class="my-12 p-8 bg-gradient-to-r from-orange-500 via-amber-500 to-[#e88800] text-white rounded-3xl shadow-2xl text-center relative overflow-hidden">
-                <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-white/10 rounded-full blur-2xl"></div>
-                <h3 class="text-3xl font-black mb-3 drop-shadow">🚀 Experience Ko Phangan with BroService</h3>
-                <p class="mb-6 text-white/90 text-lg max-w-2xl mx-auto">Get instant answers, book services, rent bikes, or ask anything through our official 24/7 Telegram assistant.</p>
-                <a href="https://t.me/BroService_Bot" target="_blank" class="inline-flex items-center gap-3 bg-white text-slate-900 font-bold px-10 py-4 rounded-full shadow-xl hover:bg-orange-50 transition transform hover:-scale-105">
-                    <span>✈️ Open Telegram Assistant</span>
-                </a>
-            </div>
-
 </main>
 <footer>
 <div class="wrap">
