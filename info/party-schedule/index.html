@@ -234,8 +234,8 @@ h1 { font-size: 170%; }
 </figure>
 <div class="bg-emerald-50 border-l-4 border-emerald-600 p-6 rounded-2xl mb-8 shadow-sm">
 <h2 style="font-size:1.15rem" class="text-lg font-bold text-emerald-900 mb-2">⚡ Quick Answer</h2>
-<p class="text-emerald-800 text-base leading-relaxed mb-2">Koh Phangan’s confirmed weekly party rhythm is smaller and more specific than old copied guides suggest. Jam Bar runs Thursday and Sunday open-mic nights; Friday brings Soi Krung Thai market, L’Alcove and Rasta Home; Saturday pairs Thong Sala Walking Street with Eden Garden at Haad Yuan; Sunday adds the Bambu Huts day-to-night session.</p>
-<p class="text-emerald-800 text-base leading-relaxed mb-2">Monthly anchors should be checked on organiser pages before travel: the official Full Moon site listed 24 December 2026 and a 31 December New Year’s Eve event, Half Moon published 18–19 December 2026, and Waterfall Festival listed selected December dates. Places without current independent confirmation are excluded below.</p>
+<p class="text-emerald-800 text-base leading-relaxed mb-2">Koh Phangan’s confirmed weekly party rhythm is smaller and more specific than old copied guides suggest. Monday brings Retro Mountain jungle clubbing in the Ban Tai hills; Tuesday can bring Tree Secret (Sound Garden) club nights in Thong Sala; Jam Bar runs Thursday and Sunday open-mic nights; Friday brings Soi Krung Thai market, Guy’s Bar at Haad Thian (seasonal — typically closed in November, reopening in December), the Zen Beach sunset drum circle and Rasta Home; Saturday pairs Thong Sala Walking Street with Eden Garden at Haad Yuan; Sunday adds the Bambu Huts day-to-night session, Merkaba’s Beach Bums at Ban Tai, Chill Up karaoke at Ban Tai and Chaloklum’s Sunday market. Pantip Night Market runs every evening in Thong Sala.</p>
+<p class="text-emerald-800 text-base leading-relaxed mb-2">Monthly anchors should be checked on organiser pages before travel: the official Full Moon site listed 24 December 2026 and a 31 December New Year’s Eve event, Half Moon published 18–19 December 2026, Waterfall Festival listed selected December dates, Jungle Experience listed 23 and 30 December 2026, and Utopia’s New Year’s Eve rave is listed for 31 December 2026. Entries whose recurring schedule is not currently confirmed are marked as unconfirmed rather than presented as fixed fixtures.</p>
 </div>
 <nav class="toc" aria-label="On this page"><h2 style="font-size:1.1rem">On this page</h2><ul class="list-disc pl-5 space-y-1">
 <li><a href="#ps-weekly">Weekly party schedule</a></li>
@@ -251,6 +251,59 @@ h1 { font-size: 170%; }
 <li><a href="#s7">The morning after and the island&#x27;s reset</a></li>
 <li><a href="#s8">How to use this checked schedule safely</a></li>
 </ul></nav>
+<style>
+.psv-week-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.psv-chip{font-size:.82rem;font-weight:800;padding:7px 12px;border-radius:999px;background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0;text-decoration:none}
+.psv-chip.is-today-chip{background:#e88800;color:#fff;border-color:#e88800}
+.psv-day{border:1px solid #e2e8f0;border-radius:10px;margin:0 0 8px;background:#fff;overflow:hidden}
+.psv-day>summary{display:flex;align-items:center;gap:8px;cursor:pointer;font-weight:800;color:#0f172a;padding:10px 12px;list-style:none}
+.psv-day>summary::-webkit-details-marker{display:none}
+.psv-day>summary:before{content:'▸';color:#e88800;font-size:1rem}
+.psv-day[open]>summary:before{content:'▾'}
+.psv-day.is-today{border-color:#e88800;box-shadow:0 0 0 2px rgba(232,136,0,.18)}
+.psv-count{display:inline-flex;align-items:center;justify-content:center;min-width:1.55rem;height:1.55rem;padding:0 .4rem;border-radius:999px;background:#f1f5f9;color:#475569;font-size:.82rem;font-weight:800}
+.psv-today-badge{color:#c47000;font-size:.82rem;font-weight:800}
+.psv-day .ps-day-list{padding:0 12px 10px}
+.psv-card-img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin:0 0 10px;display:block}
+#content .psv-meta{margin:6px 0 2px;font-size:.76rem;color:#334155;line-height:1.35}
+.psv-meta .ps-meta-label{color:#64748b;font-weight:800}
+.psv-reviews{margin:8px 0 2px;padding:8px 10px;background:#fff7ed;border:1px solid #fed7aa;border-radius:10px}
+.psv-reviews>summary{font-weight:800;color:#9a3412;cursor:pointer;font-size:.85rem}
+.psv-reviews blockquote{margin:8px 0 0;padding:0}
+.psv-reviews blockquote:last-child{margin-bottom:0}
+.psv-reviews p{margin:0;color:#7c2d12;font-size:.85rem;line-height:1.4}
+.psv-reviews cite{display:block;margin-top:3px;color:#9a3412;font-size:.78rem;font-style:normal;font-weight:700}
+.psv-table-wrap{overflow-x:auto}
+.psv-table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.psv-table th{background:#e88800;color:#fff;padding:10px;text-align:left}
+.psv-table td{padding:9px 10px;border-top:1px solid #f1f5f9}
+.ps-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(min-width:821px){.ps-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.ps-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.psv-meta{font-size:.72rem}}
+.ps-card-desc{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.psv-subh{font-size:1.05rem;font-weight:800;color:#0f172a;margin:18px 0 8px}
+.psv-week-table td,.psv-venues-table td{vertical-align:top}
+.psv-daycell{font-weight:800;color:#065f46;background:#ecfdf5;white-space:nowrap;width:1%}
+.psv-empty{color:#64748b;font-style:italic}
+.psv-week-venue{line-height:1.45}
+.psv-week-time{white-space:nowrap;color:#334155}
+.psv-map-inline{font-size:.8rem;font-weight:700;color:#0369a1;text-decoration:none;white-space:nowrap}
+.psv-month-diagram{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:14px 0 4px}
+.psv-month-box{flex:1 1 150px;background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:10px 12px}
+.psv-month-title{font-weight:900;color:#9a3412;font-size:.9rem}
+.psv-month-nights{font-size:.82rem;font-weight:700;color:#431407;margin:3px 0}
+.psv-month-feel{font-size:.8rem;color:#7c2d12;line-height:1.35}
+.psv-month-arrow{align-self:center;font-weight:900;color:#c47000;font-size:1.1rem}
+.ps-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.ps-gallery-item{margin:0}
+.ps-gallery-img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;border-radius:10px;display:block}
+@media(max-width:700px){.ps-gallery{grid-template-columns:1fr}.psv-week-time{white-space:normal}.psv-month-arrow{transform:rotate(90deg);width:100%;text-align:center}}
+/* scoped heading fix for party-schedule v2: template inline CSS sets h1/h2/h3 font-weight:normal AFTER Tailwind utilities; no CDN on this page */
+article h1{font-weight:900!important;letter-spacing:-.02em}
+article h2{font-weight:800!important}
+article h3{font-weight:700!important}
+
+</style>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
 <picture><source srcset="../../assets/images/parties-loc.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/parties-loc.jpg?v=2" alt="Koh Phangan party venues and nightlife on the west coast" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
@@ -265,281 +318,267 @@ h1 { font-size: 170%; }
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">East-coast weekends at Haad Yuan sit apart from the Haad Rin full-moon peak — plan boats and returns separately.</figcaption>
 </figure>
 </div>
-<section id="ps-weekly" class="ps-weekly">
+<section id="ps-weekly" class="ps-weekly ps-v2-week">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Weekly party schedule</h2>
-<p class="text-slate-700 leading-relaxed mb-4">This weekly view is intentionally conservative: only recurring nights with current independent evidence are placed in the day grid. Places without two current confirmations are left out rather than presented as active.</p>
-<nav class="ps-chips" aria-label="Weekly party schedule">
-<a href="#ps-mon">Mon</a>
-<a href="#ps-tue">Tue</a>
-<a href="#ps-wed">Wed</a>
-<a href="#ps-thu">Thu</a>
-<a href="#ps-fri">Fri</a>
-<a href="#ps-sat">Sat</a>
-<a href="#ps-sun">Sun</a>
-</nav>
-<div class="ps-days">
-<div class="ps-day" id="ps-mon" data-day="mon">
-<h3 class="ps-day-name">Mon<span class="ps-today-badge" hidden> · Today</span></h3>
-<ul class="ps-day-list">
-<li class="ps-day-item">
-<span class="ps-venue">Rasta Home</span>
- <span class="ps-time">Evening</span>
-<span class="ps-format">Acoustic night · free entry</span>
-<span class="ps-badge ps-badge--verified_active">Verified active</span>
- <a class="ps-map-link" href="https://www.google.com/maps/place/Rasta+Home+Koh+Phangan/@9.779155,99.9707976,17z/data=!4m5!3m4!1s0x305501957408ebc3:0x484b71c872472e8d!8m2!3d9.779628!4d99.969962" target="_blank" rel="noopener">Map</a>
-</li>
-</ul>
-</div>
-<div class="ps-day" id="ps-tue" data-day="tue">
-<h3 class="ps-day-name">Tue<span class="ps-today-badge" hidden> · Today</span></h3>
-<p class="ps-empty">No regular party listed</p>
-</div>
-<div class="ps-day" id="ps-wed" data-day="wed">
-<h3 class="ps-day-name">Wed<span class="ps-today-badge" hidden> · Today</span></h3>
-<p class="ps-empty">No regular party listed</p>
-</div>
-<div class="ps-day" id="ps-thu" data-day="thu">
-<h3 class="ps-day-name">Thu<span class="ps-today-badge" hidden> · Today</span></h3>
-<ul class="ps-day-list">
-<li class="ps-day-item">
-<span class="ps-venue">The Jam Bar</span>
- <span class="ps-time">19:30 listing · music ~20:00</span>
-<span class="ps-format">Open-mic / jam night</span>
-<span class="ps-badge ps-badge--verified_active">Verified active</span>
- <a class="ps-map-link" href="https://www.google.com/maps/place/The+Jam+bar/@9.7369965,99.9773756,17z/data=!3m1!4b1!4m5!3m4!1s0x3054fe1273329e91:0x9333aa77166ceef1!8m2!3d9.7369965!4d99.9795643" target="_blank" rel="noopener">Map</a>
-</li>
-</ul>
-</div>
-<div class="ps-day" id="ps-fri" data-day="fri">
-<h3 class="ps-day-name">Fri<span class="ps-today-badge" hidden> · Today</span></h3>
-<ul class="ps-day-list">
-<li class="ps-day-item">
-<span class="ps-venue">Soi Krung Thai Night Market</span>
- <span class="ps-time">18:30</span>
-<span class="ps-format">Friday night market</span>
-<span class="ps-badge ps-badge--verified_active">Verified active</span>
- <a class="ps-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Soi+Krung+Thai+Night+Market+Thong+Sala+Koh+Phangan" target="_blank" rel="noopener">Map</a>
-</li>
-<li class="ps-day-item">
-<span class="ps-venue">L&#x27;Alcove</span>
- <span class="ps-time">18:00–23:00</span>
-<span class="ps-format">Live music and fire show</span>
-<span class="ps-badge ps-badge--verified_active">Verified active</span>
- <a class="ps-map-link" href="https://www.google.com/maps/place/L&#x27;alcove+Bistro/@9.74653,99.9736641,17z/data=!4m5!3m4!1s0x3054fe1bb537b8a5:0x5f0553696fbcb49d!8m2!3d9.7467792!4d99.975944" target="_blank" rel="noopener">Map</a>
-</li>
-<li class="ps-day-item">
-<span class="ps-venue">Rasta Home</span>
- <span class="ps-time">19:30–01:30</span>
-<span class="ps-format">Reggae Night · entry 100฿</span>
-<span class="ps-badge ps-badge--verified_active">Verified active</span>
- <a class="ps-map-link" href="https://www.google.com/maps/place/Rasta+Home+Koh+Phangan/@9.779155,99.9707976,17z/data=!4m5!3m4!1s0x305501957408ebc3:0x484b71c872472e8d!8m2!3d9.779628!4d99.969962" target="_blank" rel="noopener">Map</a>
-</li>
-</ul>
-</div>
-<div class="ps-day" id="ps-sat" data-day="sat">
-<h3 class="ps-day-name">Sat<span class="ps-today-badge" hidden> · Today</span></h3>
-<ul class="ps-day-list">
-<li class="ps-day-item">
-<span class="ps-venue">Thong Sala Walking Street</span>
- <span class="ps-time">16:00–22:00</span>
-<span class="ps-format">Saturday walking street / market</span>
-<span class="ps-badge ps-badge--verified_active">Verified active</span>
- <a class="ps-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Thong+Sala+Walking+Street+Koh+Phangan" target="_blank" rel="noopener">Map</a>
-</li>
-<li class="ps-day-item">
-<span class="ps-venue">Eden Garden</span>
- <span class="ps-time">21:00 – late</span>
-<span class="ps-format">East-coast Saturday party · free entry</span>
-<span class="ps-badge ps-badge--verified_active">Verified active</span>
- <a class="ps-map-link" href="https://www.google.com/maps/place/Eden+Bar/@9.6930533,100.0743122,17.05z/data=!4m5!3m4!1s0x0:0x1bd8af5605fde455!8m2!3d9.6933017!4d100.0759891" target="_blank" rel="noopener">Map</a>
-</li>
-</ul>
-</div>
-<div class="ps-day" id="ps-sun" data-day="sun">
-<h3 class="ps-day-name">Sun<span class="ps-today-badge" hidden> · Today</span></h3>
-<ul class="ps-day-list">
-<li class="ps-day-item">
-<span class="ps-venue">Bambu Huts Sunday Session</span>
- <span class="ps-time">from 12:00 (listed 14:00) · free before 16:00</span>
-<span class="ps-format">Day-to-night session and fire shows</span>
-<span class="ps-badge ps-badge--verified_active">Verified active</span>
- <a class="ps-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Bambu+Huts+Haad+Yuan+Koh+Phangan" target="_blank" rel="noopener">Map</a>
-</li>
-<li class="ps-day-item">
-<span class="ps-venue">L&#x27;Alcove</span>
- <span class="ps-time">18:00–23:00</span>
-<span class="ps-format">Live music and fire show</span>
-<span class="ps-badge ps-badge--verified_active">Verified active</span>
- <a class="ps-map-link" href="https://www.google.com/maps/place/L&#x27;alcove+Bistro/@9.74653,99.9736641,17z/data=!4m5!3m4!1s0x3054fe1bb537b8a5:0x5f0553696fbcb49d!8m2!3d9.7467792!4d99.975944" target="_blank" rel="noopener">Map</a>
-</li>
-<li class="ps-day-item">
-<span class="ps-venue">The Jam Bar</span>
- <span class="ps-time">19:30 listing · music ~20:00</span>
-<span class="ps-format">Open-mic / jam night</span>
-<span class="ps-badge ps-badge--verified_active">Verified active</span>
- <a class="ps-map-link" href="https://www.google.com/maps/place/The+Jam+bar/@9.7369965,99.9773756,17z/data=!3m1!4b1!4m5!3m4!1s0x3054fe1273329e91:0x9333aa77166ceef1!8m2!3d9.7369965!4d99.9795643" target="_blank" rel="noopener">Map</a>
-</li>
-</ul>
-</div>
+<p class="text-slate-700 leading-relaxed mb-4">This weekly view is intentionally conservative: only recurring nights with current independent evidence are placed in the day grid. Daily markets (Pantip Night Market) and monthly/festival dates (Full Moon, Half Moon, Jungle Experience, Waterfall, Utopia NYE) are listed in the venue and festival cards below, not forced into a weekday. Places without two current confirmations are left out rather than presented as active.</p>
+<h3 class="psv-subh">Weekly schedule at a glance</h3>
+<p class="text-slate-700 leading-relaxed mb-3">Every recurring night with current evidence, in one open table — no clicking needed. Daily markets and monthly festivals are listed in the place cards below, not forced into a weekday.</p>
+<div class="psv-table-wrap"><table class="psv-table psv-week-table"><thead><tr><th>Day</th><th>Venue</th><th>Time</th></tr></thead><tbody>
+<tr><td class="psv-daycell" rowspan="2">Mon</td><td class="psv-week-venue">Rasta Home — Acoustic night · free entry <span class="ps-badge ps-badge--verified_active">Verified active</span> <a class="psv-map-inline" href="https://www.google.com/maps/place/Rasta+Home+Koh+Phangan/@9.779155,99.9707976,17z/data=!4m5!3m4!1s0x305501957408ebc3:0x484b71c872472e8d!8m2!3d9.779628!4d99.969962" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">Evening</td></tr>
+<tr><td class="psv-week-venue">Retro Mountain — Monday Jungle Clubbing · Ban Tai hills, renovated 2026, 2 stages <span class="ps-badge ps-badge--event_confirmed">Event confirmed</span> <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Retro+Mountain+Ban+Tai+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">21:00–sunrise (7 Dec 2026 listing)</td></tr>
+<tr><td class="psv-daycell" rowspan="1">Tue</td><td class="psv-week-venue">Tree Secret (Sound Garden) — Club night · Soi Krung Thai, Thong Sala (listed Tue 8 &amp; 22 Dec 2026 — confirm current week) <span class="ps-badge ps-badge--verified_active">Verified active</span> <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Tree+Secret+Sound+Garden+Thong+Sala+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">20:00–02:00 (8 Dec 2026 listing)</td></tr>
+<tr><td class="psv-daycell">Wed</td><td colspan="2" class="psv-empty">No regular party listed</td></tr>
+<tr><td class="psv-daycell" rowspan="1">Thu</td><td class="psv-week-venue">The Jam Bar — Open-mic / jam night <span class="ps-badge ps-badge--verified_active">Verified active</span> <a class="psv-map-inline" href="https://www.google.com/maps/place/The+Jam+bar/@9.7369965,99.9773756,17z/data=!3m1!4b1!4m5!3m4!1s0x3054fe1273329e91:0x9333aa77166ceef1!8m2!3d9.7369965!4d99.9795643" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">19:30 listing · music ~20:00</td></tr>
+<tr><td class="psv-daycell" rowspan="4">Fri</td><td class="psv-week-venue">Zen Beach Sunset Drum Circle — Sunset drum circle · free, Srithanu <span class="ps-badge ps-badge--verified_active">Verified active</span> <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Zen+Beach+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">from ~17:30</td></tr>
+<tr><td class="psv-week-venue">Soi Krung Thai Night Market — Friday night market <span class="ps-badge ps-badge--verified_active">Verified active</span> <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Soi+Krung+Thai+Night+Market+Thong+Sala+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">18:30</td></tr>
+<tr><td class="psv-week-venue">Rasta Home — Reggae Night · entry 100฿ <span class="ps-badge ps-badge--verified_active">Verified active</span> <a class="psv-map-inline" href="https://www.google.com/maps/place/Rasta+Home+Koh+Phangan/@9.779155,99.9707976,17z/data=!4m5!3m4!1s0x305501957408ebc3:0x484b71c872472e8d!8m2!3d9.779628!4d99.969962" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">19:30–01:30</td></tr>
+<tr><td class="psv-week-venue">Guy&#x27;s Bar (T.G.I.F.) — Friday jungle party · Haad Thian — seasonal (typically closed November, reopening December); confirm the specific Friday <span class="ps-badge ps-badge--event_confirmed">Event confirmed</span> <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Guy&#x27;s+Bar+Haad+Thian+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">from ~21:30/22:00</td></tr>
+<tr><td class="psv-daycell" rowspan="2">Sat</td><td class="psv-week-venue">Thong Sala Walking Street — Saturday walking street / market <span class="ps-badge ps-badge--verified_active">Verified active</span> <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Thong+Sala+Walking+Street+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">16:00–22:00</td></tr>
+<tr><td class="psv-week-venue">Eden Garden — East-coast Saturday party · free entry <span class="ps-badge ps-badge--verified_active">Verified active</span> <a class="psv-map-inline" href="https://www.google.com/maps/place/Eden+Bar/@9.6930533,100.0743122,17.05z/data=!4m5!3m4!1s0x0:0x1bd8af5605fde455!8m2!3d9.6933017!4d100.0759891" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">21:00 – late</td></tr>
+<tr><td class="psv-daycell" rowspan="5">Sun</td><td class="psv-week-venue">Bambu Huts Sunday Session — Day-to-night session and fire shows <span class="ps-badge ps-badge--verified_active">Verified active</span> <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Bambu+Huts+Haad+Yuan+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">from 12:00 (listed 14:00) · free before 16:00</td></tr>
+<tr><td class="psv-week-venue">The Jam Bar — Open-mic / jam night <span class="ps-badge ps-badge--verified_active">Verified active</span> <a class="psv-map-inline" href="https://www.google.com/maps/place/The+Jam+bar/@9.7369965,99.9773756,17z/data=!3m1!4b1!4m5!3m4!1s0x3054fe1273329e91:0x9333aa77166ceef1!8m2!3d9.7369965!4d99.9795643" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">19:30 listing · music ~20:00</td></tr>
+<tr><td class="psv-week-venue">Chill Up — Karaoke Sunday + club nights · Ban Tai main road <span class="ps-badge ps-badge--verified_active">Verified active</span> <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Chill+Up+Ban+Tai+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">Karaoke Sundays (listed 6 &amp; 20 Dec 2026)</td></tr>
+<tr><td class="psv-week-venue">Chaloklum Sunday Market — Sunday evening village market · main street closes <span class="ps-badge ps-badge--verified_active">Verified active</span> <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Chaloklum+Sunday+Market+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">from ~17:00</td></tr>
+<tr><td class="psv-week-venue">Merkaba Sunset Beach Club — Sunday Beach Bums · Ban Tai coast <span class="ps-badge ps-badge--event_confirmed">Event confirmed</span> <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Merkaba+Sunset+Beach+Club+Ban+Tai+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a></td><td class="psv-week-time">Sundays (13 Dec 2026 listed)</td></tr>
+</tbody></table></div>
+<h3 class="psv-subh">All places at a glance</h3>
+<div class="psv-table-wrap"><table class="psv-table psv-venues-table"><thead><tr><th>Venue</th><th>Area</th><th>Days</th><th>Time</th></tr></thead><tbody>
+<tr><td>The Jam Bar <a class="psv-map-inline" href="https://www.google.com/maps/place/The+Jam+bar/@9.7369965,99.9773756,17z/data=!3m1!4b1!4m5!3m4!1s0x3054fe1273329e91:0x9333aa77166ceef1!8m2!3d9.7369965!4d99.9795643" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--verified_active">Verified active</span></td><td>Hin Kong, west coast</td><td>Thursday and Sunday</td><td>19:30 listing–music ~20:00</td></tr>
+<tr><td>L&#x27;Alcove <a class="psv-map-inline" href="https://www.google.com/maps/place/L&#x27;alcove+Bistro/@9.74653,99.9736641,17z/data=!4m5!3m4!1s0x3054fe1bb537b8a5:0x5f0553696fbcb49d!8m2!3d9.7467792!4d99.975944" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--schedule_unconfirmed">Schedule not confirmed</span></td><td>15/1 Moo 6, Hin Kong Beach</td><td>Schedule unconfirmed — no fixed party night claimed</td><td>—</td></tr>
+<tr><td>Rasta Home <a class="psv-map-inline" href="https://www.google.com/maps/place/Rasta+Home+Koh+Phangan/@9.779155,99.9707976,17z/data=!4m5!3m4!1s0x305501957408ebc3:0x484b71c872472e8d!8m2!3d9.779628!4d99.969962" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--verified_active">Verified active</span></td><td>Haad Yao beach, between Haad Yao and Haad Salad</td><td>Friday and Monday</td><td>Fri 19:30–01:30 · Mon acoustic evening</td></tr>
+<tr><td>Soi Krung Thai Night Market <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Soi+Krung+Thai+Night+Market+Thong+Sala+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--verified_active">Verified active</span></td><td>Soi Krung Thai, Thong Sala</td><td>Friday</td><td>18:30</td></tr>
+<tr><td>Thong Sala Walking Street <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Thong+Sala+Walking+Street+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--verified_active">Verified active</span></td><td>Central Thong Sala</td><td>Saturday</td><td>16:00–22:00</td></tr>
+<tr><td>Eden Garden <a class="psv-map-inline" href="https://www.google.com/maps/place/Eden+Bar/@9.6930533,100.0743122,17.05z/data=!4m5!3m4!1s0x0:0x1bd8af5605fde455!8m2!3d9.6933017!4d100.0759891" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--verified_active">Verified active</span></td><td>Haad Yuan, east coast</td><td>Saturday</td><td>21:00 – late–late (often into Sunday morning)</td></tr>
+<tr><td>Bambu Huts Sunday Session <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Bambu+Huts+Haad+Yuan+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--verified_active">Verified active</span></td><td>Haad Yuan Beach, east coast</td><td>Sunday</td><td>from 12:00 (listed 14:00) · free before 16:00–till late</td></tr>
+<tr><td>420 Club Phangan <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=420+Club+Phangan" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--schedule_unconfirmed">Schedule not confirmed</span></td><td>85/2 Ko Pha-ngan, Surat Thani 84280 (hilltop viewpoint; area labels vary by source, so the street address is used)</td><td>Schedule unconfirmed — no fixed party night claimed</td><td>—</td></tr>
+<tr><td>Guy&#x27;s Bar (T.G.I.F.) <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Guy&#x27;s+Bar+Haad+Thian+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--event_confirmed">Event confirmed</span></td><td>Haad Thian, near Haad Yuan (east coast)</td><td>Friday (seasonal — typically closed in November, reopening in December)</td><td>from ~21:30/22:00</td></tr>
+<tr><td>Merkaba Sunset Beach Club <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Merkaba+Sunset+Beach+Club+Ban+Tai+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--event_confirmed">Event confirmed</span></td><td>Ban Tai coast (Moo 2)</td><td>Sunday (listed dates)</td><td>Check current listing</td></tr>
+<tr><td>Tree Secret (Sound Garden) <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Tree+Secret+Sound+Garden+Thong+Sala+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--verified_active">Verified active</span></td><td>Soi Krung Thai, Thong Sala</td><td>Listed club nights (e.g. Tue 8 &amp; 22 Dec 2026)</td><td>20:00–02:00 (8 Dec listing)</td></tr>
+<tr><td>Chill Up <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Chill+Up+Ban+Tai+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--verified_active">Verified active</span></td><td>Ban Tai main road</td><td>Sunday karaoke + listed club nights</td><td>Check current calendar</td></tr>
+<tr><td>Apple Bar (Mountain Club) <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Apple+Bar+Mountain+Club+Haad+Yao+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--event_confirmed">Event confirmed</span></td><td>Haad Yao</td><td>Listed dates only (Tue 8 &amp; Wed 2 Dec 2026) — no confirmed weekly night</td><td>19:00–02:00 (2 Dec listing)</td></tr>
+<tr><td>Pantip Night Market (Thong Sala Night Market) <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Pantip+Night+Market+Thong+Sala+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--verified_active">Verified active</span></td><td>Thong Sala</td><td>Daily (every evening)</td><td>evening (~16:00–22:00)</td></tr>
+<tr><td>Chaloklum Sunday Market <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Chaloklum+Sunday+Market+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--verified_active">Verified active</span></td><td>Chaloklum main street, north coast</td><td>Sunday</td><td>from ~17:00</td></tr>
+<tr><td>Zen Beach Sunset Drum Circle <a class="psv-map-inline" href="https://www.google.com/maps/search/?api=1&amp;query=Zen+Beach+Koh+Phangan" target="_blank" rel="noopener">🗺 Map</a> <span class="ps-badge ps-badge--verified_active">Verified active</span></td><td>Zen Beach, Srithanu (west coast)</td><td>Friday</td><td>from ~17:30</td></tr>
+</tbody></table></div>
+<div class="psv-month-diagram" role="img" aria-label="Party month scheme">
+<div class="psv-month-box"><div class="psv-month-title">Full Moon week</div><div class="psv-month-nights">Full Moon Party + satellite events</div><div class="psv-month-feel">Peak crowds, prices and energy; book everything early</div></div>
+<div class="psv-month-arrow" aria-hidden="true">→</div>
+<div class="psv-month-box"><div class="psv-month-title">Mid-cycle</div><div class="psv-month-nights">Half Moon, jungle parties</div><div class="psv-month-feel">Resident-led nights, calmer transport</div></div>
+<div class="psv-month-arrow" aria-hidden="true">→</div>
+<div class="psv-month-box"><div class="psv-month-title">Pre-moon quiet</div><div class="psv-month-nights">Beach clubs, wellness evenings</div><div class="psv-month-feel">Island at its sleepiest; best prices</div></div>
+<div class="psv-month-arrow" aria-hidden="true">→</div>
+<div class="psv-month-box"><div class="psv-month-title">Buddhist observances</div><div class="psv-month-nights">Quieter nights, early closes</div><div class="psv-month-feel">Temple calendar pauses alcohol sales</div></div>
 </div>
 <p class="text-slate-700 leading-relaxed mt-3">Times below are the published listing times found on 2026-12-09. Organisers can move or cancel a night, especially around Buddhist observances and rough December seas. Check the linked official page or the current week’s island listings before travelling.</p>
-<script>(function(){try{var d=["sun","mon","tue","wed","thu","fri","sat"][new Date().getDay()];var el=document.querySelector(".ps-day[data-day=\""+d+"\"]");if(el){el.classList.add("is-today");var b=el.querySelector(".ps-today-badge");if(b)b.hidden=false;}}catch(e){}})();</script>
 </section>
 <section id="ps-venues" class="ps-cards-section">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Party venues</h2>
 <div class="ps-cards">
 <article class="ps-card">
+<picture><source srcset="../../assets/images/venues/the-jam-bar.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/venues/the-jam-bar.jpg?v=2" alt="The Jam Bar live music space on Koh Phangan" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">The Jam Bar</h3>
 <span class="ps-badge ps-badge--verified_active">Verified active</span>
-<p class="ps-card-desc">A musician-led west-coast jam room between Wok Tum and the main road. The published listings begin at 19:30, with music usually starting around 20:00; entry is not stated in the opened sources, so it is omitted here.</p>
-<ul class="ps-meta">
-<li><span class="ps-meta-label">Area:</span> Hin Kong, west coast</li>
-<li><span class="ps-meta-label">Days:</span> Thursday and Sunday</li>
-<li><span class="ps-meta-label">Time:</span> 19:30 listing–music ~20:00</li>
-<li><span class="ps-meta-label">Music:</span> Open mic, jam sessions, rock/blues/reggae</li>
-<li><span class="ps-meta-label">Last checked:</span> 2026-12-09</li>
-</ul>
+<p class="ps-card-desc">Musician-led Hin Kong jam room. Listings start 19:30, music usually around 20:00 on Thursday and Sunday; entry is not stated in opened sources.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Hin Kong, west coast · <span class="ps-meta-label">Days:</span> Thursday and Sunday · <span class="ps-meta-label">Time:</span> 19:30 listing–music ~20:00 · <span class="ps-meta-label">Music:</span> Open mic, jam sessions, rock/blues/reggae · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
+<details class="psv-reviews">
+<summary>What visitors say (2)</summary>
+<blockquote><p>“We come to the island every year and the jam bar is always on our list of regular haunts. The music and people are always varied, something for everyone young and old.”</p>
+<cite>TripAdvisor · undated snippet</cite>
+</blockquote>
+<blockquote><p>“The most amazing live music venue on Koh Phangan! Great atmosphere. Friendly service. Awesome vibes!!!!”</p>
+<cite>TripAdvisor · undated snippet</cite>
+</blockquote>
+</details>
 <p class="ps-card-links"><a href="https://www.google.com/maps/place/The+Jam+bar/@9.7369965,99.9773756,17z/data=!3m1!4b1!4m5!3m4!1s0x3054fe1273329e91:0x9333aa77166ceef1!8m2!3d9.7369965!4d99.9795643" target="_blank" rel="noopener">Map</a></p>
 </article>
 <article class="ps-card">
+<picture><source srcset="../../assets/images/venues/l-alcove.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/venues/l-alcove.jpg?v=2" alt="L&#x27;Alcove sunset beachfront restaurant and bar at Hin Kong" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">L&#x27;Alcove</h3>
-<span class="ps-badge ps-badge--verified_active">Verified active</span>
-<p class="ps-card-desc">The venue’s own current page publishes Friday and Sunday live evenings and daily sunset performers. We describe the schedule as stated by the official website rather than copying older guide text.</p>
-<ul class="ps-meta">
-<li><span class="ps-meta-label">Area:</span> 15/1 Moo 6, Hin Kong Beach</li>
-<li><span class="ps-meta-label">Days:</span> Friday and Sunday</li>
-<li><span class="ps-meta-label">Time:</span> 18:00–23:00</li>
-<li><span class="ps-meta-label">Music:</span> Musicians, singers, dancers and fire show</li>
-<li><span class="ps-meta-label">Last checked:</span> 2026-12-09</li>
-</ul>
+<span class="ps-badge ps-badge--schedule_unconfirmed">Schedule not confirmed</span>
+<p class="ps-card-desc">Hin Kong beach restaurant and sunset bar. No Oct–Dec 2026 source confirms a recurring nightlife schedule, so no fixed day or time is claimed — check its current page.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> 15/1 Moo 6, Hin Kong Beach · <span class="ps-meta-label">Days:</span> Schedule unconfirmed — no fixed party night claimed · <span class="ps-meta-label">Music:</span> Musicians, singers, dancers and fire show · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
 <p class="ps-card-links"><a href="https://www.google.com/maps/place/L&#x27;alcove+Bistro/@9.74653,99.9736641,17z/data=!4m5!3m4!1s0x3054fe1bb537b8a5:0x5f0553696fbcb49d!8m2!3d9.7467792!4d99.975944" target="_blank" rel="noopener">Map</a> · <a href="https://www.alcovephangan.com/bistro-en" target="_blank" rel="noopener">Official page</a></p>
+<p class="ps-note">Schedule not confirmed — check the venue&#x27;s official announcements.</p>
 </article>
 <article class="ps-card">
+<picture><source srcset="../../assets/images/venues/rasta-home.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/venues/rasta-home.jpg?v=2" alt="Rasta Home reggae bar between Haad Yao and Haad Salad" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Rasta Home</h3>
 <span class="ps-badge ps-badge--verified_active">Verified active</span>
-<p class="ps-card-desc">A beachfront reggae bar between Haad Yao and Haad Salad. The venue&#x27;s official site and dated Oct–Dec 2026 event listings place the Friday Reggae Night at 19:30–01:30 (entry 100฿); an older 18:00 value and a generic 20:00 listing were not carried forward. The venue also publishes a free Monday acoustic night.</p>
-<ul class="ps-meta">
-<li><span class="ps-meta-label">Area:</span> Haad Yao beach, between Haad Yao and Haad Salad</li>
-<li><span class="ps-meta-label">Days:</span> Friday and Monday</li>
-<li><span class="ps-meta-label">Time:</span> Fri 19:30–01:30 · Mon acoustic evening</li>
-<li><span class="ps-meta-label">Music:</span> Live bands and reggae-led nights</li>
-<li><span class="ps-meta-label">Last checked:</span> 2026-12-09</li>
-</ul>
+<p class="ps-card-desc">Beachfront reggae bar between Haad Yao and Haad Salad. Friday Reggae Night runs 19:30–01:30 (100฿); Monday brings a free acoustic night.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Haad Yao beach, between Haad Yao and Haad Salad · <span class="ps-meta-label">Days:</span> Friday and Monday · <span class="ps-meta-label">Time:</span> Fri 19:30–01:30 · Mon acoustic evening · <span class="ps-meta-label">Music:</span> Live bands and reggae-led nights · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
 <p class="ps-card-links"><a href="https://www.google.com/maps/place/Rasta+Home+Koh+Phangan/@9.779155,99.9707976,17z/data=!4m5!3m4!1s0x305501957408ebc3:0x484b71c872472e8d!8m2!3d9.779628!4d99.969962" target="_blank" rel="noopener">Map</a></p>
 </article>
 <article class="ps-card">
+<picture><source srcset="../../assets/images/venues/soi-krung-thai-night-market.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/venues/soi-krung-thai-night-market.jpg?v=2" alt="Soi Krung Thai Friday night market stalls in Thong Sala" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Soi Krung Thai Night Market</h3>
 <span class="ps-badge ps-badge--verified_active">Verified active</span>
-<p class="ps-card-desc">Thong Sala’s Friday night market on Soi Krung Thai. It is a separate street market from Saturday’s Walking Street, with the street closed to traffic and food, handmade goods and performers.</p>
-<ul class="ps-meta">
-<li><span class="ps-meta-label">Area:</span> Soi Krung Thai, Thong Sala</li>
-<li><span class="ps-meta-label">Days:</span> Friday</li>
-<li><span class="ps-meta-label">Time:</span> 18:30</li>
-<li><span class="ps-meta-label">Music:</span> Street performers</li>
-<li><span class="ps-meta-label">Last checked:</span> 2026-12-09</li>
-</ul>
+<p class="ps-card-desc">Thong Sala’s Friday street market, separate from Saturday Walking Street. The street closes for food, handmade goods and performers from 18:30.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Soi Krung Thai, Thong Sala · <span class="ps-meta-label">Days:</span> Friday · <span class="ps-meta-label">Time:</span> 18:30 · <span class="ps-meta-label">Music:</span> Street performers · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Soi+Krung+Thai+Night+Market+Thong+Sala+Koh+Phangan" target="_blank" rel="noopener">Map</a></p>
 </article>
 <article class="ps-card">
+<picture><source srcset="../../assets/images/thong-sala-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/thong-sala-loc.jpg?v=2" alt="Thong Sala town and pier area on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Thong Sala Walking Street</h3>
 <span class="ps-badge ps-badge--verified_active">Verified active</span>
-<p class="ps-card-desc">The island’s main Saturday market runs from 16:00 to 22:00 in central Thong Sala. Treat it as the weekly Saturday anchor rather than a late-night club event.</p>
-<ul class="ps-meta">
-<li><span class="ps-meta-label">Area:</span> Central Thong Sala</li>
-<li><span class="ps-meta-label">Days:</span> Saturday</li>
-<li><span class="ps-meta-label">Time:</span> 16:00–22:00</li>
-<li><span class="ps-meta-label">Music:</span> Street performers and market atmosphere</li>
-<li><span class="ps-meta-label">Last checked:</span> 2026-12-09</li>
-</ul>
+<p class="ps-card-desc">Central Thong Sala’s Saturday market anchor, 16:00–22:00. Treat it as an evening market and food walk, not a late-night club event.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Central Thong Sala · <span class="ps-meta-label">Days:</span> Saturday · <span class="ps-meta-label">Time:</span> 16:00–22:00 · <span class="ps-meta-label">Music:</span> Street performers and market atmosphere · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Thong+Sala+Walking+Street+Koh+Phangan" target="_blank" rel="noopener">Map</a></p>
 </article>
 <article class="ps-card">
+<picture><source srcset="../../assets/images/venues/eden-garden.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/venues/eden-garden.jpg?v=2" alt="Eden Garden beach party setting at Haad Yuan" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Eden Garden</h3>
 <span class="ps-badge ps-badge--verified_active">Verified active</span>
-<p class="ps-card-desc">The Saturday east-coast party above Haad Yuan. Three current sources opened on 2026-12-09 (phangan.events recurring and dated listings, the venue page, and Entrix) agree: Saturdays from 21:00 until late into Sunday morning, free entry. An older secondary 20:00 figure was not carried forward.</p>
-<ul class="ps-meta">
-<li><span class="ps-meta-label">Area:</span> Haad Yuan, east coast</li>
-<li><span class="ps-meta-label">Days:</span> Saturday</li>
-<li><span class="ps-meta-label">Time:</span> 21:00 – late–late (often into Sunday morning)</li>
-<li><span class="ps-meta-label">Music:</span> Electronic / house-led Saturday night</li>
-<li><span class="ps-meta-label">Last checked:</span> 2026-12-09</li>
-</ul>
+<p class="ps-card-desc">Saturday east-coast party above Haad Yuan. Current listings agree on 21:00 until late into Sunday morning, with free entry.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Haad Yuan, east coast · <span class="ps-meta-label">Days:</span> Saturday · <span class="ps-meta-label">Time:</span> 21:00 – late–late (often into Sunday morning) · <span class="ps-meta-label">Music:</span> Electronic / house-led Saturday night · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
+<details class="psv-reviews">
+<summary>What visitors say (2)</summary>
+<blockquote><p>“Travelled over to Eden by boat at night &#x27;the secret party&#x27; and had the night of my life.”</p>
+<cite>TripAdvisor · undated snippet</cite>
+</blockquote>
+<blockquote><p>“It’s definitely a hidden gem. In my opinion is the greatest bar in the whole of Koh Phangan island.”</p>
+<cite>Top-Rated.Online · 2025-10-16</cite>
+</blockquote>
+</details>
 <p class="ps-card-links"><a href="https://www.google.com/maps/place/Eden+Bar/@9.6930533,100.0743122,17.05z/data=!4m5!3m4!1s0x0:0x1bd8af5605fde455!8m2!3d9.6933017!4d100.0759891" target="_blank" rel="noopener">Map</a></p>
 </article>
 <article class="ps-card">
+<picture><source srcset="../../assets/images/info-cards/party-schedule.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/info-cards/party-schedule.jpg?v=2" alt="Koh Phangan east coast Haad Yuan party venues (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Bambu Huts Sunday Session</h3>
 <span class="ps-badge ps-badge--verified_active">Verified active</span>
-<p class="ps-card-desc">The Sunday bamboo party is the Bambu Huts session at Haad Yuan, not a 17:00 start copied from old material. Current listings describe a Sunday day-to-night session: doors from 12:00 (listed start 14:00) until 02:00, free before 16:00, paid entry after that. The once-circulating 16:00 time was the paid-entry threshold misread as the start.</p>
-<ul class="ps-meta">
-<li><span class="ps-meta-label">Area:</span> Haad Yuan Beach, east coast</li>
-<li><span class="ps-meta-label">Days:</span> Sunday</li>
-<li><span class="ps-meta-label">Time:</span> from 12:00 (listed 14:00) · free before 16:00–till late</li>
-<li><span class="ps-meta-label">Music:</span> DJs, live acts and fire shows</li>
-<li><span class="ps-meta-label">Last checked:</span> 2026-12-09</li>
-</ul>
+<p class="ps-card-desc">Sunday day-to-night session at Haad Yuan: doors from 12:00 (listed start 14:00), free before 16:00, paid entry afterwards, until late.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Haad Yuan Beach, east coast · <span class="ps-meta-label">Days:</span> Sunday · <span class="ps-meta-label">Time:</span> from 12:00 (listed 14:00) · free before 16:00–till late · <span class="ps-meta-label">Music:</span> DJs, live acts and fire shows · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Bambu+Huts+Haad+Yuan+Koh+Phangan" target="_blank" rel="noopener">Map</a></p>
 </article>
 <article class="ps-card">
+<picture><source srcset="../../assets/images/parties-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/parties-loc.jpg?v=2" alt="Koh Phangan party scene at night (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">420 Club Phangan</h3>
 <span class="ps-badge ps-badge--schedule_unconfirmed">Schedule not confirmed</span>
-<p class="ps-card-desc">The former 360 Bar / 360 Viewpoint, now operating under the name 420 Club Phangan at the same hilltop address. The rename and current opening hours are confirmed, but no recurring weekly party day was confirmed, so it is kept out of the day-by-day party grid.</p>
-<ul class="ps-meta">
-<li><span class="ps-meta-label">Area:</span> 85/2 Ko Pha-ngan, Surat Thani 84280 (hilltop viewpoint; area labels vary by source, so the street address is used)</li>
-<li><span class="ps-meta-label">Days:</span> Daily opening (party schedule unconfirmed)</li>
-<li><span class="ps-meta-label">Time:</span> 11:00–21:00</li>
-<li><span class="ps-meta-label">Music:</span> Occasional DJ posts on the venue listing; no confirmed weekly party day in this check</li>
-<li><span class="ps-meta-label">Last checked:</span> 2026-12-09</li>
-</ul>
+<p class="ps-card-desc">Former 360 Bar/Viewpoint, now listed as 420 Club Phangan at the same hilltop address. No dated Oct–Dec 2026 source confirms hours or a weekly party night.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> 85/2 Ko Pha-ngan, Surat Thani 84280 (hilltop viewpoint; area labels vary by source, so the street address is used) · <span class="ps-meta-label">Days:</span> Schedule unconfirmed — no fixed party night claimed · <span class="ps-meta-label">Music:</span> Occasional DJ posts on the venue listing; no confirmed weekly party day in this check · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=420+Club+Phangan" target="_blank" rel="noopener">Map</a> · <a href="https://www.instagram.com/420club.phangan/" target="_blank" rel="noopener">Official page</a></p>
 <p class="ps-note">Schedule not confirmed — check the venue&#x27;s official announcements.</p>
+</article>
+<article class="ps-card">
+<picture><source srcset="../../assets/images/info-cards/party-schedule.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/info-cards/party-schedule.jpg?v=2" alt="Koh Phangan east coast Haad Yuan party venues (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<h3 class="ps-card-name">Guy&#x27;s Bar (T.G.I.F.)</h3>
+<span class="ps-badge ps-badge--event_confirmed">Event confirmed</span>
+<p class="ps-card-desc">Friday jungle party at Haad Thian, near Haad Yuan, from about 21:30/22:00. Seasonal caveat: typically closed in November; confirm the specific Friday.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Haad Thian, near Haad Yuan (east coast) · <span class="ps-meta-label">Days:</span> Friday (seasonal — typically closed in November, reopening in December) · <span class="ps-meta-label">Time:</span> from ~21:30/22:00 · <span class="ps-meta-label">Music:</span> Jungle party — check current listings for the line-up · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
+<p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Guy&#x27;s+Bar+Haad+Thian+Koh+Phangan" target="_blank" rel="noopener">Map</a></p>
+</article>
+<article class="ps-card">
+<picture><source srcset="../../assets/images/venues/merkaba-sunset-beach-club.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/venues/merkaba-sunset-beach-club.jpg?v=2" alt="Merkaba Sunset Beach Club beachfront party space at Ban Tai" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<h3 class="ps-card-name">Merkaba Sunset Beach Club</h3>
+<span class="ps-badge ps-badge--event_confirmed">Event confirmed</span>
+<p class="ps-card-desc">Ban Tai beach club with a Sunday Beach Bums series (6 Dec 2026 ran; 13 Dec listed) and occasional specials such as Christmas Eve — check the current listing.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Ban Tai coast (Moo 2) · <span class="ps-meta-label">Days:</span> Sunday (listed dates) · <span class="ps-meta-label">Time:</span> Check current listing · <span class="ps-meta-label">Music:</span> Beach club / sunset session · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
+<details class="psv-reviews">
+<summary>What visitors say (2)</summary>
+<blockquote><p>“Brilliant electro and house vibes, pleasant atmosphere, nice and beautiful people, pool, good bar, awesome beach.”</p>
+<cite>TripAdvisor · undated snippet</cite>
+</blockquote>
+<blockquote><p>“I love this place, good sound, good energy, good vibes. The owners are really sweet.”</p>
+<cite>TripAdvisor · undated snippet</cite>
+</blockquote>
+</details>
+<p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Merkaba+Sunset+Beach+Club+Ban+Tai+Koh+Phangan" target="_blank" rel="noopener">Map</a></p>
+</article>
+<article class="ps-card">
+<picture><source srcset="../../assets/images/thong-sala-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/thong-sala-loc.jpg?v=2" alt="Thong Sala town area on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<h3 class="ps-card-name">Tree Secret (Sound Garden)</h3>
+<span class="ps-badge ps-badge--verified_active">Verified active</span>
+<p class="ps-card-desc">Three-level Thong Sala tree bar/party venue. Listed club nights include Tue 8 Dec 2026, 20:00–02:00, and Tue 22 Dec — confirm the current week.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Soi Krung Thai, Thong Sala · <span class="ps-meta-label">Days:</span> Listed club nights (e.g. Tue 8 &amp; 22 Dec 2026) · <span class="ps-meta-label">Time:</span> 20:00–02:00 (8 Dec listing) · <span class="ps-meta-label">Music:</span> Club nights · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
+<p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Tree+Secret+Sound+Garden+Thong+Sala+Koh+Phangan" target="_blank" rel="noopener">Map</a></p>
+</article>
+<article class="ps-card">
+<picture><source srcset="../../assets/images/baan-tai-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/baan-tai-loc.jpg?v=2" alt="Ban Tai coast on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<h3 class="ps-card-name">Chill Up</h3>
+<span class="ps-badge ps-badge--verified_active">Verified active</span>
+<p class="ps-card-desc">Ban Tai main-road bar/mini-club with Karaoke Sundays (listed 6 &amp; 20 Dec 2026), Monday Madness and other club nights. Operating since 2015.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Ban Tai main road · <span class="ps-meta-label">Days:</span> Sunday karaoke + listed club nights · <span class="ps-meta-label">Time:</span> Check current calendar · <span class="ps-meta-label">Music:</span> Karaoke Sunday · club nights · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
+<p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Chill+Up+Ban+Tai+Koh+Phangan" target="_blank" rel="noopener">Map</a></p>
+</article>
+<article class="ps-card">
+<picture><source srcset="../../assets/images/srithanu-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/srithanu-loc.jpg?v=2" alt="Srithanu west-coast beach on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<h3 class="ps-card-name">Apple Bar (Mountain Club)</h3>
+<span class="ps-badge ps-badge--event_confirmed">Event confirmed</span>
+<p class="ps-card-desc">Haad Yao beach/hillside club with Dec 2026 listings on Tue 8 Dec and Wed 2 Dec, 19:00–02:00. No fixed weekly night is claimed.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Haad Yao · <span class="ps-meta-label">Days:</span> Listed dates only (Tue 8 &amp; Wed 2 Dec 2026) — no confirmed weekly night · <span class="ps-meta-label">Time:</span> 19:00–02:00 (2 Dec listing) · <span class="ps-meta-label">Music:</span> Club nights · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
+<p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Apple+Bar+Mountain+Club+Haad+Yao+Koh+Phangan" target="_blank" rel="noopener">Map</a></p>
+</article>
+<article class="ps-card">
+<picture><source srcset="../../assets/images/thong-sala-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/thong-sala-loc.jpg?v=2" alt="Thong Sala town and market area on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<h3 class="ps-card-name">Pantip Night Market (Thong Sala Night Market)</h3>
+<span class="ps-badge ps-badge--verified_active">Verified active</span>
+<p class="ps-card-desc">Thong Sala’s daily evening food/night market, distinct from Saturday Walking Street, generally about 16:00–22:00.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Thong Sala · <span class="ps-meta-label">Days:</span> Daily (every evening) · <span class="ps-meta-label">Time:</span> evening (~16:00–22:00) · <span class="ps-meta-label">Music:</span> Night-market atmosphere · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
+<p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Pantip+Night+Market+Thong+Sala+Koh+Phangan" target="_blank" rel="noopener">Map</a></p>
+</article>
+<article class="ps-card">
+<picture><source srcset="../../assets/images/chaloklum-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/chaloklum-loc.jpg?v=2" alt="Chaloklum village and harbour on the north-east coast of Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<h3 class="ps-card-name">Chaloklum Sunday Market</h3>
+<span class="ps-badge ps-badge--verified_active">Verified active</span>
+<p class="ps-card-desc">Sunday evening village market in Chaloklum from about 17:00; the main street closes for seafood and street-food stalls.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Chaloklum main street, north coast · <span class="ps-meta-label">Days:</span> Sunday · <span class="ps-meta-label">Time:</span> from ~17:00 · <span class="ps-meta-label">Music:</span> Market atmosphere · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
+<p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Chaloklum+Sunday+Market+Koh+Phangan" target="_blank" rel="noopener">Map</a></p>
+</article>
+<article class="ps-card">
+<picture><source srcset="../../assets/images/venues/zen-beach-sunset-drum-circle.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/venues/zen-beach-sunset-drum-circle.jpg?v=2" alt="Srithanu west-coast beach on Koh Phangan (illustrative photo) — Zen Beach sunset circle venue area" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<h3 class="ps-card-name">Zen Beach Sunset Drum Circle</h3>
+<span class="ps-badge ps-badge--verified_active">Verified active</span>
+<p class="ps-card-desc">Free Friday sunset drum circle at Zen Beach, Srithanu, from about 17:30. Arrive early and mind tide and conditions.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Zen Beach, Srithanu (west coast) · <span class="ps-meta-label">Days:</span> Friday · <span class="ps-meta-label">Time:</span> from ~17:30 · <span class="ps-meta-label">Music:</span> Community drum circle · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
+<p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Zen+Beach+Koh+Phangan" target="_blank" rel="noopener">Map</a></p>
 </article>
 </div></section>
 <section id="ps-festivals" class="ps-cards-section">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Major parties &amp; festivals</h2>
 <div class="ps-cards">
 <article class="ps-card">
+<picture><source srcset="../../assets/images/venues/full-moon-party.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/venues/full-moon-party.jpg?v=2" alt="Full Moon Party crowd on Haad Rin beach" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Full Moon Party</h3>
 <span class="ps-badge ps-badge--event_confirmed">Event confirmed</span>
-<p class="ps-card-desc">The official site opened during this check listed the next Full Moon parties as Thursday 24 December 2026 and the 31 December New Year’s Eve countdown. No exact start time is published here because the opened homepage excerpt did not state one. Entry is listed at ฿200 cash at the entrance gate (wristband, no presale).</p>
-<ul class="ps-meta">
-<li><span class="ps-meta-label">Area:</span> Haad Rin Beach</li>
-<li><span class="ps-meta-label">Days:</span> Monthly on the full-moon night; next listed dates in verification: 24 Dec 2026 and 31 Dec 2026</li>
-<li><span class="ps-meta-label">Music:</span> Beach party stages across Haad Rin</li>
-<li><span class="ps-meta-label">Last checked:</span> 2026-12-09</li>
-</ul>
+<p class="ps-card-desc">Haad Rin’s monthly full-moon beach party. Listed next dates were 24 Dec 2026 and the 31 Dec New Year’s Eve countdown; entry listed at ฿200 cash.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Haad Rin Beach · <span class="ps-meta-label">Days:</span> Monthly on the full-moon night; next listed dates in verification: 24 Dec 2026 and 31 Dec 2026 · <span class="ps-meta-label">Music:</span> Beach party stages across Haad Rin · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
 <p class="ps-card-links"><a href="https://www.google.com/maps/place/Full+Moon+Party/@9.6772539,100.0663911,16.68z/data=!4m5!3m4!1s0x0:0xab8ef91c6ba6206f!8m2!3d9.676012!4d100.0680497" target="_blank" rel="noopener">Map</a> · <a href="https://fullmoon-phangan.com/" target="_blank" rel="noopener">Official page</a></p>
 </article>
 <article class="ps-card">
+<picture><source srcset="../../assets/images/venues/half-moon-festival.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/venues/half-moon-festival.jpg?v=2" alt="Half Moon Festival jungle venue near Ban Tai" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Half Moon Festival</h3>
 <span class="ps-badge ps-badge--event_confirmed">Event confirmed</span>
-<p class="ps-card-desc">The official 2026 dates page lists a two-part December edition rescheduled from 16–17 Dec to 18–19 December (the Queen Mother cremation period): Harmony Beach on 18 December from 15:00 to midnight, then the Magic Forest part on 19 December from about 21:00 to sunrise — the organiser&#x27;s own pages vary between 21:00 and 22:00 for the night start, so arrive before midnight. Prices on the organiser&#x27;s ticket page for this edition: 2-day ฿4,500, 19-Dec night ฿3,500.</p>
-<ul class="ps-meta">
-<li><span class="ps-meta-label">Area:</span> Ban Tai — Harmony Beach and Magic Forest</li>
-<li><span class="ps-meta-label">Days:</span> Bi-weekly rhythm; Dec 2026 listed editions: 18 and 19 Dec</li>
-<li><span class="ps-meta-label">Time:</span> 18 Dec 15:00–19 Dec sunrise (Magic Forest)</li>
-<li><span class="ps-meta-label">Music:</span> Beach and jungle festival stages</li>
-<li><span class="ps-meta-label">Last checked:</span> 2026-12-09</li>
-</ul>
+<p class="ps-card-desc">Two-part jungle festival near Ban Tai. Dec 2026 listings: Harmony Beach 18 Dec from 15:00, Magic Forest 19 Dec from about 21:00–22:00 to sunrise; 2-day ฿4,500, night ฿3,500.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Ban Tai — Harmony Beach and Magic Forest · <span class="ps-meta-label">Days:</span> Bi-weekly rhythm; Dec 2026 listed editions: 18 and 19 Dec · <span class="ps-meta-label">Time:</span> 18 Dec 15:00–19 Dec sunrise (Magic Forest) · <span class="ps-meta-label">Music:</span> Beach and jungle festival stages · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
 <p class="ps-card-links"><a href="https://www.halfmoonfestival.com/2026-dates" target="_blank" rel="noopener">Official page</a></p>
 </article>
 <article class="ps-card">
+<picture><source srcset="../../assets/images/parties-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/parties-loc.jpg?v=2" alt="Koh Phangan party scene at night (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Waterfall Festival</h3>
 <span class="ps-badge ps-badge--event_confirmed">Event confirmed</span>
-<p class="ps-card-desc">The organiser’s site lists December 2026 dates rather than a dependable fixed weekday cadence. Use the listed dates only and re-open the official page before relying on gates or tickets.</p>
-<ul class="ps-meta">
-<li><span class="ps-meta-label">Area:</span> Jungle venue near Ban Tai</li>
-<li><span class="ps-meta-label">Days:</span> Listed Dec 2026 dates: 9, 16, 22, 26 and 29 Dec; also 20 Jan 2027</li>
-<li><span class="ps-meta-label">Time:</span> Listed gates evidence: 21:00–sunrise</li>
-<li><span class="ps-meta-label">Entry:</span> Certified on the organiser&#x27;s site (opened 2026-12-09): gates 21:00–sunrise; VIP online ฿2,500 / door ฿2,800; online sales close 21:00 on event day.</li>
-<li><span class="ps-meta-label">Music:</span> Jungle waterfall festival</li>
-<li><span class="ps-meta-label">Last checked:</span> 2026-12-09</li>
-</ul>
+<p class="ps-card-desc">Jungle waterfall festival near Ban Tai. Organiser lists selected Dec 2026 dates (9, 16, 22, 26 and 29) and 20 Jan 2027; gates 21:00–sunrise, VIP ฿2,500 online / ฿2,800 door.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Jungle venue near Ban Tai · <span class="ps-meta-label">Days:</span> Listed Dec 2026 dates: 9, 16, 22, 26 and 29 Dec; also 20 Jan 2027 · <span class="ps-meta-label">Time:</span> Listed gates evidence: 21:00–sunrise · <span class="ps-meta-label">Entry:</span> Certified on the organiser&#x27;s site (opened 2026-12-09): gates 21:00–sunrise; VIP online ฿2,500 / door ฿2,800; online sales close 21:00 on event day. · <span class="ps-meta-label">Music:</span> Jungle waterfall festival · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
 <p class="ps-card-links"><a href="https://www.waterfallpartykohphangan.com/" target="_blank" rel="noopener">Official page</a></p>
+</article>
+<article class="ps-card">
+<picture><source srcset="../../assets/images/venues/jungle-experience.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/venues/jungle-experience.jpg?v=2" alt="Jungle Experience party in the Ban Tai jungle" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<h3 class="ps-card-name">Jungle Experience</h3>
+<span class="ps-badge ps-badge--event_confirmed">Event confirmed</span>
+<p class="ps-card-desc">Monthly underground jungle party near Ban Tai, usually about three nights before the full moon. Listed 23 Dec 2026, with a 30 Dec Grand Finale; ticketed.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Jungle near Ban Tai · <span class="ps-meta-label">Days:</span> Monthly, ~3 nights before full moon; listed 23 &amp; 30 Dec 2026 · <span class="ps-meta-label">Music:</span> Underground jungle party · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
+<p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Jungle+Experience+Koh+Phangan+Ban+Tai" target="_blank" rel="noopener">Map</a></p>
+</article>
+<article class="ps-card">
+<picture><source srcset="../../assets/images/parties-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../assets/images/parties-loc.jpg?v=2" alt="Koh Phangan party scene at night (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<h3 class="ps-card-name">Utopia — New Year&#x27;s Eve Rave</h3>
+<span class="ps-badge ps-badge--event_confirmed">Event confirmed</span>
+<p class="ps-card-desc">Utopia Events’ psytrance New Year’s Eve rave in the Thong Nai Pan jungle, listed for 31 Dec 2026 with a 5-hour Infected Mushroom set. One-off annual date.</p>
+<p class="psv-meta"><span class="ps-meta-label">Area:</span> Thong Nai Pan area (jungle venue) · <span class="ps-meta-label">Days:</span> 31 Dec 2026 (New Year&#x27;s Eve, annual) · <span class="ps-meta-label">Music:</span> Psytrance · <span class="ps-meta-label">Last checked:</span> 2026-12-09</p>
+<p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Utopia+Koh+Phangan+New+Year+Eve+Rave" target="_blank" rel="noopener">Map</a></p>
 </article>
 </div></section>
 <section id="ps-east" class="ps-east">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">East Coast weekends: Haad Yuan &amp; Haad Wai Nam</h2>
-<p class="text-slate-700 leading-relaxed mb-4">Haad Yuan is the confirmed east-coast party base in this edition: Eden Garden on Saturday evening and the Bambu Huts Sunday Session. Haad Wai Nam is treated separately as a secluded cove reached by boat or difficult trail; this check found no current recurring party evidence for Haad Wai Nam itself, so no party is claimed there.</p>
+<p class="text-slate-700 leading-relaxed mb-4">Haad Yuan is the confirmed east-coast party base in this edition: Guy’s Bar on Friday at Haad Thian (seasonal — typically closed in November, reopening in December), Eden Garden on Saturday evening and the Bambu Huts Sunday Session. Haad Wai Nam is treated separately as a secluded cove reached by boat or difficult trail; this check found no current recurring party evidence for Haad Wai Nam itself, so no party is claimed there.</p>
 <p class="text-slate-700 leading-relaxed mb-4">December changes the east-coast calculation. Boat movements can stop in heavy swell, and the jungle path becomes slippery and poorly signed. Choose a boat or 4x4 transfer and keep a return plan that does not depend on one final boat.</p>
 <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">Getting there</h3>
 <ul class="list-disc pl-5 space-y-2 mb-4">
@@ -549,60 +588,51 @@ h1 { font-size: 170%; }
 </ul>
 </section>
 <p class="ps-note ps-cal-note">Last checked: 2026-12-09. This page is a checked guide, not a live feed. For the current week, cross-check the venue/official links above and BroService’s calendar/Telegram announcements; schedules can change or be cancelled after holders publish them.</p>
+<section id="ps-prices"><h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">The Koh Phangan party month, schematically</h2>
+<div class="psv-table-wrap"><table class="psv-table">
+<thead><tr>
+<th>Phase</th>
+<th>Nights</th>
+<th>Island feel</th>
+</tr></thead><tbody>
+<tr><td>Full Moon week</td><td>Full Moon Party + satellite events</td><td>Peak crowds, prices and energy; book everything early</td></tr>
+<tr><td>Mid-cycle</td><td>Half Moon, jungle parties</td><td>Resident-led nights, calmer transport</td></tr>
+<tr><td>Pre-moon quiet</td><td>Beach clubs, wellness evenings</td><td>Island at its sleepiest; best prices</td></tr>
+<tr><td>Buddhist observances</td><td>Quieter nights, early closes</td><td>Temple calendar pauses alcohol sales</td></tr>
+</tbody></table></div></section>
 <section id="s1"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">How the party month is built</h2>
-<p class="text-slate-700 leading-relaxed mb-4">The lunar calendar is the island&#x27;s master clock. Full Moon Party night anchors the month at Haad Rin; the days either side (&#x27;Full Moon week&#x27;) swell with arrivals and parties at other venues. Half Moon and jungle events fill the mid-cycle weeks; the darkest week before the full moon is the island&#x27;s quietest party stretch.</p>
-<p class="text-slate-700 leading-relaxed mb-4">Organisers publish dates in batches through the season, and official announcements sometimes shift a party by a day for weekends or Buddhist observances when alcohol sales pause. Treat any specific date you read months ahead as provisional — the pattern is reliable, the exact night needs confirming close to travel.</p>
+<p class="text-slate-700 leading-relaxed mb-4">Full Moon night at Haad Rin anchors the month. Half Moon and jungle events fill the mid-cycle weeks; the darkest pre-moon week is usually quietest.</p>
+<p class="text-slate-700 leading-relaxed mb-4">Organisers publish dates in batches and may shift a night for weekends or Buddhist observances. Treat dates months ahead as provisional and confirm close to travel.</p>
 <figure class="my-6"><img src="../../assets/images/haad-rin-loc.webp" alt="Haad Rin Full Moon Party beach" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Haad Rin Nok beach — the moon sets the schedule.</figcaption>
 </figure>
 </section>
 <section id="s2"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">The venues and nights to know</h2>
-<p class="text-slate-700 leading-relaxed mb-4">Beyond the Full Moon itself, the recurring names islanders use are: the Half Moon Festival in the Ban Tai jungle, waterfall parties rotating between east-coast venues, and the beach-club circuit along the west coast. Each has its own crowd, music policy and transport pattern; locals choose by mood and musician rather than by fame.</p>
-<p class="text-slate-700 leading-relaxed mb-4">Srithanu&#x27;s evenings run gentler — ecstatic dance, sound journeys, artisan markets — and Chaloklum keeps village hours. The party schedule is really a map of islands within the island: pick the night that matches your headspace.</p>
+<p class="text-slate-700 leading-relaxed mb-4">Regularly named nights include Half Moon in the Ban Tai jungle, rotating waterfall parties, and west-coast beach clubs. Srithanu’s gentler scene includes Friday-evening and Sunday-late-morning ecstatic dance at rotating venues, plus sound journeys and artisan markets.</p>
 <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">Where schedules are published</h3>
-<p class="text-slate-700 leading-relaxed mb-4">Venue pages and island event groups post line-ups days ahead; accommodation noticeboards and café flyers carry the near-term truth. BroService tracks the current month&#x27;s schedule for guests and can confirm dates, venues and transport options over Telegram.</p>
+<p class="text-slate-700 leading-relaxed mb-4">Venue pages and island event groups post line-ups days ahead. Accommodation noticeboards and café flyers carry near-term listings; BroService can confirm current dates and transport on Telegram.</p>
 </section>
 <section id="s3"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">Booking around the parties (or avoiding them)</h2>
-<p class="text-slate-700 leading-relaxed mb-4">Full Moon week multiplies Haad Rin prices and fills every boat. Party travellers book beds and crossings weeks ahead; everyone else can enjoy the island&#x27;s other coast at normal prices, or time the visit for the quiet week before the moon. Either way, build a buffer day into ferry plans — party-week delays compound with weather delays.</p>
-<p class="text-slate-700 leading-relaxed mb-4">Families and light sleepers should note the geography: Haad Rin during Full Moon week is loud far beyond the beach, while Srithanu barely notices. Choose your coast by your sleep requirements, not just your beach preferences.</p>
+<p class="text-slate-700 leading-relaxed mb-4">Full Moon week fills Haad Rin beds and boats, so party travellers should book weeks ahead. For quieter prices and sleep, choose the west or north coast, or the pre-moon quiet week, and keep a ferry buffer day.</p>
 </section>
 <section id="s4"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">Transport on party nights</h2>
-<p class="text-slate-700 leading-relaxed mb-4">Boats, songthaews and taxis run party schedules: extra crossings to Haad Rin pier through the night during Full Moon week, drivers clustering at jungle venues till the last set, and fares that rise with the hour. Agree prices before boarding, keep small cash, and pin your accommodation&#x27;s location for the final leg.</p>
-<p class="text-slate-700 leading-relaxed mb-4">The island&#x27;s party transport golden rule is unchanged: decide the way home before the night begins. A pre-booked driver or a bed near the venue beats every 3 a.m. negotiation. BroService arranges group transport and boat charters for party weeks and festival days.</p>
+<p class="text-slate-700 leading-relaxed mb-4">Extra boats and drivers run late during Full Moon week and fares rise with the hour. Agree the price before boarding, carry small cash, and decide the way home before the night begins.</p>
 </section>
 <section id="s5"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">Boat parties, beach clubs and the daytime scene</h2>
-<p class="text-slate-700 leading-relaxed mb-4">Not every party happens after dark. Sunset boat parties leave the west-coast piers in the late afternoon, beach clubs run pool-and-DJ afternoons that roll into sunset, and floating parties anchor off quiet bays in the calm months. Daytime events suit the island&#x27;s rhythm — swim, dance, nap — and spare the mountain roads at night.</p>
-<p class="text-slate-700 leading-relaxed mb-4">These events follow the same monthly logic: peak-week versions around the Full Moon, gentler resident editions mid-cycle. Line-ups and departure points announce on venue channels days ahead; conditions (wind, jellyfish, boat availability) decide the final form each morning.</p>
-<p class="text-slate-700 leading-relaxed mb-4">For groups, BroService can charter boats and coordinate the daytime plans around the night schedule — beach club tables, boat-party transfers, and the all-important ride home. One message with your dates sets the logistics; the island supplies the moon.</p>
+<p class="text-slate-700 leading-relaxed mb-4">Sunset boats, beach-club pool afternoons and floating parties follow the same monthly rhythm: busier around the Full Moon, gentler mid-cycle. Line-ups and departure points are announced days ahead; wind, jellyfish and boat availability can change the plan each morning.</p>
 <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">Quiet-week alternatives</h3>
 </section>
 <section id="s6"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">Festival weeks and themed nights through the year</h2>
-<p class="text-slate-700 leading-relaxed mb-4">Layered over the lunar rhythm, the year adds its own peaks: New Year week brings the island&#x27;s second-largest beach nights; Songkran (mid-April) turns parties into daytime water festivals; and the dry-season weeks host the island&#x27;s yoga, music and wellness festivals that draw their own international crowds.</p>
-<p class="text-slate-700 leading-relaxed mb-4">Each peak bends logistics the same way: boats fill, Haad Rin prices spike, and the island&#x27;s transport network runs its longest hours. The planning rule scales up: book the month, not the night. Travellers who arrive inside a festival week without bookings still get in — at a premium, in the last available seat.</p>
-<p class="text-slate-700 leading-relaxed mb-4">Residents plan around the peaks too: stock up early, schedule mainland trips between festivals, and enjoy the revenue weeks with the patience of people who know the quiet returns in days.</p>
+<p class="text-slate-700 leading-relaxed mb-4">New Year week, Songkran in mid-April and dry-season wellness/music festivals create additional peaks. Boats fill and Haad Rin prices spike, so book the month, not just the night.</p>
 </section>
 <section id="s7"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">The morning after and the island&#x27;s reset</h2>
-<p class="text-slate-700 leading-relaxed mb-4">Each big night ends with the reset: cleanup crews on Haad Rin beach, boats returning sleepers to Thong Sala, cafés serving the island&#x27;s famous recovery breakfasts. Volunteers are welcome at beach cleanups — a dawn hour with a rubbish bag earns the island&#x27;s sincere gratitude and the best swimming of the day once the beach clears.</p>
-<p class="text-slate-700 leading-relaxed mb-4">By the second day after the moon, the island exhales. Ferries thin out, prices normalize, and residents reclaim their quiet weeks. Planning around the schedule means riding this rhythm deliberately rather than being ridden by it.</p>
+<p class="text-slate-700 leading-relaxed mb-4">After big nights, Haad Rin cleanup crews clear the beach and boats return sleepers to Thong Sala. By the second day after the moon, ferries thin out and prices normalize.</p>
 </section>
 <section id="s8"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">How to use this checked schedule safely</h2>
-<p class="text-slate-700 leading-relaxed mb-4">Start with the weekday grid: if a venue is not there, this edition did not confirm it as a current recurring party. That is deliberate. A missing name is safer than sending travellers to a renamed, closed or one-off place based on an old article.</p>
-<p class="text-slate-700 leading-relaxed mb-4">For Eden Garden, use the Saturday-evening pattern but check the current listing for the exact start because sources conflict. For Bambu Huts, plan around a Sunday session beginning at about 13:00 and running till late, while allowing for listing variation later in the afternoon.</p>
+<p class="text-slate-700 leading-relaxed mb-4">A venue missing from the weekday grid was not confirmed here as a current recurring party; that is deliberate. For Eden Garden, use Saturday 21:00–late but check the exact current listing because sources conflict. For Bambu Huts, plan on doors from 12:00 (listed start 14:00), free before 16:00 and paid after, allowing for afternoon variation.</p>
 <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">What is not being claimed</h3>
-<p class="text-slate-700 leading-relaxed mb-4">No live monitoring is claimed. The page stores a last-checked date and links to official organiser or venue pages where opened. Re-verification is manual before republication.</p>
+<p class="text-slate-700 leading-relaxed mb-4">No live monitoring is claimed. The page stores a last-checked date and links to official organiser or venue pages where opened; re-verification is manual before republication.</p>
 </section>
-<h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">The Koh Phangan party month, schematically</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
-<thead><tr style="background:#e88800;color:#fff">
-<th style="padding:10px;text-align:left">Phase</th>
-<th style="padding:10px;text-align:left">Nights</th>
-<th style="padding:10px;text-align:left">Island feel</th>
-</tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Full Moon week</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Full Moon Party + satellite events</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Peak crowds, prices and energy; book everything early</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Mid-cycle</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Half Moon, jungle parties</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Resident-led nights, calmer transport</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Pre-moon quiet</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Beach clubs, wellness evenings</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Island at its sleepiest; best prices</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Buddhist observances</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Quieter nights, early closes</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Temple calendar pauses alcohol sales</td></tr>
-</tbody></table></div>
 <section class="faq-section">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Frequently Asked Questions</h2>
 <details class="faq-details"><summary><span class="faq-q-text">How far ahead is the Full Moon schedule published?</span></summary><div class="faq-answer"><p>Organisers publish dates in seasonal batches, roughly a few months ahead, and occasionally shift a night. Confirm the date close to your trip before locking travel.</p></div></details>

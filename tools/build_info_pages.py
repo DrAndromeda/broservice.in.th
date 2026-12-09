@@ -59,32 +59,35 @@ UI = {
                temporarily_closed="Temporarily closed", permanently_closed="Permanently closed", renamed="Renamed",
                not_confirmed="Schedule not confirmed — check the venue's official announcements.", last_checked="Last checked",
                weekly_t="Weekly party schedule", venues_t="Party venues", festivals_t="Major parties & festivals", east_t="East Coast weekends: Haad Yuan & Haad Wai Nam", access_t="Getting there",
-               maps_l="Map", official_l="Official page", entry_l="Entry", music_l="Music", area_l="Area", days_l="Days", time_l="Time",
-               today_l="Today", empty_day="No regular party listed") ,
+               maps_l="Map", official_l="Official page", entry_l="Entry", music_l="Music", area_l="Area", days_l="Days", time_l="Time", day_l="Day", venue_l="Venue",
+               today_l="Today", empty_day="No regular party listed", reviews_l="What visitors say", next_l="Tomorrow",
+               weekly_glance="Weekly schedule at a glance", venues_glance="All places at a glance", month_scheme="Party month scheme") ,
     "ru": dict(hub="Инфо-хаб", direct="Краткий ответ", faq="Частые вопросы", table="Сравнение", related="Связанные руководства", toc="На этой странице",
                regular="Регулярно", occasional="Иногда", seasonal="Сезонно", unconfirmed="Не подтверждено",
                verified_active="Подтверждено: работает", event_confirmed="Событие подтверждено", schedule_unconfirmed="Расписание не подтверждено", needs_verification="Требуется проверка",
                temporarily_closed="Временно закрыто", permanently_closed="Закрыто", renamed="Переименовано",
                not_confirmed="Расписание не подтверждено — проверяйте официальные анонсы заведения.", last_checked="Проверено",
                weekly_t="Расписание вечеринок по дням недели", venues_t="Площадки и заведения", festivals_t="Крупные вечеринки и фестивали", east_t="Выходные на восточном побережье: Haad Yuan и Haad Wai Nam", access_t="Как добраться",
-               maps_l="Карта", official_l="Официальная страница", entry_l="Вход", music_l="Музыка", area_l="Район", days_l="Дни", time_l="Время",
-               today_l="Сегодня", empty_day="Регулярных вечеринок не заявлено"),
+               maps_l="Карта", official_l="Официальная страница", entry_l="Вход", music_l="Музыка", area_l="Район", days_l="Дни", time_l="Время", day_l="День", venue_l="Место",
+               today_l="Сегодня", empty_day="Регулярных вечеринок не заявлено", reviews_l="Что говорят гости", next_l="Завтра",
+               weekly_glance="Недельное расписание — одним взглядом", venues_glance="Все места одним списком", month_scheme="Схема месяца вечеринок"),
     "th": dict(hub="ศูนย์ข้อมูล", direct="คำตอบโดยย่อ", faq="คำถามที่พบบ่อย", table="การเปรียบเทียบ", related="คู่มือที่เกี่ยวข้อง", toc="ในหน้านี้",
                regular="เป็นประจำ", occasional="เป็นครั้งคราว", seasonal="ตามฤดูกาล", unconfirmed="ยังไม่ยืนยัน",
                verified_active="ยืนยันว่าเปิดอยู่", event_confirmed="ยืนยันอีเวนต์แล้ว", schedule_unconfirmed="ยังไม่ยืนยันตาราง", needs_verification="ต้องตรวจสอบ",
                temporarily_closed="ปิดชั่วคราว", permanently_closed="ปิดถาวร", renamed="เปลี่ยนชื่อแล้ว",
                not_confirmed="ตารางยังไม่ได้รับการยืนยัน — ตรวจสอบประกาศอย่างเป็นทางการของสถานที่.", last_checked="ตรวจสอบล่าสุด",
                weekly_t="ตารางปาร์ตี้รายสัปดาห์", venues_t="สถานที่จัดปาร์ตี้", festivals_t="ปาร์ตี้และเทศกาลใหญ่", east_t="สุดสัปดาห์ชายฝั่งตะวันออก: Haad Yuan และ Haad Wai Nam", access_t="การเดินทาง",
-               maps_l="แผนที่", official_l="เพจทางการ", entry_l="ค่าเข้า", music_l="ดนตรี", area_l="พื้นที่", days_l="วัน", time_l="เวลา",
-               today_l="วันนี้", empty_day="ไม่มีปาร์ตี้ประจำที่ประกาศไว้"),
+               maps_l="แผนที่", official_l="เพจทางการ", entry_l="ค่าเข้า", music_l="ดนตรี", area_l="พื้นที่", days_l="วัน", time_l="เวลา", day_l="วัน", venue_l="สถานที่",
+               today_l="วันนี้", empty_day="ไม่มีปาร์ตี้ประจำที่ประกาศไว้", reviews_l="ผู้มาเยือนพูดว่าอย่างไร", next_l="พรุ่งนี้",
+               weekly_glance="ตารางรายสัปดาห์โดยสรุป", venues_glance="สถานที่ทั้งหมดโดยสรุป", month_scheme="แผนภาพเดือนปาร์ตี้"),
     "he": dict(hub="מרכז מידע", direct="תשובה קצרה", faq="שאלות נפוצות", table="השוואה", related="מדריכים קשורים", toc="בעמוד זה",
                regular="קבוע", occasional="מזדמן", seasonal="עונתי", unconfirmed="לא אושר",
                verified_active="אומת כפעיל", event_confirmed="האירוע אושר", schedule_unconfirmed="הלוח לא אושר", needs_verification="דורש אימות",
                temporarily_closed="סגור זמנית", permanently_closed="סגור", renamed="שונה שם",
                not_confirmed="הלוח לא אושר — בדקו את ההכרזות הרשמיות של המקום.", last_checked="נבדק לאחרונה",
                weekly_t="לוח מסיבות שבועי", venues_t="מקומות למסיבות", festivals_t="מסיבות ופסטיבלים מרכזיים", east_t="סופי שבוע בחוף המזרחי: Haad Yuan ו-Haad Wai Nam", access_t="איך מגיעים",
-               maps_l="מפה", official_l="הדף הרשמי", entry_l="כניסה", music_l="מוזיקה", area_l="אזור", days_l="ימים", time_l="שעה",
-               today_l="היום", empty_day="לא רשומה מסיבה קבועה"),
+               maps_l="מפה", official_l="הדף הרשמי", entry_l="כניסה", music_l="מוזיקה", area_l="אזור", days_l="ימים", time_l="שעה", day_l="יום", venue_l="מקום",
+               today_l="היום", empty_day="לא רשומה מסיבה קבועה", reviews_l="מה אומרים המבקרים", next_l="מחר"),
 }
 # Map internal evidence statuses onto the fact-check taxonomy for display.
 STATUS_ALIAS = {
@@ -114,13 +117,152 @@ def display_status(status):
     return STATUS_ALIAS.get(status, status or "schedule_unconfirmed")
 
 
-def render_weekly(data, lang):
+
+def _ps_day_items(days):
+    out = {}
+    for k in DAY_KEYS:
+        items = []
+        for it in days.get(k, []):
+            st = display_status(it.get("status", "schedule_unconfirmed"))
+            if st in CLOSED_STATUSES:
+                continue
+            items.append((it, st))
+        out[k] = items
+    return out
+
+
+def _ps_maps_link(ui, url):
+    return f' <a class="psv-map-inline" href="{esc(url)}" target="_blank" rel="noopener">\U0001F5FA {esc(ui["maps_l"])}</a>'
+
+
+def render_ps_week_table(data, lang):
+    ws = data.get("weekly_schedule")
+    if not ws:
+        return []
+    ui = UI[lang]; names = DAY_NAMES[lang]; by_day = _ps_day_items(ws.get("days", {}))
+    out = ['<h3 class="psv-subh">' + esc(ui.get("weekly_glance", "Weekly schedule")) + '</h3>']
+    out.append(f'<p class="text-slate-700 leading-relaxed mb-3">{esc(ws.get("at_a_glance", ""))}</p>')
+    out.append('<div class="psv-table-wrap"><table class="psv-table psv-week-table"><thead><tr>'
+               f'<th>{esc(ui["day_l"])}</th><th>{esc(ui["venue_l"])}</th><th>{esc(ui["time_l"])}</th></tr></thead><tbody>')
+    for k, nm in zip(DAY_KEYS, names):
+        items = by_day.get(k, [])
+        if not items:
+            out.append(f'<tr><td class="psv-daycell">{esc(nm)}</td><td colspan="2" class="psv-empty">{esc(ui["empty_day"])}</td></tr>')
+            continue
+        for i, (it, st) in enumerate(items):
+            daycell = f'<td class="psv-daycell" rowspan="{len(items)}">{esc(nm)}</td>' if i == 0 else ''
+            cell = esc(it.get("venue", "")) + (f' — {esc(it["format"])}' if it.get("format") else '')
+            cell += f' <span class="ps-badge ps-badge--{esc(st)}">{esc(status_label(ui, st))}</span>'
+            if it.get("maps_url"):
+                cell += _ps_maps_link(ui, it["maps_url"])
+            out.append(f'<tr>{daycell}<td class="psv-week-venue">{cell}</td><td class="psv-week-time">{esc(it.get("time", ""))}</td></tr>')
+    out.append('</tbody></table></div>')
+    return out
+
+
+def render_ps_venues_table(data, lang):
+    items = data.get("venues") or []
+    if not items:
+        return []
+    ui = UI[lang]
+    out = ['<h3 class="psv-subh">' + esc(ui.get("venues_glance", "All places")) + '</h3>']
+    out.append('<div class="psv-table-wrap"><table class="psv-table psv-venues-table"><thead><tr>'
+               f'<th>{esc(ui["venue_l"])}</th><th>{esc(ui["area_l"])}</th><th>{esc(ui["days_l"])}</th><th>{esc(ui["time_l"])}</th></tr></thead><tbody>')
+    for it in items:
+        st = display_status(it.get("status", "schedule_unconfirmed"))
+        if st in CLOSED_STATUSES and not it.get("historical"):
+            continue
+        tt = it.get("time") or "—"
+        if it.get("end_time"):
+            tt = f"{tt}–{it['end_time']}"
+        name = esc(it.get("name", ""))
+        if it.get("maps_url"):
+            name += _ps_maps_link(ui, it["maps_url"])
+        out.append(f'<tr><td>{name} <span class="ps-badge ps-badge--{esc(st)}">{esc(status_label(ui, st))}</span></td>'
+                   f'<td>{esc(it.get("area", ""))}</td><td>{esc(it.get("days", ""))}</td><td>{esc(tt)}</td></tr>')
+    out.append('</tbody></table></div>')
+    return out
+
+
+def render_ps_month_diagram(data, lang):
+    tb = data.get("table") or {}
+    rows = tb.get("rows") or []
+    if not rows:
+        return []
+    ui = UI[lang]
+    out = ['<div class="psv-month-diagram" role="img" aria-label="' + esc(ui.get("month_scheme", "Party month")) + '">']
+    for i, row in enumerate(rows):
+        if i:
+            out.append('<div class="psv-month-arrow" aria-hidden="true">→</div>')
+        out.append(f'<div class="psv-month-box"><div class="psv-month-title">{esc(row[0] if len(row)>0 else "")}</div>'
+                   f'<div class="psv-month-nights">{esc(row[1] if len(row)>1 else "")}</div><div class="psv-month-feel">{esc(row[2] if len(row)>2 else "")}</div></div>')
+    out.append('</div>')
+    return out
+
+def render_weekly(data, lang, v2=False):
     ws = data.get("weekly_schedule")
     if not ws:
         return []
     ui = UI[lang]
     names = DAY_NAMES[lang]
     days = ws.get("days", {})
+    if v2:
+        out = ['<section id="ps-weekly" class="ps-weekly ps-v2-week">']
+        out.append(f'<h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">{esc(ui["weekly_t"])}</h2>')
+        if ws.get("intro"):
+            out.append(f'<p class="text-slate-700 leading-relaxed mb-4">{esc(ws["intro"])}</p>')
+        # READABILITY (Kim 2026-12-10): open tables, no hidden-behind-click days
+        out.extend(render_ps_week_table(data, lang))
+        out.extend(render_ps_venues_table(data, lang))
+        out.extend(render_ps_month_diagram(data, lang))
+        if ws.get("note"):
+            out.append(f'<p class="text-slate-700 leading-relaxed mt-3">{esc(ws["note"])}</p>')
+        _any_unc = any(st in ("schedule_unconfirmed", "needs_verification", "unconfirmed")
+                       for _items in _ps_day_items(ws.get("days", {})).values() for _it, st in _items)
+        if _any_unc:
+            out.append(f'<p class="ps-note">{esc(ui["not_confirmed"])}</p>')
+        out.append("</section>")
+        return out
+        out.append('<nav class="psv-week-chips" aria-label="' + esc(ui["weekly_t"]) + '">')
+        for k, nm in zip(DAY_KEYS, names):
+            out.append(f'<a class="psv-chip" data-psv-chip="{esc(k)}" href="#psv-{k}">{esc(nm)}</a>')
+        out.append("</nav>")
+        any_unconfirmed = False
+        for k, nm in zip(DAY_KEYS, names):
+            items = []
+            for it in days.get(k, []):
+                st = display_status(it.get("status", "schedule_unconfirmed"))
+                if st in CLOSED_STATUSES:
+                    continue
+                if st in ("schedule_unconfirmed", "needs_verification", "unconfirmed"):
+                    any_unconfirmed = True
+                items.append((it, st))
+            out.append(f'<details class="psv-day" id="psv-{k}" data-day="{k}">')
+            out.append(f'<summary><span>{esc(nm)}</span><span class="psv-count">{len(items)}</span><span class="psv-today-badge" hidden> · {esc(ui["today_l"])}</span></summary>')
+            if not items:
+                out.append(f'<p class="ps-empty">{esc(ui["empty_day"])}</p>')
+            else:
+                out.append('<ul class="ps-day-list">')
+                for it, st in items:
+                    out.append('<li class="ps-day-item">')
+                    out.append(f'<span class="ps-venue">{esc(it.get("venue", ""))}</span>')
+                    if it.get("time"):
+                        out.append(f' <span class="ps-time">{esc(it["time"])}</span>')
+                    if it.get("format"):
+                        out.append(f'<span class="ps-format">{esc(it["format"])}</span>')
+                    out.append(f'<span class="ps-badge ps-badge--{esc(st)}">{esc(status_label(ui, st))}</span>')
+                    if it.get("maps_url"):
+                        out.append(f' <a class="ps-map-link" href="{esc(it["maps_url"])}" target="_blank" rel="noopener">{esc(ui["maps_l"])}</a>')
+                    out.append("</li>")
+                out.append("</ul>")
+            out.append("</details>")
+        if any_unconfirmed:
+            out.append(f'<p class="ps-note">{esc(ui["not_confirmed"])}</p>')
+        if ws.get("note"):
+            out.append(f'<p class="text-slate-700 leading-relaxed mt-3">{esc(ws["note"])}</p>')
+        out.append('<script>(function(){try{var keys=["sun","mon","tue","wed","thu","fri","sat"];var ti=new Date().getDay();var today=keys[ti];var next=keys[(ti+1)%7];document.querySelectorAll(".psv-day").forEach(function(el){var d=el.getAttribute("data-day");if(d===today||d===next)el.open=true;if(d===today){el.classList.add("is-today");var b=el.querySelector(".psv-today-badge");if(b)b.hidden=false;}});document.querySelectorAll("[data-psv-chip]").forEach(function(a){if(a.getAttribute("data-psv-chip")===today)a.classList.add("is-today-chip");a.addEventListener("click",function(){var t=document.getElementById("psv-"+a.getAttribute("data-psv-chip"));if(t)t.open=true;});});}catch(e){}})();</script>')
+        out.append("</section>")
+        return out
     out = ['<section id="ps-weekly" class="ps-weekly">']
     out.append(f'<h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">{esc(ui["weekly_t"])}</h2>')
     if ws.get("intro"):
@@ -167,7 +309,7 @@ def render_weekly(data, lang):
     return out
 
 
-def render_cards(items, lang, anchor, title_key):
+def render_cards(items, lang, anchor, title_key, v2=False):
     if not items:
         return []
     ui = UI[lang]
@@ -184,7 +326,10 @@ def render_cards(items, lang, anchor, title_key):
         out.append('<article class="ps-card">')
         if it.get("image"):
             im = it["image"]
-            out.append(f'<img class="ps-card-img" src="{esc(im["src"])}" alt="{esc(im.get("alt", it.get("name", "")))}" loading="lazy">')
+            if v2:
+                out.append(render_picture(im, css_class="psv-card-img"))
+            else:
+                out.append(f'<img class="ps-card-img" src="{esc(im["src"])}" alt="{esc(im.get("alt", it.get("name", "")))}" loading="lazy">')
         out.append(f'<h3 class="ps-card-name">{esc(it.get("name", ""))}</h3>')
         out.append(f'<span class="ps-badge ps-badge--{esc(st)}">{esc(status_label(ui, st))}</span>')
         if it.get("desc"):
@@ -206,10 +351,25 @@ def render_cards(items, lang, anchor, title_key):
         if it.get("checked"):
             meta.append((ui["last_checked"], it["checked"]))
         if meta:
-            out.append('<ul class="ps-meta">')
-            for lab, val in meta:
-                out.append(f'<li><span class="ps-meta-label">{esc(lab)}:</span> {esc(val)}</li>')
-            out.append("</ul>")
+            if v2:
+                out.append('<p class="psv-meta">' + " · ".join(f'<span class="ps-meta-label">{esc(lab)}:</span> {esc(val)}' for lab, val in meta) + "</p>")
+            else:
+                out.append('<ul class="ps-meta">')
+                for lab, val in meta:
+                    out.append(f'<li><span class="ps-meta-label">{esc(lab)}:</span> {esc(val)}</li>')
+                out.append("</ul>")
+        if v2 and it.get("reviews"):
+            out.append('<details class="psv-reviews">')
+            out.append(f'<summary>{esc(ui.get("reviews_l", "Reviews"))} ({len(it["reviews"])})</summary>')
+            for rev in it["reviews"]:
+                source = esc(rev.get("source", ""))
+                date = esc(rev.get("date", ""))
+                attribution = " · ".join(x for x in [source, date] if x)
+                out.append(f'<blockquote><p>“{esc(rev.get("text", ""))}”</p>')
+                if attribution:
+                    out.append(f'<cite>{attribution}</cite>')
+                out.append("</blockquote>")
+            out.append("</details>")
         links = []
         if it.get("maps_url"):
             links.append(f'<a href="{esc(it["maps_url"])}" target="_blank" rel="noopener">{esc(ui["maps_l"])}</a>')
@@ -260,7 +420,7 @@ def _pic_srcs(im):
 
 def render_picture(im, css_class="", loading="lazy", eager=False):
     webp, jpg = _pic_srcs(im)
-    q = f"?v={PS_VISUAL_VERSION}" if webp.startswith("../../assets/") else ""
+    q = f"?v={PS_VISUAL_VERSION}" if re.match(r"^(\.\./)+assets/", webp) else ""
     alt = esc(im.get("alt", ""))
     cls = f' class="{esc(css_class)}"' if css_class else ""
     fetch = ' fetchpriority="high"' if eager else ""
@@ -391,6 +551,61 @@ def main_words(doc, lang=None):
     return len(text.split())
 
 
+PS_V2_CSS = """<style>
+.psv-week-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.psv-chip{font-size:.82rem;font-weight:800;padding:7px 12px;border-radius:999px;background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0;text-decoration:none}
+.psv-chip.is-today-chip{background:#e88800;color:#fff;border-color:#e88800}
+.psv-day{border:1px solid #e2e8f0;border-radius:10px;margin:0 0 8px;background:#fff;overflow:hidden}
+.psv-day>summary{display:flex;align-items:center;gap:8px;cursor:pointer;font-weight:800;color:#0f172a;padding:10px 12px;list-style:none}
+.psv-day>summary::-webkit-details-marker{display:none}
+.psv-day>summary:before{content:'▸';color:#e88800;font-size:1rem}
+.psv-day[open]>summary:before{content:'▾'}
+.psv-day.is-today{border-color:#e88800;box-shadow:0 0 0 2px rgba(232,136,0,.18)}
+.psv-count{display:inline-flex;align-items:center;justify-content:center;min-width:1.55rem;height:1.55rem;padding:0 .4rem;border-radius:999px;background:#f1f5f9;color:#475569;font-size:.82rem;font-weight:800}
+.psv-today-badge{color:#c47000;font-size:.82rem;font-weight:800}
+.psv-day .ps-day-list{padding:0 12px 10px}
+.psv-card-img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin:0 0 10px;display:block}
+#content .psv-meta{margin:6px 0 2px;font-size:.76rem;color:#334155;line-height:1.35}
+.psv-meta .ps-meta-label{color:#64748b;font-weight:800}
+.psv-reviews{margin:8px 0 2px;padding:8px 10px;background:#fff7ed;border:1px solid #fed7aa;border-radius:10px}
+.psv-reviews>summary{font-weight:800;color:#9a3412;cursor:pointer;font-size:.85rem}
+.psv-reviews blockquote{margin:8px 0 0;padding:0}
+.psv-reviews blockquote:last-child{margin-bottom:0}
+.psv-reviews p{margin:0;color:#7c2d12;font-size:.85rem;line-height:1.4}
+.psv-reviews cite{display:block;margin-top:3px;color:#9a3412;font-size:.78rem;font-style:normal;font-weight:700}
+.psv-table-wrap{overflow-x:auto}
+.psv-table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.psv-table th{background:#e88800;color:#fff;padding:10px;text-align:left}
+.psv-table td{padding:9px 10px;border-top:1px solid #f1f5f9}
+.ps-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(min-width:821px){.ps-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.ps-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.psv-meta{font-size:.72rem}}
+.ps-card-desc{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.psv-subh{font-size:1.05rem;font-weight:800;color:#0f172a;margin:18px 0 8px}
+.psv-week-table td,.psv-venues-table td{vertical-align:top}
+.psv-daycell{font-weight:800;color:#065f46;background:#ecfdf5;white-space:nowrap;width:1%}
+.psv-empty{color:#64748b;font-style:italic}
+.psv-week-venue{line-height:1.45}
+.psv-week-time{white-space:nowrap;color:#334155}
+.psv-map-inline{font-size:.8rem;font-weight:700;color:#0369a1;text-decoration:none;white-space:nowrap}
+.psv-month-diagram{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:14px 0 4px}
+.psv-month-box{flex:1 1 150px;background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:10px 12px}
+.psv-month-title{font-weight:900;color:#9a3412;font-size:.9rem}
+.psv-month-nights{font-size:.82rem;font-weight:700;color:#431407;margin:3px 0}
+.psv-month-feel{font-size:.8rem;color:#7c2d12;line-height:1.35}
+.psv-month-arrow{align-self:center;font-weight:900;color:#c47000;font-size:1.1rem}
+.ps-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.ps-gallery-item{margin:0}
+.ps-gallery-img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;border-radius:10px;display:block}
+@media(max-width:700px){.ps-gallery{grid-template-columns:1fr}.psv-week-time{white-space:normal}.psv-month-arrow{transform:rotate(90deg);width:100%;text-align:center}}
+/* scoped heading fix for party-schedule v2: template inline CSS sets h1/h2/h3 font-weight:normal AFTER Tailwind utilities; no CDN on this page */
+article h1{font-weight:900!important;letter-spacing:-.02em}
+article h2{font-weight:800!important}
+article h3{font-weight:700!important}
+
+</style>"""
+
+
 def render_article(data, lang, rel):
     ui = UI[lang]
     out = ['<div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">']
@@ -422,13 +637,30 @@ def render_article(data, lang, rel):
         out.append("</ul></nav>")
     # party-schedule visual gallery: schematic month map right after TOC, before the weekly grid
     if _is_ps:
+        out.append(PS_V2_CSS)
         out.extend(render_ps_gallery(data))
     # party-schedule style extended blocks (optional; backward compatible)
-    out.extend(render_weekly(data, lang))
-    out.extend(render_cards(data.get("venues"), lang, "ps-venues", "venues_t"))
-    out.extend(render_cards(data.get("festivals"), lang, "ps-festivals", "festivals_t"))
-    out.extend(render_east(data, lang))
-    if data.get("calendar_note"):
+    out.extend(render_weekly(data, lang, v2=_is_ps))
+    out.extend(render_cards(data.get("venues"), lang, "ps-venues", "venues_t", v2=_is_ps))
+    out.extend(render_cards(data.get("festivals"), lang, "ps-festivals", "festivals_t", v2=_is_ps))
+    if _is_ps:
+        out.extend(render_east(data, lang))
+        if data.get("calendar_note"):
+            out.append(f'<p class="ps-note ps-cal-note">{esc(data["calendar_note"])}</p>')
+        _v2_table = data.get("table")
+        if _v2_table:
+            out.append(f'<section id="ps-prices"><h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">{esc(_v2_table.get("caption") or ui["table"])}</h2>')
+            out.append('<div class="psv-table-wrap"><table class="psv-table">')
+            out.append('<thead><tr>')
+            for h in _v2_table["head"]:
+                out.append(f'<th>{esc(h)}</th>')
+            out.append("</tr></thead><tbody>")
+            for row in _v2_table["rows"]:
+                out.append("<tr>" + "".join(f'<td>{esc(c)}</td>' for c in row) + "</tr>")
+            out.append("</tbody></table></div></section>")
+    else:
+        out.extend(render_east(data, lang))
+    if not _is_ps and data.get("calendar_note"):
         out.append(f'<p class="ps-note ps-cal-note">{esc(data["calendar_note"])}</p>')
     img_i = 0
     images = data.get("images", [])
@@ -456,7 +688,7 @@ def render_article(data, lang, rel):
     if _is_ps and data.get("gallery"):
         # gallery already rendered after TOC; monthly schematic table follows sections (existing order preserved)
         pass
-    if table:
+    if table and not _is_ps:
         out.append(f'<h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">{esc(table.get("caption") or ui["table"])}</h2>')
         out.append('<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">')
         out.append('<thead><tr style="background:#e88800;color:#fff">')
@@ -749,6 +981,9 @@ def rebuild(rel, data):
     # normalise language switch inside header: keep as-is (chrome has its own links)
     doc = head + header + "\n<main id=\"content\">\n" + render_article(data, lang, rel) + "\n</main>\n" + footer
     doc = normalize_relative_links(doc, rel)
+    _tw_cfg = "<script>tailwind.config = { corePlugins: { preflight: false } };</script>"
+    if "cdn.tailwindcss.com" in doc and "preflight: false" not in doc:
+        doc = doc.replace('<script src="https://cdn.tailwindcss.com/"></script>', '<script src="https://cdn.tailwindcss.com/"></script>\n' + _tw_cfg, 1)
     if not doc.rstrip().endswith("</html>"):
         doc = doc.rstrip() + "\n</html>\n"
     return doc
