@@ -8,3 +8,11 @@
    stylesheet order. Remove together with `bs-container-fix.css` links once the
    Tailwind CDN is dropped or .container renamed. */
 body .container.container { max-width: 960px; }
+
+/* BroService — main background pin (2026-12-10, Kim: TH/RU/HE service pages
+   unreadable black-on-dark). On RU/HE/TH pages <main> has no id, so the
+   light #content{background:var(--bg)} rule from the tpl stylesheets never
+   matches and dark body text sits on the dark body background. Paint every
+   <main> with the design background; EN pages already get it via #content,
+   this rule is a no-op for them. */
+main { background: var(--bg, #edeef0); }
