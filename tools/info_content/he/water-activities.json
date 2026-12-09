@@ -146,12 +146,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/chaloklum-loc.webp",
+   "src": "../../../assets/images/chaloklum-loc.webp",
    "alt": "סירות מזח Chaloklum בקו פננגן",
    "caption": "מזח Chaloklum — ימי סירה לחוף המזרחי מתחילים כאן."
   },
   {
-   "src": "../../assets/images/haad-rin-loc.webp",
+   "src": "../../../assets/images/haad-rin-loc.webp",
    "alt": "ים Haad Rin בקו פננגן",
    "caption": "Haad Rin — סירות צלילה ולילות מסיבה חולקים את אותו מזח."
   }

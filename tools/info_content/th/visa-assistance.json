@@ -161,12 +161,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/thong-sala-loc.webp",
+   "src": "../../../assets/images/thong-sala-loc.webp",
    "alt": "พื้นที่ท่าเรือท้องศาลา เกาะพะงัน",
    "caption": "ท้องศาลา — วางแผนเยือนตรวจคนเข้าเมืองและธนาคารรอบเช้าวันธรรมดา"
   },
   {
-   "src": "../../assets/images/phone-repair.webp",
+   "src": "../../../assets/images/phone-repair.webp",
    "alt": "นักเดินทางจัดเอกสารและสำเนาพาสปอร์ต",
    "caption": "ถ่ายภาพตราประทับและใบเสร็จทุกใบ — สำเนาดิจิทัลประหยัดทริปล่ม"
   }

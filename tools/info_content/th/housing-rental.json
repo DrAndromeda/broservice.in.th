@@ -167,12 +167,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/property-rental.webp",
+   "src": "../../../assets/images/property-rental.webp",
    "alt": "บ้านพร้อมให้เช่าบนเกาะพะงัน",
    "caption": "ไปดูด้วยตนเองเมื่อทำได้และถ่ายรูปสภาพตอนส่งมอบ"
   },
   {
-   "src": "../../assets/images/srithanu-loc.webp",
+   "src": "../../../assets/images/srithanu-loc.webp",
    "alt": "พื้นที่ศรีธนูบนฝั่งตะวันตกของเกาะพะงัน",
    "caption": "ศรีธนู — การใช้ชีวิตชายฝั่งเงียบพร้อมวัฒนธรรมคาเฟ่และโยคะที่แข็งแกร่ง"
   }

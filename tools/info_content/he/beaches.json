@@ -92,7 +92,7 @@
   {"href": "../parties/", "label": "מסיבות ב-Haad Rin ומעבר"}
  ],
  "images": [
-  {"src": "../../assets/images/haad-rin-loc.webp", "alt": "חוף Haad Rin בקו פננגן", "caption": "Haad Rin — חוף המסיבות של האי בדרום-מזרח."},
-  {"src": "../../assets/images/chaloklum-loc.webp", "alt": "מפרץ Chaloklum בצפון קו פננגן", "caption": "Chaloklum בצפון — מים רדודים רגועים וקצב כפר דייגים."}
+  {"src": "../../../assets/images/haad-rin-loc.webp", "alt": "חוף Haad Rin בקו פננגן", "caption": "Haad Rin — חוף המסיבות של האי בדרום-מזרח."},
+  {"src": "../../../assets/images/chaloklum-loc.webp", "alt": "מפרץ Chaloklum בצפון קו פננגן", "caption": "Chaloklum בצפון — מים רדודים רגועים וקצב כפר דייגים."}
  ]
 }

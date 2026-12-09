@@ -146,12 +146,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/chaloklum-loc.webp",
+   "src": "../../../assets/images/chaloklum-loc.webp",
    "alt": "Лодки пирса Чалоклум Ко Панган",
    "caption": "Пирс Чалоклума — лодочные дни на восточное побережье начинаются здесь."
   },
   {
-   "src": "../../assets/images/haad-rin-loc.webp",
+   "src": "../../../assets/images/haad-rin-loc.webp",
    "alt": "Море Хаадрин Ко Панган",
    "caption": "Хаадрин — дайв-лодки и вечеринки делят один пирс."
   }

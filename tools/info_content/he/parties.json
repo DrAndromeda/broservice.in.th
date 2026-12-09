@@ -88,6 +88,6 @@
   {"href": "../ferries/", "label": "סירות בלילות מסיבה"}
  ],
  "images": [
-  {"src": "../../assets/images/haad-rin-loc.webp", "alt": "חוף Haad Rin בקו פננגן, מקום מסיבה", "caption": "Haad Rin Nok — ביתה של מסיבת הירח המלא."}
+  {"src": "../../../assets/images/haad-rin-loc.webp", "alt": "חוף Haad Rin בקו פננגן, מקום מסיבה", "caption": "Haad Rin Nok — ביתה של מסיבת הירח המלא."}
  ]
 }

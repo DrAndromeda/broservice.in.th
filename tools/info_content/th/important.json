@@ -162,12 +162,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/thong-sala-loc.webp",
+   "src": "../../../assets/images/thong-sala-loc.webp",
    "alt": "แยกหลักท้องศาลาบนเกาะพะงัน",
    "caption": "ท้องศาลา — โรงพยาบาล, สำนักงานตรวจคนเข้าเมือง และบริการในศูนย์กลางปฏิบัติแห่งเดียว"
   },
   {
-   "src": "../../assets/images/haad-rin-loc.webp",
+   "src": "../../../assets/images/haad-rin-loc.webp",
    "alt": "ชายหาดหาดริ้นในเวลากลางวันบนเกาะพะงัน",
    "caption": "หาดริ้น (Haad Rin) สงบในเวลากลางวัน — คืน Full Moon ต้องการการดูแลเป็นพิเศษ"
   }

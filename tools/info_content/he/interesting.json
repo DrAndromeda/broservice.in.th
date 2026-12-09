@@ -91,6 +91,6 @@
   {"href": "../beaches/", "label": "חופים אזור אחר אזור"}
  ],
  "images": [
-  {"src": "../../assets/images/chaloklum-loc.webp", "alt": "כפר הדיגים Chaloklum בקו פננגן", "caption": "Chaloklum — כפר הדיגים שעדיין פועל על סירות שחר."}
+  {"src": "../../../assets/images/chaloklum-loc.webp", "alt": "כפר הדיגים Chaloklum בקו פננגן", "caption": "Chaloklum — כפר הדיגים שעדיין פועל על סירות שחר."}
  ]
 }

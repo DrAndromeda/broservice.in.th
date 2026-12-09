@@ -113,7 +113,7 @@
   {"href": "../ferries/", "label": "בטיחות סירה וחציות עונה קשה"}
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "צומת Thong Sala הראשי בקו פננגן", "caption": "Thong Sala — בית חולים, הגירה ושירותים במרכז מעשי אחד."},
-  {"src": "../../assets/images/haad-rin-loc.webp", "alt": "חוף Haad Rin ביום בקו פננגן", "caption": "Haad Rin רגוע ביום — לילות ירח מלא דורשים זהירות נוספת."}
+  {"src": "../../../assets/images/thong-sala-loc.webp", "alt": "צומת Thong Sala הראשי בקו פננגן", "caption": "Thong Sala — בית חולים, הגירה ושירותים במרכז מעשי אחד."},
+  {"src": "../../../assets/images/haad-rin-loc.webp", "alt": "חוף Haad Rin ביום בקו פננגן", "caption": "Haad Rin רגוע ביום — לילות ירח מלא דורשים זהירות נוספת."}
  ]
 }

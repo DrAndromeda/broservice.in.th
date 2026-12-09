@@ -94,6 +94,6 @@
   {"href": "../contacts/", "label": "אנשי קשר והזמנה"}
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "עיירת השירותים Thong Sala בקו פננגן", "caption": "Thong Sala — צוותים, סדנאות ומרכז תיאום."}
+  {"src": "../../../assets/images/thong-sala-loc.webp", "alt": "עיירת השירותים Thong Sala בקו פננגן", "caption": "Thong Sala — צוותים, סדנאות ומרכז תיאום."}
  ]
 }

@@ -167,12 +167,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/property-rental.webp",
+   "src": "../../../assets/images/property-rental.webp",
    "alt": "בית זמין להשכרה בקו פננגן",
    "caption": "צפו באופן אישי היכן שאפשר וצלמו מצב במסירה."
   },
   {
-   "src": "../../assets/images/srithanu-loc.webp",
+   "src": "../../../assets/images/srithanu-loc.webp",
    "alt": "אזור Srithanu בחוף המערבי של קו פננגן",
    "caption": "Srithanu — מגורים בחוף שקט עם תרבות בתי קפה ויוגה חזקה."
   }

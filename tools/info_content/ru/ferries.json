@@ -161,12 +161,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/thong-sala-loc.webp",
+   "src": "../../../assets/images/thong-sala-loc.webp",
    "alt": "Район пирса Тхонгсала на Ко Пангане",
    "caption": "Тхонгсала — главный пирс прибытия материковых паромов и паромов с Самуи."
   },
   {
-   "src": "../../assets/images/haad-rin-loc.webp",
+   "src": "../../../assets/images/haad-rin-loc.webp",
    "alt": "Скоростные катера у пирса Хаадрин на Ко Пангане",
    "caption": "Скоростные катера Хаадрина ходят главным образом в неделю Full Moon и для трансферов в курорты."
   }

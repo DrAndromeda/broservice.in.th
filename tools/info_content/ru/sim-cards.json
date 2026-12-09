@@ -161,12 +161,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/phone-repair.webp",
+   "src": "../../../assets/images/phone-repair.webp",
    "alt": "Путешественник настраивает SIM-карту телефона на Koh Phangan",
    "caption": "Регистрируйте SIM по паспорту и держите банковские коды на активной линии."
   },
   {
-   "src": "../../assets/images/srithanu-loc.webp",
+   "src": "../../../assets/images/srithanu-loc.webp",
    "alt": "Западная деревня на Koh Phangan с мобильным покрытием",
    "caption": "Тестируйте сигнал в вашем реальном доме — покрытие различается от деревни к деревне."
   }

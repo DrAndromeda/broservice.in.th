@@ -166,12 +166,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/phone-repair.webp",
+   "src": "../../../assets/images/phone-repair.webp",
    "alt": "Прилавок мастерской ремонта телефонов на Koh Phangan",
    "caption": "Делайте резервную копию до ремонта устройств и согласовывайте цену до начала работ."
   },
   {
-   "src": "../../assets/images/thong-sala-loc.webp",
+   "src": "../../../assets/images/thong-sala-loc.webp",
    "alt": "Центр города Тхонгсала на Koh Phangan",
    "caption": "Тхонгсала концентрирует больницу, иммиграцию, банки и услуги."
   }

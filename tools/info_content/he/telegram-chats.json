@@ -93,6 +93,6 @@
   {"href": "../emergency/", "label": "אנשי קשר חירום"}
  ],
  "images": [
-  {"src": "../../assets/images/srithanu-loc.webp", "alt": "קהילת בית קפה ב-Srithanu בקו פננגן", "caption": "בתי הקפה של Srithanu — היכן תוכניות צ'אט הופכות לחברויות אי."}
+  {"src": "../../../assets/images/srithanu-loc.webp", "alt": "קהילת בית קפה ב-Srithanu בקו פננגן", "caption": "בתי הקפה של Srithanu — היכן תוכניות צ'אט הופכות לחברויות אי."}
  ]
 }

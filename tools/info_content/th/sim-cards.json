@@ -161,12 +161,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/phone-repair.webp",
+   "src": "../../../assets/images/phone-repair.webp",
    "alt": "นักเดินทางตั้งซิมโทรศัพท์บนเกาะพะงัน",
    "caption": "ลงทะเบียนซิมด้วยพาสปอร์ตและเก็บรหัสธนาคารบนบรรทัดที่เคลื่อนไหว"
   },
   {
-   "src": "../../assets/images/srithanu-loc.webp",
+   "src": "../../../assets/images/srithanu-loc.webp",
    "alt": "หมู่บ้านฝั่งตะวันตกเกาะพะงันพร้อมสัญญาณมือถือ",
    "caption": "ทดสอบสัญญาณที่บ้านจริงของคุณ — สัญญาณต่างหมู่บ้าน"
   }

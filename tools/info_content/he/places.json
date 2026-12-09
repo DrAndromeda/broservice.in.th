@@ -102,6 +102,6 @@
   {"href": "../taxi/", "label": "הגעה לאתרים: מוניות ונהגים"}
  ],
  "images": [
-  {"src": "../../assets/images/srithanu-loc.webp", "alt": "חוף Srithanu ואזור תצפית בקו פננגן", "caption": "החוף המערבי ליד Srithanu — תצפית Phaeng מעל, חוף שקיעה מתחת."}
+  {"src": "../../../assets/images/srithanu-loc.webp", "alt": "חוף Srithanu ואזור תצפית בקו פננגן", "caption": "החוף המערבי ליד Srithanu — תצפית Phaeng מעל, חוף שקיעה מתחת."}
  ]
 }

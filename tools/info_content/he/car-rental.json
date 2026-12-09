@@ -142,12 +142,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/thong-sala-loc.webp",
+   "src": "../../../assets/images/thong-sala-loc.webp",
    "alt": "אזור הצומת הראשי בתונג סאלה, קו פנגאן",
    "caption": "תונג סאלה היא נקודת האיסוף של רוב חברות השכרת הרכבים – יש לאשר מראש את פרטי החניה והמסירה."
   },
   {
-   "src": "../../assets/images/srithanu-loc.webp",
+   "src": "../../../assets/images/srithanu-loc.webp",
    "alt": "כביש שקט ליד סריתאנו בקופנגן",
    "caption": "הדרכים בחוף המערבי לכיוון סרית'אנו מתגמלות רכבים עם מרווח גחון סביר וצמיגים חדשים."
   }

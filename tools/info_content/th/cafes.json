@@ -152,12 +152,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/srithanu-loc.webp",
+   "src": "../../../assets/images/srithanu-loc.webp",
    "alt": "พื้นที่คาเฟ่ฝั่งตะวันตกสงบใกล้ศรีธนู เกาะพะงัน",
    "caption": "ศรีธนู — คาเฟ่เงียบ, ปลั๊กไฟ และพระอาทิตย์ตกที่จบวันทำงาน"
   },
   {
-   "src": "../../assets/images/chaloklum-loc.webp",
+   "src": "../../../assets/images/chaloklum-loc.webp",
    "alt": "เรือประมงที่โฉลกหลำ ชายฝั่งเหนือเกาะพะงัน",
    "caption": "เรือของโฉลกหลำลงจับได้ที่ร้านอาหารทะเลของมันย่างเดียวกันวันนี้"
   }

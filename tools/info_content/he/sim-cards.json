@@ -161,12 +161,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/phone-repair.webp",
+   "src": "../../../assets/images/phone-repair.webp",
    "alt": "מטייל מגדיר SIM בטלפון בקו פננגן",
    "caption": "רשמו את ה-SIM עם הדרכון ושמרו קודי בנקאות בקו פעיל."
   },
   {
-   "src": "../../assets/images/srithanu-loc.webp",
+   "src": "../../../assets/images/srithanu-loc.webp",
    "alt": "כפר חוף מערבי בקו פננגן עם כיסוי סלולרי",
    "caption": "בדקו אות בביתכם האמיתי — כיסוי משתנה מכפר לכפר."
   }

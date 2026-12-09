@@ -161,12 +161,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/thong-sala-loc.webp",
+   "src": "../../../assets/images/thong-sala-loc.webp",
    "alt": "אזור מזח Thong Sala בקו פננגן",
    "caption": "Thong Sala — תכננו ביקורי הגירה ובנק סביב בוקרי יום חול."
   },
   {
-   "src": "../../assets/images/phone-repair.webp",
+   "src": "../../../assets/images/phone-repair.webp",
    "alt": "מטייל מארגן מסמכים ועותקי דרכון",
    "caption": "צלמו כל חותמת וקבלה — עותקים דיגיטליים חוסכים טיולים כושלים."
   }

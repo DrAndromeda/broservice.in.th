@@ -152,12 +152,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/thong-sala-loc.webp",
+   "src": "../../../assets/images/thong-sala-loc.webp",
    "alt": "ที่จอดรถบนถนนทองศาลา เกาะพะงัน",
    "caption": "ทองศาลาเป็นที่ที่การเช่าสกู๊ตเตอร์ส่วนใหญ่เริ่ม — ถ่ายภาพรถก่อนขับไป"
   },
   {
-   "src": "../../assets/images/chaloklum-loc.webp",
+   "src": "../../../assets/images/chaloklum-loc.webp",
    "alt": "ถนนชายฝั่งใกล้โฉลกหลำ เกาะพะงัน",
    "caption": "ถนนตะวันออกเฉียงเหนือให้รางวัลกับรถที่แข็งแรง ยางใหม่ และเช้าแห้ง"
   }

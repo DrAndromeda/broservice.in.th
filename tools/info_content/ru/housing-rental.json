@@ -167,12 +167,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/property-rental.webp",
+   "src": "../../../assets/images/property-rental.webp",
    "alt": "Дом, сдаваемый в аренду на Ко Пангане",
    "caption": "Осматривайте лично, где возможно, и фотографируйте состояние при передаче."
   },
   {
-   "src": "../../assets/images/srithanu-loc.webp",
+   "src": "../../../assets/images/srithanu-loc.webp",
    "alt": "Район Сритану на западном побережье Ко Пангана",
    "caption": "Сритану — жизнь на тихом берегу с сильной культурой кафе и йоги."
   }

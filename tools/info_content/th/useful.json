@@ -166,12 +166,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/phone-repair.webp",
+   "src": "../../../assets/images/phone-repair.webp",
    "alt": "เคาน์เตอร์ร้านซ่อมโทรศัพท์เกาะพะงัน",
    "caption": "สำรองก่อนซ่อมอุปกรณ์และตกลงราคาก่อนเริ่มงาน"
   },
   {
-   "src": "../../assets/images/thong-sala-loc.webp",
+   "src": "../../../assets/images/thong-sala-loc.webp",
    "alt": "ใจกลางเมืองท้องศาลา เกาะพะงัน",
    "caption": "ท้องศาลารวมโรงพยาบาล, ตรวจคนเข้าเมือง, ธนาคาร และบริการ"
   }

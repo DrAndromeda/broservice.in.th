@@ -166,12 +166,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/phone-repair.webp",
+   "src": "../../../assets/images/phone-repair.webp",
    "alt": "דלפק חנות תיקון טלפונים בקו פננגן",
    "caption": "גיבו לפני תיקוני מכשיר והסכימו על המחיר לפני תחילת העבודה."
   },
   {
-   "src": "../../assets/images/thong-sala-loc.webp",
+   "src": "../../../assets/images/thong-sala-loc.webp",
    "alt": "מרכז העיירה Thong Sala בקו פננגן",
    "caption": "Thong Sala מרכזת בית חולים, הגירה, בנקים ושירותים."
   }

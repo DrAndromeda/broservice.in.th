@@ -152,12 +152,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/thong-sala-loc.webp",
+   "src": "../../../assets/images/thong-sala-loc.webp",
    "alt": "חניית רחוב ב-Thong Sala, קו פננגן",
    "caption": "Thong Sala הוא היכן שרוב השכרות הקטנועים מתחילות — צלמו את האופנוע לפני שאתם רוכבים משם."
   },
   {
-   "src": "../../assets/images/chaloklum-loc.webp",
+   "src": "../../../assets/images/chaloklum-loc.webp",
    "alt": "כביש חוף ליד Chaloklum בקו פננגן",
    "caption": "כבישי הצפון-מזרח מתגמלים אופנוע בריא, צמיגים טריים ובוקר יבש."
   }

@@ -102,7 +102,7 @@
   {"href": "../party-schedule/", "label": "לוח מסיבות ותזמון שבוע שיא"}
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "רחוב ב-Thong Sala, קו פננגן", "caption": "Thong Sala סביב הרציף והצומת הראשי נושא את תנועת הרגליים הכבדה ביותר לעסקים מקומיים."},
-  {"src": "../../assets/images/haad-rin-loc.webp", "alt": "חוף Haad Rin בקו פננגן", "caption": "Haad Rin מתמלא סביב שבוע הירח המלא — חלון הפרסום העמוס ביותר בחודש."}
+  {"src": "../../../assets/images/thong-sala-loc.webp", "alt": "רחוב ב-Thong Sala, קו פננגן", "caption": "Thong Sala סביב הרציף והצומת הראשי נושא את תנועת הרגליים הכבדה ביותר לעסקים מקומיים."},
+  {"src": "../../../assets/images/haad-rin-loc.webp", "alt": "חוף Haad Rin בקו פננגן", "caption": "Haad Rin מתמלא סביב שבוע הירח המלא — חלון הפרסום העמוס ביותר בחודש."}
  ]
 }

@@ -152,12 +152,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/srithanu-loc.webp",
+   "src": "../../../assets/images/srithanu-loc.webp",
    "alt": "Спокойная зона кафе западного побережья рядом с Srithanu, Koh Phangan",
    "caption": "Srithanu — тихие кафе, розетки и закат, завершающий рабочий день."
   },
   {
-   "src": "../../assets/images/chaloklum-loc.webp",
+   "src": "../../../assets/images/chaloklum-loc.webp",
    "alt": "Рыбацкие лодки в Chaloklum на северном побережье Koh Phangan",
    "caption": "Лодки Chaloklum привозят улов, который его рестораны морепродуктов жарят в тот же день."
   }

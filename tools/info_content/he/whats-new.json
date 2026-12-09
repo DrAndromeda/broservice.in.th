@@ -107,6 +107,6 @@
   {"href": "../calendar/", "label": "לוח עונתי"}
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "עדכוני Thong Sala בקו פננגן", "caption": "Thong Sala — היכן שינויי האי מופיעים תחילה."}
+  {"src": "../../../assets/images/thong-sala-loc.webp", "alt": "עדכוני Thong Sala בקו פננגן", "caption": "Thong Sala — היכן שינויי האי מופיעים תחילה."}
  ]
 }

@@ -119,7 +119,7 @@
   {"href": "../housing-rental/", "label": "צרו קשר לגבי השכרות: מה לשלוח תחילה"}
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "Thong Sala בקו פננגן, אזור בסיס BroService", "caption": "מבוססים סביב Thong Sala — מכסים את כל האי בסירה ובכביש."},
-  {"src": "../../assets/images/handyman.webp", "alt": "טכנאי מקומי מתואם דרך BroService בקו פננגן", "caption": "טכנאים, העברות ועזרה דחופה ניתנים לתיאום בהודעה."}
+  {"src": "../../../assets/images/thong-sala-loc.webp", "alt": "Thong Sala בקו פננגן, אזור בסיס BroService", "caption": "מבוססים סביב Thong Sala — מכסים את כל האי בסירה ובכביש."},
+  {"src": "../../../assets/images/handyman.webp", "alt": "טכנאי מקומי מתואם דרך BroService בקו פננגן", "caption": "טכנאים, העברות ועזרה דחופה ניתנים לתיאום בהודעה."}
  ]
 }

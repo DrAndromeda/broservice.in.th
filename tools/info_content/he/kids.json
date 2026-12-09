@@ -136,7 +136,7 @@
   {"href": "../ferries/", "label": "מעבורות לקו פננגן עם ילדים ומטען"}
  ],
  "images": [
-  {"src": "../../assets/images/srithanu-loc.webp", "alt": "חוף Srithanu וכפר בקו פננגן", "caption": "Srithanu — קבוצות קדם־יסודי, בתי קפה וערבי חוף מערבי רגועים מתאימים למשפחות רבות."},
-  {"src": "../../assets/images/chaloklum-loc.webp", "alt": "מפרץ Chaloklum בחוף הצפוני של קו פננגן", "caption": "Chaloklum — מפרץ ארוך עם מים רדודים במזג רגוע, פופולרי למשחק חול."}
+  {"src": "../../../assets/images/srithanu-loc.webp", "alt": "חוף Srithanu וכפר בקו פננגן", "caption": "Srithanu — קבוצות קדם־יסודי, בתי קפה וערבי חוף מערבי רגועים מתאימים למשפחות רבות."},
+  {"src": "../../../assets/images/chaloklum-loc.webp", "alt": "מפרץ Chaloklum בחוף הצפוני של קו פננגן", "caption": "Chaloklum — מפרץ ארוך עם מים רדודים במזג רגוע, פופולרי למשחק חול."}
  ]
 }

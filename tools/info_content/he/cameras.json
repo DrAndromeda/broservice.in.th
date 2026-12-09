@@ -129,7 +129,7 @@
   {"href": "../water-activities/", "label": "פעילויות מים — שחייה, סירות וימי ים"}
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "רציף Thong Sala וטיילת בקו פננגן", "caption": "Thong Sala — נוף רציף החוף המערבי שרוב התושבים בודקים קודם לשמיים ומצב ים."},
-  {"src": "../../assets/images/haad-rin-loc.webp", "alt": "חוף Haad Rin בחוף המזרחי של קו פננגן", "caption": "Haad Rin — מצלמת החוף המזרחי לזריחה, גלישה ומזג אוויר מונסון."}
+  {"src": "../../../assets/images/thong-sala-loc.webp", "alt": "רציף Thong Sala וטיילת בקו פננגן", "caption": "Thong Sala — נוף רציף החוף המערבי שרוב התושבים בודקים קודם לשמיים ומצב ים."},
+  {"src": "../../../assets/images/haad-rin-loc.webp", "alt": "חוף Haad Rin בחוף המזרחי של קו פננגן", "caption": "Haad Rin — מצלמת החוף המזרחי לזריחה, גלישה ומזג אוויר מונסון."}
  ]
 }

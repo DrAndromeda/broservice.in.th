@@ -146,12 +146,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/chaloklum-loc.webp",
+   "src": "../../../assets/images/chaloklum-loc.webp",
    "alt": "เรือท่าเรือโฉลกหลำ เกาะพะงัน",
    "caption": "ท่าเรือโฉลกหลำ — วันเรือไปฝั่งตะวันออกเริ่มที่นี่"
   },
   {
-   "src": "../../assets/images/haad-rin-loc.webp",
+   "src": "../../../assets/images/haad-rin-loc.webp",
    "alt": "ทะเลหาดริ้น เกาะพะงัน",
    "caption": "หาดริ้น — เรือดำน้ำและคืนปาร์ตี้แชร์ท่าเรือเดียวกัน"
   }

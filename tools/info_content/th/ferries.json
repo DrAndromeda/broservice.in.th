@@ -161,12 +161,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/thong-sala-loc.webp",
+   "src": "../../../assets/images/thong-sala-loc.webp",
    "alt": "พื้นที่ท่าเรือท้องศาลาบนเกาะพะงัน",
    "caption": "ท้องศาลา — ท่าเรือขาเข้าหลักสำหรับเรือเฟอร์รี่จากแผ่นดินใหญ่และสมุย"
   },
   {
-   "src": "../../assets/images/haad-rin-loc.webp",
+   "src": "../../../assets/images/haad-rin-loc.webp",
    "alt": "เรือสปีดโบ๊ทใกล้ท่าเรือหาดริ้นบนเกาะพะงัน",
    "caption": "เรือสปีดโบ๊ทหาดริ้นวิ่งเป็นหลักในช่วงสัปดาห์ Full Moon และสำหรับรับส่งรีสอร์ท"
   }

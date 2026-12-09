@@ -161,12 +161,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/thong-sala-loc.webp",
+   "src": "../../../assets/images/thong-sala-loc.webp",
    "alt": "אזור רציף Thong Sala בקו פננגן",
    "caption": "Thong Sala — רציף ההגעה הראשי למעבורות יבשת ו-Samui."
   },
   {
-   "src": "../../assets/images/haad-rin-loc.webp",
+   "src": "../../../assets/images/haad-rin-loc.webp",
    "alt": "סירות מהירות ליד רציף Haad Rin בקו פננגן",
    "caption": "סירות מהירות של Haad Rin רצות בעיקר סביב שבוע ירח מלא ולהעברות אתרי נופש."
   }

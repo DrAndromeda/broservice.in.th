@@ -142,12 +142,12 @@
  ],
  "images": [
   {
-   "src": "../../assets/images/thong-sala-loc.webp",
+   "src": "../../../assets/images/thong-sala-loc.webp",
    "alt": "พื้นที่แยกหลักในท้องศาลา เกาะพะงัน",
    "caption": "ท้องศาลาเป็นจุดรับรถเช่าส่วนใหญ่ — ยืนยันรายละเอียดการจอดและการส่งมอบล่วงหน้า"
   },
   {
-   "src": "../../assets/images/srithanu-loc.webp",
+   "src": "../../../assets/images/srithanu-loc.webp",
    "alt": "ถนนเงียบ ๆ ใกล้ศรีธนู เกาะพะงัน",
    "caption": "ทางเลนชายฝั่งตะวันตกไปศรีธนูให้รางวัลความสูงใต้ท้องรถที่ดีและยางใหม่"
   }

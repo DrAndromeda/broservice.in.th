@@ -129,7 +129,7 @@
   {"href": "../water-activities/", "label": "Активности на воде — купание, лодки и морские дни"}
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "Пирс Thong Sala и набережная на Koh Phangan", "caption": "Thong Sala — вид с западного пирса, который большинство жителей проверяет первым ради неба и состояния моря."},
-  {"src": "../../assets/images/haad-rin-loc.webp", "alt": "Пляж Haad Rin на восточном побережье Koh Phangan", "caption": "Haad Rin — камера восточного побережья для рассвета, прибоя и муссонной погоды."}
+  {"src": "../../../assets/images/thong-sala-loc.webp", "alt": "Пирс Thong Sala и набережная на Koh Phangan", "caption": "Thong Sala — вид с западного пирса, который большинство жителей проверяет первым ради неба и состояния моря."},
+  {"src": "../../../assets/images/haad-rin-loc.webp", "alt": "Пляж Haad Rin на восточном побережье Koh Phangan", "caption": "Haad Rin — камера восточного побережья для рассвета, прибоя и муссонной погоды."}
  ]
 }

@@ -102,7 +102,7 @@
   {"href": "../party-schedule/", "label": "Календарь вечеринок и тайминг пиковых недель"}
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "Улица в Thong Sala, Koh Phangan", "caption": "Thong Sala вокруг пирса и главного перекрёстка несёт самый плотный пешеходный трафик для локальных бизнесов."},
-  {"src": "../../assets/images/haad-rin-loc.webp", "alt": "Набережная Haad Rin на Koh Phangan", "caption": "Haad Rin заполняется в неделю Full Moon — самое загруженное рекламное окно месяца."}
+  {"src": "../../../assets/images/thong-sala-loc.webp", "alt": "Улица в Thong Sala, Koh Phangan", "caption": "Thong Sala вокруг пирса и главного перекрёстка несёт самый плотный пешеходный трафик для локальных бизнесов."},
+  {"src": "../../../assets/images/haad-rin-loc.webp", "alt": "Набережная Haad Rin на Koh Phangan", "caption": "Haad Rin заполняется в неделю Full Moon — самое загруженное рекламное окно месяца."}
  ]
 }

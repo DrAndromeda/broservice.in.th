@@ -155,7 +155,7 @@
   ],
   "images": [
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/haad-rin-loc.webp",
       "alt": "ชายหาด Full Moon Party หาดริ้น",
       "caption": "ชายหาดหาดริ้นนอก — พระจันทร์ตั้งตาราง"
     }
@@ -434,27 +434,27 @@
   },
   "calendar_note": "ตรวจสอบล่าสุด: 2026-12-09 หน้านี้คือคู่มือที่ผ่านการตรวจ ไม่ใช่ฟีดสด สำหรับสัปดาห์ปัจจุบัน โปรดเทียบลิงก์ร้าน/ทางการด้านบนและประกาศปฏิทิน/Telegram ของ BroService ตารางอาจเปลี่ยนแปลงหรือยกเลิกหลังผู้จัดเผยแพร่",
   "hero_image": {
-    "src": "../../assets/images/haad-rin-loc.webp",
-    "jpg": "../../assets/images/haad-rin-loc.jpg",
+    "src": "../../../assets/images/haad-rin-loc.webp",
+    "jpg": "../../../assets/images/haad-rin-loc.jpg",
     "alt": "ชายหาด Full Moon Party หาดริ้น ตารางปาร์ตี้เกาะพะงัน",
     "caption": "ชายหาดหาดริ้นนอก — พระจันทร์ตั้งตาราง"
   },
   "gallery": [
     {
-      "src": "../../assets/images/parties-loc.webp",
-      "jpg": "../../assets/images/parties-loc.jpg",
+      "src": "../../../assets/images/parties-loc.webp",
+      "jpg": "../../../assets/images/parties-loc.jpg",
       "alt": "สถานที่จัดปาร์ตี้และชีวิตกลางคืนเกาะพะงันฝั่งตะวันตก",
       "caption": "สถานที่ฝั่งตะวันตกกำหนดจังหวะรายสัปดาห์ — ตรวจสอบคืนปัจจุบันของแต่ละร้านก่อนเดินทาง"
     },
     {
-      "src": "../../assets/images/calendar-loc.webp",
-      "jpg": "../../assets/images/calendar-loc.jpg",
+      "src": "../../../assets/images/calendar-loc.webp",
+      "jpg": "../../../assets/images/calendar-loc.jpg",
       "alt": "ปฏิทินตารางปาร์ตี้เกาะพะงันมุมมองเดือนฟูลมูน",
       "caption": "วงจรพระจันทร์เต็มดวงกำหนดทั้งเดือน: คืนพีคกระจุกอยู่รอบพระจันทร์ แล้วตามด้วยสัปดาห์ที่เงียบกว่า"
     },
     {
-      "src": "../../assets/images/info-cards/party-schedule.webp",
-      "jpg": "../../assets/images/info-cards/party-schedule.jpg",
+      "src": "../../../assets/images/info-cards/party-schedule.webp",
+      "jpg": "../../../assets/images/info-cards/party-schedule.jpg",
       "alt": "ตารางปาร์ตี้เกาะพะงันชายฝั่งตะวันออก หาดยวน",
       "caption": "สุดสัปดาห์ชายฝั่งตะวันออกที่หาดยวนแยกจากพีคฟูลมูนที่หาดริ้น — วางแผนเรือและทางกลับแยกต่างหาก"
     }

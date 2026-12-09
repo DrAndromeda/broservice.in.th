@@ -155,7 +155,7 @@
   ],
   "images": [
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/haad-rin-loc.webp",
       "alt": "חוף מסיבת הירח המלא Haad Rin",
       "caption": "חוף Haad Rin Nok — הירח קובע את הלוח."
     }
@@ -434,27 +434,27 @@
   },
   "calendar_note": "נבדק לאחרונה: 2026-12-09. דף זה הוא מדריך שנבדק, לא הזנה חיה. לשבוע הנוכחי, הצליבו את קישורי המקום/הרשמי לעיל ואת הכרזות הלוח/Telegram של BroService; לוחות יכולים להשתנות או להתבטל לאחר שמחזיקים מפרסמים אותם.",
   "hero_image": {
-    "src": "../../assets/images/haad-rin-loc.webp",
-    "jpg": "../../assets/images/haad-rin-loc.jpg",
+    "src": "../../../assets/images/haad-rin-loc.webp",
+    "jpg": "../../../assets/images/haad-rin-loc.jpg",
     "alt": "חוף מסיבת הירח המלא Haad Rin לוח מסיבות קו פננגן",
     "caption": "חוף Haad Rin Nok — הירח קובע את הלוח."
   },
   "gallery": [
     {
-      "src": "../../assets/images/parties-loc.webp",
-      "jpg": "../../assets/images/parties-loc.jpg",
+      "src": "../../../assets/images/parties-loc.webp",
+      "jpg": "../../../assets/images/parties-loc.jpg",
       "alt": "מקומות בילוי וחיי לילה בקו פננגן בחוף המערבי",
       "caption": "המקומות בחוף המערבי קובעים את הקצב השבועי — בדקו את הלילות הנוכחיים של כל מקום לפני היציאה."
     },
     {
-      "src": "../../assets/images/calendar-loc.webp",
-      "jpg": "../../assets/images/calendar-loc.jpg",
+      "src": "../../../assets/images/calendar-loc.webp",
+      "jpg": "../../../assets/images/calendar-loc.jpg",
       "alt": "לוח מסיבות קו פננגן תצוגת חודש ירח מלא",
       "caption": "מחזור הירח המלא מעצב את החודש: לילות השיא מתרכזים סביב הירח, ואחריהם שבועות שקטים יותר."
     },
     {
-      "src": "../../assets/images/info-cards/party-schedule.webp",
-      "jpg": "../../assets/images/info-cards/party-schedule.jpg",
+      "src": "../../../assets/images/info-cards/party-schedule.webp",
+      "jpg": "../../../assets/images/info-cards/party-schedule.jpg",
       "alt": "לוח מסיבות קו פננגן החוף המזרחי Haad Yuan",
       "caption": "סופי שבוע בחוף המזרחי ב-Haad Yuan נפרדים משיא הירח המלא ב-Haad Rin — תכננו סירות וחזרה בנפרד."
     }

@@ -99,6 +99,6 @@
   {"href": "../services/", "label": "שירותי אי וניהול"}
  ],
  "images": [
-  {"src": "../../assets/images/srithanu-loc.webp", "alt": "אזור נכסי Srithanu בקו פננגן", "caption": "נכס בחוף המערבי — היכן ביקוש ההשכרה השנתי באמת חי."}
+  {"src": "../../../assets/images/srithanu-loc.webp", "alt": "אזור נכסי Srithanu בקו פננגן", "caption": "נכס בחוף המערבי — היכן ביקוש ההשכרה השנתי באמת חי."}
  ]
 }
