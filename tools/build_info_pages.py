@@ -245,6 +245,59 @@ def render_east(data, lang):
     return out
 
 
+PS_VISUAL_VERSION = "2"
+
+
+def _pic_srcs(im):
+    src = im.get("src", "")
+    jpg = im.get("jpg", "")
+    if src.endswith(".webp") and jpg and jpg != src:
+        return src, jpg
+    if src.endswith(".webp"):
+        return src, src[: -len(".webp")] + ".jpg"
+    return src, jpg or src
+
+
+def render_picture(im, css_class="", loading="lazy", eager=False):
+    webp, jpg = _pic_srcs(im)
+    q = f"?v={PS_VISUAL_VERSION}" if webp.startswith("../../assets/") else ""
+    alt = esc(im.get("alt", ""))
+    cls = f' class="{esc(css_class)}"' if css_class else ""
+    fetch = ' fetchpriority="high"' if eager else ""
+    return (
+        f'<picture><source srcset="{esc(webp)}{q}" type="image/webp">'
+        f'<img{cls} src="{esc(jpg)}{q}" alt="{alt}" width="800" height="533"'
+        f' loading="{loading}"{fetch} style="width:100%;height:auto;border-radius:12px;"></picture>'
+    )
+
+
+def render_ps_hero(data):
+    im = data.get("hero_image")
+    if not im:
+        return []
+    out = ['<figure class="ps-hero">']
+    out.append(render_picture(im, css_class="ps-hero-img", loading="eager", eager=True))
+    if im.get("caption"):
+        out.append(f'<figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">{esc(im["caption"])}</figcaption>')
+    out.append("</figure>")
+    return out
+
+
+def render_ps_gallery(data):
+    gal = data.get("gallery") or []
+    if not gal:
+        return []
+    out = ['<div class="ps-gallery">']
+    for im in gal:
+        out.append('<figure class="ps-gallery-item">')
+        out.append(render_picture(im, css_class="ps-gallery-img"))
+        if im.get("caption"):
+            out.append(f'<figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">{esc(im["caption"])}</figcaption>')
+        out.append("</figure>")
+    out.append("</div>")
+    return out
+
+
 def esc(s):
     return html.escape(str(s), quote=True)
 
@@ -345,6 +398,9 @@ def render_article(data, lang, rel):
         out.append('<div class="mb-6"><a href="../" class="text-xs font-bold text-emerald-600 hover:underline">← ' + esc(ui["hub"]) + "</a></div>")
     out.append('<article class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-12 mb-10">')
     out.append(f'<h1 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight mb-4">{esc(data["h1"])}</h1>')
+    _is_ps = slug_of(rel) == "party-schedule"
+    if _is_ps:
+        out.extend(render_ps_hero(data))
     out.append('<div class="bg-emerald-50 border-l-4 border-emerald-600 p-6 rounded-2xl mb-8 shadow-sm">')
     out.append(f'<h2 style="font-size:1.15rem" class="text-lg font-bold text-emerald-900 mb-2">⚡ {esc(ui["direct"])}</h2>')
     for para in data.get("direct_answer", []):
@@ -364,6 +420,9 @@ def render_article(data, lang, rel):
         for i, s in enumerate(data.get("sections", []), 1):
             out.append(f'<li><a href="#s{i}">{esc(s["h2"])}</a></li>')
         out.append("</ul></nav>")
+    # party-schedule visual gallery: schematic month map right after TOC, before the weekly grid
+    if _is_ps:
+        out.extend(render_ps_gallery(data))
     # party-schedule style extended blocks (optional; backward compatible)
     out.extend(render_weekly(data, lang))
     out.extend(render_cards(data.get("venues"), lang, "ps-venues", "venues_t"))
@@ -394,6 +453,9 @@ def render_article(data, lang, rel):
             out.append("</figure>")
         out.append("</section>")
     table = data.get("table")
+    if _is_ps and data.get("gallery"):
+        # gallery already rendered after TOC; monthly schematic table follows sections (existing order preserved)
+        pass
     if table:
         out.append(f'<h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">{esc(table.get("caption") or ui["table"])}</h2>')
         out.append('<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">')

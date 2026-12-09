@@ -432,5 +432,31 @@
    }
   ]
  },
- "calendar_note": "Last checked: 2026-12-09. This page is a checked guide, not a live feed. For the current week, cross-check the venue/official links above and BroService’s calendar/Telegram announcements; schedules can change or be cancelled after holders publish them."
+ "calendar_note": "Last checked: 2026-12-09. This page is a checked guide, not a live feed. For the current week, cross-check the venue/official links above and BroService’s calendar/Telegram announcements; schedules can change or be cancelled after holders publish them.",
+ "hero_image": {
+  "src": "../../assets/images/haad-rin-loc.webp",
+  "jpg": "../../assets/images/haad-rin-loc.jpg",
+  "alt": "Haad Rin Full Moon Party beach Koh Phangan party schedule",
+  "caption": "Haad Rin Nok beach — the moon sets the schedule."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/parties-loc.webp",
+   "jpg": "../../assets/images/parties-loc.jpg",
+   "alt": "Koh Phangan party venues and nightlife on the west coast",
+   "caption": "West-coast venues anchor the weekly rhythm — check each venue's current nights before you go."
+  },
+  {
+   "src": "../../assets/images/calendar-loc.webp",
+   "jpg": "../../assets/images/calendar-loc.jpg",
+   "alt": "Koh Phangan party schedule calendar full moon month view",
+   "caption": "The full-moon cycle shapes the month: peak nights cluster around the moon, quieter weeks follow."
+  },
+  {
+   "src": "../../assets/images/info-cards/party-schedule.webp",
+   "jpg": "../../assets/images/info-cards/party-schedule.jpg",
+   "alt": "Koh Phangan party schedule east coast Haad Yuan venues",
+   "caption": "East-coast weekends at Haad Yuan sit apart from the Haad Rin full-moon peak — plan boats and returns separately."
+  }
+ ]
 }
