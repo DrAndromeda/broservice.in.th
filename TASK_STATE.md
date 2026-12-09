@@ -95,3 +95,96 @@ INFO EN REWRITE — 2026-12-09 (this session)
 - Remaining for /info/: RU/TH/HE localization (135 pages, still thin
   ~92-word English stubs with English H1s); raise thin EN pages from
   ~1200 toward 1500+ words; add 2-4 images per page (currently 1-2).
+## APPENDIX C — INFO TRANSFORMATION (2026-12-09)
+- Inventory committed: bdf632c (305 files). Ahead 3 vs origin/main; push NOT done (Kim decision pending).
+- Step per §12: category/page map drafted at research/INFO_CATEGORY_MAP.md — AWAITING Kim approval. Publication NOT started (TZ prohibition).
+- Verified: 45 pages/lang (hub+44); EN datasets 45, RU/TH/HE datasets 0 (thin stubs — full localization pending); image pool 28 webp, EN uses 9 distinct (reuse heavy).
+- Map proposal: 10 categories, all 44 existing slugs preserved, no new URLs; insurance->Family&Health, cameras->Places&Beaches.
+- Next action: Kim approves/edits map -> then hub design+implementation, content, EN/RU/TH/HE, publish, live audit.
+## APPENDIX C — APPROVED, EXECUTING TO FINISH (2026-12-09, Kim msg 28475)
+- Kim approved INFO_CATEGORY_MAP and ordered: proceed without interim confirmations to the very end. Publication authorized.
+- Inventory committed bdf632c. Ahead 3 vs origin/main; push still not done.
+- Homepage FAQ restyled locally (index.html): naked <section class=faq> after JSON-LD -> styled accordion cards (.home-faq, inline CSS), JSON-LD FAQPage intact, HTML parser clean. Deploy pending with hub.
+- Card tiles generated: assets/images/info-cards/*.webp = 45 (44 subpages + info), 800x450 brand gradients w/ Arial Black glyphs via magick. Emoji PIL render path failed (invalid pixel size), magick emoji hung -> killed; glyph tiles used instead (no foreign images copied).
+- Builder verified: build_info_pages.py sets lang+dir rtl for HE, canonical+hreflang, checks H1/heading-skips/broken related/images, strict-min 1200 words EN.
+- Plan: patch builder FAQ styling -> translate 45 EN datasets to RU/TH/HE (135 files) -> new hub builder (hero/cards/search/category filters/bottom block, tiles, RTL-safe) -> build all 180 -> audit (404/SEO/links/RTL/words; TH word-count caveat: whitespace tokenization) -> server backup -> deploy info slice + tiles + index.html FAQ -> live verification EN/RU/TH/HE -> commit.
+- Next: RU translation delegation (1 heavy child at a time, swap >3GB rule).
+## APPENDIX C — PROGRESS (2026-12-09 ~15:45)
+- Hub builder tools/build_info_hub.py written; EN hub BUILT locally (info/index.html): 44 cards, search+10 filters, hero+quick links, bottom block, FAQ cards. Canonical fixed to /info/ in build_info_pages.py (hub_rel branch); regression check emergency/visas OK.
+- Builder FAQ now renders .faq-section/.faq-details; assets/css/common.css FAQ cards improved (bg #fff8f1, rounded, shadow). Backups in /tmp.
+- Homepage FAQ restyled (index.html, inline .home-faq). NOT yet deployed.
+- RU translation delegated: subagent ea5aca2b (info-ru-translate). Swap 6.0GB — TH/HE must wait until RU child finishes (1 heavy child at a time).
+- Server SSH probe OK: h10.c-panel.co, ~/public_html/broservice.in.th/info exists; info-cards/ not yet present (expected pre-deploy).
+- NEXT: RU done -> validate JSON+build RU pages+hub check -> delegate TH, then HE -> build all 180 -> audit -> server backup -> deploy info slice+tiles+index.html+common.css -> live verify 4 langs -> commit. Push still pending Kim decision.
+## APPENDIX C — UPDATED 2026-12-09 ~15:40
+- Kim raised swap threshold to 8 GB for this task (was 3 GB gate). Parallel heavy children now allowed up to 8 GB swap on this 24 GB Mac.
+- RU translation still running (14/45 at last count, growing).
+- TH translation delegated in parallel under 8 GB threshold.
+- NEXT: validate RU 45/45 -> build RU pages+hub check -> TH 45/45 -> HE delegate -> build all 180 -> audit -> server backup -> deploy info slice+tiles+index.html+common.css -> live verify 4 langs -> commit. Push pending Kim decision.
+## APPENDIX C — UPDATED 2026-12-09 ~15:43 (10 GB)
+- Kim raised the swap admission threshold for this task from 8 GB to 10 GB so complex/heavy processes fit and run. Supersedes the 8 GB note above and the AGENTS.md 3/5 GB gate for this task only (global AGENTS.md rule unchanged).
+- RU and TH translation children running in parallel under this threshold.
+- NEXT: HE starts as soon as a child slot is free (hard cap: 2 children per spawning session) -> validate all locales 45/45 -> build 180 pages + 4 hubs -> audit -> server backup -> deploy info slice + tiles + index.html + common.css -> live verify 4 langs -> commit. Push pending Kim decision.
+
+## APPENDIX C — RESUMED 2026-12-09 ~15:49 (Kim: continue to the end, no confirmations; threshold 10 GB)
+- Previous RU/TH/HE subagents failed with delivery discarded; their partial files on disk are preserved and valid.
+- Verified counts at resume: EN 45/45, RU 15/45, TH 1/45, HE 0/45. All existing JSON parse.
+- Threshold for this task: 10 GB swap (Kim explicit). Relaunching only missing translations.
+- Next: validate all locales 45/45 -> build 180 pages + 4 hubs -> audits -> server backup -> deploy info slice+tiles+common.css+index.html -> live verify 4 langs -> commit. Push decision still Kim's.
+
+## MENU INFO DUPLICATE FIX — 2026-12-09 (Kim: two Info tabs in menu, check and fix site-wide)
+- Live diagnosis (Playwright, broservice.in.th/): desktop <nav> rendered TWO identical "📖 Info" items; local repo files were clean (0 files with nav Info>1) — server homepage HTML differs from repo (len 41742 vs 47715), likely deployed by an out-of-repo patch.
+- Site-wide audit (407 HTML): 226 pages had NO Info item in menu at all (RU/TH/HE homes, service pages, about/contacts/privacy in all locales); info pages had exactly 1 in nav + 1 in mobile drawer (correct adaptive pair). 404 pages (ru/th) have no <header> at all.
+- Fix applied locally: inserted exactly ONE localized Info item (EN 📖 Info / RU 📖 Инфо / TH 📖 ข้อมูล / HE 📖 מידע) after the first menu item in BOTH desktop nav and mobile drawer on 78 pages; hrefs verified to resolve to each locale /info/. Result: all 258 headered site pages now nav=1, drawer=1. research/source/raw/* untouched (not site pages). Pre-op backup: /tmp/broservice-html-backup-menuinfo.tgz (2.3 MB).
+- Builders hardened: tools/build_info_pages.py gained dedupe_info_nav() (hub builder reuses bip.rebuild, so hubs are covered too); assets/css/common.css gained @media<=768px header nav hide (closes /404/ gap where only common.css is linked).
+- Deploy: menu fix goes out with the Appendix C deploy slice (changed pages + common.css + index.html). Server homepage must be overwritten from repo version (single Info). Live re-check required after deploy: desktop nav Info count==1 on /, /ru/, /th/, /he/, /about/, /info/emergency/; mobile drawer likewise.
+- Translations at fix time: RU 45/45 files (27 still English-bodied — localization queued), TH growing (18), HE growing (8).
+
+
+## LIVE FIXES — 2026-12-09 16:18 (Kim reported)
+### A) No redirect /index.html -> / (expected 303)
+- Root cause: server .htaccess contained NO index.html rule (only !-f/!-d fallback to missing index.php, caching, webp). Repo had no .htaccess at all (server-only file, never versioned).
+- Fix prepared in repo root `.htaccess` (from exact server copy, md5 77ffae52a6fc8dc94457f13de922af65, 49 lines): inserted block before "Main request routing":
+  RewriteCond %{THE_REQUEST} \s/+((?:[^\s/]+/)*)index\.html?\s [NC]
+  RewriteRule ^ %1 [R=303,L,NE]
+  RewriteRule ^((?:[^/]+/)*)index\.html?$ $1 [R=303,L,NE,QSA]
+  i.e. /index.html->/, /ru/index.html->/ru/, /foo/index.html->/foo/, query preserved, loops impossible (THE_REQUEST matches the original request line).
+- Deploy step (with Appendix C slice): backup server .htaccess, scp new one, verify md5, curl -sSI checks: /index.html 303 -> /, /ru/index.html 303 -> /ru/, /about/index.html 303 -> /about/, / 200, /about/ 200, clean URLs (no self-redirect loops). If 500: restore backup immediately.
+### B) Two Info items on homepage menu (live)
+- Live curl: nav Info=2 consecutive identical items `./info/`, drawer=1. Server index.html (42301 B, Dec 8 14:42) != repo HEAD (46992 B) != working (48613 B).
+- Diff live vs repo HEAD (5 blocks only): (1) the duplicated Info <li> — the ONLY real difference; (2-3) Cloudflare email-obfuscation artifacts (live-only, applied by CF proxy on the fly); (4) repo HEAD contains a 54-line "Visual Gallery & infographic-stats" block ABSENT on live — it sits between FAQ and contacts, i.e. it was committed to the repo but never deployed (or server file is older). Deploying repo index.html wholesale would ADD that gallery block to live, change beyond menu fix.
+- Decision pending Kim (menu-only surgical fix preserves live exactly, minus duplicate; full repo deploy also publishes the gallery block + FAQ restyle from uncommitted working changes).
+- Menu surgery itself (local, 78 pages) already verified: nav=1 drawer=1 on all 258 headered pages.
+
+
+## RU finish + localize — verified 2026-12-09 (coordinator)
+- Subagent info-ru-finish: 45/45 RU files present/valid. Independent audit found 27 files had English bodies despite Cyrillic file presence; subagent info-ru-localize then localized 13 of them (info, massage-spa, places, real-estate, services, sim-cards, sports-games, studio-rental, taxi, telegram-chats, useful, visa-assistance, visas) and verified the other 14 (calendar, cameras, centerpoint, contacts, coworking, currency-exchange, donation, ferries, gaming-zone, housing-rental, important, insurance, investments, kids) were already fully Cyrillic-bodied with only brands/phones/numbers matching EN.
+- Coordinator audit after settle: RU 45/45 valid JSON, 45/45 Cyrillic title+h1. Structural parity vs EN: only bike-rental.json drifted (EN 5 sections vs RU 6, para-count diffs). Reconciled without losing RU text: merged section0 h3 Russian paras (3->1, exact concatenation), removed empty extra paras key, folded RU section "Поломки: что делать" body para into EN section[4].paras[2] (its h2 dropped as extra heading; body preserved verbatim). Parity diffs now [] for bike-rental.
+- RU emergency build check initially FAIL words=1131 (threshold 1200, problems=-) because idiomatic Russian is ~8% shorter in whitespace-token count than EN (1099 vs 1203 JSON-string words; rendered 1131). Expanded 4 section paras + 1 FAQ answer with on-topic, non-duplicated practical sentences drawn from the existing content (insurance/evacuation sequence, storm/pier check, embassy document pack, third-party emergency call script). Re-check: OK words=1399 problems=-.
+- Targeted builder checks now OK: ru/info/emergency, ru/info/bike-rental, ru/info/visas, info/emergency.
+- Progress at this point: TH 42/45 files, HE 18/45 files, swap ~5.0 GB (below this task's raised 10 GB threshold). TH/HE subagents still running; full --all/--strict-min and rebuild happen only at 45/45 for each locale.
+
+
+## Clarification from Kim — 2026-12-09 16:22 (homepage gallery/infographic)
+Kim: "Нет инфографика картинки галерея это имеется в виду каждой тематической странице дополнительное описание" — i.e. the Visual Gallery / infographic-stats block found in repo HEAD index.html but absent on live is NOT a homepage feature; the intended meaning is per-topic-page supplementary description (schemes/pictures/infographics/tables on each thematic /info/ page).
+- Coordinator audit of EN datasets: all 45/45 thematic pages have sections (5-10), a table with caption (4-6 rows), and 1-2 images; RU 45/45 have the full set too. So the per-page "additional description" requirement is already satisfied by the dataset structure (sections + table + images + FAQ) rendered by build_info_pages.py — no new homepage block needed.
+- Consequence for homepage deploy decision: do NOT deploy repo index.html wholesale (it would add an unwanted generic Unsplash gallery + infographic-stats block to the homepage). Use the surgical homepage fix (remove the single duplicated Info <li> from live) as previously recommended.
+- TH at this moment: 44/45 files; HE: 22/45 files.
+
+
+## TH finish — coordinator-verified 2026-12-09
+- Subagent info-th-finish reported 45/45 TH with STEMS_MATCH, invalid_json [], structure_mismatch [], ALL_OK; earlier trailing-comma breakage in beaches.json/whats-new.json fixed.
+- Coordinator independently re-checked: EN 45 == TH 45 (STEMS_MATCH True, missing [], extra []), invalid_json [], structure mismatches [], title/h1 with Thai script 45/45, beaches/whats-new pass json.tool. ALL_OK True.
+- HE at this moment: 24/45 files written, subagent still running; swap ~5.0 GB (below this task's 10 GB threshold). Full build/deploy waits for HE 45/45.
+
+
+## Party Schedule TZ1 — COMPLETE 2026-12-09 (coordinator)
+- Fact-checks: venues A (verify-venues-a.md), festivals+Bamboo+east coast (verify-festivals-bamboo.md), trio (factcheck-trio.md). EN core in tools/info_content/en/party-schedule.json; RU/TH localized by coordinator directly (children RU/TH failed malformed tool call, backups /tmp/party-schedule-{ru,th}-pre-core.json), HE by child party-localize-he-20261209 (done).
+- Trio decisions LIVE: Dudka Bar = card schedule_unconfirmed only (daily 15:00-23:00 official IG bio, no party-day confirmed); 360 Bar -> 420 Club Phangan = RENAMED+verified, card schedule_unconfirmed only, daily 11:00-21:00; Center Point / Centerpoint Hotel excluded from party page (hotel/art center, party schedule unconfirmed).
+- Builder: taxonomy verified_active/event_confirmed/schedule_unconfirmed/temporarily_closed/permanently_closed/renamed/needs_verification + legacy aliases; closed excluded from weekly grid; .ps-* badge CSS; mobile .wrap overflow fix (width:100%;box-sizing:border-box).
+- Regression: build_info_pages.py --all --check = 180/180 OK, failures=0 (after overflow fix too).
+- Visual (local preview 127.0.0.1:8931, Playwright DOM/geometry): EN desktop 7 cols, mobile 390px 1 col + chips, no overflow; HE lang=he dir=rtl both widths, 12 cards, console errors 0.
+- Deploy slice (6 files): index.html, assets/css/common.css, info|ru|th|he party-schedule. Server backup backups/pre-party-schedule-20261209-133547.tgz; scp; chmod 644; md5 6/6 match local.
+- Live verification (cb URLs): 4 langs HTTP 200; canonical per-lang; hreflang en/ru/th/he/x-default; JSON-LD Article+FAQPage(4 entities); badges 21, schedule_unconfirmed exactly 2 (Dudka, 420 Club cards only, NOT in weekly grid); Center Point absent all langs; internal linked pages 0 bad; Last checked 2026-12-09 present EN/TH/HE (RU localized label).
+- Local commit 35810d5 (11 files) on main. NO push (awaiting Kim decision). Remaining uncommitted working tree changes untouched.
+- Open follow-up: regular re-verification mechanism (section 7 of Kim rule) not yet automated — manual re-check before republishing; Eden/Bambu/Waterfall discrepancies honestly flagged on page.
