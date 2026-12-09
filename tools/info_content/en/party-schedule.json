@@ -164,7 +164,16 @@
   "intro": "This weekly view is intentionally conservative: only recurring nights with current independent evidence are placed in the day grid. Places without two current confirmations are left out rather than presented as active.",
   "note": "Times below are the published listing times found on 2026-12-09. Organisers can move or cancel a night, especially around Buddhist observances and rough December seas. Check the linked official page or the current week’s island listings before travelling.",
   "days": {
-   "mon": [],
+   "mon": [
+    {
+     "venue": "Rasta Home",
+     "time": "Evening",
+     "format": "Acoustic night · free entry",
+     "status": "verified_active",
+     "checked": "2026-12-09",
+     "maps_url": "https://www.google.com/maps/place/Rasta+Home+Koh+Phangan/@9.779155,99.9707976,17z/data=!4m5!3m4!1s0x305501957408ebc3:0x484b71c872472e8d!8m2!3d9.779628!4d99.969962"
+    }
+   ],
    "tue": [],
    "wed": [],
    "thu": [
@@ -197,8 +206,8 @@
     },
     {
      "venue": "Rasta Home",
-     "time": "20:00",
-     "format": "Live music",
+     "time": "19:30–01:30",
+     "format": "Reggae Night · entry 100฿",
      "status": "verified_active",
      "checked": "2026-12-09",
      "maps_url": "https://www.google.com/maps/place/Rasta+Home+Koh+Phangan/@9.779155,99.9707976,17z/data=!4m5!3m4!1s0x305501957408ebc3:0x484b71c872472e8d!8m2!3d9.779628!4d99.969962"
@@ -215,8 +224,8 @@
     },
     {
      "venue": "Eden Garden",
-     "time": "Saturday evening — check current listing",
-     "format": "East-coast Saturday party",
+     "time": "21:00 – late",
+     "format": "East-coast Saturday party · free entry",
      "status": "verified_active",
      "checked": "2026-12-09",
      "maps_url": "https://www.google.com/maps/place/Eden+Bar/@9.6930533,100.0743122,17.05z/data=!4m5!3m4!1s0x0:0x1bd8af5605fde455!8m2!3d9.6933017!4d100.0759891"
@@ -225,7 +234,7 @@
    "sun": [
     {
      "venue": "Bambu Huts Sunday Session",
-     "time": "from ~13:00, till late",
+     "time": "from 12:00 (listed 14:00) · free before 16:00",
      "format": "Day-to-night session and fire shows",
      "status": "verified_active",
      "checked": "2026-12-09",
@@ -279,10 +288,10 @@
   },
   {
    "name": "Rasta Home",
-   "desc": "A beachfront reggae bar between Haad Yao and Haad Salad. Current independent listings place the Friday live-music night at 20:00; an older 18:00 value was not carried forward because it conflicts with the current listing.",
+   "desc": "A beachfront reggae bar between Haad Yao and Haad Salad. The venue's official site and dated Oct–Dec 2026 event listings place the Friday Reggae Night at 19:30–01:30 (entry 100฿); an older 18:00 value and a generic 20:00 listing were not carried forward. The venue also publishes a free Monday acoustic night.",
    "area": "Haad Yao beach, between Haad Yao and Haad Salad",
-   "days": "Friday",
-   "time": "20:00",
+   "days": "Friday and Monday",
+   "time": "Fri 19:30–01:30 · Mon acoustic evening",
    "music": "Live bands and reggae-led nights",
    "status": "verified_active",
    "checked": "2026-12-09",
@@ -313,10 +322,10 @@
   },
   {
    "name": "Eden Garden",
-   "desc": "The Saturday east-coast pattern at Haad Yuan is corroborated, but current secondary sources conflict on the exact start time. We therefore publish the recurring Saturday pattern without inventing a firm opening hour.",
+   "desc": "The Saturday east-coast party above Haad Yuan. Three current sources opened on 2026-12-09 (phangan.events recurring and dated listings, the venue page, and Entrix) agree: Saturdays from 21:00 until late into Sunday morning, free entry. An older secondary 20:00 figure was not carried forward.",
    "area": "Haad Yuan, east coast",
    "days": "Saturday",
-   "time": "Evening — check current listing",
+   "time": "21:00 – late",
    "end_time": "late (often into Sunday morning)",
    "music": "Electronic / house-led Saturday night",
    "status": "verified_active",
@@ -325,10 +334,10 @@
   },
   {
    "name": "Bambu Huts Sunday Session",
-   "desc": "The Sunday bamboo party is the Bambu Huts session at Haad Yuan, not a 17:00 start copied from old material. Current listings describe a Sunday day-to-night session from about 13:00, with one listing variant later in the afternoon, so check the current week before setting out.",
+   "desc": "The Sunday bamboo party is the Bambu Huts session at Haad Yuan, not a 17:00 start copied from old material. Current listings describe a Sunday day-to-night session: doors from 12:00 (listed start 14:00) until 02:00, free before 16:00, paid entry after that. The once-circulating 16:00 time was the paid-entry threshold misread as the start.",
    "area": "Haad Yuan Beach, east coast",
    "days": "Sunday",
-   "time": "from ~13:00",
+   "time": "from 12:00 (listed 14:00) · free before 16:00",
    "end_time": "till late",
    "music": "DJs, live acts and fire shows",
    "status": "verified_active",
@@ -365,7 +374,7 @@
  "festivals": [
   {
    "name": "Full Moon Party",
-   "desc": "The official site opened during this check listed the next Full Moon parties as Thursday 24 December 2026 and the 31 December New Year’s Eve countdown. No exact start time is published here because the opened homepage excerpt did not state one.",
+   "desc": "The official site opened during this check listed the next Full Moon parties as Thursday 24 December 2026 and the 31 December New Year’s Eve countdown. No exact start time is published here because the opened homepage excerpt did not state one. Entry is listed at ฿200 cash at the entrance gate (wristband, no presale).",
    "area": "Haad Rin Beach",
    "days": "Monthly on the full-moon night; next listed dates in verification: 24 Dec 2026 and 31 Dec 2026",
    "music": "Beach party stages across Haad Rin",
@@ -376,7 +385,7 @@
   },
   {
    "name": "Half Moon Festival",
-   "desc": "The official 2026 dates page lists a two-part December edition: Harmony Beach on 18 December from 15:00 to midnight, then the Magic Forest part on 19 December from 21:00 to sunrise. Publish dates only from the organiser’s current page.",
+   "desc": "The official 2026 dates page lists a two-part December edition rescheduled from 16–17 Dec to 18–19 December (the Queen Mother cremation period): Harmony Beach on 18 December from 15:00 to midnight, then the Magic Forest part on 19 December from about 21:00 to sunrise — the organiser's own pages vary between 21:00 and 22:00 for the night start, so arrive before midnight. Prices on the organiser's ticket page for this edition: 2-day ฿4,500, 19-Dec night ฿3,500.",
    "area": "Ban Tai — Harmony Beach and Magic Forest",
    "days": "Bi-weekly rhythm; Dec 2026 listed editions: 18 and 19 Dec",
    "time": "18 Dec 15:00",
@@ -393,7 +402,7 @@
    "days": "Listed Dec 2026 dates: 9, 16, 22, 26 and 29 Dec; also 20 Jan 2027",
    "time": "Listed gates evidence: 21:00",
    "end_time": "sunrise",
-   "entry": "Official-site excerpt in verification: VIP online ฿2,500 / door ฿2,800 — re-check before purchase",
+   "entry": "Certified on the organiser's site (opened 2026-12-09): gates 21:00–sunrise; VIP online ฿2,500 / door ฿2,800; online sales close 21:00 on event day.",
    "music": "Jungle waterfall festival",
    "status": "event_confirmed",
    "checked": "2026-12-09",
