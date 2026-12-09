@@ -176,5 +176,115 @@
    "alt": "Thong Sala town on Koh Phangan near immigration",
    "caption": "Thong Sala — island immigration and banks cluster near the main pier."
   }
+ ],
+ "stats": [
+  {
+   "v": "30 days",
+   "k": "Visa exemption on arrival (most nationalities), since 15 Sep 2026"
+  },
+  {
+   "v": "+30 days",
+   "k": "One extension at Koh Phangan immigration, 1,900 THB cash"
+  },
+  {
+   "v": "500 THB/day",
+   "k": "Overstay fine, capped at 20,000 THB — settle before departure"
+  },
+  {
+   "v": "180 days",
+   "k": "DTV stay per entry (consulate abroad, 5-year visa)"
+  }
+ ],
+ "prices": {
+  "caption": "Thailand stay routes — lengths, fees and conditions",
+  "head": [
+   "Route",
+   "Typical length",
+   "Fee / proof",
+   "Key condition"
+  ],
+  "rows": [
+   [
+    "Visa exemption",
+    "30 days (15 d Seychelles/Mauritius), +30 once",
+    "On arrival; extension 1,900 THB",
+    "Tourism only; onward ticket; since 15 Sep 2026"
+   ],
+   [
+    "Tourist visa",
+    "60 days, extendable +30",
+    "Consulate fee + proof of funds",
+    "Issued abroad before travel"
+   ],
+   [
+    "DTV",
+    "Up to 180 days per entry",
+    "500,000 THB proof of funds",
+    "Remote work / approved activity; apply abroad"
+   ],
+   [
+    "Retirement visa",
+    "1 year, renewable",
+    "800,000 THB or 65,000 THB/mo",
+    "Age 50+, O-A insurance ≥USD 100k, 90-day reports"
+   ],
+   [
+    "Education / Muay Thai",
+    "Tied to course length",
+    "Course fees + attendance",
+    "Registered provider only"
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "t": "Enter",
+   "d": "30-day exemption on arrival (tourism) or a consulate visa issued before travel. File the TDAC digital arrival card within 3 days before arrival."
+  },
+  {
+   "t": "Extend once",
+   "d": "At Koh Phangan immigration, Thong Sala (13/47 Moo 2, tel. 077-377-947 — call first): +30 days for 1,900 THB cash, form TM.7."
+  },
+  {
+   "t": "Report every 90 days",
+   "d": "Long-stay holders report their address (−15/+7 days around the due date) and keep every stamped receipt."
+  },
+  {
+   "t": "Exit clean",
+   "d": "Leave before the stamp expires. Overstay is 500 THB/day, capped at 20,000 THB, settled before departure."
+  }
+ ],
+ "checklist": [
+  "Passport valid 6+ months with blank pages",
+  "Onward/return ticket covering the permitted stay",
+  "Proof of funds and first-weeks accommodation",
+  "Photographed stamps, arrival card and boarding passes",
+  "Calendar reminders: expiry, extension, 90-day reports"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/thong-sala-loc.webp",
+  "jpg": "../../assets/images/thong-sala-loc.jpg",
+  "alt": "Thong Sala town on Koh Phangan — immigration office and arrival pier",
+  "caption": "Thong Sala — Koh Phangan immigration (13/47 Moo 2; call 077-377-947 before you travel)."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin beach and pier on Koh Phangan",
+   "caption": "Haad Rin — main party beach and speedboat pier."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum village and bay on the north coast of Koh Phangan",
+   "caption": "Chaloklum — quiet north-coast base."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Ban Tai coast road on Koh Phangan",
+   "caption": "Ban Tai — sunset coast between Thong Sala and Srithanu."
+  }
  ]
 }

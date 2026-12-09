@@ -171,5 +171,115 @@
    "caption": "Haad Rin speedboats run mainly around Full Moon week and for resort transfers."
   }
  ],
- "last_checked": "2026-12-09"
+ "last_checked": "2026-12-09",
+ "stats": [
+  {
+   "v": "2.5–3 h",
+   "k": "Don Sak (Surat Thani) → Thong Sala, passenger boat"
+  },
+  {
+   "v": "3.5–4.5 h",
+   "k": "Chumphon → Thong Sala via Koh Tao (change of boat)"
+  },
+  {
+   "v": "20–60 min",
+   "k": "Koh Samui → Thong Sala (Nathon ≈50 min; Bangrak speedboat ≈20 min)"
+  },
+  {
+   "v": "60 min",
+   "k": "Check-in before departure (Lomprayah); vehicle ferries earlier"
+  }
+ ],
+ "prices": {
+  "caption": "Crossings to Koh Phangan — times and orientation fares",
+  "head": [
+   "Route",
+   "Crossing",
+   "Orientation",
+   "Best for"
+  ],
+  "rows": [
+   [
+    "Don Sak → Thong Sala",
+    "≈2.5–3 h passenger boat",
+    "See operator at booking",
+    "Most sailings; vehicle ferry option"
+   ],
+   [
+    "Chumphon (Thung Makham Noi) → Thong Sala",
+    "≈3.5–4.5 h via Koh Tao",
+    "Change of boat; light luggage",
+    "Train travellers from Bangkok"
+   ],
+   [
+    "Nathon (Samui) → Thong Sala",
+    "≈50 min ferry",
+    "—",
+    "Samui flights / island hop"
+   ],
+   [
+    "Petcherat, Bangrak (Big Buddha) → Thong Sala",
+    "≈20 min speedboat",
+    "—",
+    "Fast Samui hop"
+   ],
+   [
+    "Haad Rin Queen, Haad Rin ⇄ Samui",
+    "≈25–50 min, daily scheduled",
+    "Ferries from 199 THB; speedboats 495 THB",
+    "Full Moon week; confirm return in rough seas"
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "t": "Pick the pier",
+   "d": "Surat Thani (Don Sak) for most sailings and vehicles; Chumphon for the Bangkok train; Samui for the hop."
+  },
+  {
+   "t": "Book through-ticket",
+   "d": "Bus + boat + pier transfer in one booking; screenshot it and save the operator's number."
+  },
+  {
+   "t": "Check in 60 min early",
+   "d": "Vehicle ferries board in order — late cars wait for the next sailing. Seatran Don Sak–Phangan is advance-only."
+  },
+  {
+   "t": "Arrive at the right pier",
+   "d": "Thong Sala for most stays; confirm Haad Rin pickup in writing if your stay is in Haad Rin."
+  }
+ ],
+ "checklist": [
+  "Booking screenshotted + operator number saved",
+  "Passport, cards, medication in the day bag (not the hold)",
+  "Exact arrival pier confirmed with your pickup",
+  "Buffer day before flights in rough-sea months (Nov–Jan)",
+  "Taxi/transfer fare agreed before the vehicle moves"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/haad-rin-loc.webp",
+  "jpg": "../../assets/images/haad-rin-loc.jpg",
+  "alt": "Speedboats near Haad Rin pier on Koh Phangan",
+  "caption": "Haad Rin Queen runs scheduled daily sailings to Samui (ferries from 199 THB)."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "jpg": "../../assets/images/thong-sala-loc.jpg",
+   "alt": "Thong Sala pier area on Koh Phangan",
+   "caption": "Thong Sala — main arrival pier for mainland and Samui routes."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum bay on the north coast of Koh Phangan",
+   "caption": "Chaloklum — boats to Bottle Beach depart here."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Ban Tai coast on Koh Phangan",
+   "caption": "Ban Tai — sunset coast near the passenger piers."
+  }
+ ]
 }

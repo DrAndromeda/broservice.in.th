@@ -167,5 +167,103 @@
    "caption": "Thong Sala pier — taxis meet most ferry arrivals at the main gates."
   }
  ],
- "last_checked": "2026-12-09"
+ "last_checked": "2026-12-09",
+ "stats": [
+  {
+   "v": "100–150 THB",
+   "k": "Shared songthaew, Thong Sala pier → Haad Rin, per person (daytime, Dec 2026)"
+  },
+  {
+   "v": "300–500 THB",
+   "k": "Private car, same route, per vehicle (daytime, Dec 2026)"
+  },
+  {
+   "v": "~200 THB pp",
+   "k": "Shared to Srithanu or Chaloklum; ~300 THB pp to Thong Nai Pan (Dec 2026)"
+  },
+  {
+   "v": "No meters",
+   "k": "Island taxis quote per vehicle — agree the all-in total before loading"
+  }
+ ],
+ "prices": {
+  "caption": "Taxi fares from Thong Sala pier — orientation (checked Dec 2026)",
+  "head": [
+   "Route",
+   "Shared (per person)",
+   "Private car (per vehicle)",
+   "Note"
+  ],
+  "rows": [
+   [
+    "Thong Sala → Haad Rin",
+    "100–150 THB",
+    "300–500 THB",
+    "Daytime; more at night / Full Moon"
+   ],
+   [
+    "Thong Sala → Srithanu / Chaloklum",
+    "~200 THB",
+    "Agree before departure",
+    "Per vehicle for private hire"
+   ],
+   [
+    "Thong Sala → Thong Nai Pan",
+    "~300 THB",
+    "Agree before departure",
+    "Remote beaches cost more: empty return is priced in"
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "t": "Name the exact pier",
+   "d": "Thong Sala vs Haad Rin — confirm in writing; a driver at the wrong pier cannot improvise in rough weather."
+  },
+  {
+   "t": "Agree one all-in fare",
+   "d": "Total for the vehicle, waiting time and luggage included — before anything is loaded."
+  },
+  {
+   "t": "Show the pin",
+   "d": "Village names repeat on the island; share the location pin and ask the driver to repeat the destination back."
+  },
+  {
+   "t": "Settle at the end",
+   "d": "Keep small baht notes; photograph the number plate for pre-booked transfers."
+  }
+ ],
+ "checklist": [
+  "Destination pinpointed (pin shared, repeated back)",
+  "All-in fare agreed out loud before loading",
+  "Exact pier + meeting point in writing",
+  "Driver's number saved until arrival",
+  "Small notes ready for the fare"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/thong-sala-loc.webp",
+  "jpg": "../../assets/images/thong-sala-loc.jpg",
+  "alt": "Taxis waiting near Thong Sala pier on Koh Phangan",
+  "caption": "Thong Sala pier — songthaews and cars meet most ferry arrivals."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin beach road on Koh Phangan",
+   "caption": "Haad Rin — taxi fares rise on Full Moon nights."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu village on the west coast of Koh Phangan",
+   "caption": "Srithanu — sunset coast village."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum bay on the north coast of Koh Phangan",
+   "caption": "Chaloklum — north-coast fishing village."
+  }
+ ]
 }

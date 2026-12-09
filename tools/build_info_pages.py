@@ -53,7 +53,7 @@ UI = {
     # status keys follow the live fact-check taxonomy (Kim, 2026-12-09):
     # verified_active / event_confirmed / schedule_unconfirmed / temporarily_closed /
     # permanently_closed / renamed / needs_verification (+ legacy regular/occasional/seasonal aliases)
-    "en": dict(hub="Info Hub", direct="Quick Answer", faq="Frequently Asked Questions", table="Comparison", related="Related guides", toc="On this page",
+    "en": dict(hub="Info Hub", stats_t="Key figures", price_t="Prices & fees (checked)", steps_t="How it works", check_t="Checklist", at_glance="At a glance", prices_note="Orientation figures checked Dec 2026 — confirm the current price before you pay.", hero_caption="", direct="Quick Answer", faq="Frequently Asked Questions", table="Comparison", related="Related guides", toc="On this page",
                regular="Regular", occasional="Occasional", seasonal="Seasonal", unconfirmed="Not confirmed",
                verified_active="Verified active", event_confirmed="Event confirmed", schedule_unconfirmed="Schedule not confirmed", needs_verification="Needs verification",
                temporarily_closed="Temporarily closed", permanently_closed="Permanently closed", renamed="Renamed",
@@ -62,7 +62,7 @@ UI = {
                maps_l="Map", official_l="Official page", entry_l="Entry", music_l="Music", area_l="Area", days_l="Days", time_l="Time", day_l="Day", venue_l="Venue",
                today_l="Today", empty_day="No regular party listed", reviews_l="What visitors say", next_l="Tomorrow",
                weekly_glance="Weekly schedule at a glance", venues_glance="All places at a glance", month_scheme="Party month scheme") ,
-    "ru": dict(hub="Инфо-хаб", direct="Краткий ответ", faq="Частые вопросы", table="Сравнение", related="Связанные руководства", toc="На этой странице",
+    "ru": dict(hub="Инфо-хаб", stats_t="Главные цифры", price_t="Цены и сборы (проверено)", steps_t="Как это работает", check_t="Чек-лист", at_glance="Кратко", prices_note="Ориентировочные цифры, проверены в декабре 2026 — уточняйте актуальную цену перед оплатой.", hero_caption="", direct="Краткий ответ", faq="Частые вопросы", table="Сравнение", related="Связанные руководства", toc="На этой странице",
                regular="Регулярно", occasional="Иногда", seasonal="Сезонно", unconfirmed="Не подтверждено",
                verified_active="Подтверждено: работает", event_confirmed="Событие подтверждено", schedule_unconfirmed="Расписание не подтверждено", needs_verification="Требуется проверка",
                temporarily_closed="Временно закрыто", permanently_closed="Закрыто", renamed="Переименовано",
@@ -71,7 +71,7 @@ UI = {
                maps_l="Карта", official_l="Официальная страница", entry_l="Вход", music_l="Музыка", area_l="Район", days_l="Дни", time_l="Время", day_l="День", venue_l="Место",
                today_l="Сегодня", empty_day="Регулярных вечеринок не заявлено", reviews_l="Что говорят гости", next_l="Завтра",
                weekly_glance="Недельное расписание — одним взглядом", venues_glance="Все места одним списком", month_scheme="Схема месяца вечеринок"),
-    "th": dict(hub="ศูนย์ข้อมูล", direct="คำตอบโดยย่อ", faq="คำถามที่พบบ่อย", table="การเปรียบเทียบ", related="คู่มือที่เกี่ยวข้อง", toc="ในหน้านี้",
+    "th": dict(hub="ศูนย์ข้อมูล", stats_t="ตัวเลขสำคัญ", price_t="ราคาและค่าธรรมเนียม (ตรวจสอบแล้ว)", steps_t="ขั้นตอนการทำ", check_t="รายการเตรียมตัว", at_glance="สรุปโดยย่อ", prices_note="ตัวเลขโดยประมาณ ตรวจสอบเมื่อเดือนธันวาคม 2026 — โปรดยืนยันราคาปัจจุบันก่อนชำระเงิน", hero_caption="", direct="คำตอบโดยย่อ", faq="คำถามที่พบบ่อย", table="การเปรียบเทียบ", related="คู่มือที่เกี่ยวข้อง", toc="ในหน้านี้",
                regular="เป็นประจำ", occasional="เป็นครั้งคราว", seasonal="ตามฤดูกาล", unconfirmed="ยังไม่ยืนยัน",
                verified_active="ยืนยันว่าเปิดอยู่", event_confirmed="ยืนยันอีเวนต์แล้ว", schedule_unconfirmed="ยังไม่ยืนยันตาราง", needs_verification="ต้องตรวจสอบ",
                temporarily_closed="ปิดชั่วคราว", permanently_closed="ปิดถาวร", renamed="เปลี่ยนชื่อแล้ว",
@@ -80,7 +80,7 @@ UI = {
                maps_l="แผนที่", official_l="เพจทางการ", entry_l="ค่าเข้า", music_l="ดนตรี", area_l="พื้นที่", days_l="วัน", time_l="เวลา", day_l="วัน", venue_l="สถานที่",
                today_l="วันนี้", empty_day="ไม่มีปาร์ตี้ประจำที่ประกาศไว้", reviews_l="ผู้มาเยือนพูดว่าอย่างไร", next_l="พรุ่งนี้",
                weekly_glance="ตารางรายสัปดาห์โดยสรุป", venues_glance="สถานที่ทั้งหมดโดยสรุป", month_scheme="แผนภาพเดือนปาร์ตี้"),
-    "he": dict(hub="מרכז מידע", direct="תשובה קצרה", faq="שאלות נפוצות", table="השוואה", related="מדריכים קשורים", toc="בעמוד זה",
+    "he": dict(hub="מרכז מידע", stats_t="מספרי מפתח", price_t="מחירים ועמלות (נבדק)", steps_t="איך זה עובד", check_t="רשימת בדיקה", at_glance="בקצרה", prices_note="מספרי הכוונה שנבדקו בדצמבר 2026 — אשרו את המחיר הנוכחי לפני התשלום.", hero_caption="", direct="תשובה קצרה", faq="שאלות נפוצות", table="השוואה", related="מדריכים קשורים", toc="בעמוד זה",
                regular="קבוע", occasional="מזדמן", seasonal="עונתי", unconfirmed="לא אושר",
                verified_active="אומת כפעיל", event_confirmed="האירוע אושר", schedule_unconfirmed="הלוח לא אושר", needs_verification="דורש אימות",
                temporarily_closed="סגור זמנית", permanently_closed="סגור", renamed="שונה שם",
@@ -605,6 +605,103 @@ article h3{font-weight:700!important}
 
 </style>"""
 
+INFO_V2_CSS = """<style>
+.iv2-hero{margin:0 0 16px}
+.iv2-hero-img{width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;border-radius:14px;display:block}
+.iv2-cap{font-size:.85rem;color:#64748b;margin:.4rem 0 0}
+.iv2-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0 4px}
+.iv2-stat{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:12px 14px;text-align:center}
+.iv2-stat-v{font-size:1.35rem;font-weight:900;color:#9a3412;line-height:1.15}
+.iv2-stat-k{font-size:.8rem;font-weight:700;color:#431407;margin-top:2px;line-height:1.35}
+@media(max-width:820px){.iv2-stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:420px){.iv2-stats{grid-template-columns:1fr}}
+.iv2-steps{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:14px 0 6px}
+.iv2-step{flex:1 1 140px;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:10px;padding:10px 12px}
+.iv2-step-n{font-size:.78rem;font-weight:900;color:#065f46}
+.iv2-step-t{font-weight:900;color:#0f172a;font-size:.92rem;margin:2px 0}
+.iv2-step-d{font-size:.82rem;color:#334155;line-height:1.4}
+.iv2-arrow{align-self:center;font-weight:900;color:#059669;font-size:1.1rem}
+@media(max-width:700px){.iv2-arrow{transform:rotate(90deg);width:100%;text-align:center}}
+.iv2-check{list-style:none;padding:0;margin:10px 0 4px}
+.iv2-check li{position:relative;padding:.35rem .5rem .35rem 1.9rem;border-bottom:1px solid #f1f5f9;line-height:1.45}
+.iv2-check li:before{content:'☐';position:absolute;inset-inline-start:.4rem;top:.3rem;color:#059669;font-weight:900}
+.iv2-note{font-size:.82rem;color:#64748b;font-style:italic;margin:6px 0 0}
+table.iv2-table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+table.iv2-table th{background:#e88800;color:#fff;padding:10px;text-align:left}
+table.iv2-table td{padding:9px 10px;border-top:1px solid #f1f5f9;vertical-align:top}
+.iv2-table-wrap{overflow-x:auto}
+.iv2-h2{font-size:1.25rem;font-weight:800;color:#0f172a;margin:28px 0 10px}
+article h1{font-weight:900!important;letter-spacing:-.02em}
+article h2{font-weight:800!important}
+article h3{font-weight:700!important}
+</style>"""
+
+
+def _iv2(src, jpg, alt, caption=None, cls="iv2-hero-img", eager=False):
+    im = {"src": src, "jpg": jpg, "alt": alt}
+    pic = render_picture(im, css_class=cls, loading=("eager" if eager else "lazy"), eager=eager)
+    cap = f'<figcaption class="iv2-cap">{esc(caption)}</figcaption>' if caption else ""
+    return f'<figure class="iv2-hero">{pic}{cap}</figure>'
+
+
+def render_iv2_stats(data, ui, lang):
+    stats = data.get("stats") or []
+    if not stats:
+        return []
+    out = [f'<h2 class="iv2-h2">{esc(ui.get("stats_t", "Key figures"))}</h2>', '<div class="iv2-stats">']
+    for st in stats:
+        v = st.get("v", "")
+        k = st.get("k", "")
+        out.append(f'<div class="iv2-stat"><div class="iv2-stat-v">{esc(v)}</div><div class="iv2-stat-k">{esc(k)}</div></div>')
+    out.append("</div>")
+    return out
+
+
+def render_iv2_steps(data, ui, lang):
+    steps = data.get("steps") or []
+    if not steps:
+        return []
+    out = [f'<h2 class="iv2-h2">{esc(ui.get("steps_t", "How it works"))}</h2>', '<div class="iv2-steps">']
+    for i, st in enumerate(steps, 1):
+        if i > 1:
+            out.append('<div class="iv2-arrow" aria-hidden="true">→</div>')
+        t = st.get("t", "")
+        d = st.get("d", "")
+        out.append(f'<div class="iv2-step"><div class="iv2-step-n">{i}.</div><div class="iv2-step-t">{esc(t)}</div><div class="iv2-step-d">{esc(d)}</div></div>')
+    out.append("</div>")
+    return out
+
+
+def render_iv2_checklist(data, ui, lang):
+    items = data.get("checklist") or []
+    if not items:
+        return []
+    out = [f'<h2 class="iv2-h2">{esc(ui.get("check_t", "Checklist"))}</h2>', '<ul class="iv2-check">']
+    for it in items:
+        out.append(f"<li>{esc(it)}</li>")
+    out.append("</ul>")
+    return out
+
+
+def render_iv2_prices(data, ui, lang):
+    pr = data.get("prices") or {}
+    rows = pr.get("rows") or []
+    if not rows:
+        return []
+    head = pr.get("head") or []
+    caption = pr.get("caption") or ui.get("price_t", "Prices & fees")
+    out = [f'<h2 class="iv2-h2">{esc(caption)}</h2>', '<div class="iv2-table-wrap"><table class="iv2-table">']
+    if head:
+        out.append("<thead><tr>" + "".join(f"<th>{esc(h)}</th>" for h in head) + "</tr></thead>")
+    out.append("<tbody>")
+    for row in rows:
+        out.append("<tr>" + "".join(f"<td>{esc(c)}</td>" for c in row) + "</tr>")
+    out.append("</tbody></table></div>")
+    note = pr.get("note") or ui.get("prices_note", "")
+    if note:
+        out.append(f'<p class="iv2-note">{esc(note)}</p>')
+    return out
+
 
 def render_article(data, lang, rel):
     ui = UI[lang]
@@ -616,13 +713,20 @@ def render_article(data, lang, rel):
     _is_ps = slug_of(rel) == "party-schedule"
     if _is_ps:
         out.extend(render_ps_hero(data))
+    elif data.get("hero_image"):
+        _him = data["hero_image"]
+        out.append(INFO_V2_CSS)
+        out.append(_iv2(_him.get("src", ""), _him.get("jpg", ""), _him.get("alt", ""), _him.get("caption"), eager=True))
     out.append('<div class="bg-emerald-50 border-l-4 border-emerald-600 p-6 rounded-2xl mb-8 shadow-sm">')
     out.append(f'<h2 style="font-size:1.15rem" class="text-lg font-bold text-emerald-900 mb-2">⚡ {esc(ui["direct"])}</h2>')
     for para in data.get("direct_answer", []):
         out.append(f'<p class="text-emerald-800 text-base leading-relaxed mb-2">{esc(para)}</p>')
     out.append("</div>")
+    _iv2_on = (not _is_ps) and any(data.get(k) for k in ("stats", "steps", "checklist", "prices", "gallery"))
+    if _iv2_on and not data.get("hero_image"):
+        out.append(INFO_V2_CSS)
     # TOC
-    if data.get("sections") or data.get("weekly_schedule") or data.get("venues") or data.get("festivals") or data.get("east_coast"):
+    if data.get("sections") or data.get("weekly_schedule") or data.get("venues") or data.get("festivals") or data.get("east_coast") or _iv2_on:
         out.append(f'<nav class="toc" aria-label="{esc(ui["toc"])}"><h2 style="font-size:1.1rem">{esc(ui["toc"])}</h2><ul class="list-disc pl-5 space-y-1">')
         if data.get("weekly_schedule"):
             out.append(f'<li><a href="#ps-weekly">{esc(ui["weekly_t"])}</a></li>')
@@ -632,13 +736,37 @@ def render_article(data, lang, rel):
             out.append(f'<li><a href="#ps-festivals">{esc(ui["festivals_t"])}</a></li>')
         if data.get("east_coast"):
             out.append(f'<li><a href="#ps-east">{esc(ui["east_t"])}</a></li>')
+        if _iv2_on:
+            if data.get("stats"):
+                out.append(f'<li><a href="#iv2-stats">{esc(ui.get("stats_t", "Key figures"))}</a></li>')
+            if data.get("prices"):
+                out.append(f'<li><a href="#iv2-prices">{esc(ui.get("price_t", "Prices & fees"))}</a></li>')
+            if data.get("steps"):
+                out.append(f'<li><a href="#iv2-steps">{esc(ui.get("steps_t", "How it works"))}</a></li>')
         for i, s in enumerate(data.get("sections", []), 1):
             out.append(f'<li><a href="#s{i}">{esc(s["h2"])}</a></li>')
+        if _iv2_on and data.get("checklist"):
+            out.append(f'<li><a href="#iv2-checklist">{esc(ui.get("check_t", "Checklist"))}</a></li>')
         out.append("</ul></nav>")
     # party-schedule visual gallery: schematic month map right after TOC, before the weekly grid
     if _is_ps:
         out.append(PS_V2_CSS)
         out.extend(render_ps_gallery(data))
+    elif data.get("gallery"):
+        out.extend(render_ps_gallery(data))
+    if _iv2_on:
+        if data.get("stats"):
+            out.append('<section id="iv2-stats">')
+            out.extend(render_iv2_stats(data, ui, lang))
+            out.append("</section>")
+        if data.get("prices"):
+            out.append('<section id="iv2-prices">')
+            out.extend(render_iv2_prices(data, ui, lang))
+            out.append("</section>")
+        if data.get("steps"):
+            out.append('<section id="iv2-steps">')
+            out.extend(render_iv2_steps(data, ui, lang))
+            out.append("</section>")
     # party-schedule style extended blocks (optional; backward compatible)
     out.extend(render_weekly(data, lang, v2=_is_ps))
     out.extend(render_cards(data.get("venues"), lang, "ps-venues", "venues_t", v2=_is_ps))
@@ -683,6 +811,10 @@ def render_article(data, lang, rel):
             if im.get("caption"):
                 out.append(f'<figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">{esc(im["caption"])}</figcaption>')
             out.append("</figure>")
+        out.append("</section>")
+    if _iv2_on and data.get("checklist"):
+        out.append('<section id="iv2-checklist">')
+        out.extend(render_iv2_checklist(data, ui, lang))
         out.append("</section>")
     table = data.get("table")
     if _is_ps and data.get("gallery"):
