@@ -40,8 +40,8 @@ LANGS = ["en", "ru", "th", "he"]
 GENERIC = [
     "Welcome to the comprehensive guide", "What You Need to Know",
     "Advanced Local Perspectives & Practical Guidance", "Need Immediate Assistance?",
-    "BroService 2026 Process & Workflow", "Comprehensive Deep-Dive",
-    "Everything you need to know about this topic on Koh Phangan updated for 2026",
+    "BroService 2027 Process & Workflow", "Comprehensive Deep-Dive",
+    "Everything you need to know about this topic on Koh Phangan updated for 2027",
 ]
 CTA = {
     "en": ("Need help with this?", "Message BroService on Telegram — we answer in English/Russian and help with bookings, urgent requests and local advice on Koh Phangan.", "Open Telegram"),
@@ -50,11 +50,199 @@ CTA = {
     "he": ("צריכים עזרה בנושא?", "שלחו הודעה ל-BroService בטלגרם — אנו עונים באנגלית וברוסית ועוזרים בהזמנות, בקשות דחופות וייעוץ מקומי בקו פנגן.", "פתח טלגרם"),
 }
 UI = {
-    "en": dict(hub="Info Hub", direct="Quick Answer", faq="Frequently Asked Questions", table="Comparison", related="Related guides", toc="On this page"),
-    "ru": dict(hub="Инфо-хаб", direct="Краткий ответ", faq="Частые вопросы", table="Сравнение", related="Связанные руководства", toc="На этой странице"),
-    "th": dict(hub="ศูนย์ข้อมูล", direct="คำตอบโดยย่อ", faq="คำถามที่พบบ่อย", table="การเปรียบเทียบ", related="คู่มือที่เกี่ยวข้อง", toc="ในหน้านี้"),
-    "he": dict(hub="מרכז מידע", direct="תשובה קצרה", faq="שאלות נפוצות", table="השוואה", related="מדריכים קשורים", toc="בעמוד זה"),
+    # status keys follow the live fact-check taxonomy (Kim, 2026-12-09):
+    # verified_active / event_confirmed / schedule_unconfirmed / temporarily_closed /
+    # permanently_closed / renamed / needs_verification (+ legacy regular/occasional/seasonal aliases)
+    "en": dict(hub="Info Hub", direct="Quick Answer", faq="Frequently Asked Questions", table="Comparison", related="Related guides", toc="On this page",
+               regular="Regular", occasional="Occasional", seasonal="Seasonal", unconfirmed="Not confirmed",
+               verified_active="Verified active", event_confirmed="Event confirmed", schedule_unconfirmed="Schedule not confirmed", needs_verification="Needs verification",
+               temporarily_closed="Temporarily closed", permanently_closed="Permanently closed", renamed="Renamed",
+               not_confirmed="Schedule not confirmed — check the venue's official announcements.", last_checked="Last checked",
+               weekly_t="Weekly party schedule", venues_t="Party venues", festivals_t="Major parties & festivals", east_t="East Coast weekends: Haad Yuan & Haad Wai Nam", access_t="Getting there",
+               maps_l="Map", official_l="Official page", entry_l="Entry", music_l="Music", area_l="Area", days_l="Days", time_l="Time",
+               today_l="Today", empty_day="No regular party listed") ,
+    "ru": dict(hub="Инфо-хаб", direct="Краткий ответ", faq="Частые вопросы", table="Сравнение", related="Связанные руководства", toc="На этой странице",
+               regular="Регулярно", occasional="Иногда", seasonal="Сезонно", unconfirmed="Не подтверждено",
+               verified_active="Подтверждено: работает", event_confirmed="Событие подтверждено", schedule_unconfirmed="Расписание не подтверждено", needs_verification="Требуется проверка",
+               temporarily_closed="Временно закрыто", permanently_closed="Закрыто", renamed="Переименовано",
+               not_confirmed="Расписание не подтверждено — проверяйте официальные анонсы заведения.", last_checked="Проверено",
+               weekly_t="Расписание вечеринок по дням недели", venues_t="Площадки и заведения", festivals_t="Крупные вечеринки и фестивали", east_t="Выходные на восточном побережье: Haad Yuan и Haad Wai Nam", access_t="Как добраться",
+               maps_l="Карта", official_l="Официальная страница", entry_l="Вход", music_l="Музыка", area_l="Район", days_l="Дни", time_l="Время",
+               today_l="Сегодня", empty_day="Регулярных вечеринок не заявлено"),
+    "th": dict(hub="ศูนย์ข้อมูล", direct="คำตอบโดยย่อ", faq="คำถามที่พบบ่อย", table="การเปรียบเทียบ", related="คู่มือที่เกี่ยวข้อง", toc="ในหน้านี้",
+               regular="เป็นประจำ", occasional="เป็นครั้งคราว", seasonal="ตามฤดูกาล", unconfirmed="ยังไม่ยืนยัน",
+               verified_active="ยืนยันว่าเปิดอยู่", event_confirmed="ยืนยันอีเวนต์แล้ว", schedule_unconfirmed="ยังไม่ยืนยันตาราง", needs_verification="ต้องตรวจสอบ",
+               temporarily_closed="ปิดชั่วคราว", permanently_closed="ปิดถาวร", renamed="เปลี่ยนชื่อแล้ว",
+               not_confirmed="ตารางยังไม่ได้รับการยืนยัน — ตรวจสอบประกาศอย่างเป็นทางการของสถานที่.", last_checked="ตรวจสอบล่าสุด",
+               weekly_t="ตารางปาร์ตี้รายสัปดาห์", venues_t="สถานที่จัดปาร์ตี้", festivals_t="ปาร์ตี้และเทศกาลใหญ่", east_t="สุดสัปดาห์ชายฝั่งตะวันออก: Haad Yuan และ Haad Wai Nam", access_t="การเดินทาง",
+               maps_l="แผนที่", official_l="เพจทางการ", entry_l="ค่าเข้า", music_l="ดนตรี", area_l="พื้นที่", days_l="วัน", time_l="เวลา",
+               today_l="วันนี้", empty_day="ไม่มีปาร์ตี้ประจำที่ประกาศไว้"),
+    "he": dict(hub="מרכז מידע", direct="תשובה קצרה", faq="שאלות נפוצות", table="השוואה", related="מדריכים קשורים", toc="בעמוד זה",
+               regular="קבוע", occasional="מזדמן", seasonal="עונתי", unconfirmed="לא אושר",
+               verified_active="אומת כפעיל", event_confirmed="האירוע אושר", schedule_unconfirmed="הלוח לא אושר", needs_verification="דורש אימות",
+               temporarily_closed="סגור זמנית", permanently_closed="סגור", renamed="שונה שם",
+               not_confirmed="הלוח לא אושר — בדקו את ההכרזות הרשמיות של המקום.", last_checked="נבדק לאחרונה",
+               weekly_t="לוח מסיבות שבועי", venues_t="מקומות למסיבות", festivals_t="מסיבות ופסטיבלים מרכזיים", east_t="סופי שבוע בחוף המזרחי: Haad Yuan ו-Haad Wai Nam", access_t="איך מגיעים",
+               maps_l="מפה", official_l="הדף הרשמי", entry_l="כניסה", music_l="מוזיקה", area_l="אזור", days_l="ימים", time_l="שעה",
+               today_l="היום", empty_day="לא רשומה מסיבה קבועה"),
 }
+# Map internal evidence statuses onto the fact-check taxonomy for display.
+STATUS_ALIAS = {
+    "confirmed-regular": "verified_active",
+    "confirmed-occasional": "event_confirmed",
+    "unconfirmed": "schedule_unconfirmed",
+    "regular": "verified_active",
+    "occasional": "event_confirmed",
+}
+# Kendall fix (2026-12-09): permanently/temporarily closed places must never appear in a live schedule.
+CLOSED_STATUSES = {"permanently_closed", "temporarily_closed"}
+DAY_KEYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
+DAY_NAMES = {
+    "en": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "ru": ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"],
+    "th": ["จ.", "อ.", "พ.", "พฤ.", "ศ.", "ส.", "อา."],
+    "he": ["יום ב׳", "יום ג׳", "יום ד׳", "יום ה׳", "יום ו׳", "שבת", "יום א׳"],
+}
+
+
+def status_label(ui, status):
+    key = STATUS_ALIAS.get(status, status)
+    return ui.get(key) or ui["unconfirmed"]
+
+
+def display_status(status):
+    return STATUS_ALIAS.get(status, status or "schedule_unconfirmed")
+
+
+def render_weekly(data, lang):
+    ws = data.get("weekly_schedule")
+    if not ws:
+        return []
+    ui = UI[lang]
+    names = DAY_NAMES[lang]
+    days = ws.get("days", {})
+    out = ['<section id="ps-weekly" class="ps-weekly">']
+    out.append(f'<h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">{esc(ui["weekly_t"])}</h2>')
+    if ws.get("intro"):
+        out.append(f'<p class="text-slate-700 leading-relaxed mb-4">{esc(ws["intro"])}</p>')
+    out.append('<nav class="ps-chips" aria-label="' + esc(ui["weekly_t"]) + '">')
+    for k, nm in zip(DAY_KEYS, names):
+        out.append(f'<a href="#ps-{k}">{esc(nm)}</a>')
+    out.append("</nav>")
+    out.append('<div class="ps-days">')
+    any_unconfirmed = False
+    for k, nm in zip(DAY_KEYS, names):
+        items = days.get(k, [])
+        out.append(f'<div class="ps-day" id="ps-{k}" data-day="{k}">')
+        out.append(f'<h3 class="ps-day-name">{esc(nm)}<span class="ps-today-badge" hidden> · {esc(ui["today_l"])}</span></h3>')
+        if not items:
+            out.append(f'<p class="ps-empty">{esc(ui["empty_day"])}</p>')
+        else:
+            out.append('<ul class="ps-day-list">')
+            for it in items:
+                st = display_status(it.get("status", "schedule_unconfirmed"))
+                if st in CLOSED_STATUSES:
+                    continue  # closed venues never appear in a live schedule (fact-check rule)
+                if st in ("schedule_unconfirmed", "needs_verification", "unconfirmed"):
+                    any_unconfirmed = True
+                out.append('<li class="ps-day-item">')
+                out.append(f'<span class="ps-venue">{esc(it.get("venue", ""))}</span>')
+                if it.get("time"):
+                    out.append(f' <span class="ps-time">{esc(it["time"])}</span>')
+                if it.get("format"):
+                    out.append(f'<span class="ps-format">{esc(it["format"])}</span>')
+                out.append(f'<span class="ps-badge ps-badge--{esc(st)}">{esc(status_label(ui, st))}</span>')
+                if it.get("maps_url"):
+                    out.append(f' <a class="ps-map-link" href="{esc(it["maps_url"])}" target="_blank" rel="noopener">{esc(ui["maps_l"])}</a>')
+                out.append("</li>")
+            out.append("</ul>")
+        out.append("</div>")
+    out.append("</div>")
+    if any_unconfirmed:
+        out.append(f'<p class="ps-note">{esc(ui["not_confirmed"])}</p>')
+    if ws.get("note"):
+        out.append(f'<p class="text-slate-700 leading-relaxed mt-3">{esc(ws["note"])}</p>')
+    out.append('<script>(function(){try{var d=["sun","mon","tue","wed","thu","fri","sat"][new Date().getDay()];var el=document.querySelector(".ps-day[data-day=\\""+d+"\\"]");if(el){el.classList.add("is-today");var b=el.querySelector(".ps-today-badge");if(b)b.hidden=false;}}catch(e){}})();</script>')
+    out.append("</section>")
+    return out
+
+
+def render_cards(items, lang, anchor, title_key):
+    if not items:
+        return []
+    ui = UI[lang]
+    out = [f'<section id="{anchor}" class="ps-cards-section">']
+    out.append(f'<h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">{esc(ui[title_key])}</h2>')
+    out.append('<div class="ps-cards">')
+    visible_items = []
+    for it in items:
+        st = display_status(it.get("status", "schedule_unconfirmed"))
+        if st in CLOSED_STATUSES and not it.get("historical"):
+            continue  # closed venues excluded from live lists; historical mention only if explicitly flagged
+        visible_items.append((it, st))
+    for it, st in visible_items:
+        out.append('<article class="ps-card">')
+        if it.get("image"):
+            im = it["image"]
+            out.append(f'<img class="ps-card-img" src="{esc(im["src"])}" alt="{esc(im.get("alt", it.get("name", "")))}" loading="lazy">')
+        out.append(f'<h3 class="ps-card-name">{esc(it.get("name", ""))}</h3>')
+        out.append(f'<span class="ps-badge ps-badge--{esc(st)}">{esc(status_label(ui, st))}</span>')
+        if it.get("desc"):
+            out.append(f'<p class="ps-card-desc">{esc(it["desc"])}</p>')
+        meta = []
+        if it.get("area"):
+            meta.append((ui["area_l"], it["area"]))
+        if it.get("days"):
+            meta.append((ui["days_l"], it["days"]))
+        tt = it.get("time")
+        if tt:
+            if it.get("end_time"):
+                tt = f"{tt}–{it['end_time']}"
+            meta.append((ui["time_l"], tt))
+        if it.get("entry"):
+            meta.append((ui["entry_l"], it["entry"]))
+        if it.get("music"):
+            meta.append((ui["music_l"], it["music"]))
+        if it.get("checked"):
+            meta.append((ui["last_checked"], it["checked"]))
+        if meta:
+            out.append('<ul class="ps-meta">')
+            for lab, val in meta:
+                out.append(f'<li><span class="ps-meta-label">{esc(lab)}:</span> {esc(val)}</li>')
+            out.append("</ul>")
+        links = []
+        if it.get("maps_url"):
+            links.append(f'<a href="{esc(it["maps_url"])}" target="_blank" rel="noopener">{esc(ui["maps_l"])}</a>')
+        if it.get("official_url"):
+            links.append(f'<a href="{esc(it["official_url"])}" target="_blank" rel="noopener">{esc(ui["official_l"])}</a>')
+        if links:
+            out.append('<p class="ps-card-links">' + " · ".join(links) + "</p>")
+        if st in ("schedule_unconfirmed", "needs_verification", "unconfirmed"):
+            out.append(f'<p class="ps-note">{esc(ui["not_confirmed"])}</p>')
+        out.append("</article>")
+    out.append("</div></section>")
+    return out
+
+
+def render_east(data, lang):
+    ec = data.get("east_coast")
+    if not ec:
+        return []
+    ui = UI[lang]
+    out = ['<section id="ps-east" class="ps-east">']
+    out.append(f'<h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">{esc(ui["east_t"])}</h2>')
+    for para in ec.get("paras", []):
+        out.append(f'<p class="text-slate-700 leading-relaxed mb-4">{esc(para)}</p>')
+    if ec.get("access"):
+        out.append(f'<h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">{esc(ui["access_t"])}</h3>')
+        out.append('<ul class="list-disc pl-5 space-y-2 mb-4">')
+        for a in ec["access"]:
+            txt = f"{a.get('title', '')}: {a.get('text', '')}".strip(": ")
+            extra = f' {esc(ui["not_confirmed"])}' if a.get("status") in ("unconfirmed", "schedule_unconfirmed", "needs_verification") else ""
+            out.append(f"<li>{esc(txt)}{extra}</li>")
+        out.append("</ul>")
+    out.append("</section>")
+    return out
 
 
 def esc(s):
@@ -87,16 +275,72 @@ def url_path(rel):
     return p
 
 
-def main_words(doc):
+_EN_WORDS_CACHE = None
+
+
+def en_rendered_words():
+    """EN rendered <main> word counts per slug, computed from EN datasets through the
+    same render+main_words pipeline. Used as the per-page baseline for the relative
+    word-count floor (locales run ~0.8-0.9x EN tokens for equal content)."""
+    global _EN_WORDS_CACHE
+    if _EN_WORDS_CACHE is not None:
+        return _EN_WORDS_CACHE
+    out = {}
+    d = ROOT / "tools" / "info_content" / "en"
+    if d.exists():
+        for f in sorted(d.glob("*.json")):
+            if f.stem == "info":
+                continue
+            try:
+                data = json.loads(f.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            rel = f"info/{f.stem}/index.html"
+            doc = rebuild(rel, data)
+            out[f.stem] = main_words(doc, "en")
+    _EN_WORDS_CACHE = out
+    return out
+
+
+def word_floor(rel, strict_min):
+    """Minimum rendered words for a page: EN pages use strict_min as-is; other locales
+    use max(1000, 0.78 * EN rendered words for the same slug) so equal-content
+    translations are not failed for typographic compactness."""
+    lang = lang_of(rel)
+    if lang == "en":
+        return strict_min
+    slug = slug_of(rel)
+    base = en_rendered_words().get(slug)
+    if not base:
+        return strict_min
+    return max(1000, int(base * 0.78))
+
+
+def main_words(doc, lang=None):
     m = re.search(r"<main\b[^>]*>(.*?)</main>", doc, re.S | re.I)
     body = m.group(1) if m else ""
     body = re.sub(r"<script.*?</script>|<style.*?</style>", " ", body, flags=re.S | re.I)
-    return len(html.unescape(re.sub(r"<[^>]+>", " ", body)).split())
+    text = html.unescape(re.sub(r"<[^>]+>", " ", body))
+    if lang == "th":
+        # Thai has no spaces between words: count words by segmenting syllable clusters.
+        # A Thai word = sequence of base chars + following combining marks; spaces only
+        # separate phrases. Approximation: 1 word per 4 non-space chars is WRONG for mixed
+        # latin/digits, so count: latin/digit tokens normally, Thai clusters / 1.6 as words.
+        total = 0
+        thai = re.compile(r"[\u0e01-\u0e5b]")
+        for tok in text.split():
+            if thai.search(tok):
+                n = len(thai.findall(tok))
+                total += max(1, round(n / 3.2))
+            else:
+                total += 1
+        return total
+    return len(text.split())
 
 
 def render_article(data, lang, rel):
     ui = UI[lang]
-    out = ['<div class="wrap" style="padding: 30px 15px; text-align: left;">']
+    out = ['<div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">']
     if slug_of(rel) != "info":
         out.append('<div class="mb-6"><a href="../" class="text-xs font-bold text-emerald-600 hover:underline">← ' + esc(ui["hub"]) + "</a></div>")
     out.append('<article class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-12 mb-10">')
@@ -107,14 +351,29 @@ def render_article(data, lang, rel):
         out.append(f'<p class="text-emerald-800 text-base leading-relaxed mb-2">{esc(para)}</p>')
     out.append("</div>")
     # TOC
-    if data.get("sections"):
+    if data.get("sections") or data.get("weekly_schedule") or data.get("venues") or data.get("festivals") or data.get("east_coast"):
         out.append(f'<nav class="toc" aria-label="{esc(ui["toc"])}"><h2 style="font-size:1.1rem">{esc(ui["toc"])}</h2><ul class="list-disc pl-5 space-y-1">')
-        for i, s in enumerate(data["sections"], 1):
+        if data.get("weekly_schedule"):
+            out.append(f'<li><a href="#ps-weekly">{esc(ui["weekly_t"])}</a></li>')
+        if data.get("venues"):
+            out.append(f'<li><a href="#ps-venues">{esc(ui["venues_t"])}</a></li>')
+        if data.get("festivals"):
+            out.append(f'<li><a href="#ps-festivals">{esc(ui["festivals_t"])}</a></li>')
+        if data.get("east_coast"):
+            out.append(f'<li><a href="#ps-east">{esc(ui["east_t"])}</a></li>')
+        for i, s in enumerate(data.get("sections", []), 1):
             out.append(f'<li><a href="#s{i}">{esc(s["h2"])}</a></li>')
         out.append("</ul></nav>")
+    # party-schedule style extended blocks (optional; backward compatible)
+    out.extend(render_weekly(data, lang))
+    out.extend(render_cards(data.get("venues"), lang, "ps-venues", "venues_t"))
+    out.extend(render_cards(data.get("festivals"), lang, "ps-festivals", "festivals_t"))
+    out.extend(render_east(data, lang))
+    if data.get("calendar_note"):
+        out.append(f'<p class="ps-note ps-cal-note">{esc(data["calendar_note"])}</p>')
     img_i = 0
     images = data.get("images", [])
-    for i, s in enumerate(data["sections"], 1):
+    for i, s in enumerate(data.get("sections", []), 1):
         out.append(f'<section id="s{i}"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">{esc(s["h2"])}</h2>')
         for para in s.get("paras", []):
             out.append(f'<p class="text-slate-700 leading-relaxed mb-4">{esc(para)}</p>')
@@ -147,10 +406,10 @@ def render_article(data, lang, rel):
         out.append("</tbody></table></div>")
     faq = data.get("faq", [])
     if faq:
-        out.append('<section class="faq">')
+        out.append('<section class="faq-section">')
         out.append(f'<h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">{esc(ui["faq"])}</h2>')
         for item in faq:
-            out.append(f'<details><summary>{esc(item["q"])}</summary><div class="faq-answer"><p>{esc(item["a"])}</p></div></details>')
+            out.append(f'<details class="faq-details"><summary><span class="faq-q-text">{esc(item["q"])}</span></summary><div class="faq-answer"><p>{esc(item["a"])}</p></div></details>')
         out.append("</section>")
     # CTA
     cta_t, cta_b, cta_btn = CTA[lang]
@@ -226,6 +485,31 @@ def normalize_relative_links(html_text, rel):
     html_text = re.sub(r"(<footer\b.*?</body>)", lambda m: fix_block(m.group(1)), html_text, flags=re.S | re.I)
     return html_text
 
+
+def dedupe_info_nav(header):
+    """Keep exactly one /info/ item in desktop nav and in mobile drawer.
+
+    The site-wide menu surgery (2026-12-09) put a single localized Info item
+    into every header; generated info pages preserve header chrome verbatim,
+    so guard here against any historical double-insert reappearing.
+    """
+    item_re = re.compile(r'<li[^>]*>\s*<a href="[^"]*/info/"[^>]*>.*?</a>\s*</li>', re.I | re.S)
+    def _dedup(seg):
+        state = {"seen": False}
+        def repl(m):
+            if not state["seen"]:
+                state["seen"] = True
+                return m.group(0)
+            return ""
+        return item_re.sub(repl, seg)
+    navm = re.search(r'<nav\b.*?</nav>', header, re.S | re.I)
+    if navm:
+        header = header.replace(navm.group(0), _dedup(navm.group(0)), 1)
+    drawm = re.search(r'<div class="mobile-drawer".*?</ul>', header, re.S | re.I)
+    if drawm:
+        header = header.replace(drawm.group(0), _dedup(drawm.group(0)), 1)
+    return header
+
 def rebuild(rel, data):
     path = ROOT / rel
     src = path.read_text(encoding="utf-8")
@@ -236,10 +520,13 @@ def rebuild(rel, data):
     fm = re.search(r"<footer\b.*?</body>", src, re.S | re.I)
     if not hm or not fm:
         raise ValueError(f"{rel}: chrome header/footer not found")
-    header, footer = hm.group(0), fm.group(0)
+    header, footer = dedupe_info_nav(hm.group(0)), fm.group(0)
     slug = slug_of(rel)
     prefix = "" if lang == "en" else "/" + lang
-    hub_rel = "index.html" if slug == "info" else f"{'' if lang=='en' else lang+'/' }info/{slug}/index.html"
+    if slug == "info":
+        hub_rel = "info/index.html" if lang == "en" else f"{lang}/info/index.html"
+    else:
+        hub_rel = f"info/{slug}/index.html" if lang == "en" else f"{lang}/info/{slug}/index.html"
     canon_path = url_path(hub_rel)
     canon = DOMAIN + canon_path
     alt_links = []
@@ -306,7 +593,7 @@ def load_data(rel):
 
 def check_page(rel, doc, data):
     problems = []
-    w = main_words(doc)
+    w = main_words(doc, lang_of(rel))
     body = re.sub(r"<script.*?</script>|<style.*?</style>", "", doc, flags=re.S)
     if len(re.findall(r"<h1\b", body)) != 1:
         problems.append("h1 count != 1")
@@ -359,8 +646,9 @@ def main():
             continue
         doc = rebuild(rel, data)
         problems, words = check_page(rel, doc, data)
-        status = "OK " if not problems and words >= args.strict_min else "FAIL"
-        if problems or words < args.strict_min:
+        floor = word_floor(rel, args.strict_min)
+        status = "OK " if not problems and words >= floor else "FAIL"
+        if problems or words < floor:
             failures += 1
         print(f"{status} {rel} words={words} problems={problems or '-'}")
         # link existence for related + images
@@ -379,7 +667,7 @@ def main():
                 continue
             if not (ROOT / src.replace("../../", "", 1) if src.startswith("../../") else path.parent / src).exists() and not (ROOT / re.sub(r"^(\.\./)+", "", src)).exists():
                 print(f"  IMAGE not found under root: {src}")
-        if not args.check and not problems and words >= args.strict_min:
+        if not args.check and not problems and words >= floor:
             path.write_text(doc, encoding="utf-8")
             print(f"  wrote {rel}")
     print("done, failures =", failures)

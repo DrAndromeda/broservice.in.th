@@ -512,11 +512,25 @@ h1 { font-size: 170%; }
 }
 </script>
 
-    <section class="faq">
-        <h2>Часто задаваемые вопросы</h2>
-        <details><summary>Что включает услуги BroService?</summary><div class="faq-answer"><p>Доставка воды, цветов, услуги электрика, сантехника, уборка, велосипеды и сервис кондиционеров на Ко Пханган.</p></div></details>
-        <details><summary>Как заказать услугу?</summary><div class="faq-answer"><p>Напишите нам в Telegram бот @BroService_kpg_bot или на info@broservice.in.th.</p></div></details>
-        <details><summary>Какие зоны обслуживания?</summary><div class="faq-answer"><p>Весь остров Ко Пханган: Тонгсала, Сритану, Хаадрин, Бантай, Чалоклум.</p></div></details>
+    <section aria-labelledby="home-faq-heading" style="max-width:760px;margin:40px auto 10px;padding:0 15px;">
+        <style>
+        #home-faq-heading{font-size:24px;font-weight:800;color:#1c1917;text-align:center;margin:0 0 6px;}
+        .home-faq-sub{text-align:center;color:#666;font-size:14px;margin:0 0 18px;}
+        .home-faq{background:#fff;border:1px solid #e7e5e4;border-radius:14px;box-shadow:0 1px 3px rgba(0,0,0,.06);margin:0 0 10px;overflow:hidden;}
+        .home-faq summary{cursor:pointer;list-style:none;padding:15px 18px;font-size:16px;font-weight:700;color:#292524;display:flex;align-items:center;gap:10px;}
+        .home-faq summary::-webkit-details-marker{display:none;}
+        .home-faq summary::after{content:"+";margin-left:auto;font-size:22px;line-height:1;color:#e88800;font-weight:800;}
+        .home-faq[open] summary::after{content:"\2212";}
+        .home-faq summary:hover{background:#fafaf9;}
+        .home-faq .faq-answer{padding:0 18px 16px;color:#57534e;font-size:14.5px;line-height:1.65;}
+        .home-faq .faq-answer p{margin:0;}
+        .home-faq .faq-ico{background:#fff7ed;border:1px solid #fed7aa;color:#c47000;border-radius:10px;width:34px;height:34px;flex:0 0 34px;display:inline-flex;align-items:center;justify-content:center;font-size:16px;}
+        </style>
+        <h2 id="home-faq-heading">Часто задаваемые вопросы</h2>
+        <p class="home-faq-sub">Короткие ответы о заказах, зонах обслуживания и услугах BroService на Ко Пхангане</p>
+        <details class="home-faq"><summary><span class="faq-ico">?</span>Что включает услуги BroService?</summary><div class="faq-answer"><p>Доставка воды, цветов, услуги электрика, сантехника, уборка, велосипеды и сервис кондиционеров на Ко Пханган.</p></div></details>
+        <details class="home-faq"><summary><span class="faq-ico">?</span>Как заказать услугу?</summary><div class="faq-answer"><p>Напишите нам в Telegram бот @BroService_kpg_bot или на info@broservice.in.th.</p></div></details>
+        <details class="home-faq"><summary><span class="faq-ico">?</span>Какие зоны обслуживания?</summary><div class="faq-answer"><p>Весь остров Ко Пханган: Тонгсала, Сритану, Хаадрин, Бантай, Чалоклум.</p></div></details>
     </section>
 
     
@@ -631,7 +645,7 @@ h1 { font-size: 170%; }
                 </div>
             </div>
 <div class="footer-bottom">
-<p>© 2026 <a href="./">BroService.in.th</a> · All rights reserved</p>
+<p>© 2027 <a href="./">BroService.in.th</a> · All rights reserved</p>
 </div>
 </div>
 </footer><div class="sticky-cta-bar" id="stickyCta">
