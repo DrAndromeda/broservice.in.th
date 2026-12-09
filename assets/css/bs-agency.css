@@ -1,0 +1,146 @@
+/* BroService — agency pass 2026-12-10 (Kim): contrast fixes + design polish
+   borrowed from 4-20.com.ua (sticky header, focus/scroll base, H2 accent,
+   card spotlight, tap targets). Loaded AFTER common-mobfix.css and
+   bs-mainbg.css on every page (new filename because the older stylesheets
+   are served with immutable caching). Remove only together with its links. */
+
+/* ===== 1. Contrast: brand orange #e88800 is 2.27:1 on #edeef0, 2.64:1 on white.
+   Inline style="color:#e88800" headings/links cannot be beaten by class rules,
+   so they are recolored with !important; decorative areas keep #e88800. ===== */
+main h1[style*="color:#e88800"], main h1[style*="color: #e88800"],
+main h2[style*="color:#e88800"], main h2[style*="color: #e88800"],
+main h3[style*="color:#e88800"], main h3[style*="color: #e88800"],
+main h4[style*="color:#e88800"], main h4[style*="color: #e88800"],
+main p[style*="color:#e88800"], main p[style*="color: #e88800"],
+main a[style*="color:#e88800"], main a[style*="color: #e88800"],
+main li[style*="color:#e88800"], main li[style*="color: #e88800"] {
+  color: #9c5400 !important; /* 5.3:1 on #edeef0, 5.7:1 on white */
+}
+/* Breadcrumbs/backlink on light bg (route fix for the h-type pages) */
+.breadcrumbs a, .breadcrumb a { color: #9c5400; }
+.breadcrumbs, .breadcrumb { color: #595959; }
+
+/* Table headers: white on #e88800 was 2.64:1 -> deepened brand bg + keep white text */
+main table th, main .iv2-table th, main table thead tr {
+  background-color: #b05e00 !important; /* white text 4.6:1 */
+  color: #fff !important;
+}
+/* Tailwind-style orange buttons (white on #e88800) */
+a.bg-gradient-to-r[class*="from-orange"] { filter: saturate(1.15) brightness(.82); }
+/* WhatsApp green button: white on #25D366 was 1.98:1; local style bg loses to !important */
+a[href*="wa.me"][style*="background:#25D366"], a[href*="wa.me"][style*="background: #25D366"] {
+  background-color: #0b7f43 !important; /* white 4.9:1 (same green as sticky bar) */
+}
+/* Ivory translucent CTA titles: white text on rgba(255,255,255,.16) over orange gradient */
+.iv2-cta h2, .iv2-cta h3, .iv2-cta p { color: #fff !important; text-shadow: 0 1px 8px rgba(90,40,0,.45); }
+
+/* ===== 2. Accessibility base (from 4-20): smooth anchor scroll under sticky header,
+   brand selection, visible focus, reduced-motion already in common-mobfix. ===== */
+:root { --bs-header-h: 64px; --bs-gutter: clamp(16px, 4vw, 32px); }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--bs-header-h) + 16px); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+::selection { background: #f5b04c; color: #1f1919; }
+a:focus-visible, button:focus-visible, summary:focus-visible,
+input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid var(--bs-color-focus, #1a5fd0); outline-offset: 2px; border-radius: 4px;
+}
+
+/* ===== 3. Sticky glass header (4-20 hdr pattern) ===== */
+header.site-header, header .header-content { position: sticky; top: 0; z-index: 200; }
+header.site-header {
+  background: rgba(237, 238, 240, .82);
+  -webkit-backdrop-filter: blur(12px) saturate(1.4); backdrop-filter: blur(12px) saturate(1.4);
+  border-bottom: 1px solid rgba(31, 25, 25, .08);
+  transition: box-shadow .25s ease;
+}
+header.site-header.is-scrolled { box-shadow: 0 6px 24px -8px rgba(31, 25, 25, .35); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  header.site-header { background: #edeef0; }
+}
+/* header-content is page-chrome width (full bleed) by design; keep it, add shadow hook */
+.header-content.is-scrolled { box-shadow: 0 6px 24px -8px rgba(31,25,25,.35); }
+
+/* ===== 4. Reading progress + back-to-top (4-20 base scripts, BS-adapted) ===== */
+#bs-progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 400; transform-origin: 0 50%; transform: scaleX(0);
+  background: linear-gradient(90deg, #e88800, #f5a623); pointer-events: none; }
+#bs-totop { position: fixed; right: 16px; bottom: 84px; z-index: 390; width: 48px; height: 48px; border-radius: 50%; border: 0; cursor: pointer;
+  background: #1f1919; color: #fff; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,.35); opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .25s, transform .25s, visibility .25s; }
+#bs-totop.is-on { opacity: 1; visibility: visible; transform: none; }
+#bs-totop svg { width: 22px; height: 22px; }
+[dir="rtl"] #bs-totop { right: auto; left: 16px; }
+@media (max-width: 768px) { #bs-totop { bottom: 76px; } }
+
+/* ===== 5. Section H2 accent (4-20 .body h2::before) + breathing room ===== */
+main h2 { text-wrap: balance; }
+main h2::before { content: ""; display: block; width: 36px; height: 4px; border-radius: 2px; margin: 0 0 10px;
+  background: linear-gradient(90deg, #e88800, #f5a623); }
+[dir="rtl"] main h2::before { margin-right: 0; }
+main p, main li { text-wrap: pretty; }
+
+/* ===== 6. Card polish: spotlight follows pointer (JS sets --mx/--my), arrow fades in ===== */
+.block-1, .ps-card, .iv2-card, .bs-service-card {
+  position: relative; transition: transform .18s ease, box-shadow .18s ease;
+}
+.block-1::after, .ps-card::after, .bs-service-card::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .25s;
+  background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(232,136,0,.16), transparent 65%);
+}
+@media (hover: hover) {
+  .block-1:hover::after, .ps-card:hover::after, .bs-service-card:hover::after { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) { .block-1, .ps-card { transition: none; } }
+
+/* ===== 7. Tap targets: header bot link + logo, backlinks, footer (WCAG 2.5.8 / 44px touch) ===== */
+header a[href*="t.me/BroService_kpg_bot"]:not([style*="background"]),
+.slogan a[href*="t.me/BroService_kpg_bot"] {
+  display: inline-block; padding: 12px 6px; min-height: var(--bs-tap-target, 44px); box-sizing: border-box; line-height: 20px;
+}
+.linkblock a, .logo a, header .logo a { display: inline-block; padding: 10px 4px; min-height: var(--bs-tap-target, 44px); box-sizing: border-box; }
+main a[href$="../"], main a[href="../"] { display: inline-flex; align-items: center; min-height: var(--bs-tap-target, 44px); padding: 10px 4px; box-sizing: border-box; }
+footer a { display: inline-block; padding-block: 6px; min-height: 32px; box-sizing: border-box; }
+
+/* ===== 8. Stat figures: tabular numbers (4-20 mono-for-numbers) ===== */
+.infographic-stats .text-3xl, .bs-stat-num, .stat-num { font-variant-numeric: tabular-nums; }
+
+/* ===== 9. Count-up reveal (JS adds .bs-counted; numbers animate only below fold) ===== */
+.bs-counted { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { .bs-counted { transition: none !important; } }
+
+/* ===== 10. Giant outline word in footer (4-20 ftr__word) ===== */
+.bs-footer-word { display: block; text-align: center; font-weight: 900; letter-spacing: .02em; line-height: .9;
+  font-size: clamp(56px, 12vw, 150px); color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,.14);
+  margin: 18px 0 0; user-select: none; pointer-events: none; }
+@supports not (-webkit-text-stroke: 1px black) { .bs-footer-word { color: rgba(255,255,255,.07); } }
+
+/* Detailed selectors (agency pass part 2): shared-layer rules were clamped by
+   page-local styles with equal specificity but later order (tpl sheets load
+   after common-mobfix on EN templates). These two-class rules win regardless. */
+main .breadcrumbs, main .breadcrumb, .breadcrumbs, .breadcrumb { color: #595959 !important; }
+main .breadcrumbs a, main .breadcrumb a, .breadcrumbs a, .breadcrumb a { color: #9c5400 !important; }
+main .footer-bottom p, footer .footer-bottom p { color: #b5b5b5 !important; }
+header .header-content .logo a, header .logo a, .linkblock a, .logo a { color: inherit; }
+
+/* ===== Oversized hero images (audit: 800px source shown at 851/931px) =====
+   .iv2-hero img is width:100% of a ~851px / ~931px column at desktop.
+   Cap display width at natural 800px and center — no upscale blur on retina. */
+.iv2-hero img { max-width: 800px; margin-inline: auto; }
+main .ps-hero-img { max-width: 800px; margin-inline: auto; }
+
+/* ===== Upscale caps part 2 (he/ru/th home block-1 imgs via <picture> srcset:
+   Chrome picks the 400w candidate at 738px display because sizes() says 400px.
+   Cap those imgs at natural width and center; block-1 is a flex column). ===== */
+.block-1 picture { display: contents; }
+.block-1 img { max-width: 400px; margin-inline: auto; height: auto; }
+@media (min-width: 641px) { .block-1 img { max-width: 800px; } }
+/* info page figures outside .iv2-hero (e.g. .my-6 wrappers on he beaches) */
+main .my-6 img, main figure img { max-width: 800px; margin-inline: auto; }
+
+/* ===== Upscale caps part 3 (specificity fix): tpl stylesheets set
+   #content img { max-width: 100% } — an ID selector that beats plain element
+   rules. figcaption-less content images now match it, so cap by ID scope. ===== */
+#content img, main img { max-width: 800px; }            /* wins over tpl (same ID scope, later sheet) */
+@media (min-width: 641px) { #content img, main img { max-width: 800px; } }
+/* block-1 cards are outside <main> on translated homes: cap via ID scope too */
+.block-1 img { max-width: 400px !important; }
+@media (min-width: 641px) { .block-1 img { max-width: 800px !important; } }

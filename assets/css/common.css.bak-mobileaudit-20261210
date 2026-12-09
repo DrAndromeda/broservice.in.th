@@ -1,0 +1,194 @@
+/* BroService shared styles: design tokens + accessibility/robustness layer.
+   Loaded after each page's own <style>, so it only adds what pages lack. */
+
+:root {
+  /* Design tokens (documented single source; page styles keep their own --primary etc.) */
+  --bs-color-primary: #e88800;        /* brand orange: backgrounds/accents on dark only */
+  --bs-color-accent-text: #9c5400;    /* accessible orange for text/buttons on light (>=5.7:1 on white) */
+  --bs-color-primary-dark: #c47000;
+  --bs-color-ink: #1f1919;
+  --bs-color-ink-soft: #444;
+  --bs-color-surface: #ffffff;
+  --bs-color-focus: #1a5fd0;
+  --bs-font-body: 'Open Sans', Arial, sans-serif;
+  --bs-font-heading: 'Inter', 'Open Sans', Arial, sans-serif;
+  --bs-space-1: 4px;
+  --bs-space-2: 8px;
+  --bs-space-3: 12px;
+  --bs-space-4: 16px;
+  --bs-space-5: 24px;
+  --bs-space-6: 32px;
+  --bs-radius: 8px;
+  --bs-radius-sm: 6px;
+  --bs-content-width: 700px;
+  --bs-tap-target: 44px;
+  --bs-shadow: 0 2px 8px rgba(0, 0, 0, .12);
+  --bs-bp-sm: 640px;
+  --bs-bp-md: 768px;
+  --bs-bp-lg: 1024px;
+}
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+img, video, svg { max-width: 100%; }
+picture { display: contents; }
+
+/* Visible keyboard focus everywhere */
+a:focus-visible, button:focus-visible, summary:focus-visible,
+input:focus-visible, select:focus-visible, textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--bs-color-focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Minimum 24x24 px targets on every viewport (WCAG 2.2 SC 2.5.8); touch layouts below raise this to 44 px */
+nav a, .menu a { display: inline-block; padding-block: 5px; min-height: 24px; box-sizing: border-box; }
+.header-phone a, .footer-links a, .breadcrumbs a, .breadcrumb a { display: inline-block; padding-block: 3px; min-height: 24px; box-sizing: border-box; }
+.langs a, .lang-switch a, .drawer-lang a { display: inline-block; padding: 4px 6px; min-height: 24px; box-sizing: border-box; }
+.social-icons a, .footer-social a { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; min-height: 24px; }
+
+/* Sticky contact bar must never cover content */
+@media (max-width: 768px) {
+  body:has(.sticky-cta-bar), body.has-sticky-cta { padding-bottom: 64px; }
+}
+
+/* Tap targets on touch layouts */
+@media (max-width: 768px) {
+  .footer-links a, .footer-col ul li a { display: inline-block; padding: 10px 0; min-height: var(--bs-tap-target); box-sizing: border-box; }
+  .lang-switch a, .drawer-lang a { display: inline-block; padding: 10px 12px; min-height: var(--bs-tap-target); box-sizing: border-box; line-height: 24px; }
+  .mobile-drawer li a, #mobileDrawer li a { display: block; padding: 12px 8px; min-height: var(--bs-tap-target); box-sizing: border-box; }
+  .menu-toggle, .mobile-menu-btn, #menuToggle, #drawerClose { min-width: var(--bs-tap-target); min-height: var(--bs-tap-target); }
+}
+
+/* Tables never force horizontal page scroll */
+@media (max-width: 640px) {
+  #content table, .price-table, .repair-page table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+}
+
+/* RTL: keep numbers, contacts and prices left-to-right inside Hebrew text */
+[dir="rtl"] a[href^="tel:"], [dir="rtl"] a[href^="mailto:"], [dir="rtl"] bdi,
+[dir="rtl"] .price, [dir="rtl"] td.price, [dir="rtl"] .phone { direction: ltr; unicode-bidi: isolate; }
+[dir="rtl"] .faq-details summary::after { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .breadcrumbs, [dir="rtl"] .breadcrumb { text-align: right; }
+
+/* FAQ (details/summary: no JavaScript required, keyboard accessible) */
+.faq-section { max-width: var(--bs-content-width); margin: 0 auto; text-align: left; }
+[dir="rtl"] .faq-section { text-align: right; }
+.faq-section { background: #fff8f1; border: 1px solid #f3e2cf; border-radius: 18px; padding: 22px 18px 14px; margin: 34px 0 8px; box-shadow: 0 2px 10px rgba(28,25,23,.05); }
+.faq-details { background: #fff; border: 1px solid #e7e5e4; border-radius: 14px; margin: 0 0 10px; box-shadow: 0 1px 3px rgba(0,0,0,.05); overflow: hidden; }
+.faq-details summary:hover { background: #fffaf5; }
+.faq-details summary { cursor: pointer; list-style: none; padding: 12px 16px; font-size: 15px; font-weight: 600; color: #333; min-height: var(--bs-tap-target); box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.faq-details summary::-webkit-details-marker { display: none; }
+.faq-details summary::after { content: "+"; font-size: 20px; color: var(--bs-color-accent-text); margin-left: auto; }
+.faq-details[open] summary::after { content: "\2212"; }
+.faq-details .faq-answer { padding: 0 16px 14px; color: #555; font-size: 14px; line-height: 1.6; }
+.faq-details .faq-answer p { margin: 0; text-align: inherit; max-width: none; }
+
+/* Colour contrast (WCAG AA): brand orange #e88800 is only 2.6:1 on white.
+   Inside light content areas the accent is darkened (5.7:1 on white); the dark
+   header/footer keep the original brand orange (6.9:1 on #1a1414). */
+main, .related-services, .faq-section, .breadcrumbs, .breadcrumb {
+  --primary: #9c5400;
+  --primary-dark: #7d4400;
+}
+.sticky-cta-bar .cta-whatsapp, .cta-whatsapp { background: #0b7f43; color: #fff; }
+.sticky-cta-bar .cta-telegram, .cta-telegram { background: #0077b3; color: #fff; }
+
+/* Breadcrumb grey (#888) is only 3.2:1 on the light page background */
+.breadcrumbs, .breadcrumb { color: #595959; }
+
+/* Touch targets: icon-only and text links were 15-29px tall */
+@media (max-width: 768px) {
+  .social-icons a, .footer-social a { display: inline-flex; align-items: center; justify-content: center; min-width: var(--bs-tap-target); min-height: var(--bs-tap-target); }
+  .header-phone a { display: inline-block; padding: 12px 0; min-height: var(--bs-tap-target); box-sizing: border-box; }
+  .breadcrumbs a, .breadcrumb a { display: inline-block; padding: 12px 6px; min-height: var(--bs-tap-target); box-sizing: border-box; }
+  .lang-switch a, .drawer-lang a { min-width: var(--bs-tap-target); text-align: center; }
+}
+/* Logo is a clickable block on several templates; show it is interactive and focusable */
+.logo[role="link"] { cursor: pointer; }
+
+/* Consent banner (only rendered when analytics IDs are configured) */
+#bs-consent { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 10001; background: #1a1414; color: #fff; padding: 14px 16px; border-radius: var(--bs-radius); box-shadow: var(--bs-shadow); display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; max-width: 720px; margin: 0 auto; }
+#bs-consent p { margin: 0; font-size: 14px; line-height: 1.5; flex: 1 1 260px; }
+#bs-consent button { min-height: var(--bs-tap-target); padding: 8px 18px; border-radius: var(--bs-radius-sm); border: 2px solid #fff; background: transparent; color: #fff; font-weight: 700; cursor: pointer; }
+#bs-consent button[data-v="granted"] { background: #fff; color: #1a1414; }
+[hidden] { display: none !important; }
+
+/* Contrast fixes found by the in-browser audit */
+.header-content, .block-1 { --primary: #9c5400; --primary-dark: #7d4400; }   /* cards sit outside <main> on translated homepages */
+.drawer-lang { color: #bbb; }                                               /* "|" separators on the dark drawer */
+.header .logo { color: var(--bs-color-accent-text); }                       /* light header on the EN flower template */
+footer .footer-bottom p { color: #b5b5b5; }
+
+/* Old flower-page template: white-on-orange nav button was 2.64:1 */
+.cta-btn, nav a.cta-btn { background: var(--bs-color-accent-text) !important; color: #fff !important; }
+/* Header menus: exactly one visible menu per viewport (desktop nav vs mobile drawer).
+   Pages with inline/tpl styles already do this; common.css covers pages (e.g. /404/) that link only common.css. */
+@media (max-width: 768px) {
+  header nav, .nav-shadow nav { display: none; }
+}
+
+
+/* Party Schedule extended blocks (.ps-*) — rendered by build_info_pages.py render_weekly/render_cards/render_east */
+/* Weekly grid: 7 columns on desktop, stacked day blocks on mobile */
+.ps-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; margin: 0 0 14px; }
+.ps-day { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 10px; min-width: 0; }
+.ps-day.is-today { border-color: #059669; background: #ecfdf5; box-shadow: 0 0 0 2px rgba(5,150,105,.25); }
+.ps-day-name { font-size: .95rem; font-weight: 800; color: #0f172a; margin: 0 0 8px; }
+.ps-today-badge { color: #047857; font-weight: 700; }
+.ps-day-list { list-style: none; margin: 0; padding: 0; }
+.ps-day-item { margin: 0 0 10px; font-size: .82rem; line-height: 1.45; }
+.ps-venue { font-weight: 700; color: #0f172a; display: block; }
+.ps-time { color: #b45309; font-weight: 700; }
+.ps-format { display: block; color: #475569; }
+.ps-empty { font-size: .82rem; color: #64748b; margin: 0; }
+.ps-chips { display: none; }
+.ps-note { font-size: .85rem; color: #64748b; font-style: italic; margin: 8px 0 0; }
+.ps-cal-note { border-inline-start: 3px solid #e88800; padding-inline-start: 10px; }
+/* Party Schedule visual: hero + schematic gallery (party-schedule only, 2026-12-09) */
+.ps-hero { margin: 0 0 1.25rem; }
+.ps-hero-img { display: block; width: 100%; height: auto; aspect-ratio: 800 / 533; object-fit: cover; border-radius: 12px; }
+.ps-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0 0 1.25rem; align-items: start; }
+.ps-gallery-item { margin: 0; min-width: 0; }
+.ps-gallery-img { display: block; width: 100%; height: auto; aspect-ratio: 800 / 533; object-fit: cover; border-radius: 12px; }
+@media (max-width: 900px) { .ps-gallery { grid-template-columns: 1fr; } }
+/* Status badges */
+.ps-badge { display: inline-block; font-size: .68rem; font-weight: 800; letter-spacing: .02em; padding: 2px 8px; border-radius: 999px; margin-top: 4px; }
+.ps-badge--regular { background: #dcfce7; color: #166534; }
+.ps-badge--occasional { background: #fef3c7; color: #92400e; }
+.ps-badge--seasonal { background: #dbeafe; color: #1e40af; }
+.ps-badge--unconfirmed { background: #f1f5f9; color: #64748b; }
+.ps-map-link { font-size: .75rem; }
+/* Venue/festival cards */
+.ps-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; margin: 0 0 10px; }
+.ps-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+.ps-card-img { width: 100%; height: auto; border-radius: 10px; margin: 0 0 10px; }
+.ps-card-name { font-size: 1.05rem; font-weight: 800; color: #0f172a; margin: 0 0 4px; }
+.ps-card-desc { color: #334155; font-size: .92rem; line-height: 1.55; margin: 8px 0; }
+.ps-meta { list-style: none; margin: 8px 0; padding: 0; font-size: .87rem; color: #334155; }
+.ps-meta li { margin: 0 0 4px; }
+.ps-meta-label { font-weight: 700; color: #0f172a; }
+.ps-card-links { font-size: .87rem; margin: 8px 0 0; }
+.ps-card-links a { color: #047857; font-weight: 700; }
+@media (max-width: 900px) {
+  .ps-days { grid-template-columns: 1fr; }
+  .ps-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+  .ps-chips a { font-size: .8rem; font-weight: 700; padding: 8px 12px; border-radius: 999px; background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+}
+
+/* Fact-check taxonomy badges (verified_active/event_confirmed/… render with these classes) */
+.ps-badge--verified_active { background: #dcfce7; color: #166534; }
+.ps-badge--event_confirmed { background: #fef3c7; color: #92400e; }
+.ps-badge--seasonal { background: #dbeafe; color: #1e40af; }
+.ps-badge--schedule_unconfirmed, .ps-badge--needs_verification, .ps-badge--unconfirmed { background: #f1f5f9; color: #64748b; }
+.ps-badge--renamed { background: #fae8ff; color: #86198f; }
+.ps-badge--temporarily_closed, .ps-badge--permanently_closed { background: #fee2e2; color: #991b1b; }
