@@ -1,6 +1,6 @@
 {
  "title": "Visa Assistance on Koh Phangan — BroService",
- "description": "Practical visa help on Koh Phangan in 2026: extension paperwork, 90-day reports, document checks and consulate routes for tourist, DTV and long-stay visas.",
+ "description": "Practical visa help on Koh Phangan in 2027: extension paperwork, 90-day reports, document checks and consulate routes for tourist, DTV and long-stay visas.",
  "h1": "Visa Assistance on Koh Phangan",
  "direct_answer": [
   "Visa assistance means preparing the right documents, booking the right appointment and avoiding refusals — not buying stamps. On Koh Phangan most help covers tourist extensions, 90-day reports, TM30 address notices and consulate applications for DTV or long-stay visas.",
@@ -90,29 +90,85 @@
  ],
  "table": {
   "caption": "Common Koh Phangan visa tasks and where they are handled",
-  "head": ["Task", "Where handled", "Typical documents"],
+  "head": [
+   "Task",
+   "Where handled",
+   "Typical documents"
+  ],
   "rows": [
-   ["30-day extension", "Koh Phangan immigration, Thong Sala", "Passport, photo, TM30, address proof, cash fee"],
-   ["90-day report", "Island immigration / post / online", "Passport and previous report receipt"],
-   ["New tourist visa", "Thai consulate abroad", "Application form, funds proof, onward ticket"],
-   ["DTV application", "Thai consulate abroad", "Remote-work proof, savings, passport copies"],
-   ["TM30 address notice", "Host files with immigration", "Rental contract and host ID copies"]
+   [
+    "30-day extension",
+    "Koh Phangan immigration, Thong Sala",
+    "Passport, photo, TM30, address proof, 1,900 THB cash (TM.7)"
+   ],
+   [
+    "90-day report",
+    "Island immigration / post / online (tm47.immigration.go.th)",
+    "Passport and previous report receipt"
+   ],
+   [
+    "New tourist visa",
+    "Thai consulate abroad",
+    "Application form, funds proof, onward ticket"
+   ],
+   [
+    "DTV application",
+    "Thai consulate abroad",
+    "Remote-work proof, savings, passport copies"
+   ],
+   [
+    "TM30 address notice",
+    "Host files with immigration (tm30.immigration.go.th)",
+    "Rental contract and host ID copies"
+   ]
   ]
  },
  "faq": [
-  {"q": "Can an agent guarantee my visa extension?", "a": "No. Approval rests with Thai immigration. Legitimate assistance prepares documents, checks your stamp history and accompanies you — anyone promising a guaranteed outcome is a warning sign."},
-  {"q": "Can I turn a tourist entry into a DTV on Koh Phangan?", "a": "No. DTV applications are made at Thai consulates outside Thailand. Island immigration can extend certain stays but cannot convert an entry into a DTV."},
-  {"q": "What do I need for a 30-day extension in Thong Sala?", "a": "Passport, recent photo, copies of the ID page and entry stamp, TM30 receipt or address proof, and baht cash for the fee. Arrive early on a weekday."},
-  {"q": "Should I ever hand over my passport to a helper?", "a": "Never let your passport leave your sight overnight. Helpers may copy pages with your permission, but you should keep the original and attend or track appointments yourself."},
-  {"q": "My host never filed TM30 — what now?", "a": "Ask your host to file it and provide the receipt before your next extension or report. An unfiled address is a common cause of delays at immigration."}
+  {
+   "q": "Can an agent guarantee my visa extension?",
+   "a": "No. Approval rests with Thai immigration. Legitimate assistance prepares documents, checks your stamp history and accompanies you — anyone promising a guaranteed outcome is a warning sign."
+  },
+  {
+   "q": "Can I turn a tourist entry into a DTV on Koh Phangan?",
+   "a": "No. DTV applications are made at Thai consulates outside Thailand. Island immigration can extend certain stays but cannot convert an entry into a DTV."
+  },
+  {
+   "q": "What do I need for a 30-day extension in Thong Sala?",
+   "a": "Passport, recent photo, copies of the ID page and entry stamp, TM30 receipt or address proof, and 1,900 THB cash for the fee (form TM.7). Koh Phangan immigration (13/47 Moo 2, Koh Phangan 84280; tel. 077-377-947) does not publish hours or take bookings — call first, then arrive early on a weekday."
+  },
+  {
+   "q": "Should I ever hand over my passport to a helper?",
+   "a": "Never let your passport leave your sight overnight. Helpers may copy pages with your permission, but you should keep the original and attend or track appointments yourself."
+  },
+  {
+   "q": "My host never filed TM30 — what now?",
+   "a": "Ask your host to file it and provide the receipt before your next extension or report. An unfiled address is a common cause of delays at immigration."
+  }
  ],
  "related": [
-  {"href": "../visas/", "label": "Thai visas explained: exemptions, tourist and DTV routes"},
-  {"href": "../important/", "label": "Important rules, reporting and emergency contacts"},
-  {"href": "../housing-rental/", "label": "Renting on Phangan: contracts, TM30 and receipts"}
+  {
+   "href": "../visas/",
+   "label": "Thai visas explained: exemptions, tourist and DTV routes"
+  },
+  {
+   "href": "../important/",
+   "label": "Important rules, reporting and emergency contacts"
+  },
+  {
+   "href": "../housing-rental/",
+   "label": "Renting on Phangan: contracts, TM30 and receipts"
+  }
  ],
  "images": [
-  {"src": "../../assets/images/thong-sala-loc.webp", "alt": "Thong Sala pier area on Koh Phangan", "caption": "Thong Sala — plan immigration and bank visits around weekday mornings."},
-  {"src": "../../assets/images/phone-repair.webp", "alt": "Traveller organising documents and passport copies", "caption": "Photograph every stamp and receipt — digital copies save failed trips."}
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "alt": "Thong Sala pier area on Koh Phangan",
+   "caption": "Thong Sala — plan immigration and bank visits around weekday mornings."
+  },
+  {
+   "src": "../../assets/images/phone-repair.webp",
+   "alt": "Traveller organising documents and passport copies",
+   "caption": "Photograph every stamp and receipt — digital copies save failed trips."
+  }
  ]
 }
