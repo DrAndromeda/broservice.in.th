@@ -34,7 +34,7 @@ CATEGORIES = [
     ["places", "beaches", "interesting", "cameras"],
     ["water-activities", "sports-games", "parties", "party-schedule", "calendar", "massage-spa"],
     ["kids", "insurance"],
-    ["coworking", "studio-rental", "art-center", "gaming-zone", "centerpoint"],
+    ["studio-rental"],
     ["blog", "faq", "pangan-dictionary", "save-equipment", "important", "investments"],
     ["whats-new", "contacts", "advertising", "donation"],
 ]
@@ -368,7 +368,7 @@ def build_one(lang, write=True):
     n_cards = doc.count('class="info-card"')
     has_search = 'id="infohub-search"' in doc
     has_filter = 'data-filter="all"' in doc
-    ok = (not problems) and n_cards == 44 and has_search and has_filter
+    ok = (not problems) and n_cards == len(ALL_SLUGS) and has_search and has_filter
     print(f"{'OK ' if ok else 'FAIL'} {rel} words~{words} cards={n_cards} search={has_search} filter={has_filter} problems={problems or '-'}")
     if ok and write:
         path.write_text(doc, encoding="utf-8")
