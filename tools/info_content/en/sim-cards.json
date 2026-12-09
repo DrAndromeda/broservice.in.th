@@ -3,7 +3,7 @@
  "description": "SIM cards on Koh Phangan in 2027: AIS, True and dtac tourist SIMs, eSIM setup, data packages, coverage by area and staying connected island-wide.",
  "h1": "SIM Cards & Mobile Internet on Koh Phangan",
  "direct_answer": [
-  "Buy a Thai SIM on arrival or activate an eSIM before landing. AIS, True and dtac all sell tourist and monthly packages at airports, 7-Eleven stores and brand shops in Thong Sala; data allowances are generous and prices are low by European standards.",
+  "Buy a Thai SIM on arrival or activate an eSIM before landing. AIS, True and dtac all sell tourist and monthly packages at airports and brand shops in Thong Sala; data allowances are generous and prices are low by European standards.",
   "Register with your passport. For island life a monthly unlimited-data package on the network with the best signal at your house beats a cheap short-term tourist SIM."
  ],
  "sections": [
@@ -11,7 +11,7 @@
    "h2": "Networks on the island",
    "paras": [
     "AIS, True and dtac (now operating under merged True/dtac branding in many areas) provide the main mobile coverage on Koh Phangan. Signal is strong in Thong Sala, Haad Rin, Srithanu and Chaloklum, and thinner along parts of the east coast and in some interior valleys. The practical test is your own address: run a speed check at the house before committing to a monthly plan tied to remote work.",
-    "Tourist SIMs sold for short stays bundle data, call minutes and validity windows — read the expiry date carefully, because a '30-day unlimited' package may throttle speed after a data threshold rather than stopping. Monthly postpaid or prepaid packages give larger allowances and smoother renewals. Staff at brand shops can activate and top up in minutes with your passport; 7-Eleven registers tourist SIMs too."
+    "Tourist SIMs sold for short stays bundle data, call minutes and validity windows — read the expiry date and any fair-use/throttle terms carefully; current AIS and True tourist packs are sold as unlimited at max speed, but package terms change frequently. Monthly postpaid or prepaid packages give larger allowances and smoother renewals. Staff at brand shops can activate and top up in minutes with your passport. 7-Eleven sells top-up credit for both networks, but buy the tourist SIM itself at an operator shop or airport counter rather than counting on the corner store."
    ],
    "h3s": [
     {
@@ -25,14 +25,14 @@
   {
    "h2": "Registration, top-ups and packages",
    "paras": [
-    "Thai SIM registration requires passport details — bring the document, not just a photo of it, to the shop. Tourist SIMs are usually pre-registered by staff. Top up via the carrier app, bank app, 7-Eleven counter or top-up machines at supermarkets; entering the USSD code on the starter pack still works for balance checks and package activation.",
+    "Thai SIM registration requires your original passport and a live face scan (in force since 18 August 2025) — bring the document, not just a photo of it. Foreigners register in person at an operator shop or authorised dealer and may hold at most three SIMs per operator. Top up via the carrier app, bank app, 7-Eleven counter or top-up machines at supermarkets; entering the USSD code on the starter pack still works for balance checks and package activation. Tourist SIMs last at most 60 days and a top-up does not extend them — for a longer stay, move to a regular prepaid or monthly package at an operator shop.",
     "Package names and speeds change frequently, so compare the current offer in-store rather than relying on old blog posts. For remote work, ask specifically about unlimited-data tiers, hotspot allowance and fair-use throttling. If your work involves video calls, test upload speed at your desk — a plan that streams fine at the beach may struggle with sustained calls in a concrete house."
    ],
    "h3s": [
     {
      "h3": "Keeping your number alive",
      "paras": [
-      "Prepaid numbers expire if unused. Top up a small amount or renew a package before long trips to reset validity, and keep screenshots of your number and package expiry. If you leave Thailand for months, expect the number to be recycled — set up two-factor authentication with an email or authenticator app rather than depending on a Thai SMS line long-term."
+      "Prepaid numbers expire if unused. Top up a small amount or renew a (non-tourist) package before long trips to reset validity, and keep screenshots of your number and package expiry. If you leave Thailand for months, expect the number to be recycled — set up two-factor authentication with an email or authenticator app rather than depending on a Thai SMS line long-term."
      ]
     }
    ]
@@ -56,7 +56,7 @@
    "h2": "Banking, OTP and number portability",
    "paras": [
     "Thai bank apps, delivery platforms and government services expect a Thai mobile number for one-time codes. Register banking with the SIM you will actually keep topped up, and update the number promptly if you switch networks. Two-factor codes sent to a number that lapses during a holiday are a common cause of locked accounts.",
-    "Porting a number between Thai networks is possible at brand shops with ID and a small fee structure that varies by promotion. If you settle on Phangan, porting your number to the network with the best signal at home is often smarter than collecting a new SIM at every promotion. Keep your balance low during the porting window and confirm old-package expiry dates in writing."
+    "Porting a number between Thai networks is handled at brand shops with ID; fees and waiting times vary — ask the shop to confirm current terms before you start. If you settle on Phangan, porting your number to the network with the best signal at home is often smarter than collecting a new SIM at every promotion. Keep your balance low during the porting window and confirm old-package expiry dates in writing."
    ],
    "h3s": [
     {
@@ -90,29 +90,85 @@
  ],
  "table": {
   "caption": "Mobile options for staying connected on Koh Phangan",
-  "head": ["Option", "Where to get it", "Best for"],
+  "head": [
+   "Option",
+   "Where to get it",
+   "Best for"
+  ],
   "rows": [
-   ["Tourist SIM (AIS/True/dtac)", "Airport, 7-Eleven, brand shops", "Short stays; quick activation with passport"],
-   ["eSIM travel package", "Online before arrival", "Immediate data on landing; dual-SIM phones"],
-   ["Monthly unlimited data", "Carrier shops in Thong Sala", "Remote workers; confirm throttle terms"],
-   ["Fibre to the home", "Installed at the property", "Stable home office where available"],
-   ["5G router + external antenna", "Carrier shops / electronics stores", "Scattered houses beyond fibre reach"]
+   [
+    "Tourist SIM (AIS/True/dtac)",
+    "Airport counters, brand shops (7-Eleven for top-ups)",
+    "Short stays; quick activation with passport"
+   ],
+   [
+    "eSIM travel package",
+    "Online before arrival",
+    "Immediate data on landing; dual-SIM phones"
+   ],
+   [
+    "Monthly unlimited data",
+    "Carrier shops in Thong Sala",
+    "Remote workers; confirm throttle terms"
+   ],
+   [
+    "Fibre to the home",
+    "Installed at the property",
+    "Stable home office where available"
+   ],
+   [
+    "5G router + external antenna",
+    "Carrier shops / electronics stores",
+    "Scattered houses beyond fibre reach"
+   ]
   ]
  },
  "faq": [
-  {"q": "Where can I buy a SIM card on Koh Phangan?", "a": "AIS, True and dtac sell SIMs at airports, 7-Eleven stores and brand shops in Thong Sala. Bring your passport for registration, and check the package expiry and throttle terms before paying."},
-  {"q": "Can I use an eSIM in Thailand?", "a": "Yes, if your phone is unlocked and eSIM-capable. Travel eSIMs activate on arrival; check data allowance and hotspot rules, and keep a Thai SIM option for banking codes."},
-  {"q": "Which network has the best signal on Phangan?", "a": "It varies by village and even by room. AIS, True and dtac are all strong in main towns and patchier on parts of the east coast — test signal at your actual house before committing to remote work there."},
-  {"q": "How do I top up my Thai SIM?", "a": "Via the carrier app, a Thai bank app, 7-Eleven counters, or top-up machines. Renew packages before expiry to keep the number alive, and screenshot your expiry dates."},
-  {"q": "Do I need a Thai number for banking apps?", "a": "Most Thai bank apps and services verify by SMS to a Thai number. Register banking with the SIM you will keep active, and update it promptly if you switch networks."}
+  {
+   "q": "Where can I buy a SIM card on Koh Phangan?",
+   "a": "AIS, True and dtac sell SIMs at airports and brand shops in Thong Sala; 7-Eleven sells top-up credit. Bring your original passport for registration — since August 2025 a live face scan is required too — and check the package expiry and any fair-use terms before paying."
+  },
+  {
+   "q": "Can I use an eSIM in Thailand?",
+   "a": "Yes, if your phone is unlocked and eSIM-capable. Travel eSIMs activate on arrival; check data allowance and hotspot rules, and keep a Thai SIM option for banking codes."
+  },
+  {
+   "q": "Which network has the best signal on Phangan?",
+   "a": "It varies by village and even by room. AIS, True and dtac are all strong in main towns and patchier on parts of the east coast — test signal at your actual house before committing to remote work there."
+  },
+  {
+   "q": "How do I top up my Thai SIM?",
+   "a": "Via the carrier app, a Thai bank app, 7-Eleven counters, or top-up machines. Renew packages before expiry to keep the number alive, and screenshot your expiry dates."
+  },
+  {
+   "q": "Do I need a Thai number for banking apps?",
+   "a": "Most Thai bank apps and services verify by SMS to a Thai number. Register banking with the SIM you will keep active, and update it promptly if you switch networks."
+  }
  ],
  "related": [
-  {"href": "../currency-exchange/", "label": "Mobile banking, ATMs and getting baht on the island"},
-  {"href": "../housing-rental/", "label": "Testing signal and internet before signing a lease"},
-  {"href": "../useful/", "label": "Everyday island services and contacts"}
+  {
+   "href": "../currency-exchange/",
+   "label": "Mobile banking, ATMs and getting baht on the island"
+  },
+  {
+   "href": "../housing-rental/",
+   "label": "Testing signal and internet before signing a lease"
+  },
+  {
+   "href": "../useful/",
+   "label": "Everyday island services and contacts"
+  }
  ],
  "images": [
-  {"src": "../../assets/images/phone-repair.webp", "alt": "Traveller setting up a phone SIM on Koh Phangan", "caption": "Register your SIM with your passport and keep banking codes on an active line."},
-  {"src": "../../assets/images/srithanu-loc.webp", "alt": "West coast village on Koh Phangan with mobile coverage", "caption": "Test signal at your actual house — coverage varies village by village."}
+  {
+   "src": "../../assets/images/phone-repair.webp",
+   "alt": "Traveller setting up a phone SIM on Koh Phangan",
+   "caption": "Register your SIM with your passport and keep banking codes on an active line."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "alt": "West coast village on Koh Phangan with mobile coverage",
+   "caption": "Test signal at your actual house — coverage varies village by village."
+  }
  ]
 }
