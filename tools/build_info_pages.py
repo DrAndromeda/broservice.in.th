@@ -427,7 +427,7 @@ def render_picture(im, css_class="", loading="lazy", eager=False):
     return (
         f'<picture><source srcset="{esc(webp)}{q}" type="image/webp">'
         f'<img{cls} src="{esc(jpg)}{q}" alt="{alt}" width="800" height="533"'
-        f' loading="{loading}"{fetch} style="width:100%;height:auto;border-radius:12px;"></picture>'
+        f' loading="{loading}"{fetch} decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>'
     )
 
 

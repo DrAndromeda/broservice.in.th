@@ -134,7 +134,7 @@ h1 { font-size: 170%; }
     .menu-toggle { display:flex; align-items:center; justify-content:center; background:none; border:none; color:#fff; font-size:26px; cursor:pointer; padding:4px 8px; }
     .drawer-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:299; }
     .drawer-overlay.open { display:block; }
-    .mobile-drawer { display:block; position:fixed; top:0; right:-82%; width:78%; max-width:320px; height:100%; background:var(--darker); z-index:300; transition:right .25s ease; box-shadow:-4px 0 18px rgba(0,0,0,0.35); overflow-y:auto; }
+    .mobile-drawer { display:block; position:fixed; top:0; right:calc(-100% - 24px); width:78%; max-width:320px; height:100%; background:var(--darker); z-index:300; transition:right .25s ease; box-shadow:-4px 0 18px rgba(0,0,0,0.35); overflow-y:auto; }
     .mobile-drawer.open { right:0; }
     .drawer-close { text-align:right; padding:14px 18px 0; }
     .drawer-close button { background:none; border:none; color:#fff; font-size:30px; cursor:pointer; line-height:1; }
@@ -147,7 +147,7 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="../../assets/css/common.css">
+<link rel="stylesheet" href="../../assets/css/common-mobfix.css">
 <link rel="canonical" href="https://broservice.in.th/info/housing-rental/">
 <link rel="alternate" hreflang="en" href="https://broservice.in.th/info/housing-rental/">
 <link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/info/housing-rental/">
@@ -258,7 +258,7 @@ article h1{font-weight:900!important;letter-spacing:-.02em}
 article h2{font-weight:800!important}
 article h3{font-weight:700!important}
 </style>
-<figure class="iv2-hero"><picture><source srcset="../../assets/images/property-rental.webp?v=2" type="image/webp"><img class="iv2-hero-img" src="../../assets/images/property-rental.jpg?v=2" alt="Beachfront rental property on Koh Phangan" width="800" height="533" loading="eager" fetchpriority="high" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Monthly houses price per month + deposit + utilities — confirm the rate per unit.</figcaption></figure>
+<figure class="iv2-hero"><picture><source srcset="../../assets/images/property-rental.webp?v=2" type="image/webp"><img class="iv2-hero-img" src="../../assets/images/property-rental.jpg?v=2" alt="Beachfront rental property on Koh Phangan" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Monthly houses price per month + deposit + utilities — confirm the rate per unit.</figcaption></figure>
 <div class="bg-emerald-50 border-l-4 border-emerald-600 p-6 rounded-2xl mb-8 shadow-sm">
 <h2 style="font-size:1.15rem" class="text-lg font-bold text-emerald-900 mb-2">⚡ Quick Answer</h2>
 <p class="text-emerald-800 text-base leading-relaxed mb-2">Koh Phangan rentals range from beach bungalows and west-coast villas to monthly houses in Srithanu and Chaloklum. Short stays price per night; monthly contracts usually price per month with a deposit and your own utility bills on top.</p>
@@ -276,15 +276,15 @@ article h3{font-weight:700!important}
 </ul></nav>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="../../assets/images/srithanu-loc.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/srithanu-loc.jpg?v=2" alt="Srithanu village houses, west coast Koh Phangan" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/srithanu-loc.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/srithanu-loc.jpg?v=2" alt="Srithanu village houses, west coast Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Srithanu — densest monthly-rental stock for residents.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="../../assets/images/chaloklum-loc.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/chaloklum-loc.jpg?v=2" alt="Chaloklum village houses by the bay, Koh Phangan" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/chaloklum-loc.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/chaloklum-loc.jpg?v=2" alt="Chaloklum village houses by the bay, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Chaloklum — family rentals near the shallow bay.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="../../assets/images/baan-tai-loc.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/baan-tai-loc.jpg?v=2" alt="Ban Tai beach houses, Koh Phangan" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/baan-tai-loc.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/baan-tai-loc.jpg?v=2" alt="Ban Tai beach houses, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Ban Tai — sunset-coast homes; check road access in rain.</figcaption>
 </figure>
 </div>

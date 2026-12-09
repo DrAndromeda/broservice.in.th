@@ -134,7 +134,7 @@ h1 { font-size: 170%; }
     .menu-toggle { display:flex; align-items:center; justify-content:center; background:none; border:none; color:#fff; font-size:26px; cursor:pointer; padding:4px 8px; }
     .drawer-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:299; }
     .drawer-overlay.open { display:block; }
-    .mobile-drawer { display:block; position:fixed; top:0; right:-82%; width:78%; max-width:320px; height:100%; background:var(--darker); z-index:300; transition:right .25s ease; box-shadow:-4px 0 18px rgba(0,0,0,0.35); overflow-y:auto; }
+    .mobile-drawer { display:block; position:fixed; top:0; right:calc(-100% - 24px); width:78%; max-width:320px; height:100%; background:var(--darker); z-index:300; transition:right .25s ease; box-shadow:-4px 0 18px rgba(0,0,0,0.35); overflow-y:auto; }
     .mobile-drawer.open { right:0; }
     .drawer-close { text-align:right; padding:14px 18px 0; }
     .drawer-close button { background:none; border:none; color:#fff; font-size:30px; cursor:pointer; line-height:1; }
@@ -147,7 +147,7 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="../../../assets/css/common.css">
+<link rel="stylesheet" href="../../../assets/css/common-mobfix.css">
 <link rel="canonical" href="https://broservice.in.th/ru/info/party-schedule/">
 <link rel="alternate" hreflang="en" href="https://broservice.in.th/info/party-schedule/">
 <link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/info/party-schedule/">
@@ -229,7 +229,7 @@ h1 { font-size: 170%; }
 <article class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-12 mb-10">
 <h1 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight mb-4">Расписание вечеринок Ко Пангана 2027</h1>
 <figure class="ps-hero">
-<picture><source srcset="../../../assets/images/haad-rin-loc.webp?v=2" type="image/webp"><img class="ps-hero-img" src="../../../assets/images/haad-rin-loc.jpg?v=2" alt="Пляж Хаадрин Full Moon Party расписание вечеринок Ко Пангана" width="800" height="533" loading="eager" fetchpriority="high" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/haad-rin-loc.webp?v=2" type="image/webp"><img class="ps-hero-img" src="../../../assets/images/haad-rin-loc.jpg?v=2" alt="Пляж Хаадрин Full Moon Party расписание вечеринок Ко Пангана" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Пляж Хаадрин Нок — луна задаёт расписание.</figcaption>
 </figure>
 <div class="bg-emerald-50 border-l-4 border-emerald-600 p-6 rounded-2xl mb-8 shadow-sm">
@@ -306,15 +306,15 @@ article h3{font-weight:700!important}
 </style>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="../../../assets/images/parties-loc.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/parties-loc.jpg?v=2" alt="Площадки и ночная жизнь Ко Пангана на западном побережье" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/parties-loc.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/parties-loc.jpg?v=2" alt="Площадки и ночная жизнь Ко Пангана на западном побережье" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Западное побережье задаёт недельный ритм — сверяйте актуальные дни каждого заведения перед выездом.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="../../../assets/images/calendar-loc.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/calendar-loc.jpg?v=2" alt="Календарь расписания вечеринок Ко Пангана месяц полной луны" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/calendar-loc.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/calendar-loc.jpg?v=2" alt="Календарь расписания вечеринок Ко Пангана месяц полной луны" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Лунный цикл определяет месяц: пиковые ночи группируются вокруг полной луны, затем наступают тихие недели.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="../../../assets/images/info-cards/party-schedule.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/info-cards/party-schedule.jpg?v=2" alt="Расписание вечеринок Ко Пангана восточное побережье Хаад Юань" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/info-cards/party-schedule.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/info-cards/party-schedule.jpg?v=2" alt="Расписание вечеринок Ко Пангана восточное побережье Хаад Юань" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Выходные на восточном побережье в Хаад Юань идут отдельно от пика Full Moon в Хаадрин — лодки и возвращение планируйте отдельно.</figcaption>
 </figure>
 </div>
@@ -375,7 +375,7 @@ article h3{font-weight:700!important}
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Площадки и заведения</h2>
 <div class="ps-cards">
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/venues/the-jam-bar.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/the-jam-bar.jpg?v=2" alt="The Jam Bar live music space on Koh Phangan" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/venues/the-jam-bar.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/the-jam-bar.jpg?v=2" alt="The Jam Bar live music space on Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">The Jam Bar</h3>
 <span class="ps-badge ps-badge--verified_active">Подтверждено: работает</span>
 <p class="ps-card-desc">Комната живого джем-сейшна на западном побережье между Wok Tum и главной дорогой. В опубликованных листингах указано начало в 19:30, а музыка обычно стартует около 20:00; вход в открытых источниках не указан, поэтому здесь он не приводится.</p>
@@ -392,7 +392,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/place/The+Jam+bar/@9.7369965,99.9773756,17z/data=!3m1!4b1!4m5!3m4!1s0x3054fe1273329e91:0x9333aa77166ceef1!8m2!3d9.7369965!4d99.9795643" target="_blank" rel="noopener">Карта</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/venues/l-alcove.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/l-alcove.jpg?v=2" alt="L&#x27;Alcove sunset beachfront restaurant and bar at Hin Kong" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/venues/l-alcove.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/l-alcove.jpg?v=2" alt="L&#x27;Alcove sunset beachfront restaurant and bar at Hin Kong" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">L&#x27;Alcove</h3>
 <span class="ps-badge ps-badge--schedule_unconfirmed">Расписание не подтверждено</span>
 <p class="ps-card-desc">Пляжный ресторан и бар на закат в Hin Kong. Ни один источник за октябрь–декабрь 2026 не подтверждает регулярное расписание ночной жизни, поэтому конкретный день и время не заявляются — сверяйтесь с актуальной страницей заведения.</p>
@@ -401,7 +401,7 @@ article h3{font-weight:700!important}
 <p class="ps-note">Расписание не подтверждено — проверяйте официальные анонсы заведения.</p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/venues/rasta-home.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/rasta-home.jpg?v=2" alt="Rasta Home reggae bar between Haad Yao and Haad Salad" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/venues/rasta-home.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/rasta-home.jpg?v=2" alt="Rasta Home reggae bar between Haad Yao and Haad Salad" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Rasta Home</h3>
 <span class="ps-badge ps-badge--verified_active">Подтверждено: работает</span>
 <p class="ps-card-desc">Прибрежный регги-бар между Хаад Яо и Хаад Саладом. По официальному сайту заведения и датированным листингам окт–дек 2026 пятничный Reggae Night идёт 19:30–01:30 (вход 100฿); старое значение 18:00 и общий листинг 20:00 не перенесены. Заведение также публикует бесплатный акустический вечер понедельника.</p>
@@ -409,7 +409,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/place/Rasta+Home+Koh+Phangan/@9.779155,99.9707976,17z/data=!4m5!3m4!1s0x305501957408ebc3:0x484b71c872472e8d!8m2!3d9.779628!4d99.969962" target="_blank" rel="noopener">Карта</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/venues/soi-krung-thai-night-market.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/soi-krung-thai-night-market.jpg?v=2" alt="Soi Krung Thai Friday night market stalls in Thong Sala" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/venues/soi-krung-thai-night-market.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/soi-krung-thai-night-market.jpg?v=2" alt="Soi Krung Thai Friday night market stalls in Thong Sala" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Soi Krung Thai Night Market</h3>
 <span class="ps-badge ps-badge--verified_active">Подтверждено: работает</span>
 <p class="ps-card-desc">Пятничная вечерняя ярмарка в Thong Sala на Soi Krung Thai. Это отдельная уличная ярмарка, не субботняя Walking Street: улицу перекрывают, работают еда, хендмейд и уличные артисты.</p>
@@ -417,7 +417,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Soi+Krung+Thai+Night+Market+Thong+Sala+Koh+Phangan" target="_blank" rel="noopener">Карта</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/thong-sala-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/thong-sala-loc.jpg?v=2" alt="Thong Sala town and pier area on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/thong-sala-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/thong-sala-loc.jpg?v=2" alt="Thong Sala town and pier area on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Thong Sala Walking Street</h3>
 <span class="ps-badge ps-badge--verified_active">Подтверждено: работает</span>
 <p class="ps-card-desc">Главная субботняя ярмарка острова идёт с 16:00 до 22:00 в центре Thong Sala. Считайте её субботним якорем недели, а не поздним клубным вечером.</p>
@@ -425,7 +425,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Thong+Sala+Walking+Street+Koh+Phangan" target="_blank" rel="noopener">Карта</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/venues/eden-garden.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/eden-garden.jpg?v=2" alt="Eden Garden beach party setting at Haad Yuan" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/venues/eden-garden.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/eden-garden.jpg?v=2" alt="Eden Garden beach party setting at Haad Yuan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Eden Garden</h3>
 <span class="ps-badge ps-badge--verified_active">Подтверждено: работает</span>
 <p class="ps-card-desc">Субботняя восточная вечеринка над Хаад Юанем. Три актуальных источника, открытых 2026-12-09 (регулярные и датированные листинги phangan.events, страница площадки и Entrix), сходятся: суббота с 21:00 до позднего воскресного утра, вход свободный. Старая вторичная цифра 20:00 не перенесена.</p>
@@ -442,7 +442,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/place/Eden+Bar/@9.6930533,100.0743122,17.05z/data=!4m5!3m4!1s0x0:0x1bd8af5605fde455!8m2!3d9.6933017!4d100.0759891" target="_blank" rel="noopener">Карта</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/info-cards/party-schedule.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/info-cards/party-schedule.jpg?v=2" alt="Koh Phangan east coast Haad Yuan party venues (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/info-cards/party-schedule.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/info-cards/party-schedule.jpg?v=2" alt="Koh Phangan east coast Haad Yuan party venues (illustrative photo)" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Bambu Huts Sunday Session</h3>
 <span class="ps-badge ps-badge--verified_active">Подтверждено: работает</span>
 <p class="ps-card-desc">Воскресная «бамбуковая» вечеринка — это сессия Bambu Huts на Хаад Юане, а не старт в 17:00 из старых материалов. Текущие листинги описывают дневную воскресную сессию: двери с 12:00 (старт по листингу 14:00) до 02:00, бесплатно до 16:00, платный вход после. Цифра 16:00 оказалась порогом платного входа, ошибочно принятым за начало.</p>
@@ -450,7 +450,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Bambu+Huts+Haad+Yuan+Koh+Phangan" target="_blank" rel="noopener">Карта</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/parties-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/parties-loc.jpg?v=2" alt="Koh Phangan party scene at night (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/parties-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/parties-loc.jpg?v=2" alt="Koh Phangan party scene at night (illustrative photo)" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">420 Club Phangan</h3>
 <span class="ps-badge ps-badge--schedule_unconfirmed">Расписание не подтверждено</span>
 <p class="ps-card-desc">Бывший 360 Bar/Viewpoint, теперь указан как 420 Club Phangan по тому же адресу на холме. Ни один датированный источник за октябрь–декабрь 2026 не подтверждает часы работы или еженедельный вечер.</p>
@@ -459,7 +459,7 @@ article h3{font-weight:700!important}
 <p class="ps-note">Расписание не подтверждено — проверяйте официальные анонсы заведения.</p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/info-cards/party-schedule.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/info-cards/party-schedule.jpg?v=2" alt="Koh Phangan east coast Haad Yuan party venues (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/info-cards/party-schedule.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/info-cards/party-schedule.jpg?v=2" alt="Koh Phangan east coast Haad Yuan party venues (illustrative photo)" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Guy&#x27;s Bar (T.G.I.F.)</h3>
 <span class="ps-badge ps-badge--event_confirmed">Событие подтверждено</span>
 <p class="ps-card-desc">Пятничная джунглевая вечеринка в Haad Thian у Haad Yuan, примерно с 21:30/22:00. Сезонная оговорка: в ноябре обычно закрыто; уточняйте конкретную пятницу.</p>
@@ -467,7 +467,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Guy&#x27;s+Bar+Haad+Thian+Koh+Phangan" target="_blank" rel="noopener">Карта</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/venues/merkaba-sunset-beach-club.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/merkaba-sunset-beach-club.jpg?v=2" alt="Merkaba Sunset Beach Club beachfront party space at Ban Tai" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/venues/merkaba-sunset-beach-club.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/merkaba-sunset-beach-club.jpg?v=2" alt="Merkaba Sunset Beach Club beachfront party space at Ban Tai" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Merkaba Sunset Beach Club</h3>
 <span class="ps-badge ps-badge--event_confirmed">Событие подтверждено</span>
 <p class="ps-card-desc">Пляжный клуб в Ban Tai с воскресной серией Sunday Beach Bums (6 декабря 2026 прошла; 13 декабря заявлена) и случайными спецсобытиями, например на Рождественский сочельник, — сверяйте актуальный листинг.</p>
@@ -484,7 +484,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Merkaba+Sunset+Beach+Club+Ban+Tai+Koh+Phangan" target="_blank" rel="noopener">Карта</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/thong-sala-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/thong-sala-loc.jpg?v=2" alt="Thong Sala town area on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/thong-sala-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/thong-sala-loc.jpg?v=2" alt="Thong Sala town area on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Tree Secret (Sound Garden)</h3>
 <span class="ps-badge ps-badge--verified_active">Подтверждено: работает</span>
 <p class="ps-card-desc">Трёхуровневый древесный бар/клубная площадка в Thong Sala. В листингах есть клубные ночи во вторник 8 декабря 2026, 20:00–02:00, и во вторник 22 декабря, — уточняйте текущую неделю.</p>
@@ -492,7 +492,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Tree+Secret+Sound+Garden+Thong+Sala+Koh+Phangan" target="_blank" rel="noopener">Карта</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/baan-tai-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/baan-tai-loc.jpg?v=2" alt="Ban Tai coast on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/baan-tai-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/baan-tai-loc.jpg?v=2" alt="Ban Tai coast on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Chill Up</h3>
 <span class="ps-badge ps-badge--verified_active">Подтверждено: работает</span>
 <p class="ps-card-desc">Бар/мини-клуб на главной дороге Ban Tai с караоке-воскресеньями (заявлены 6 и 20 декабря 2026), Monday Madness и другими клубными ночами. Работает с 2015 года.</p>
@@ -500,7 +500,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Chill+Up+Ban+Tai+Koh+Phangan" target="_blank" rel="noopener">Карта</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/srithanu-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/srithanu-loc.jpg?v=2" alt="Srithanu west-coast beach on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/srithanu-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/srithanu-loc.jpg?v=2" alt="Srithanu west-coast beach on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Apple Bar (Mountain Club)</h3>
 <span class="ps-badge ps-badge--event_confirmed">Событие подтверждено</span>
 <p class="ps-card-desc">Пляжный/склоновый клуб в Haad Yao с листингами на декабрь 2026: вторник 8 декабря и среда 2 декабря, 19:00–02:00. Фиксированная еженедельная ночь не заявляется.</p>
@@ -508,7 +508,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Apple+Bar+Mountain+Club+Haad+Yao+Koh+Phangan" target="_blank" rel="noopener">Карта</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/thong-sala-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/thong-sala-loc.jpg?v=2" alt="Thong Sala town and market area on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/thong-sala-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/thong-sala-loc.jpg?v=2" alt="Thong Sala town and market area on Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Pantip Night Market (Thong Sala Night Market)</h3>
 <span class="ps-badge ps-badge--verified_active">Подтверждено: работает</span>
 <p class="ps-card-desc">Ежедневный вечерний продуктовый/ночной рынок Thong Sala, отдельно от субботней Walking Street, обычно около 16:00–22:00.</p>
@@ -516,7 +516,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Pantip+Night+Market+Thong+Sala+Koh+Phangan" target="_blank" rel="noopener">Карта</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/chaloklum-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/chaloklum-loc.jpg?v=2" alt="Chaloklum village and harbour on the north-east coast of Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/chaloklum-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/chaloklum-loc.jpg?v=2" alt="Chaloklum village and harbour on the north-east coast of Koh Phangan (illustrative photo)" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Chaloklum Sunday Market</h3>
 <span class="ps-badge ps-badge--verified_active">Подтверждено: работает</span>
 <p class="ps-card-desc">Воскресный вечерний деревенский рынок в Chaloklum примерно с 17:00; главная улица закрывается для прилавков с морепродуктами и уличной едой.</p>
@@ -524,7 +524,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Chaloklum+Sunday+Market+Koh+Phangan" target="_blank" rel="noopener">Карта</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/venues/zen-beach-sunset-drum-circle.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/zen-beach-sunset-drum-circle.jpg?v=2" alt="Srithanu west-coast beach on Koh Phangan (illustrative photo) — Zen Beach sunset circle venue area" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/venues/zen-beach-sunset-drum-circle.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/zen-beach-sunset-drum-circle.jpg?v=2" alt="Srithanu west-coast beach on Koh Phangan (illustrative photo) — Zen Beach sunset circle venue area" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Zen Beach Sunset Drum Circle</h3>
 <span class="ps-badge ps-badge--verified_active">Подтверждено: работает</span>
 <p class="ps-card-desc">Бесплатный пятничный закатный барабанный круг на Zen Beach, Srithanu, примерно с 17:30. Приходите заранее и следите за приливом и условиями.</p>
@@ -536,7 +536,7 @@ article h3{font-weight:700!important}
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Крупные вечеринки и фестивали</h2>
 <div class="ps-cards">
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/venues/full-moon-party.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/full-moon-party.jpg?v=2" alt="Full Moon Party crowd on Haad Rin beach" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/venues/full-moon-party.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/full-moon-party.jpg?v=2" alt="Full Moon Party crowd on Haad Rin beach" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Full Moon Party</h3>
 <span class="ps-badge ps-badge--event_confirmed">Событие подтверждено</span>
 <p class="ps-card-desc">Официальный сайт, открытый во время этой проверки, указал ближайшие Full Moon Party: четверг 24 декабря 2026 и новогодний отсчёт 31 декабря. Точное время старта здесь не публикуется, потому что в открытом фрагменте главной страницы его не было. Вход по листингам — ฿200 наличными у ворот (браслет, предпродажи нет).</p>
@@ -544,7 +544,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/place/Full+Moon+Party/@9.6772539,100.0663911,16.68z/data=!4m5!3m4!1s0x0:0xab8ef91c6ba6206f!8m2!3d9.676012!4d100.0680497" target="_blank" rel="noopener">Карта</a> · <a href="https://fullmoon-phangan.com/" target="_blank" rel="noopener">Официальная страница</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/venues/half-moon-festival.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/half-moon-festival.jpg?v=2" alt="Half Moon Festival jungle venue near Ban Tai" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/venues/half-moon-festival.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/half-moon-festival.jpg?v=2" alt="Half Moon Festival jungle venue near Ban Tai" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Half Moon Festival</h3>
 <span class="ps-badge ps-badge--event_confirmed">Событие подтверждено</span>
 <p class="ps-card-desc">Официальная страница дат 2026 перечисляет декабрьское двухчастное издание, перенесённое с 16–17 на 18–19 декабря (период кремации Королевы-Матери): Harmony Beach 18 декабря с 15:00 до полуночи, затем Magic Forest 19 декабря примерно с 21:00 до рассвета — на собственных страницах организатора старт ночи варьируется от 21:00 до 22:00, поэтому приезжайте до полуночи. Цены на странице билетов организатора для этого издания: 2 дня — ฿4,500, ночь 19 дек — ฿3,500.</p>
@@ -552,7 +552,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.halfmoonfestival.com/2026-dates" target="_blank" rel="noopener">Официальная страница</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/parties-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/parties-loc.jpg?v=2" alt="Koh Phangan party scene at night (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/parties-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/parties-loc.jpg?v=2" alt="Koh Phangan party scene at night (illustrative photo)" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Waterfall Festival</h3>
 <span class="ps-badge ps-badge--event_confirmed">Событие подтверждено</span>
 <p class="ps-card-desc">Сайт организатора даёт декабрьские даты 2026, а не надёжный фиксированный день недели. Используйте только перечисленные даты и заново откройте официальную страницу перед покупкой билетов и планом прибытия.</p>
@@ -560,7 +560,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.waterfallpartykohphangan.com/" target="_blank" rel="noopener">Официальная страница</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/venues/jungle-experience.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/jungle-experience.jpg?v=2" alt="Jungle Experience party in the Ban Tai jungle" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/venues/jungle-experience.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/venues/jungle-experience.jpg?v=2" alt="Jungle Experience party in the Ban Tai jungle" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Jungle Experience</h3>
 <span class="ps-badge ps-badge--event_confirmed">Событие подтверждено</span>
 <p class="ps-card-desc">Ежемесячная андеграундная джунглевая вечеринка у Ban Tai, обычно примерно за три ночи до полной луны. Заявлена 23 декабря 2026 и Grand Finale 30 декабря; билетная.</p>
@@ -568,7 +568,7 @@ article h3{font-weight:700!important}
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Jungle+Experience+Koh+Phangan+Ban+Tai" target="_blank" rel="noopener">Карта</a></p>
 </article>
 <article class="ps-card">
-<picture><source srcset="../../../assets/images/parties-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/parties-loc.jpg?v=2" alt="Koh Phangan party scene at night (illustrative photo)" width="800" height="533" loading="lazy" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/parties-loc.webp?v=2" type="image/webp"><img class="psv-card-img" src="../../../assets/images/parties-loc.jpg?v=2" alt="Koh Phangan party scene at night (illustrative photo)" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <h3 class="ps-card-name">Utopia — New Year&#x27;s Eve Rave</h3>
 <span class="ps-badge ps-badge--event_confirmed">Событие подтверждено</span>
 <p class="ps-card-desc">Новогодний пситранс-рейв Utopia Events в джунглях Thong Nai Pan, заявлен на 31 декабря 2026 с пятичасовым сетом Infected Mushroom. Одноразовая ежегодная дата.</p>

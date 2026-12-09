@@ -30,6 +30,9 @@
 
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body { overflow-wrap: break-word; }
+html { overflow-x: clip; }
+body { overflow-x: clip; }
+@supports not (overflow: clip) { html { overflow-x: hidden; } body { overflow-x: hidden; } }
 img, video, svg { max-width: 100%; }
 picture { display: contents; }
 
