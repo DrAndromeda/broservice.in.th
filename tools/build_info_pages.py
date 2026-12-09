@@ -572,6 +572,113 @@ def dedupe_info_nav(header):
         header = header.replace(drawm.group(0), _dedup(drawm.group(0)), 1)
     return header
 
+# ── EN chrome localization for non-EN info pages ─────────────────────────
+# Header/footer chrome is copied verbatim from the current page file, which
+# was authored in EN. For RU/TH/HE info pages this left the whole header/footer
+# in English (audit 1C, 2026-12-09). The mapping below localizes the fixed EN
+# chrome strings per language at rebuild time. Service pages already carry
+# their own localized chrome and are not built by this script. Applied only
+# inside <header>...</header> and <footer>...</body> blocks, never to <main>.
+CHROME_I18N = {
+    "ru": {
+        "One local team. Every everyday job. Done right.": "Одна местная команда. Все бытовые задачи. Качественно и быстро.",
+        "Your Local Service Team on Koh Phangan.": "Ваша местная служба сервиса на Ко Пхангане.",
+        "🏠 Services": "🏠 Услуги",
+        "📖 Info": "📖 Инфо",
+        "🚰 Water": "🚰 Вода",
+        "🛵 Bike": "🛵 Байк",
+        "🧹 Cleaning": "🧹 Уборка",
+        "❄️ AC": "❄️ Кондиционер",
+        "🔧 Plumber": "🔧 Сантехник",
+        "⚡ Electric": "⚡ Электрик",
+        "🔨 Handyman": "🔨 Мастер",
+        "✉️ Contacts": "✉️ Контакты",
+        "🚰 Water Delivery": "🚰 Доставка воды",
+        "🔧 Plumber": "🔧 Сантехник",
+        "❄️ AC Service": "❄️ Кондиционеры",
+        "🛵 Bike Service": "🛵 Байк-сервис",
+        "🌸 Flower Delivery": "🌸 Доставка цветов",
+        ">Services<": ">Услуги<",
+        ">Contact<": ">Контакты<",
+        "📋 Contact page": "📋 Контакты",
+        ">Info<": ">Инфо<",
+        ">Services<": ">Услуги<",
+        ">Contacts<": ">Контакты<",
+        "🗺️ Sitemap": "🗺️ Карта сайта",
+        "⚡ Available 8AM-8PM": "⚡ Работаем 8:00–20:00",
+        "🌴 Koh Phangan, Thailand": "🌴 Ко Пханган, Таиланд",
+        "Areas We Serve": "Районы обслуживания",
+        "· All rights reserved": "· Все права защищены",
+    },
+    "th": {
+        "One local team. Every everyday job. Done right.": "ทีมท้องถิ่นเดียว จบทุกงานในบ้าน ทำได้ดีและรวดเร็ว",
+        "Your Local Service Team on Koh Phangan.": "ทีมบริการท้องถิ่นบนเกาะพะงัน",
+        "🏠 Services": "🏠 บริการ",
+        "📖 Info": "📖 ข้อมูล",
+        "🚰 Water": "🚰 น้ำดื่ม",
+        "🛵 Bike": "🛵 มอเตอร์ไซค์",
+        "🧹 Cleaning": "🧹 ทำความสะอาด",
+        "❄️ AC": "❄️ แอร์",
+        "🔧 Plumber": "🔧 ช่างประปา",
+        "⚡ Electric": "⚡ ช่างไฟ",
+        "🔨 Handyman": "🔨 ช่างซ่อมทั่วไป",
+        "✉️ Contacts": "✉️ ติดต่อ",
+        "🚰 Water Delivery": "🚰 บริการส่งน้ำดื่ม",
+        "❄️ AC Service": "❄️ บริการแอร์",
+        "🛵 Bike Service": "🛵 บริการมอเตอร์ไซค์",
+        "🌸 Flower Delivery": "🌸 บริการส่งดอกไม้",
+        ">Services<": ">บริการ<",
+        ">Contact<": ">ติดต่อ<",
+        "📋 Contact page": "ติดต่อ",
+        ">Info<": ">ข้อมูล<",
+        ">Contacts<": ">ติดต่อ<",
+        "🗺️ Sitemap": "🗺️ แผนผังเว็บไซต์",
+        "⚡ Available 8AM-8PM": "⚡ เปิดบริการ 8:00–20:00 น.",
+        "🌴 Koh Phangan, Thailand": "🌴 เกาะพะงัน ประเทศไทย",
+        "Areas We Serve": "Areas",
+        "· All rights reserved": "· สงวนลิขสิทธิ์",
+    },
+    "he": {
+        "One local team. Every everyday job. Done right.": "צוות מקומי אחד. כל עבודות הבית. נעשה כמו שצריך.",
+        "Your Local Service Team on Koh Phangan.": "צוות השירותים המקומי שלכם בקוה פנגן.",
+        "🏠 Services": "🏠 שירותים",
+        "📖 Info": "📖 מידע",
+        "🚰 Water": "🚰 מים",
+        "🛵 Bike": "🛵 אופנוע",
+        "🧹 Cleaning": "🧹 ניקיון",
+        "❄️ AC": "❄️ מיזוג",
+        "🔧 Plumber": "🔧 אינסטלטור",
+        "⚡ Electric": "⚡ חשמלאי",
+        "🔨 Handyman": "🔨 הנדימן",
+        "✉️ Contacts": "✉️ צור קשר",
+        "🚰 Water Delivery": "🚰 אספקת מים",
+        "❄️ AC Service": "❄️ שירות מיזוג אוויר",
+        "🛵 Bike Service": "🛵 שירות אופנועים",
+        "🌸 Flower Delivery": "🌸 משלוח פרחים",
+        ">Services<": ">שירותים<",
+        ">Contact<": ">צור קשר<",
+        "📋 Contact page": "צור קשר",
+        ">Info<": ">מידע<",
+        ">Contacts<": ">צור קשר<",
+        "🗺️ Sitemap": "🗺️ מפת האתר",
+        "⚡ Available 8AM-8PM": "⚡ פתוח 8:00–20:00",
+        "🌴 Koh Phangan, Thailand": "🌴 קוה פנגן, תאילנד",
+        "Areas We Serve": "Areas",
+        "· All rights reserved": "· כל הזכויות שמורות",
+    },
+}
+
+
+def localize_chrome(block, lang):
+    """Replace EN header/footer chrome strings with the lang versions."""
+    mapping = CHROME_I18N.get(lang)
+    if not mapping:
+        return block
+    for en in sorted(mapping, key=len, reverse=True):
+        block = block.replace(en, mapping[en])
+    return block
+
+
 def rebuild(rel, data):
     path = ROOT / rel
     src = path.read_text(encoding="utf-8")
@@ -583,6 +690,8 @@ def rebuild(rel, data):
     if not hm or not fm:
         raise ValueError(f"{rel}: chrome header/footer not found")
     header, footer = dedupe_info_nav(hm.group(0)), fm.group(0)
+    header = localize_chrome(header, lang)
+    footer = localize_chrome(footer, lang)
     slug = slug_of(rel)
     prefix = "" if lang == "en" else "/" + lang
     if slug == "info":
