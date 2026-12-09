@@ -91,3 +91,12 @@
     });
   }
 })();
+
+/* Infographics: reveal SVG bars when chart scrolls into view */
+(function(){
+  var figs=document.querySelectorAll('.bs-infographic');
+  if(!figs.length||reduced) { figs.forEach(function(f){f.classList.add('on')}); return; }
+  if(!('IntersectionObserver' in window)){figs.forEach(function(f){f.classList.add('on')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}})},{threshold:.25});
+  figs.forEach(function(f){io.observe(f)});
+})();
