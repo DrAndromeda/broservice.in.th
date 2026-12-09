@@ -44,10 +44,10 @@ GENERIC = [
     "Everything you need to know about this topic on Koh Phangan updated for 2027",
 ]
 CTA = {
-    "en": ("Need help with this?", "Message BroService on Telegram — we answer in English/Russian and help with bookings, urgent requests and local advice on Koh Phangan.", "Open Telegram"),
-    "ru": ("Нужна помощь по этой теме?", "Напишите BroService в Telegram — отвечаем по-русски и по-английски, помогаем с бронированием, срочными вопросами и местными советами на Ко Пангане.", "Открыть Telegram"),
-    "th": ("ต้องการความช่วยเหลือเรื่องนี้ไหม?", "ส่งข้อความถึง BroService ทาง Telegram — เราตอบเป็นภาษาอังกฤษและรัสเซีย ช่วยจองบริการ คำขอเร่งด่วน และให้คำแนะนำในท้องถิ่นบนเกาะพะงัน", "เปิด Telegram"),
-    "he": ("צריכים עזרה בנושא?", "שלחו הודעה ל-BroService בטלגרם — אנו עונים באנגלית וברוסית ועוזרים בהזמנות, בקשות דחופות וייעוץ מקומי בקו פנגן.", "פתח טלגרם"),
+    "en": ("Need help with this?", "Message BroService on Telegram — we answer in English/Russian and help with bookings, urgent requests and local advice on Koh Phangan.", "Open Telegram", "WhatsApp"),
+    "ru": ("Нужна помощь по этой теме?", "Напишите BroService в Telegram — отвечаем по-русски и по-английски, помогаем с бронированием, срочными вопросами и местными советами на Ко Пангане.", "Открыть Telegram", "WhatsApp"),
+    "th": ("ต้องการความช่วยเหลือเรื่องนี้ไหม?", "ส่งข้อความถึง BroService ทาง Telegram — เราตอบเป็นภาษาอังกฤษและรัสเซีย ช่วยจองบริการ คำขอเร่งด่วน และให้คำแนะนำในท้องถิ่นบนเกาะพะงัน", "เปิด Telegram", "WhatsApp"),
+    "he": ("צריכים עזרה בנושא?", "שלחו הודעה ל-BroService בטלגרם — אנו עונים באנגלית וברוסית ועוזרים בהזמנות, בקשות דחופות וייעוץ מקומי בקו פנגן.", "פתח טלגרם", "WhatsApp"),
 }
 UI = {
     # status keys follow the live fact-check taxonomy (Kim, 2026-12-09):
@@ -634,6 +634,20 @@ table.iv2-table td{padding:9px 10px;border-top:1px solid #f1f5f9;vertical-align:
 article h1{font-weight:900!important;letter-spacing:-.02em}
 article h2{font-weight:800!important}
 article h3{font-weight:700!important}
+.iv2-cta{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:1px solid #fed7aa;border-radius:16px;padding:22px 20px;margin:30px 0 8px;text-align:center}
+.iv2-cta h2{font-size:1.25rem;font-weight:800;color:#0f172a;margin:0 0 8px}
+.iv2-cta p{color:#475569;line-height:1.55;margin:0 auto 14px;max-width:640px}
+.iv2-cta-btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.iv2-btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:11px 22px;border-radius:999px;text-decoration:none;transition:background .15s}
+.iv2-btn-tg{background:#e88800;color:#fff;box-shadow:0 2px 8px rgba(232,136,0,.35)}
+.iv2-btn-tg:hover{background:#c47000;color:#fff}
+.iv2-btn-wa{background:#fff;color:#1f2937;border:1px solid #cbd5e1}
+.iv2-btn-wa:hover{background:#f8fafc;color:#1f2937}
+.iv2-related{margin:22px 0 2px}
+.iv2-related ul{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
+.iv2-related li{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px}
+.iv2-related a{color:#b45309;font-weight:700;text-decoration:none}
+.iv2-related a:hover{text-decoration:underline}
 </style>"""
 
 
@@ -838,19 +852,21 @@ def render_article(data, lang, rel):
             out.append(f'<details class="faq-details"><summary><span class="faq-q-text">{esc(item["q"])}</span></summary><div class="faq-answer"><p>{esc(item["a"])}</p></div></details>')
         out.append("</section>")
     # CTA
-    cta_t, cta_b, cta_btn = CTA[lang]
-    out.append('<div class="my-10 p-6 bg-slate-50 rounded-2xl border border-slate-200">')
-    out.append(f'<h2 style="font-size:1.2rem" class="text-xl font-bold text-slate-900 mb-2">{esc(cta_t)}</h2>')
-    out.append(f'<p class="text-slate-700 mb-4">{esc(cta_b)}</p>')
-    out.append(f'<a href="https://t.me/BroService_kpg_bot" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#e88800] text-white font-bold px-6 py-3 rounded-full shadow hover:bg-[#c47000] transition">✈️ {esc(cta_btn)} @BroService_kpg_bot</a>')
-    out.append(f' <a href="https://wa.me/+66808705704" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white text-slate-800 font-bold px-6 py-3 rounded-full border border-slate-300 shadow-sm hover:bg-slate-50 transition">WhatsApp</a>')
-    out.append("</div>")
+    cta_t, cta_b, cta_btn, cta_wa = CTA[lang]
+    out.append(INFO_V2_CSS)
+    out.append('<div class="iv2-cta">')
+    out.append(f'<h2>{esc(cta_t)}</h2>')
+    out.append(f'<p>{esc(cta_b)}</p>')
+    out.append('<div class="iv2-cta-btns">')
+    out.append(f'<a class="iv2-btn iv2-btn-tg" href="https://t.me/BroService_kpg_bot" target="_blank" rel="noopener">✈️ {esc(cta_btn)} @BroService_kpg_bot</a>')
+    out.append(f'<a class="iv2-btn iv2-btn-wa" href="https://wa.me/+66808705704" target="_blank" rel="noopener">{esc(cta_wa)}</a>')
+    out.append("</div></div>")
     related = data.get("related", [])
     if related:
-        out.append(f'<h2 style="font-size:1.15rem" class="text-lg font-bold text-slate-900 mt-8 mb-3">{esc(ui["related"])}</h2><ul class="list-disc pl-5 space-y-2">')
+        out.append(f'<div class="iv2-related"><h2 style="font-size:1.15rem" class="text-lg font-bold text-slate-900 mt-8 mb-3">{esc(ui["related"])}</h2><ul>')
         for r in related:
             out.append(f'<li><a href="{esc(r["href"])}">{esc(r["label"])}</a></li>')
-        out.append("</ul>")
+        out.append("</ul></div>")
     out.append("</article></div>")
     return "\n".join(out)
 
