@@ -306,12 +306,12 @@
     {
      "text": "אנחנו מגיעים לאי כל שנה, והג׳אם בר תמיד ברשימת המקומות הקבועים שלנו. המוזיקה והאנשים תמיד מגוונים, משהו לכולם, צעירים ומבוגרים.",
      "source": "TripAdvisor",
-     "date": "undated snippet"
+     "date": "ללא תאריך (קטע)"
     },
     {
      "text": "מקום המוזיקה החיה המדהים ביותר בקו פננגן! אווירה נהדרת. שירות ידידותי. וייב מדהים!!!!",
      "source": "TripAdvisor",
-     "date": "undated snippet"
+     "date": "ללא תאריך (קטע)"
     }
    ]
   },
@@ -395,7 +395,19 @@
     "src": "../../../assets/images/venues/eden-garden.webp",
     "jpg": "../../../assets/images/venues/eden-garden.jpg",
     "alt": "Eden Garden beach party setting at Haad Yuan"
-   }
+   },
+   "reviews": [
+    {
+     "text": "נסענו ל-Eden בסירה בלילה — 'המסיבה הסודית', וזו הייתה ליל חיי.",
+     "source": "TripAdvisor",
+     "date": "ללא תאריך (קטע)"
+    },
+    {
+     "text": "זה בהחלט פנינה נסתרת. לדעתי, זה הבר הטוב ביותר בכל האי קו פננגן.",
+     "source": "Top-Rated.Online",
+     "date": "2025-10-16"
+    }
+   ]
   },
   {
    "name": "Bambu Huts Sunday Session",
@@ -465,12 +477,12 @@
     {
      "text": "וייב אלקטרו והאוס מבריק, אווירה נעימה, אנשים יפים, בריכה, בר טוב וחוף מדהים.",
      "source": "TripAdvisor",
-     "date": "undated snippet"
+     "date": "ללא תאריך (קטע)"
     },
     {
      "text": "אני אוהב את המקום הזה, סאונד טוב, אנרגיה טובה, וייב טוב. הבעלים ממש מתוקים.",
      "source": "TripAdvisor",
-     "date": "undated snippet"
+     "date": "ללא תאריך (קטע)"
     }
    ]
   },

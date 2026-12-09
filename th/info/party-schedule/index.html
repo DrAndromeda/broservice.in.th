@@ -277,9 +277,9 @@ h1 { font-size: 170%; }
 .psv-table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)}
 .psv-table th{background:#e88800;color:#fff;padding:10px;text-align:left}
 .psv-table td{padding:9px 10px;border-top:1px solid #f1f5f9}
-.ps-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ps-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
 @media(min-width:821px){.ps-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:820px){.ps-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.psv-meta{font-size:.72rem}}
+@media(max-width:820px){.ps-cards{grid-template-columns:1fr}.psv-meta{font-size:.72rem}}
 .ps-card-desc{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .psv-subh{font-size:1.05rem;font-weight:800;color:#0f172a;margin:18px 0 8px}
 .psv-week-table td,.psv-venues-table td{vertical-align:top}
@@ -383,10 +383,10 @@ article h3{font-weight:700!important}
 <details class="psv-reviews">
 <summary>ผู้มาเยือนพูดว่าอย่างไร (2)</summary>
 <blockquote><p>“เรามาเกาะทุกปี และ Jam Bar เป็นหนึ่งในที่ประจำของเราเสมอ ดนตรีและผู้คนหลากหลาย มีอะไรให้ทุกคนทั้งเด็กและผู้ใหญ่”</p>
-<cite>TripAdvisor · undated snippet</cite>
+<cite>TripAdvisor · ไม่มีวันที่ (ข้อความตัดตอน)</cite>
 </blockquote>
 <blockquote><p>“สถานที่ดนตรีสดที่น่าทึ่งที่สุดบนเกาะพะงัน! บรรยากาศเยี่ยม บริการเป็นมิตร ไวบ์สุดยอด!!!!”</p>
-<cite>TripAdvisor · undated snippet</cite>
+<cite>TripAdvisor · ไม่มีวันที่ (ข้อความตัดตอน)</cite>
 </blockquote>
 </details>
 <p class="ps-card-links"><a href="https://www.google.com/maps/place/The+Jam+bar/@9.7369965,99.9773756,17z/data=!3m1!4b1!4m5!3m4!1s0x3054fe1273329e91:0x9333aa77166ceef1!8m2!3d9.7369965!4d99.9795643" target="_blank" rel="noopener">แผนที่</a></p>
@@ -430,6 +430,15 @@ article h3{font-weight:700!important}
 <span class="ps-badge ps-badge--verified_active">ยืนยันว่าเปิดอยู่</span>
 <p class="ps-card-desc">ปาร์ตี้คืนวันเสาร์ฝั่งตะวันออกเหนือหาดหยวน จากสามแหล่งปัจจุบันที่เปิดเมื่อ 2026-12-09 (รายการประจำและรายการที่มีวันที่ของ phangan.events, หน้าสถานที่ และ Entrix) ตรงกัน: วันเสาร์ตั้งแต่ 21:00 ถึงดึกเข้าวันอาทิตย์ เข้าฟรี ตัวเลข 20:00 จากแหล่งรองเก่าไม่ได้ถูกนำมาใช้</p>
 <p class="psv-meta"><span class="ps-meta-label">พื้นที่:</span> Haad Yuan ฝั่งตะวันออก · <span class="ps-meta-label">วัน:</span> วันเสาร์ · <span class="ps-meta-label">เวลา:</span> 21:00 – ดึก–ดึก (มักถึงเช้าวันอาทิตย์) · <span class="ps-meta-label">ดนตรี:</span> อิเล็กทรอนิกส์/เฮาส์คืนวันเสาร์ · <span class="ps-meta-label">ตรวจสอบล่าสุด:</span> 2026-12-09</p>
+<details class="psv-reviews">
+<summary>ผู้มาเยือนพูดว่าอย่างไร (2)</summary>
+<blockquote><p>“เดินทางไป Eden ทางเรือตอนกลางคืน — &#x27;ปาร์ตี้ลับ&#x27; และเป็นคืนที่ดีที่สุดในชีวิตของผม”</p>
+<cite>TripAdvisor · ไม่มีวันที่ (ข้อความตัดตอน)</cite>
+</blockquote>
+<blockquote><p>“ที่นี่คืออัญมณีที่ซ่อนอยู่จริงๆ ในความคิดของผม นี่คือบาร์ที่ดีที่สุดบนเกาะพะงันทั้งเกาะ”</p>
+<cite>Top-Rated.Online · 2025-10-16</cite>
+</blockquote>
+</details>
 <p class="ps-card-links"><a href="https://www.google.com/maps/place/Eden+Bar/@9.6930533,100.0743122,17.05z/data=!4m5!3m4!1s0x0:0x1bd8af5605fde455!8m2!3d9.6933017!4d100.0759891" target="_blank" rel="noopener">แผนที่</a></p>
 </article>
 <article class="ps-card">
@@ -466,10 +475,10 @@ article h3{font-weight:700!important}
 <details class="psv-reviews">
 <summary>ผู้มาเยือนพูดว่าอย่างไร (2)</summary>
 <blockquote><p>“ไวบ์อิเล็กโทรและเฮาส์สุดยอด บรรยากาศดี ผู้คนน่ารัก สระว่ายน้ำ บาร์ดี ชายหาดสวยมาก”</p>
-<cite>TripAdvisor · undated snippet</cite>
+<cite>TripAdvisor · ไม่มีวันที่ (ข้อความตัดตอน)</cite>
 </blockquote>
 <blockquote><p>“ชอบที่นี่มาก ซาวด์ดี พลังดี ไวบ์ดี เจ้าของน่ารักมาก”</p>
-<cite>TripAdvisor · undated snippet</cite>
+<cite>TripAdvisor · ไม่มีวันที่ (ข้อความตัดตอน)</cite>
 </blockquote>
 </details>
 <p class="ps-card-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Merkaba+Sunset+Beach+Club+Ban+Tai+Koh+Phangan" target="_blank" rel="noopener">แผนที่</a></p>

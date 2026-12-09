@@ -577,9 +577,9 @@ PS_V2_CSS = """<style>
 .psv-table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)}
 .psv-table th{background:#e88800;color:#fff;padding:10px;text-align:left}
 .psv-table td{padding:9px 10px;border-top:1px solid #f1f5f9}
-.ps-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ps-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
 @media(min-width:821px){.ps-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:820px){.ps-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.psv-meta{font-size:.72rem}}
+@media(max-width:820px){.ps-cards{grid-template-columns:1fr}.psv-meta{font-size:.72rem}}
 .ps-card-desc{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .psv-subh{font-size:1.05rem;font-weight:800;color:#0f172a;margin:18px 0 8px}
 .psv-week-table td,.psv-venues-table td{vertical-align:top}
