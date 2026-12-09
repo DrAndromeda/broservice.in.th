@@ -170,5 +170,74 @@
    "alt": "Traveller organising documents and passport copies",
    "caption": "Photograph every stamp and receipt — digital copies save failed trips."
   }
+ ],
+ "stats": [
+  {
+   "v": "1,900 THB",
+   "k": "30-day extension fee, cash (TM.7), Koh Phangan immigration Thong Sala"
+  },
+  {
+   "v": "077-377-947",
+   "k": "Immigration phone — hours unpublished, call before you travel"
+  },
+  {
+   "v": "TM30 / TM47",
+   "k": "Address notice by host; 90-day report online/in person (−15/+7 days)"
+  },
+  {
+   "v": "No guarantees",
+   "k": "Agents prepare papers + appointments; approval rests with immigration"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Pick the right counter",
+   "d": "Extension/report on-island; new visas/DTV at a consulate abroad — cannot convert entry on-island."
+  },
+  {
+   "t": "Assemble the file",
+   "d": "Passport, photo, TM30, address proof, funds proof — copies + originals."
+  },
+  {
+   "t": "Book + attend early",
+   "d": "Weekday mornings; neat dress, phone off at the counter, simple answers."
+  },
+  {
+   "t": "File the receipt",
+   "d": "Stamped receipts photographed; diary the next 90-day date the same day."
+  }
+ ],
+ "checklist": [
+  "Passport (6+ months) + copies",
+  "Photos + TM30/address proof",
+  "1,900 THB cash for extension (TM.7)",
+  "Onward ticket + funds proof",
+  "Receipts photographed + next-date diary entry"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/thong-sala-loc.webp",
+  "jpg": "../../assets/images/thong-sala-loc.jpg",
+  "alt": "Thong Sala town near Koh Phangan immigration, Thong Sala",
+  "caption": "Thong Sala — immigration at 13/47 Moo 2 (call 077-377-947 first)."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/phone-repair.webp",
+   "jpg": "../../assets/images/phone-repair.jpg",
+   "alt": "Phone repair and print shop counter, Koh Phangan",
+   "caption": "Thong Sala print shops — fast copies by immigration."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu village, Koh Phangan",
+   "caption": "Srithanu — document copies before the immigration trip."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum village, north coast Koh Phangan",
+   "caption": "Chaloklum — plan a half-day for immigration visits."
+  }
  ]
 }

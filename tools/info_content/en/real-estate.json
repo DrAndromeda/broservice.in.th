@@ -142,5 +142,74 @@
    "caption": "Srithanu hillsides — where legal structuring matters as much as the view."
   }
  ],
- "last_checked": "2026-12-09"
+ "last_checked": "2026-12-09",
+ "stats": [
+  {
+   "v": "30-year lease",
+   "k": "Registered lease over Thai-owned land; renewal clauses are everything"
+  },
+  {
+   "v": "Nominees = crime",
+   "k": "Thai-company nominees are criminal — 2026 Phangan enforcement; legal advice first"
+  },
+  {
+   "v": "Building ≠ land",
+   "k": "Foreign-owned house on leased land; land rights documented separately"
+  },
+  {
+   "v": "Condo quota",
+   "k": "Foreign quota units only in qualifying projects — rare on Phangan"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Verify title first",
+   "d": "Chanote/title check, access road, zoning and slope before any deposit talk."
+  },
+  {
+   "t": "Choose structure with counsel",
+   "d": "Registered lease vs building-only vs condo quota — written advice, not sales talk."
+  },
+  {
+   "t": "Register properly",
+   "d": "Lease/building registered at the Land Office; documents in your name where the law allows."
+  },
+  {
+   "t": "Plan exits + renewals",
+   "d": "Renewal/termination clauses, TM30/address duties, resale path — written before signing."
+  }
+ ],
+ "checklist": [
+  "Title + access + zoning verified",
+  "Independent legal advice taken",
+  "Registration path confirmed (Land Office)",
+  "Renewal/exit clauses in writing",
+  "No nominee shortcuts"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/srithanu-loc.webp",
+  "jpg": "../../assets/images/srithanu-loc.jpg",
+  "alt": "Hillside property plots above Srithanu, Koh Phangan",
+  "caption": "West-coast ridges — slope, access and title decide value before price."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum bay properties, Koh Phangan",
+   "caption": "Chaloklum — village plots near the fishing bay."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Ban Tai coast land, Koh Phangan",
+   "caption": "Ban Tai — sunset-coast land; verify flood and road access."
+  },
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "jpg": "../../assets/images/thong-sala-loc.jpg",
+   "alt": "Thong Sala town plots, Koh Phangan",
+   "caption": "Thong Sala — services and Land Office runs are shortest here."
+  }
+ ]
 }

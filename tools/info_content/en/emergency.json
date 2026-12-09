@@ -167,5 +167,74 @@
    "alt": "Thong Sala hospital area Koh Phangan",
    "caption": "Thong Sala — hospital, police station and main services town."
   }
+ ],
+ "stats": [
+  {
+   "v": "1669",
+   "k": "Medical ambulance — life-threatening injury or illness"
+  },
+  {
+   "v": "191 / 1155",
+   "k": "Police emergency / Tourist Police (visitor assistance, reports)"
+  },
+  {
+   "v": "Thong Sala",
+   "k": "Island hospital in town; serious cases transfer to Samui/mainland"
+  },
+  {
+   "v": "24h Haad Rin",
+   "k": "Takecare Clinic — only 24h care in Haad Rin / Full Moon nights (080 575 7779)"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Call first",
+   "d": "1669 medical / 191 police — state village + landmark, not just a beach name."
+  },
+  {
+   "t": "Stabilise on-island",
+   "d": "Koh Phangan Hospital (Thong Sala) or private 24h clinics in Ban Tai/Haad Rin."
+  },
+  {
+   "t": "Authorise transfer early",
+   "d": "Call insurer before boat/helicopter evacuation — pre-authorisation rules apply."
+  },
+  {
+   "t": "Coordinate logistics",
+   "d": "Message BroService in parallel: boats, drivers, translations, pier timing."
+  }
+ ],
+ "checklist": [
+  "1669 + 191 + 1155 saved in phone",
+  "Insurer assistance number saved + policy copy offline",
+  "Passport + insurance card carried on boat days",
+  "Landlord/hotel number saved",
+  "BroService Telegram saved (@BroService_kpg_bot)"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/thong-sala-loc.webp",
+  "jpg": "../../assets/images/thong-sala-loc.jpg",
+  "alt": "Thong Sala town and hospital area, Koh Phangan",
+  "caption": "Thong Sala — island hospital and clinics cluster here."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Ban Tai coast road, Koh Phangan",
+   "caption": "Ban Tai — Phangan International Hospital (private 24h, BDMS)."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin beach at night, Koh Phangan",
+   "caption": "Haad Rin — Takecare 24h clinic covers Full Moon nights."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu west-coast village, Koh Phangan",
+   "caption": "Srithanu — village clinics; serious cases go to Thong Sala/Samui."
+  }
  ]
 }

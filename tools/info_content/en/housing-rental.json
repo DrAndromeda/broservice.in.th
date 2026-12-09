@@ -177,5 +177,74 @@
    "caption": "Srithanu — quiet-coast living with strong cafe and yoga culture."
   }
  ],
- "last_checked": "2026-12-09"
+ "last_checked": "2026-12-09",
+ "stats": [
+  {
+   "v": "Per night → month",
+   "k": "Short stays nightly; monthly = rent + deposit + your utilities on top"
+  },
+  {
+   "v": "TM30 duty",
+   "k": "Host files TM30 for foreign tenants; keep your receipt copy"
+  },
+  {
+   "v": "Gov 3–4 THB",
+   "k": "Electricity: government rate vs sub-meter 7–9 THB/unit elsewhere — ask"
+  },
+  {
+   "v": "Deposit 1–2 mo",
+   "k": "Monthly deposit typically 1–2 months; get terms in writing"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Pick the base village",
+   "d": "Srithanu (calm, cafés), Thong Sala (logistics), Chaloklum (family bay) — match daily life."
+  },
+  {
+   "t": "View in daylight + rain plan",
+   "d": "Road access in rain, water pressure, signal and metre readings photographed."
+  },
+  {
+   "t": "Contract in writing",
+   "d": "Rent, deposit, utilities per unit, notice/exit, TM30 responsibility named."
+  },
+  {
+   "t": "Move-in photos",
+   "d": "Damage + meter photos on day one; receipts kept for deposit return."
+  }
+ ],
+ "checklist": [
+  "Electricity rate per unit confirmed",
+  "TM30 filing agreed + receipt kept",
+  "Deposit + notice/exit in writing",
+  "Water pressure + rain-access checked",
+  "Meter/damage photos at move-in"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/property-rental.webp",
+  "jpg": "../../assets/images/property-rental.jpg",
+  "alt": "Beachfront rental property on Koh Phangan",
+  "caption": "Monthly houses price per month + deposit + utilities — confirm the rate per unit."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu village houses, west coast Koh Phangan",
+   "caption": "Srithanu — densest monthly-rental stock for residents."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum village houses by the bay, Koh Phangan",
+   "caption": "Chaloklum — family rentals near the shallow bay."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Ban Tai beach houses, Koh Phangan",
+   "caption": "Ban Tai — sunset-coast homes; check road access in rain."
+  }
+ ]
 }

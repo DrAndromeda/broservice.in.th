@@ -162,5 +162,74 @@
    "caption": "The north-east roads reward a healthy bike, fresh tyres and a dry morning."
   }
  ],
- "last_checked": "2026-12-09"
+ "last_checked": "2026-12-09",
+ "stats": [
+  {
+   "v": "+10–30%",
+   "k": "High-season (Dec–Mar) daily-rate lift vs low season; more around Full Moon"
+  },
+  {
+   "v": "110–150cc",
+   "k": "Automatic scooter class most visitors rent (125cc town / 150cc two-up)"
+  },
+  {
+   "v": "Copy + deposit",
+   "k": "Passport copy + refundable deposit (cash or card hold) — agree type in writing"
+  },
+  {
+   "v": "IDP mito",
+   "k": "Licence: IDP with motorcycle endorsement or Thai licence (car-only licence ≠valid)"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Test-ride the yard loop",
+   "d": "Engine on: tyres, both brakes, mirrors, indicators, fuel gauge; slow circle standing."
+  },
+  {
+   "t": "Photograph everything",
+   "d": "Every panel, both wheels, dashboard + fuel gauge; note odometer in the agreement."
+  },
+  {
+   "t": "Agree in writing",
+   "d": "Deposit type/amount, fuel level, scratches, puncture + late-return terms, second rider named?"
+  },
+  {
+   "t": "Ride day one easy",
+   "d": "Daylight loop Thong Sala → Baan Tai first; save hills/NE track for a dry morning, full tank."
+  }
+ ],
+ "checklist": [
+  "IDP (motorcycle) or Thai licence carried",
+  "Passport copy offered — never the original",
+  "Handover photos: panels, wheels, fuel gauge",
+  "Odometer + fuel level written in agreement",
+  "Helmet strap fastened; return by daylight"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/thong-sala-loc.webp",
+  "jpg": "../../assets/images/thong-sala-loc.jpg",
+  "alt": "Scooter parked on a Thong Sala street, Koh Phangan",
+  "caption": "Thong Sala rental street — test brakes and tyres before you leave the yard."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Coastal road near Chaloklum, Koh Phangan",
+   "caption": "Chaloklum coast road — gentle first-day riding."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Ban Tai coast road, Koh Phangan",
+   "caption": "Ban Tai coastal road — the island's gentlest training loop."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu village street, Koh Phangan",
+   "caption": "Srithanu — sunset coast with rental shops and cafés."
+  }
+ ]
 }

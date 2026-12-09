@@ -152,5 +152,74 @@
    "caption": "West-coast lanes toward Srithanu reward decent ground clearance and fresh tyres."
   }
  ],
- "last_checked": "2026-12-09"
+ "last_checked": "2026-12-09",
+ "stats": [
+  {
+   "v": "Compact",
+   "k": "Automatic — couples, town errands, ring road; low clearance off-road"
+  },
+  {
+   "v": "SUV",
+   "k": "Families, hillside houses, luggage; tight parking by the pier"
+  },
+  {
+   "v": "Pickup",
+   "k": "Roommates, supplies, house projects; secure valuables in the open bed"
+  },
+  {
+   "v": "Driver hire",
+   "k": "By the day for Full Moon nights — book early, agree hours up front"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Match car to terrain",
+   "d": "Compact for town/ring road; SUV for hillside houses and luggage; pickup for supplies."
+  },
+  {
+   "t": "Licence check",
+   "d": "Home licence + IDP (car category) recognised; confirm deposit and fuel policy in writing."
+  },
+  {
+   "t": "Agree inclusions",
+   "d": "Service, substitute car and notice terms for monthly deals — written, not verbal."
+  },
+  {
+   "t": "Park smart",
+   "d": "Tight parking at Thong Sala pier/market — arrive early in peak weeks."
+  }
+ ],
+ "checklist": [
+  "IDP (car) + home licence carried",
+  "Deposit type confirmed (cash vs card hold)",
+  "Fuel + return-condition terms in writing",
+  "Monthly: service/substitute/notice clauses written",
+  "Full Moon: driver hire booked early"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/thong-sala-loc.webp",
+  "jpg": "../../assets/images/thong-sala-loc.jpg",
+  "alt": "Cars parked by Thong Sala pier, Koh Phangan",
+  "caption": "Thong Sala pier parking — compact cars fit best in peak weeks."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu village on Koh Phangan west coast",
+   "caption": "Srithanu — hillside houses favour SUV clearance."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum bay road, north coast Koh Phangan",
+   "caption": "Chaloklum — north-coast supply runs by pickup."
+  },
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin road on Koh Phangan",
+   "caption": "Haad Rin — driver hire beats parking on Full Moon nights."
+  }
+ ]
 }

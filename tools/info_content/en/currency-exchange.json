@@ -152,5 +152,74 @@
    "alt": "Thong Sala street on Koh Phangan",
    "caption": "Thong Sala — banks and exchange booths cluster around the pier and main junction."
   }
+ ],
+ "stats": [
+  {
+   "v": "~220 THB",
+   "k": "ATM fee per foreign-card withdrawal (checked Dec 2026) + home-bank fee"
+  },
+  {
+   "v": "Decline DCC",
+   "k": "Always decline ATM ‘conversion’ — your bank rate beats the machine's"
+  },
+  {
+   "v": "USD/EUR best",
+   "k": "Booth rates strongest on USD, EUR, GBP cash; other currencies weaker"
+  },
+  {
+   "v": "Keep receipts",
+   "k": "Exchange + ATM receipts settle disputes and support tax records"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Bring USD/EUR cash",
+   "d": "Booths in Thong Sala/Haad Rin exchange major currencies cash-in-hand."
+  },
+  {
+   "t": "Compare booth vs ATM",
+   "d": "For large amounts compare the booth rate with the ATM all-in cost (fee + rate)."
+  },
+  {
+   "t": "Decline conversion",
+   "d": "At ATMs choose ‘pay in THB, no conversion’ for the better rate."
+  },
+  {
+   "t": "Keep baht buffer",
+   "d": "Markets, songthaews and landlords run on cash; 7-Eleven top-ups only for SIM credit."
+  }
+ ],
+ "checklist": [
+  "USD/EUR/GBP cash for booths",
+  "Passport for bank-branch exchange",
+  "Receipt kept for every exchange",
+  "ATM: decline conversion, expect ~220 THB fee",
+  "Wise → Thai bank for salary/large transfers"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/thong-sala-loc.webp",
+  "jpg": "../../assets/images/thong-sala-loc.jpg",
+  "alt": "Thong Sala street with banks and exchange booths, Koh Phangan",
+  "caption": "Thong Sala bank row — booths, branches and ATMs in one walk."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin walking street, Koh Phangan",
+   "caption": "Haad Rin — booths and ATMs near the pier road."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu village centre, Koh Phangan",
+   "caption": "Srithanu — fewer booths; plan cash before sunset."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum village, north coast Koh Phangan",
+   "caption": "Chaloklum — village minimarts and ATMs cover basics."
+  }
  ]
 }

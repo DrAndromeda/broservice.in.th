@@ -149,5 +149,74 @@
    "alt": "Thong Sala banks and exchange booths",
    "caption": "Thong Sala — the island's banking and exchange centre."
   }
+ ],
+ "stats": [
+  {
+   "v": "~220 THB",
+   "k": "ATM fee per foreign-card withdrawal (checked Dec 2026), decline conversion"
+  },
+  {
+   "v": "Cash first",
+   "k": "Markets, songthaews, beach bars, many landlords — baht still runs the island"
+  },
+  {
+   "v": "PromptPay QR",
+   "k": "Residents with Thai accounts; markets increasingly QR-friendly"
+  },
+  {
+   "v": "Wise → THB",
+   "k": "Salary/rent transfers: low % fee, same/next business day"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Land with a buffer",
+   "d": "Carry enough baht for pier taxi, first market run and deposit cash."
+  },
+  {
+   "t": "Use cards where they work",
+   "d": "Supermarkets, hotels, bigger restaurants — contactless common; carry backup cash."
+  },
+  {
+   "t": "ATM smart",
+   "d": "Decline conversion; expect ~220 THB fee; keep small notes for songthaews."
+  },
+  {
+   "t": "Set up local rails",
+   "d": "Thai bank account + PromptPay QR for rent, bills and market life."
+  }
+ ],
+ "checklist": [
+  "Baht buffer for arrival day",
+  "Cards confirmed working in Thailand",
+  "ATM decline-conversion habit",
+  "Wise account for incoming transfers",
+  "PromptPay QR set up (residents)"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/thong-sala-loc.webp",
+  "jpg": "../../assets/images/thong-sala-loc.jpg",
+  "alt": "Thong Sala pier area with bank branches, Koh Phangan",
+  "caption": "Thong Sala — bank branches and booths around the pier."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/haad-rin-loc.webp",
+   "jpg": "../../assets/images/haad-rin-loc.jpg",
+   "alt": "Haad Rin street counters, Koh Phangan",
+   "caption": "Haad Rin — cash rules on Full Moon nights."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu shops on the west coast, Koh Phangan",
+   "caption": "Srithanu — village shops run on cash and QR."
+  },
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "jpg": "../../assets/images/baan-tai-loc.jpg",
+   "alt": "Ban Tai coast shops, Koh Phangan",
+   "caption": "Ban Tai — clinics and shops along the sunset road."
+  }
  ]
 }

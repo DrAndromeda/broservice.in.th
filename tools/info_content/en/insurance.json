@@ -90,29 +90,154 @@
  ],
  "table": {
   "caption": "Insurance types island residents combine",
-  "head": ["Cover type", "Main job", "Watch-out"],
+  "head": [
+   "Cover type",
+   "Main job",
+   "Watch-out"
+  ],
   "rows": [
-   ["Travel insurance", "Emergency medical + evacuation on trips", "Stay-length limits; activity exclusions"],
-   ["Long-stay health insurance", "Outpatient + hospital care year-round", "Waiting periods; renewal before lapses"],
-   ["Medical evacuation add-on", "Boat/helicopter transfer to Samui or mainland", "Pre-authorisation rules; sub-limits"],
-   ["Scooter third-party cover", "Legal liability to others", "Own damage usually excluded; licence required"],
-   ["Visa-linked health cover", "Meets retirement-visa insurance condition", "Must match current immigration requirements"]
+   [
+    "Travel insurance",
+    "Emergency medical + evacuation on trips",
+    "Stay-length limits; activity exclusions"
+   ],
+   [
+    "Long-stay health insurance",
+    "Outpatient + hospital care year-round",
+    "Waiting periods; renewal before lapses"
+   ],
+   [
+    "Medical evacuation add-on",
+    "Boat/helicopter transfer to Samui or mainland",
+    "Pre-authorisation rules; sub-limits"
+   ],
+   [
+    "Scooter third-party cover",
+    "Legal liability to others",
+    "Own damage usually excluded; licence required"
+   ],
+   [
+    "Visa-linked health cover",
+    "Meets retirement-visa insurance condition",
+    "Must match current immigration requirements"
+   ]
   ]
  },
  "faq": [
-  {"q": "Do I need evacuation insurance for Koh Phangan?", "a": "Strongly recommended. Serious treatment usually means transfer to Koh Samui or the mainland by boat or air, which is expensive without cover. Choose a policy with explicit evacuation and repatriation limits."},
-  {"q": "Does travel insurance cover scooter accidents?", "a": "Only if your policy includes motorbike riding and you hold the correct licence category. Riding without a valid licence is a common reason claims are denied — check exclusions before renting."},
-  {"q": "What does scooter rental insurance usually include?", "a": "Typically third-party liability as required by law. Damage to the rented bike is usually charged to the renter unless a damage waiver is bought — ask about excesses and photograph the bike at handover."},
-  {"q": "Can I buy insurance after arriving in Thailand?", "a": "Some international and Thai policies can be bought after arrival, but waiting periods and pre-existing exclusions apply. Evacuation cover purchased before travel is the safer default."},
-  {"q": "What paperwork do claims need?", "a": "Policy documents, medical invoices and discharge summaries, plus police reports where relevant. Notify the assistance line early and keep originals — claims fail on missing documents more than anything else."}
+  {
+   "q": "Do I need evacuation insurance for Koh Phangan?",
+   "a": "Strongly recommended. Serious treatment usually means transfer to Koh Samui or the mainland by boat or air, which is expensive without cover. Choose a policy with explicit evacuation and repatriation limits."
+  },
+  {
+   "q": "Does travel insurance cover scooter accidents?",
+   "a": "Only if your policy includes motorbike riding and you hold the correct licence category. Riding without a valid licence is a common reason claims are denied — check exclusions before renting."
+  },
+  {
+   "q": "What does scooter rental insurance usually include?",
+   "a": "Typically third-party liability as required by law. Damage to the rented bike is usually charged to the renter unless a damage waiver is bought — ask about excesses and photograph the bike at handover."
+  },
+  {
+   "q": "Can I buy insurance after arriving in Thailand?",
+   "a": "Some international and Thai policies can be bought after arrival, but waiting periods and pre-existing exclusions apply. Evacuation cover purchased before travel is the safer default."
+  },
+  {
+   "q": "What paperwork do claims need?",
+   "a": "Policy documents, medical invoices and discharge summaries, plus police reports where relevant. Notify the assistance line early and keep originals — claims fail on missing documents more than anything else."
+  }
  ],
  "related": [
-  {"href": "../visas/", "label": "Visa routes and insurance conditions for long stays"},
-  {"href": "../important/", "label": "Emergency contacts and clinics on Koh Phangan"},
-  {"href": "../useful/", "label": "Everyday services, clinics and island contacts"}
+  {
+   "href": "../visas/",
+   "label": "Visa routes and insurance conditions for long stays"
+  },
+  {
+   "href": "../important/",
+   "label": "Emergency contacts and clinics on Koh Phangan"
+  },
+  {
+   "href": "../useful/",
+   "label": "Everyday services, clinics and island contacts"
+  }
  ],
  "images": [
-  {"src": "../../assets/images/baan-tai-loc.webp", "alt": "Coastal road on Koh Phangan used by residents daily", "caption": "Island roads are beautiful — and the reason licence and helmet law matters."},
-  {"src": "../../assets/images/bike-service.webp", "alt": "Scooter prepared for rental handover on Koh Phangan", "caption": "Photograph rental bikes at handover; damage waivers vary by shop."}
+  {
+   "src": "../../assets/images/baan-tai-loc.webp",
+   "alt": "Coastal road on Koh Phangan used by residents daily",
+   "caption": "Island roads are beautiful — and the reason licence and helmet law matters."
+  },
+  {
+   "src": "../../assets/images/bike-service.webp",
+   "alt": "Scooter prepared for rental handover on Koh Phangan",
+   "caption": "Photograph rental bikes at handover; damage waivers vary by shop."
+  }
+ ],
+ "stats": [
+  {
+   "v": "Evacuation first",
+   "k": "Serious care = boat to Samui/mainland — evacuation cover is essential"
+  },
+  {
+   "v": "Buy before flying",
+   "k": "Travel/long-stay cover bought pre-departure, not at the pier"
+  },
+  {
+   "v": "IDP matters",
+   "k": "Scooter cover excludes riders without the correct licence category"
+  },
+  {
+   "v": "O-A ≥USD 100k",
+   "k": "Retirement-visa health insurance must match current immigration rules"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Cover medical + evacuation",
+   "d": "Travel or long-stay policy with boat/helicopter transfer and pre-auth terms."
+  },
+  {
+   "t": "Match activities",
+   "d": "Scooter, diving, Muay Thai named in policy; engine-size limits checked."
+  },
+  {
+   "t": "Align with visa",
+   "d": "Retirement/long-stay health cover matches immigration conditions; renewals diarised."
+  },
+  {
+   "t": "Carry proof offline",
+   "d": "Policy + assistance number in phone and passport copy; clinic registration done."
+  }
+ ],
+ "checklist": [
+  "Evacuation cover confirmed (boat/helicopter)",
+  "Scooter licence category matches policy",
+  "Pre-authorisation steps saved",
+  "Policy copy offline + insurer number saved",
+  "Renewal/expiry dates diarised"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/baan-tai-loc.webp",
+  "jpg": "../../assets/images/baan-tai-loc.jpg",
+  "alt": "Ban Tai coast near private hospital, Koh Phangan",
+  "caption": "Ban Tai — private 24h hospital; serious cases evacuate to Samui."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/bike-service.webp",
+   "jpg": "../../assets/images/bike-service.jpg",
+   "alt": "Scooter service and insurance paperwork, Koh Phangan",
+   "caption": "Scooter cover: liability to others — own damage usually excluded."
+  },
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "jpg": "../../assets/images/thong-sala-loc.jpg",
+   "alt": "Thong Sala clinics area, Koh Phangan",
+   "caption": "Thong Sala — island clinics stabilise; transfers follow."
+  },
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu wellness clinics, Koh Phangan",
+   "caption": "Srithanu — outpatient care; hospital care off-island."
+  }
  ]
 }

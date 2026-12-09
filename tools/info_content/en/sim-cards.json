@@ -170,5 +170,74 @@
    "alt": "West coast village on Koh Phangan with mobile coverage",
    "caption": "Test signal at your actual house — coverage varies village by village."
   }
+ ],
+ "stats": [
+  {
+   "v": "Passport scan",
+   "k": "Face scan + passport required since 18 Aug 2025; max 3 SIMs per operator"
+  },
+  {
+   "v": "60 days max",
+   "k": "Tourist SIM cap; top-up does not extend — plan monthly after landing"
+  },
+  {
+   "v": "AIS/True/dtac",
+   "k": "All three sell tourist + monthly at airports and Thong Sala brand shops"
+  },
+  {
+   "v": "7-Eleven = top-up",
+   "k": "Convenience stores top up credit; full SIM activation at operator/airport"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Activate with passport",
+   "d": "Brand shop or airport counter — passport + live face scan, ~minutes."
+  },
+  {
+   "t": "Pick tourist vs monthly",
+   "d": "Short stay: tourist pack; remote work: monthly unlimited (check throttle terms)."
+  },
+  {
+   "t": "eSIM alternative",
+   "d": "Travel eSIM before landing for instant data; dual-SIM phones keep home number."
+  },
+  {
+   "t": "Top up locally",
+   "d": "7-Eleven and apps top up credit; remember tourist packs cap at 60 days."
+  }
+ ],
+ "checklist": [
+  "Passport for activation face scan",
+  "eSIM-compatible phone (if eSIM route)",
+  "Number ported/saved for banks + Telegram",
+  "Monthly pack throttle terms checked",
+  "Backup offline maps downloaded"
+ ],
+ "hero_image": {
+  "src": "../../assets/images/phone-repair.webp",
+  "jpg": "../../assets/images/phone-repair.jpg",
+  "alt": "Phone shop counter in Thong Sala, Koh Phangan",
+  "caption": "Thong Sala brand shops — passport + face scan activates in minutes."
+ },
+ "gallery": [
+  {
+   "src": "../../assets/images/srithanu-loc.webp",
+   "jpg": "../../assets/images/srithanu-loc.jpg",
+   "alt": "Srithanu village with fibre internet, Koh Phangan",
+   "caption": "Srithanu — fibre and 5G cover the café coast."
+  },
+  {
+   "src": "../../assets/images/thong-sala-loc.webp",
+   "jpg": "../../assets/images/thong-sala-loc.jpg",
+   "alt": "Thong Sala town, Koh Phangan",
+   "caption": "Thong Sala — carrier shops around the pier."
+  },
+  {
+   "src": "../../assets/images/chaloklum-loc.webp",
+   "jpg": "../../assets/images/chaloklum-loc.jpg",
+   "alt": "Chaloklum village, north coast Koh Phangan",
+   "caption": "Chaloklum — hero coverage varies inland; check signal at the house."
+  }
  ]
 }
