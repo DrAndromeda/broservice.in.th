@@ -1,0 +1,10 @@
+/* BroService — container width pin (2026-12-10).
+   Tailwind CDN's .container utility (1280px @xl / 1536px @2xl) overrides the site's
+   960px design column, so the gallery/stats/CTA blocks at the bottom of service
+   pages looked spread edge-to-edge ("съехавшие блоки", Kim). This file is loaded
+   AFTER common-mobfix.css; it exists under a new name because the old stylesheet
+   is served with immutable year-long caching, so edits to it would not reach
+   browsers. Double-class specificity beats Tailwind's single-class utility at any
+   stylesheet order. Remove together with `bs-container-fix.css` links once the
+   Tailwind CDN is dropped or .container renamed. */
+body .container.container { max-width: 960px; }

@@ -219,6 +219,11 @@ footer .footer-bottom p { color: #b5b5b5; }
    with equal specificity and later stylesheet order wins; mobfix loads last, so our
    display:grid matches Tailwind's anyway. Grid template columns differ per breakpoint:
    use our own media queries mirroring the utility classes used (1 / sm:2 / md:4). */
+/* Tailwind CDN overrides .container (1280px @xl, 1536px @2xl) — blocks at page bottom
+   looked spread edge-to-edge (Kim: plumber/ac-service bottom blocks 2026-12-10).
+   Site design is a 960px column (187 page-local rules say so); pin it back. The double
+   class beats Tailwind's single-class utility regardless of stylesheet order. */
+body .container.container { max-width: 960px; }
 .bs-blocks-wrap .grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
 .bs-blocks-wrap .grid > * { min-width: 0; }
 .bs-blocks-wrap .infographic-stats { display: grid; gap: 24px; grid-template-columns: 1fr; margin-top: 40px; margin-bottom: 40px; }
