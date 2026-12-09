@@ -1,0 +1,21 @@
+{
+  "url": "https://phangan.ru/auto/tproduct/710536870-968873414792-toyota-yaris",
+  "final_url": "https://phangan.ru/auto/tproduct/710536870-968873414792-toyota-yaris",
+  "status": 200,
+  "title": "Toyota Yaris",
+  "headings": [],
+  "text": "Toyota Yaris",
+  "word_count": 2,
+  "images": [],
+  "links": [
+    {
+      "text": "Toyota Yaris",
+      "href": "https://phangan.ru/auto"
+    }
+  ],
+  "tables": [],
+  "lists": [],
+  "dates": [],
+  "raw_file": "raw/phangan.ru__auto__tproduct__710536870-968873414792-toyota-yaris.html",
+  "content_type": "text/html; charset=utf-8"
+}

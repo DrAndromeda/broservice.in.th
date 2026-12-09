@@ -1,0 +1,204 @@
+# SOURCE URL MANIFEST — BroService /info/ (Appendices A+B)
+
+Обновлено по Приложению B: полное главное меню (32 пункта), вложенное меню «Наши услуги» (11 пунктов), рекурсивные релевантные внутренние страницы. Исходники: research/source/raw/*.html, research/source/pages/*.json.
+
+## Главное меню (32)
+- [ВАЖНОЕ] Экстренная помощь: `/emergency` -> `https://phangan.ru/emergency`
+- [ВАЖНОЕ] Чаты и группы: `/chat` -> `https://phangan.ru/chat`
+- [ВАЖНОЕ] Расписание паромов: `/ferry` -> `https://phangan.ru/ferry`
+- [ВАЖНОЕ] Обмен валюты: `/money` -> `https://phangan.ru/money`
+- [ВАЖНОЕ] Аренда байка: `/bike` -> `https://phangan.ru/bike`
+- [ВАЖНОЕ] Аренда авто: `/auto` -> `https://phangan.ru/auto`
+- [ВАЖНОЕ] SIM-карты: `/mobile` -> `https://phangan.ru/mobile`
+- [ВАЖНОЕ] Визы: `/visa` -> `https://phangan.ru/visa`
+- [ВАЖНОЕ] Вызвать такси: `/taxi` -> `https://phangan.ru/taxi`
+- [ВАЖНОЕ] Поиск жилья: `/house` -> `https://phangan.ru/house`
+- [ВАЖНОЕ] Недвижимость: `/realty` -> `https://phangan.ru/realty`
+- [ИНТЕРЕСНОЕ] Тусовки и развлечения: `/party` -> `https://phangan.ru/party`
+- [ИНТЕРЕСНОЕ] Расписание вечеринок: `/party-schedule` -> `https://phangan.ru/party-schedule`
+- [ИНТЕРЕСНОЕ] Интересные места: `/places` -> `https://phangan.ru/places`
+- [ИНТЕРЕСНОЕ] Пляжи: `/beach` -> `https://phangan.ru/beach`
+- [ИНТЕРЕСНОЕ] Водные развлечения: `/water` -> `https://phangan.ru/water`
+- [ИНТЕРЕСНОЕ] Спорт и игры: `/sport` -> `https://phangan.ru/sport`
+- [ИНТЕРЕСНОЕ] Массаж, сауны и SPA: `/massage` -> `https://phangan.ru/massage`
+- [ИНТЕРЕСНОЕ] Календарь событий: `/calendar` -> `https://phangan.ru/calendar`
+- [ИНТЕРЕСНОЕ] Онлайн-камеры: `/cameras` -> `https://phangan.ru/cameras`
+- [ПОЛЕЗНОЕ] Кафе: `/cafe` -> `https://phangan.ru/cafe`
+- [ПОЛЕЗНОЕ] Услуги: `/service` -> `https://phangan.ru/service`
+- [ПОЛЕЗНОЕ] Магазины: `/shop` -> `https://phangan.ru/shop`
+- [ПОЛЕЗНОЕ] Прочие вопросы: `/faq` -> `https://phangan.ru/faq`
+- [ПОЛЕЗНОЕ] Детский раздел: `/kids` -> `https://phangan.ru/kids`
+- [ПОЛЕЗНОЕ] Медицинская страховка: `/insurance` -> `https://phangan.ru/insurance`
+- [ПОЛЕЗНОЕ] Блог: `/blog` -> `https://phangan.ru/blog`
+- [ИНФОРМАЦИЯ] Страница Centerpoint: `/centerpoint` -> `https://phangan.ru/centerpoint`
+- [ИНФОРМАЦИЯ] Новости проекта: `/whats-new` -> `https://phangan.ru/whats-new`
+- [ИНФОРМАЦИЯ] Поддержать проект: `/donation` -> `https://phangan.ru/donation`
+- [ИНФОРМАЦИЯ] Реклама: `/adv` -> `https://phangan.ru/adv`
+- [ИНФОРМАЦИЯ] Контакты: `https://t.me/ru_phangan` -> `https://t.me/ru_phangan`
+
+## Меню «Наши услуги» (11)
+- Обмен валюты: `/phanganexchange`
+- Аренда байка: `/bike`
+- Аренда автомобиля: `/auto`
+- Аренда жилья: `/house`
+- Недвижимость: `/realty`
+- Помощь с документами для визы: `/viza-ran-v-tailande-pomoshh-s-dokumentami`
+- Коворкинг: `/centerpoint#coworking`
+- Аренда студий: `/studiorental`
+- Арт-центр: `/centerpoint#art`
+- Игровая зона: `/centerpoint#game`
+- Weed shop: `/weedshop-candidate`
+
+Weed shop: checked candidates /weed, /weedshop, /weed-shop, /cannabis, /shop/weed all 404; no weed link found in saved Appendix A corpus or home menu scrape; record kept as NOT_FOUND_VERIFIED_CANDIDATES
+
+## Все сохранённые уникальные страницы
+- `https://phangan.ru/phanganexchange` final=`https://phangan.ru/phanganexchange` status=200 words=569 title='Phangan Exchange'
+- `https://phangan.ru/bike` final=`https://phangan.ru/bike` status=200 words=884 title='Аренда байка на Пангане'
+- `https://phangan.ru/auto` final=`https://phangan.ru/auto` status=200 words=790 title='Аренда авто на Пангане'
+- `https://phangan.ru/house` final=`https://phangan.ru/house` status=200 words=362 title='Аренда жилья на Пангане'
+- `https://phangan.ru/realty` final=`https://phangan.ru/realty` status=200 words=1802 title='Недвижимость на Пангане: аренда и продажа домов и вилл'
+- `https://phangan.ru/viza-ran-v-tailande-pomoshh-s-dokumentami` final=`https://phangan.ru/viza-ran-v-tailande-pomoshh-s-dokumentami` status=200 words=659 title='Виза ран в Таиланде: помощь с документами'
+- `https://phangan.ru/centerpoint` final=`https://phangan.ru/centerpoint` status=200 words=864 title='Centerpoint'
+- `https://phangan.ru/studiorental` final=`https://phangan.ru/studiorental` status=200 words=561 title='Studio rental'
+- `https://phangan.ru/bike-2` final=`https://phangan.ru/bike-2` status=200 words=777 title='Аренда байка на Пангане — стр. 2'
+- `https://secret-place.info/` final=`https://secret-place.info/` status=200 words=1691 title='Secret Place Coworking and Hotel - Ko Phangan'
+- `https://phangan.ru/blog/bike-types` final=`https://phangan.ru/blog/bike-types` status=200 words=1008 title='Какой выбрать байк'
+- `https://phangan.ru/blog/realnie-pravila-na-tayskih-dorogah` final=`https://phangan.ru/blog/realnie-pravila-na-tayskih-dorogah` status=200 words=1294 title='Реальные правила на тайских дорогах'
+- `https://phangan.ru/blog/kak-kupit-bike` final=`https://phangan.ru/blog/kak-kupit-bike` status=200 words=837 title='Как купить байк в Таиланде'
+- `https://phangan.ru/rayony-pangana` final=`https://phangan.ru/rayony-pangana` status=200 words=966 title='Районы Пангана 2026: где жить и сколько стоит аренда'
+- `https://phangan.ru/taxi` final=`https://phangan.ru/taxi` status=200 words=389 title='Такси на Пангане'
+- `https://phangan.ru/visa` final=`https://phangan.ru/visa` status=200 words=1310 title='Туристические визы в Таиланд 2026'
+- `https://phangan.ru/party` final=`https://phangan.ru/party` status=200 words=976 title='Тусовки и развлечения'
+- `https://phangan.ru/party-schedule` final=`https://phangan.ru/party-schedule` status=200 words=803 title='Расписание вечеринок на Пангане 2026–2027: Full Moon Party и другие'
+- `https://phangan.ru/service` final=`https://phangan.ru/service` status=200 words=302 title='Услуги на Пангане'
+- `https://phangan.ru/bike/tproduct/538899909-619401297832-keeway-versilia` final=`https://phangan.ru/bike/tproduct/538899909-619401297832-keeway-versilia` status=200 words=2 title='Keeway Versilia'
+- `https://phangan.ru/bike/tproduct/538899909-189989091412-yamaha-q-bix` final=`https://phangan.ru/bike/tproduct/538899909-189989091412-yamaha-q-bix` status=200 words=2 title='Yamaha Q-BIX'
+- `https://phangan.ru/bike/tproduct/538899909-839613902511-yamaha-gt125` final=`https://phangan.ru/bike/tproduct/538899909-839613902511-yamaha-gt125` status=200 words=2 title='Yamaha GT125'
+- `https://phangan.ru/auto/tproduct/710536870-159289973632-morris-garages` final=`https://phangan.ru/auto/tproduct/710536870-159289973632-morris-garages` status=200 words=2 title='Morris Garages'
+- `https://phangan.ru/auto/tproduct/710536870-968873414792-toyota-yaris` final=`https://phangan.ru/auto/tproduct/710536870-968873414792-toyota-yaris` status=200 words=2 title='Toyota Yaris'
+- `https://phangan.ru/auto/tproduct/710536870-567969348822-chevrolet-colorado` final=`https://phangan.ru/auto/tproduct/710536870-567969348822-chevrolet-colorado` status=200 words=2 title='Chevrolet Colorado'
+- `https://phangan.ru/auto/tproduct/710536870-780903978132-ford-ranger` final=`https://phangan.ru/auto/tproduct/710536870-780903978132-ford-ranger` status=200 words=2 title='Ford Ranger'
+- `https://phangan.ru/auto/tproduct/710536870-692739430102-chevrolet-sonic` final=`https://phangan.ru/auto/tproduct/710536870-692739430102-chevrolet-sonic` status=200 words=2 title='Chevrolet Sonic'
+- `https://phangan.ru/auto/tproduct/710536870-773882446102-mg-3` final=`https://phangan.ru/auto/tproduct/710536870-773882446102-mg-3` status=200 words=2 title='Mg 3'
+- `https://phangan.ru/auto/tproduct/710536870-500618131242-mg-gd` final=`https://phangan.ru/auto/tproduct/710536870-500618131242-mg-gd` status=200 words=2 title='Mg gd'
+- `https://phangan.ru/auto/tproduct/710536870-476429790122-mitsubishi-attrage` final=`https://phangan.ru/auto/tproduct/710536870-476429790122-mitsubishi-attrage` status=200 words=2 title='Mitsubishi Attrage'
+- `https://phangan.ru/auto/tproduct/710536870-183840103011-nissan-navara` final=`https://phangan.ru/auto/tproduct/710536870-183840103011-nissan-navara` status=200 words=2 title='Nissan Navara'
+- `https://phangan.ru/auto/tproduct/710536870-241816347342-nissan-navara` final=`https://phangan.ru/auto/tproduct/710536870-241816347342-nissan-navara` status=200 words=2 title='Nissan Navara'
+- `https://phangan.ru/auto/tproduct/710536870-824449933141-chevrolet-sonic` final=`https://phangan.ru/auto/tproduct/710536870-824449933141-chevrolet-sonic` status=200 words=2 title='Chevrolet Sonic'
+- `https://phangan.ru/auto/tproduct/710536870-605696792551-ford-fiesta` final=`https://phangan.ru/auto/tproduct/710536870-605696792551-ford-fiesta` status=200 words=2 title='Ford Fiesta'
+- `https://phangan.ru/auto/tproduct/710536870-871497805282-ford-ranger` final=`https://phangan.ru/auto/tproduct/710536870-871497805282-ford-ranger` status=200 words=2 title='Ford Ranger'
+- `https://phangan.ru/house/find` final=`https://phangan.ru/house/find` status=200 words=895 title='Арендовать дом на Пангане без риэлтора'
+- `https://phangan.ru/visa/dtv` final=`https://phangan.ru/visa/dtv` status=200 words=708 title='Виза DTV в Таиланд 2026: для удалёнщиков на 5 лет'
+- `https://phangan.ru/visa/tdac` final=`https://phangan.ru/visa/tdac` status=200 words=722 title='Как заполнить TDAC: карта прибытия в Таиланд 2026'
+- `https://phangan.ru/visa/business` final=`https://phangan.ru/visa/business` status=200 words=965 title='Бизнес-визы'
+- `https://phangan.ru/visa/study` final=`https://phangan.ru/visa/study` status=200 words=1197 title='Студенческая виза в Таиланд 2026'
+- `https://phangan.ru/visa/retirement` final=`https://phangan.ru/visa/retirement` status=200 words=1041 title='Пенсионные визы в Таиланд 2026'
+- `https://phangan.ru/visa/elite` final=`https://phangan.ru/visa/elite` status=200 words=1303 title='Долгосрочные туристические визы в Таиланд 2026'
+- `https://phangan.ru/visa/apec-business-travel-card` final=`https://phangan.ru/visa/apec-business-travel-card` status=200 words=1063 title='Карта АТЭС для деловых поездок'
+- `https://phangan.ru/service/farangservice` final=`https://phangan.ru/service/farangservice` status=200 words=675 title='1Фаранг Сервис'
+- `https://phangan.ru/blog/full-moon-party` final=`https://phangan.ru/blog/full-moon-party` status=200 words=1076 title='Full Moon Party 2026–2027: даты, билеты, как добраться'
+- `https://phangan.ru/chat` final=`https://phangan.ru/chat` status=200 words=526 title='Telegram чаты на Пангане'
+- `https://phangan.ru/visa-2` final=`https://phangan.ru/visa-2` status=200 words=924 title='Туристические визы в Таиланд 2026 — стр. 2'
+- `https://phangan.ru/blog/visarun-penang` final=`https://phangan.ru/blog/visarun-penang` status=200 words=1215 title='Получение тайской визы в Пенанге 2026'
+- `https://phangan.ru/blog/visarun-kota-bharu` final=`https://phangan.ru/blog/visarun-kota-bharu` status=200 words=1704 title='Получение тайской визы в Кота Бару 2026'
+- `https://phangan.ru/service/add` final=`https://phangan.ru/service/add` status=200 words=240 title='Добавить услугу'
+- `https://phangan.ru/service/edit` final=`https://phangan.ru/service/edit` status=200 words=289 title='Редактирование услуги'
+- `https://phangan.ru/service/chat-monitoring` final=`https://phangan.ru/service/chat-monitoring` status=200 words=395 title='1Уведомления из чатов по вашей услуге'
+- `https://phangan.ru/visa/study-arhiv-2025` final=`https://phangan.ru/visa/study-arhiv-2025` status=200 words=1169 title='Студенческая виза в Таиланд — архив 2025'
+- `https://phangan.ru/visa/retirement-arhiv-2025` final=`https://phangan.ru/visa/retirement-arhiv-2025` status=200 words=1049 title='Пенсионные визы в Таиланд — архив 2025'
+- `https://phangan.ru/visa/elite-arhiv-2025` final=`https://phangan.ru/visa/elite-arhiv-2025` status=200 words=1257 title='Долгосрочные туристические визы в Таиланд — архив 2025'
+- `https://phangan.ru/blog/full-moon-party-arhiv-2025` final=`https://phangan.ru/blog/full-moon-party-arhiv-2025` status=200 words=840 title='Лучший гид по Full Moon Party! — архив 2025'
+- `https://phangan.ru/visa-arhiv-2025` final=`https://phangan.ru/visa-arhiv-2025` status=200 words=1216 title='Туристические визы в Таиланд — архив 2025'
+- `https://phangan.ru/blog/visarun-penang-2` final=`https://phangan.ru/blog/visarun-penang-2` status=200 words=1012 title='Получение тайской визы в Пенанге 2026 — стр. 2'
+- `https://phangan.ru/blog/visarun-kota-bharu-arhiv-2025` final=`https://phangan.ru/blog/visarun-kota-bharu-arhiv-2025` status=200 words=1645 title='Получение тайской визы в Кота Бару — архив 2025'
+- `https://phangan.ru/visa-arhiv-2025-2` final=`https://phangan.ru/visa-arhiv-2025-2` status=200 words=798 title='Туристические визы в Таиланд — архив 2025 — стр. 2'
+- `https://phangan.ru/blog/visarun-penang-arhiv-2025` final=`https://phangan.ru/blog/visarun-penang-arhiv-2025` status=200 words=1170 title='Получение тайской визы в Пенанге — архив 2025'
+- `https://phangan.ru/blog/visarun-penang-arhiv-2025-2` final=`https://phangan.ru/blog/visarun-penang-arhiv-2025-2` status=200 words=997 title='Получение тайской визы в Пенанге — архив 2025 — стр. 2'
+- `https://phangan.ru/emergency` final=`https://phangan.ru/emergency` status=200 words=1129 title='Экстренная медицинская помощь на Пангане'
+- `https://phangan.ru/ferry` final=`https://phangan.ru/ferry` status=200 words=2351 title='Расписание паромов на Панган'
+- `https://phangan.ru/money` final=`https://phangan.ru/money` status=200 words=678 title='Деньги и обмен валюты на Пангане 2026'
+- `https://phangan.ru/mobile` final=`https://phangan.ru/mobile` status=200 words=999 title='Мобильная связь и интернет на Пангане 2026'
+- `https://phangan.ru/places` final=`https://phangan.ru/places` status=200 words=1129 title='Что посмотреть на Пангане'
+- `https://phangan.ru/beach` final=`https://phangan.ru/beach` status=200 words=1024 title='Пляжи на Пангане'
+- `https://phangan.ru/water` final=`https://phangan.ru/water` status=200 words=1006 title='Водные активности и развлечения на Пангане'
+- `https://phangan.ru/sport` final=`https://phangan.ru/sport` status=200 words=1218 title='Спорт и игры на Пангане'
+- `https://phangan.ru/massage` final=`https://phangan.ru/massage` status=200 words=1265 title='Массаж, сауны и SPA на Пангане'
+- `https://phangan.ru/calendar` final=`https://phangan.ru/calendar` status=200 words=754 title='Календарь мероприятий'
+- `https://phangan.ru/cameras` final=`https://phangan.ru/cameras` status=200 words=232 title='Онлайн камеры на Пангане'
+- `https://phangan.ru/cafe` final=`https://phangan.ru/cafe` status=200 words=805 title='Кафе и рестораны на Пангане'
+- `https://phangan.ru/shop` final=`https://phangan.ru/shop` status=200 words=955 title='Магазины и рынки на Пангане'
+- `https://phangan.ru/faq` final=`https://phangan.ru/faq` status=200 words=958 title='Разные вопросы'
+- `https://phangan.ru/kids` final=`https://phangan.ru/kids` status=200 words=1235 title='Детский раздел на Пангане'
+- `https://phangan.ru/insurance` final=`https://phangan.ru/insurance` status=200 words=1353 title='Медицинская страховка для Таиланда 2026'
+- `https://phangan.ru/blog` final=`https://phangan.ru/blog` status=200 words=766 title='Блог'
+- `https://phangan.ru/whats-new` final=`https://phangan.ru/whats-new` status=200 words=1322 title='Новости проекта'
+- `https://phangan.ru/donation` final=`https://phangan.ru/donation` status=200 words=288 title='Поддержать проект'
+- `https://phangan.ru/adv` final=`https://phangan.ru/adv` status=200 words=595 title='Реклама на сайте'
+- `https://t.me/ru_phangan` final=`https://t.me/ru_phangan` status=0 words=0 title='Контакты'
+- `https://phangan.ru/emergency-2` final=`https://phangan.ru/emergency-2` status=200 words=1408 title='Экстренная медицинская помощь на Пангане — стр. 2'
+- `https://phangan.ru/blog/kak-sohranit-tehniku-ot-vlazhnosti` final=`https://phangan.ru/blog/kak-sohranit-tehniku-ot-vlazhnosti` status=200 words=776 title='Как сохранить технику от влажности в Таиланде'
+- `https://phangan.ru/blog/slovar` final=`https://phangan.ru/blog/slovar` status=200 words=1443 title='Панганский толковый словарь'
+- `https://phangan.ru/money-2` final=`https://phangan.ru/money-2` status=200 words=974 title='Деньги и обмен валюты на Пангане 2026 — стр. 2'
+- `https://phangan.ru/mobile-arhiv-2025` final=`https://phangan.ru/mobile-arhiv-2025` status=200 words=980 title='Мобильная связь и интернет на Пангане — архив 2025'
+- `https://phangan.ru/places-2` final=`https://phangan.ru/places-2` status=200 words=712 title='Что посмотреть на Пангане — стр. 2'
+- `https://phangan.ru/beach-2` final=`https://phangan.ru/beach-2` status=200 words=1075 title='Пляжи на Пангане — стр. 2'
+- `https://phangan.ru/cafe-sunset` final=`https://phangan.ru/cafe-sunset` status=200 words=566 title='Кафе и рестораны на Пангане'
+- `https://phangan.ru/cafe-pool` final=`https://phangan.ru/cafe-pool` status=200 words=350 title='Кафе и рестораны на Пангане'
+- `https://phangan.ru/cafe-cowork` final=`https://phangan.ru/cafe-cowork` status=200 words=478 title='Кафе и рестораны на Пангане'
+- `https://phangan.ru/cafe-conditioner` final=`https://phangan.ru/cafe-conditioner` status=200 words=553 title='Кафе и рестораны на Пангане'
+- `https://phangan.ru/cafe-breakfast` final=`https://phangan.ru/cafe-breakfast` status=200 words=626 title='Кафе и рестораны на Пангане'
+- `https://phangan.ru/cafe-coffee` final=`https://phangan.ru/cafe-coffee` status=200 words=915 title='Кафе и рестораны на Пангане'
+- `https://phangan.ru/cafe-vegetarian` final=`https://phangan.ru/cafe-vegetarian` status=200 words=810 title='Кафе и рестораны на Пангане'
+- `https://phangan.ru/cafe-european` final=`https://phangan.ru/cafe-european` status=200 words=834 title='Кафе и рестораны на Пангане'
+- `https://phangan.ru/cafe-russian` final=`https://phangan.ru/cafe-russian` status=200 words=475 title='Кафе и рестораны на Пангане'
+- `https://phangan.ru/cafe-thai` final=`https://phangan.ru/cafe-thai` status=200 words=470 title='Кафе и рестораны на Пангане'
+- `https://phangan.ru/cafe-indian` final=`https://phangan.ru/cafe-indian` status=200 words=330 title='Кафе и рестораны на Пангане'
+- `https://phangan.ru/cafe-2` final=`https://phangan.ru/cafe-2` status=200 words=830 title='Кафе и рестораны на Пангане — стр. 2'
+- `https://phangan.ru/shop-2` final=`https://phangan.ru/shop-2` status=200 words=937 title='Магазины и рынки на Пангане — стр. 2'
+- `https://phangan.ru/faq-2` final=`https://phangan.ru/faq-2` status=200 words=762 title='Разные вопросы — стр. 2'
+- `https://phangan.ru/r/tripinsurance` final=`https://phangan.ru/r/tripinsurance` status=200 words=1 title='tripinsurance'
+- `https://phangan.ru/insurance-arhiv-2025` final=`https://phangan.ru/insurance-arhiv-2025` status=200 words=1357 title='Медицинская страховка для Таиланда — архив 2025'
+- `https://phangan.ru/onkohphangan_party` final=`https://phangan.ru/onkohphangan_party` status=200 words=621 title='Вечеринки на Пангане: гид по лучшим пляжным мероприятиям и фестивалям'
+- `https://phangan.ru/shopping-on-phangan` final=`https://phangan.ru/shopping-on-phangan` status=200 words=980 title='Шоппинг на острове Панган'
+- `https://phangan.ru/ferry-on-phangan` final=`https://phangan.ru/ferry-on-phangan` status=200 words=1149 title='Как добраться до острова Панган в Таиланде: актуальные маршруты и советы'
+- `https://phangan.ru/kids-on-phangan` final=`https://phangan.ru/kids-on-phangan` status=200 words=1058 title='Отдых с детьми на Пангане'
+- `https://phangan.ru/phangan-water-activities` final=`https://phangan.ru/phangan-water-activities` status=200 words=930 title='Активный отдых на Пангане: кайтсерфинг, дайвинг и водные развлечения'
+- `https://phangan.ru/blog/ostrov-phangan` final=`https://phangan.ru/blog/ostrov-phangan` status=200 words=724 title='Когда стоит запланировать поездку на Панган?'
+- `https://phangan.ru/blog/travel-insurance` final=`https://phangan.ru/blog/travel-insurance` status=200 words=772 title='Туристическая страховка на Пангане - полезные советы от больницы Бандон'
+- `https://phangan.ru/blog/registraciya-drona-v-thailande` final=`https://phangan.ru/blog/registraciya-drona-v-thailande` status=200 words=1133 title='Как зарегистрировать дрон в Таиланде'
+- `https://phangan.ru/blog/clean-phangan` final=`https://phangan.ru/blog/clean-phangan` status=200 words=464 title='Чистый Панган'
+- `https://phangan.ru/blog/kak-vjehat-v-thailand-po-biznes-vize-2020` final=`https://phangan.ru/blog/kak-vjehat-v-thailand-po-biznes-vize-2020` status=200 words=1200 title='Как въехать в Таиланд из России по бизнес-визе 2026'
+- `https://phangan.ru/blog/kak-oformit-kartu-tinkoff-za-granitsey` final=`https://phangan.ru/blog/kak-oformit-kartu-tinkoff-za-granitsey` status=200 words=813 title='Как оформить карту Тинькофф за границей 2026'
+- `https://phangan.ru/blog/lekarstva-v-tailande` final=`https://phangan.ru/blog/lekarstva-v-tailande` status=200 words=923 title='Лекарства в Таиланде'
+- `https://phangan.ru/blog/opasnosti-pangana` final=`https://phangan.ru/blog/opasnosti-pangana` status=200 words=620 title='Опасности Пангана'
+- `https://phangan.ru/blog/kak-vvezti-zhivotnoe-v-thailand` final=`https://phangan.ru/blog/kak-vvezti-zhivotnoe-v-thailand` status=200 words=769 title='Как ввезти животное в Таиланд'
+- `https://phangan.ru/blog/tayskie-istorii` final=`https://phangan.ru/blog/tayskie-istorii` status=200 words=1262 title='Тайские истории'
+- `https://phangan.ru/blog/moving-to-thailand` final=`https://phangan.ru/blog/moving-to-thailand` status=200 words=1063 title='Приехать в Таиланд и остаться 2026'
+- `https://phangan.ru/blog/dots` final=`https://phangan.ru/blog/dots` status=200 words=390 title='Дотс Кофе'
+- `https://phangan.ru/blog/budgetactivities` final=`https://phangan.ru/blog/budgetactivities` status=200 words=787 title='Что вы можете сделать на острове Панган (по бюджету)'
+- `https://phangan.ru/blog/rain` final=`https://phangan.ru/blog/rain` status=200 words=977 title='Чем же можно заняться, пока идет дождь?'
+- `https://phangan.ru/blog/speak` final=`https://phangan.ru/blog/speak` status=200 words=563 title='Выучить язык и получить образовательную визу на Пангане 2026'
+- `https://phangan.ru/blog/money-transmission` final=`https://phangan.ru/blog/money-transmission` status=200 words=1531 title='Отправка и получение денежных средств с острова Панган 2026'
+- `https://phangan.ru/blog/car-rental` final=`https://phangan.ru/blog/car-rental` status=200 words=804 title='Аренда автомобилей на острове Панган'
+- `https://phangan.ru/blog/essentials` final=`https://phangan.ru/blog/essentials` status=200 words=1430 title='Предметы первой необходимости на острове Панган!'
+- `https://phangan.ru/blog/guide` final=`https://phangan.ru/blog/guide` status=200 words=986 title='Ваш быстрый, информативный и незаменимый путеводитель по острову Панган'
+- `https://phangan.ru/blog/real-estate` final=`https://phangan.ru/blog/real-estate` status=200 words=1387 title='Недвижимость на Пангане'
+- `https://phangan.ru/blog/piramida-shopping-mall` final=`https://phangan.ru/blog/piramida-shopping-mall` status=200 words=842 title='Тайская лотерея (пирамида) Shopping Mall и TescoApp — разбор мошенничества'
+- `https://phangan.ru/service/cryptoexchange` final=`https://phangan.ru/service/cryptoexchange` status=200 words=673 title='Обмен криптовалюты на Пангане'
+- `https://phangan.ru/blog/slovar-2` final=`https://phangan.ru/blog/slovar-2` status=200 words=1361 title='Панганский толковый словарь — стр. 2'
+- `https://phangan.ru/money-arhiv-2025` final=`https://phangan.ru/money-arhiv-2025` status=200 words=975 title='Деньги и обмен валюты на Пангане — архив 2025'
+- `https://phangan.ru/cafe-breakfast-2` final=`https://phangan.ru/cafe-breakfast-2` status=200 words=595 title='Кафе и рестораны на Пангане — стр. 2'
+- `https://phangan.ru/cafe-3` final=`https://phangan.ru/cafe-3` status=200 words=640 title='Кафе и рестораны на Пангане — стр. 3'
+- `https://phangan.ru/kids-on-phangan-2` final=`https://phangan.ru/kids-on-phangan-2` status=200 words=889 title='Отдых с детьми на Пангане — стр. 2'
+- `https://phangan.ru/blog/kak-vjehat-v-thailand-po-biznes-vize-2020-arhiv-2025` final=`https://phangan.ru/blog/kak-vjehat-v-thailand-po-biznes-vize-2020-arhiv-2025` status=200 words=1150 title='Как въехать в Таиланд из России по бизнес-визе — архив 2025'
+- `https://phangan.ru/blog/kak-oformit-kartu-tinkoff-za-granitsey-arhiv-2025` final=`https://phangan.ru/blog/kak-oformit-kartu-tinkoff-za-granitsey-arhiv-2025` status=200 words=768 title='Как оформить карту Тинькофф за границей — архив 2025'
+- `https://phangan.ru/blog/lekarstva-v-tailande-2` final=`https://phangan.ru/blog/lekarstva-v-tailande-2` status=200 words=1096 title='Лекарства в Таиланде — стр. 2'
+- `https://phangan.ru/blog/opasnosti-pangana-2` final=`https://phangan.ru/blog/opasnosti-pangana-2` status=200 words=1340 title='Опасности Пангана — стр. 2'
+- `https://phangan.ru/blog/moving-to-thailand-arhiv-2025` final=`https://phangan.ru/blog/moving-to-thailand-arhiv-2025` status=200 words=988 title='Приехать в Таиланд и остаться — архив 2025'
+- `https://phangan.ru/blog/speak-arhiv-2025` final=`https://phangan.ru/blog/speak-arhiv-2025` status=200 words=571 title='Выучить язык и получить образовательную визу на Пангане — архив 2025'
+- `https://phangan.ru/blog/money-transmission-arhiv-2025` final=`https://phangan.ru/blog/money-transmission-arhiv-2025` status=200 words=1515 title='Отправка и получение денежных средств с острова Панган — архив 2025'
+- `https://phangan.ru/blog/real-estate-2` final=`https://phangan.ru/blog/real-estate-2` status=200 words=874 title='Недвижимость на Пангане — стр. 2'
+- `https://phangan.ru/blog/registraciya-shopping-mall` final=`https://phangan.ru/blog/registraciya-shopping-mall` status=200 words=807 title='Как «регистрировались» в Shopping Mall и TescoApp — мошенничество'
+- `https://phangan.ru/cafe-4` final=`https://phangan.ru/cafe-4` status=200 words=681 title='Кафе и рестораны на Пангане — стр. 4'
+
+Итого записей: 148. Ошибок: 0. Очередь: 0.

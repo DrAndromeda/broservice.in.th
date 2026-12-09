@@ -1,0 +1,401 @@
+{
+  "url": "https://phangan.ru/service/edit",
+  "final_url": "https://phangan.ru/service/edit",
+  "status": 200,
+  "title": "Редактирование услуги",
+  "headings": [
+    {
+      "level": 1,
+      "text": "Редактирование услуги"
+    }
+  ],
+  "text": "Phangan FAQ Telegram Редактирование услуги Если при добавлении своей услуги вы указали Telegram — то есть возможность отредактировать или полностью удалить своё объявление. Нажмите на кнопку Редактировать, перейдите по ссылке в Telegram (не забудьте нажать Start) — и сможете изменить текст вашей услуги. Если вы забыли или не верно указали ваш Telegram – напишите нам . Редактировать услугу Вы можете изменить название, описание, контакты – любое поле вашей услуги, либо удалить её полностью. Изменения сохранены Ваши изменения были сохранены. Они отобразятся в списке услуг в течение нескольких секунд. К списку услуг На главную Написать в Telegram Сохранить Удалить Важное Экстренная помощь Чаты и группы Расписание паромов Обмен валюты Аренда байка Аренда авто SIM-карты Визы Вызвать такси Поиск жилья Недвижимость Интересное Тусовки и развлечения Расписание вечеринок Интересные места Пляжи Водные развлечения Спорт и игры Массаж, сауны и SPA Календарь событий Онлайн-камеры (не работают, скоро вернём) Полезное Кафе Услуги Магазины Прочие вопросы Детский раздел Медицинская страховка Блог Информация Страница centerpoint Новости проекта Поддержать проект Реклама Контакты PHANGAN FAQ (Панган ФАК) не является официальным источником информации. Проект создан в 2018 году и поддерживается командой энтузиастов. Сайт использует файлы «cookie». Политика конфиденциальности . Наши услуги Обмен валюты Аренда байка Аренда авто Аренда жилья Недвижимость Помощь с документами для визы Коворкинг Аренда студий Арт центр Игровая зона Важное Экстренная помощь Паромы Telegram чаты Деньги и обмен валют Аренда байка Аренда авто SIM-карты Визы Такси Поиск жилья Недвижимость Интересное Тусовки и пати Расписание вечеринок Интересные места Пляжи Пангана Водные развлечения Спорт и игры Массаж, сауны и SPA Календарь событий Онлайн-камеры (не работают, скоро вернём) Полезное Кафе Услуги Магазины Прочие вопросы Детский раздел Медицинская страховка Блог Как сохранить технику Панганский словарь Все статьи Информация Сenterpoint Новости проекта Инвестиции в проекты на Пангане Поддержать проект Реклама Контакты",
+  "word_count": 289,
+  "images": [
+    {
+      "src": "https://phangan.ru/i/701a426a79ef1e5d.webp",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://phangan.ru/i/863cdfb970afbb3e.webp",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://phangan.ru/i/ce295c6e7565caf1.webp",
+      "alt": "Company",
+      "title": ""
+    }
+  ],
+  "links": [
+    {
+      "text": "",
+      "href": "https://phangan.ru/service/edit#menu"
+    },
+    {
+      "text": "",
+      "href": "https://phangan.ru/service/edit#menu"
+    },
+    {
+      "text": "",
+      "href": "https://t.me/ru_phangan"
+    },
+    {
+      "text": "Telegram",
+      "href": "https://t.me/ru_phangan"
+    },
+    {
+      "text": "напишите нам",
+      "href": "denied:popup:feedback"
+    },
+    {
+      "text": "Редактировать услугу",
+      "href": "https://t.me/myphanganbot?start=serviceedit"
+    },
+    {
+      "text": "К списку услуг",
+      "href": "https://phangan.ru/service"
+    },
+    {
+      "text": "На главную",
+      "href": "https://phangan.ru/"
+    },
+    {
+      "text": "Написать в Telegram",
+      "href": "https://t.me/ru_phangan"
+    },
+    {
+      "text": "Экстренная помощь",
+      "href": "https://phangan.ru/emergency"
+    },
+    {
+      "text": "Чаты и группы",
+      "href": "https://phangan.ru/chat"
+    },
+    {
+      "text": "Расписание паромов",
+      "href": "https://phangan.ru/ferry"
+    },
+    {
+      "text": "Обмен валюты",
+      "href": "https://phangan.ru/money"
+    },
+    {
+      "text": "Аренда байка",
+      "href": "https://phangan.ru/bike"
+    },
+    {
+      "text": "Аренда авто",
+      "href": "https://phangan.ru/auto"
+    },
+    {
+      "text": "SIM-карты",
+      "href": "https://phangan.ru/mobile"
+    },
+    {
+      "text": "Визы",
+      "href": "https://phangan.ru/visa"
+    },
+    {
+      "text": "Вызвать такси",
+      "href": "https://phangan.ru/taxi"
+    },
+    {
+      "text": "Поиск жилья",
+      "href": "https://phangan.ru/house"
+    },
+    {
+      "text": "Недвижимость",
+      "href": "https://phangan.ru/realty"
+    },
+    {
+      "text": "Тусовки и развлечения",
+      "href": "https://phangan.ru/party"
+    },
+    {
+      "text": "Расписание вечеринок",
+      "href": "https://phangan.ru/party-schedule"
+    },
+    {
+      "text": "Интересные места",
+      "href": "https://phangan.ru/places"
+    },
+    {
+      "text": "Пляжи",
+      "href": "https://phangan.ru/beach"
+    },
+    {
+      "text": "Водные развлечения",
+      "href": "https://phangan.ru/water"
+    },
+    {
+      "text": "Спорт и игры",
+      "href": "https://phangan.ru/sport"
+    },
+    {
+      "text": "Массаж, сауны и SPA",
+      "href": "https://phangan.ru/massage"
+    },
+    {
+      "text": "Календарь событий",
+      "href": "https://phangan.ru/calendar"
+    },
+    {
+      "text": "Онлайн-камеры (не работают, скоро вернём)",
+      "href": "https://phangan.ru/cameras"
+    },
+    {
+      "text": "Кафе",
+      "href": "https://phangan.ru/cafe"
+    },
+    {
+      "text": "Услуги",
+      "href": "https://phangan.ru/service"
+    },
+    {
+      "text": "Магазины",
+      "href": "https://phangan.ru/shop"
+    },
+    {
+      "text": "Прочие вопросы",
+      "href": "https://phangan.ru/faq"
+    },
+    {
+      "text": "Детский раздел",
+      "href": "https://phangan.ru/kids"
+    },
+    {
+      "text": "Медицинская страховка",
+      "href": "https://phangan.ru/insurance"
+    },
+    {
+      "text": "Блог",
+      "href": "https://phangan.ru/blog"
+    },
+    {
+      "text": "Страница centerpoint",
+      "href": "https://phangan.ru/centerpoint"
+    },
+    {
+      "text": "Новости проекта",
+      "href": "https://phangan.ru/whats-new"
+    },
+    {
+      "text": "Поддержать проект",
+      "href": "https://phangan.ru/donation"
+    },
+    {
+      "text": "Реклама",
+      "href": "https://phangan.ru/adv"
+    },
+    {
+      "text": "Контакты",
+      "href": "https://t.me/ru_phangan"
+    },
+    {
+      "text": "Политика конфиденциальности",
+      "href": "https://phangan.ru/policy"
+    },
+    {
+      "text": "",
+      "href": "https://phangan.ru/service/edit#x"
+    },
+    {
+      "text": "",
+      "href": "https://phangan.ru/service/edit#x"
+    },
+    {
+      "text": "",
+      "href": "https://phangan.ru/"
+    },
+    {
+      "text": "Обмен валюты",
+      "href": "https://phangan.ru/phanganexchange"
+    },
+    {
+      "text": "Аренда байка",
+      "href": "https://phangan.ru/bike#arenda_bike"
+    },
+    {
+      "text": "Аренда авто",
+      "href": "https://phangan.ru/auto#rentauto"
+    },
+    {
+      "text": "Аренда жилья",
+      "href": "https://phangan.ru/house"
+    },
+    {
+      "text": "Недвижимость",
+      "href": "https://phangan.ru/realty"
+    },
+    {
+      "text": "Помощь с документами для визы",
+      "href": "https://phangan.ru/viza-ran-v-tailande-pomoshh-s-dokumentami"
+    },
+    {
+      "text": "Коворкинг",
+      "href": "https://phangan.ru/centerpoint#coworking"
+    },
+    {
+      "text": "Аренда студий",
+      "href": "https://phangan.ru/studiorental"
+    },
+    {
+      "text": "Арт центр",
+      "href": "https://phangan.ru/centerpoint#art"
+    },
+    {
+      "text": "Игровая зона",
+      "href": "https://phangan.ru/centerpoint#game"
+    },
+    {
+      "text": "Экстренная помощь",
+      "href": "https://phangan.ru/emergency"
+    },
+    {
+      "text": "Паромы",
+      "href": "https://phangan.ru/ferry"
+    },
+    {
+      "text": "Telegram чаты",
+      "href": "https://phangan.ru/chat"
+    },
+    {
+      "text": "Деньги и обмен валют",
+      "href": "https://phangan.ru/money"
+    },
+    {
+      "text": "Аренда байка",
+      "href": "https://phangan.ru/bike"
+    },
+    {
+      "text": "Аренда авто",
+      "href": "https://phangan.ru/auto"
+    },
+    {
+      "text": "SIM-карты",
+      "href": "https://phangan.ru/mobile"
+    },
+    {
+      "text": "Визы",
+      "href": "https://phangan.ru/visa"
+    },
+    {
+      "text": "Такси",
+      "href": "https://phangan.ru/taxi"
+    },
+    {
+      "text": "Поиск жилья",
+      "href": "https://phangan.ru/house"
+    },
+    {
+      "text": "Недвижимость",
+      "href": "https://phangan.ru/realty"
+    },
+    {
+      "text": "Тусовки и пати",
+      "href": "https://phangan.ru/party"
+    },
+    {
+      "text": "Расписание вечеринок",
+      "href": "https://phangan.ru/party-schedule"
+    },
+    {
+      "text": "Интересные места",
+      "href": "https://phangan.ru/places"
+    },
+    {
+      "text": "Пляжи Пангана",
+      "href": "https://phangan.ru/beach"
+    },
+    {
+      "text": "Водные развлечения",
+      "href": "https://phangan.ru/water"
+    },
+    {
+      "text": "Спорт и игры",
+      "href": "https://phangan.ru/sport"
+    },
+    {
+      "text": "Массаж, сауны и SPA",
+      "href": "https://phangan.ru/massage"
+    },
+    {
+      "text": "Календарь событий",
+      "href": "https://phangan.ru/calendar"
+    },
+    {
+      "text": "Онлайн-камеры (не работают, скоро вернём)",
+      "href": "https://phangan.ru/cameras"
+    },
+    {
+      "text": "Кафе",
+      "href": "https://phangan.ru/cafe"
+    },
+    {
+      "text": "Услуги",
+      "href": "https://phangan.ru/service"
+    },
+    {
+      "text": "Магазины",
+      "href": "https://phangan.ru/shop"
+    },
+    {
+      "text": "Прочие вопросы",
+      "href": "https://phangan.ru/faq"
+    },
+    {
+      "text": "Детский раздел",
+      "href": "https://phangan.ru/kids"
+    },
+    {
+      "text": "Медицинская страховка",
+      "href": "https://phangan.ru/insurance"
+    },
+    {
+      "text": "Как сохранить технику",
+      "href": "https://phangan.ru/blog/kak-sohranit-tehniku-ot-vlazhnosti"
+    },
+    {
+      "text": "Панганский словарь",
+      "href": "https://phangan.ru/blog/slovar"
+    },
+    {
+      "text": "Все статьи",
+      "href": "https://phangan.ru/blog"
+    },
+    {
+      "text": "Сenterpoint",
+      "href": "https://phangan.ru/centerpoint"
+    },
+    {
+      "text": "Новости проекта",
+      "href": "https://phangan.ru/whats-new"
+    },
+    {
+      "text": "Инвестиции в проекты на Пангане",
+      "href": "https://phangan.ru/invest"
+    },
+    {
+      "text": "Поддержать проект",
+      "href": "https://phangan.ru/donation"
+    },
+    {
+      "text": "Реклама",
+      "href": "https://phangan.ru/adv"
+    },
+    {
+      "text": "Контакты",
+      "href": "https://t.me/ru_phangan"
+    }
+  ],
+  "tables": [],
+  "lists": [],
+  "dates": [
+    "1.43.18",
+    "8.16.712"
+  ],
+  "raw_file": "raw/phangan.ru__service__edit.html",
+  "content_type": "text/html; charset=utf-8"
+}

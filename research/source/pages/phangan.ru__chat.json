@@ -1,0 +1,1053 @@
+{
+  "url": "https://phangan.ru/chat",
+  "final_url": "https://phangan.ru/chat",
+  "status": 200,
+  "title": "Telegram чаты на Пангане",
+  "headings": [
+    {
+      "level": 1,
+      "text": "Telegram чаты на Пангане"
+    },
+    {
+      "level": 2,
+      "text": "Может быть полезно:"
+    },
+    {
+      "level": 2,
+      "text": "Оcновные чаты"
+    },
+    {
+      "level": 4,
+      "text": "Панган Ko-Phangan"
+    },
+    {
+      "level": 4,
+      "text": "Услуги | Объявления"
+    },
+    {
+      "level": 4,
+      "text": "Бьюти Панган"
+    },
+    {
+      "level": 4,
+      "text": "Жилье | Аренда и продажа"
+    },
+    {
+      "level": 4,
+      "text": "Транспорт | Аренда и продажа"
+    },
+    {
+      "level": 4,
+      "text": "Инвестиции в Тайланде"
+    },
+    {
+      "level": 4,
+      "text": "Куда сходить? | Афиша (Мероприятия)"
+    },
+    {
+      "level": 4,
+      "text": "Новости"
+    },
+    {
+      "level": 4,
+      "text": "Йога"
+    },
+    {
+      "level": 4,
+      "text": "Возьму/отправлю посылку"
+    },
+    {
+      "level": 4,
+      "text": "Попутчики"
+    },
+    {
+      "level": 4,
+      "text": "Спорт"
+    },
+    {
+      "level": 4,
+      "text": "Барахолка"
+    },
+    {
+      "level": 4,
+      "text": "Заведения | Где поесть?"
+    },
+    {
+      "level": 4,
+      "text": "Тыц-тыц | Вечеринки"
+    },
+    {
+      "level": 4,
+      "text": "Знакомства и общение"
+    },
+    {
+      "level": 4,
+      "text": "В объективе | Фото и видео острова"
+    },
+    {
+      "level": 4,
+      "text": "Поиграем? | Игры, настолки"
+    },
+    {
+      "level": 4,
+      "text": "Женский чат"
+    },
+    {
+      "level": 4,
+      "text": "Мужской чат"
+    },
+    {
+      "level": 4,
+      "text": "Места силы | Необычные локации"
+    },
+    {
+      "level": 4,
+      "text": "Черный список"
+    },
+    {
+      "level": 4,
+      "text": "Бизнес | Предприниматели"
+    },
+    {
+      "level": 4,
+      "text": "Родители и дети"
+    },
+    {
+      "level": 4,
+      "text": "Документы | Визы"
+    },
+    {
+      "level": 4,
+      "text": "Здоровье"
+    },
+    {
+      "level": 4,
+      "text": "Руки вверх | Копы"
+    },
+    {
+      "level": 4,
+      "text": "FAQ"
+    },
+    {
+      "level": 4,
+      "text": "Отзывы о местах и услугах"
+    },
+    {
+      "level": 4,
+      "text": "Шопинг | Что где купить?"
+    },
+    {
+      "level": 4,
+      "text": "Обмен валюты"
+    },
+    {
+      "level": 2,
+      "text": "Чаты Таиланда"
+    },
+    {
+      "level": 4,
+      "text": "Самуи"
+    },
+    {
+      "level": 4,
+      "text": "Пхукет"
+    },
+    {
+      "level": 4,
+      "text": "Паттайа"
+    },
+    {
+      "level": 4,
+      "text": "Бангкок"
+    },
+    {
+      "level": 4,
+      "text": "Ко Тао"
+    },
+    {
+      "level": 2,
+      "text": "Транспорт и жилье"
+    },
+    {
+      "level": 4,
+      "text": "Аренда Панган"
+    },
+    {
+      "level": 4,
+      "text": "Байки и авто"
+    },
+    {
+      "level": 4,
+      "text": "Подвезу на Пангане"
+    },
+    {
+      "level": 4,
+      "text": "Про Копов"
+    },
+    {
+      "level": 2,
+      "text": "Игры, активности, веселье"
+    },
+    {
+      "level": 4,
+      "text": "Мероприятия"
+    },
+    {
+      "level": 4,
+      "text": "Знакомства на Пангане"
+    },
+    {
+      "level": 4,
+      "text": "Книги на Пангане"
+    },
+    {
+      "level": 4,
+      "text": "Игры в Мафию"
+    },
+    {
+      "level": 4,
+      "text": "Фридайвинг"
+    },
+    {
+      "level": 4,
+      "text": "Рыбалка"
+    },
+    {
+      "level": 4,
+      "text": "Социальные танцы"
+    },
+    {
+      "level": 4,
+      "text": "Кайтсерфинг на Пангане"
+    },
+    {
+      "level": 4,
+      "text": "Настольный теннис"
+    },
+    {
+      "level": 4,
+      "text": "Велосипед"
+    },
+    {
+      "level": 4,
+      "text": "Волейбол"
+    },
+    {
+      "level": 2,
+      "text": "Полезные тематические чаты"
+    },
+    {
+      "level": 4,
+      "text": "Объявления куплю-продам (барахолка)"
+    },
+    {
+      "level": 4,
+      "text": "Покупки на Лазаде"
+    },
+    {
+      "level": 4,
+      "text": "Бьюти чат"
+    },
+    {
+      "level": 4,
+      "text": "Здоровье и медицина"
+    },
+    {
+      "level": 4,
+      "text": "Чай на Пангане"
+    },
+    {
+      "level": 4,
+      "text": "Философия Жизни на Пангане"
+    },
+    {
+      "level": 4,
+      "text": "Чистый Панган"
+    },
+    {
+      "level": 4,
+      "text": "Крипто Панган"
+    },
+    {
+      "level": 2,
+      "text": ""
+    },
+    {
+      "level": 4,
+      "text": ""
+    },
+    {
+      "level": 4,
+      "text": ""
+    },
+    {
+      "level": 4,
+      "text": ""
+    },
+    {
+      "level": 4,
+      "text": ""
+    },
+    {
+      "level": 4,
+      "text": ""
+    },
+    {
+      "level": 4,
+      "text": ""
+    }
+  ],
+  "text": "Phangan FAQ Telegram Telegram чаты на Пангане На острове много общих и тематических чатов. От барахолки до ночных вечеринок, от поиска попутчиков до закрытого женского чата, от аренды байков до любителей футбола. Все чаты находятся в телеграмме. Может быть полезно: Аренда байков Подробнее Аренда авто Подробнее Обмен валюты в Тайланде Подробнее Оcновные чаты Панган Ko-Phangan Самый большой чат Пангана Услуги | Объявления Бьюти Панган Жилье | Аренда и продажа Транспорт | Аренда и продажа Инвестиции в Тайланде Куда сходить? | Афиша (Мероприятия) Новости Йога Возьму/отправлю посылку Попутчики Спорт Барахолка Заведения | Где поесть? Тыц-тыц | Вечеринки Знакомства и общение В объективе | Фото и видео острова Поиграем? | Игры, настолки Женский чат Мужской чат Места силы | Необычные локации Черный список Бизнес | Предприниматели Родители и дети Документы | Визы Здоровье Руки вверх | Копы FAQ Отзывы о местах и услугах Шопинг | Что где купить? Обмен валюты Чаты Таиланда Самуи Общение и объявления Пхукет Общение Паттайа Общение и объявления Бангкок Общение и объявления Ко Тао Транспорт и жилье Аренда Панган Объявление о поиске и сдаче жилья Байки и авто Аренда и продажа байков и автомобилей Подвезу на Пангане Кого подвезти и кто готов подвезти Про Копов Засады на дорогах Игры, активности, веселье Мероприятия Анонсы всех интересных мероприятий Знакомства на Пангане Знакомства, встречи свидания и секс Книги на Пангане Игры в Мафию Фридайвинг Рыбалка Социальные танцы Сальса, бачата, кизомба Кайтсерфинг на Пангане Настольный теннис Игры и турниры в кафе Multi House Велосипед Волейбол Не работают ссылки или нашли ошибку? Напишите нам Полезные тематические чаты Объявления куплю-продам (барахолка) Покупки на Лазаде Делимся качественными находками на Lazada Бьюти чат Здоровье и медицина Чай на Пангане Философия Жизни на Пангане Группа для общения на тему философии существования мира, миров и мироздания Чистый Панган Делаем остров чище: уборка пляжей и утилизация мусора Крипто Панган 23 тысячи, закрытая группа 14 тысяч участников 3 тысячи участников 2 тысячи участников 55 тысяч, англоязычная группа Читайте также Уведомления из чатов по вашей тематике Получайте сообщение сразу, как кто-то интересуется вашей темой На главную Важное Экстренная помощь Чаты и группы Расписание паромов Обмен валюты Аренда байка Аренда авто SIM-карты Визы Вызвать такси Поиск жилья Недвижимость Интересное Тусовки и развлечения Расписание вечеринок Интересные места Пляжи Водные развлечения Спорт и игры Массаж, сауны и SPA Календарь событий Онлайн-камеры (не работают, скоро вернём) Полезное Кафе Услуги Магазины Прочие вопросы Детский раздел Медицинская страховка Блог Информация Страница centerpoint Новости проекта Поддержать проект Реклама Контакты PHANGAN FAQ (Панган ФАК) не является официальным источником информации. Проект создан в 2018 году и поддерживается командой энтузиастов. Сайт использует файлы «cookie». Политика конфиденциальности . Наши услуги Обмен валюты Аренда байка Аренда авто Аренда жилья Недвижимость Помощь с документами для визы Коворкинг Аренда студий Арт центр Игровая зона Важное Экстренная помощь Паромы Telegram чаты Деньги и обмен валют Аренда байка Аренда авто SIM-карты Визы Такси Поиск жилья Недвижимость Интересное Тусовки и пати Расписание вечеринок Интересные места Пляжи Пангана Водные развлечения Спорт и игры Массаж, сауны и SPA Календарь событий Онлайн-камеры (не работают, скоро вернём) Полезное Кафе Услуги Магазины Прочие вопросы Детский раздел Медицинская страховка Блог Как сохранить технику Панганский словарь Все статьи Информация Сenterpoint Новости проекта Инвестиции в проекты на Пангане Поддержать проект Реклама Контакты",
+  "word_count": 526,
+  "images": [
+    {
+      "src": "https://phangan.ru/i/701a426a79ef1e5d.webp",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://phangan.ru/i/001cd2e29b115352.webp",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://phangan.ru/i/198f1d8ec7917392.webp",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://phangan.ru/i/25ca52a4e0a23d6c.webp",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://phangan.ru/i/6abf492eae5161b9.webp",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://phangan.ru/i/20f5ff975aa82f14.webp",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://phangan.ru/i/ea85dd4ddf24681e.webp",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://phangan.ru/i/675065601b84e2e1.webp",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://phangan.ru/i/e9d10c1cd9fd4185.webp",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://phangan.ru/i/09f0d15219ed0373.webp",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://phangan.ru/i/ce295c6e7565caf1.webp",
+      "alt": "Company",
+      "title": ""
+    }
+  ],
+  "links": [
+    {
+      "text": "",
+      "href": "https://phangan.ru/chat#menu"
+    },
+    {
+      "text": "",
+      "href": "https://phangan.ru/chat#menu"
+    },
+    {
+      "text": "",
+      "href": "https://t.me/ru_phangan"
+    },
+    {
+      "text": "Telegram",
+      "href": "https://t.me/ru_phangan"
+    },
+    {
+      "text": "Аренда байков",
+      "href": "https://phangan.ru/bike#arenda_bike"
+    },
+    {
+      "text": "Аренда авто",
+      "href": "https://phangan.ru/auto#rentauto"
+    },
+    {
+      "text": "Обмен валюты в Тайланде",
+      "href": "https://phangan.ru/phanganexchange"
+    },
+    {
+      "text": "Панган Ko-Phangan",
+      "href": "https://t.me/kohphangan"
+    },
+    {
+      "text": "Услуги | Объявления",
+      "href": "https://www.t.me/kohphangan/442378"
+    },
+    {
+      "text": "Бьюти Панган",
+      "href": "https://t.me/kohphangan/442421"
+    },
+    {
+      "text": "Жилье | Аренда и продажа",
+      "href": "https://t.me/kohphangan/442338"
+    },
+    {
+      "text": "Транспорт | Аренда и продажа",
+      "href": "https://phangan.ru/www.t.me/kohphangan/442348"
+    },
+    {
+      "text": "Инвестиции в Тайланде",
+      "href": "https://t.me/invest_thailand"
+    },
+    {
+      "text": "Куда сходить? | Афиша (Мероприятия)",
+      "href": "https://t.me/kohphangan/442405"
+    },
+    {
+      "text": "Новости",
+      "href": "https://t.me/kohphangan/442317"
+    },
+    {
+      "text": "Йога",
+      "href": "https://t.me/kohphangan/442453"
+    },
+    {
+      "text": "Возьму/отправлю посылку",
+      "href": "https://t.me/kohphangan/442481"
+    },
+    {
+      "text": "Попутчики",
+      "href": "https://t.me/kohphangan/442479"
+    },
+    {
+      "text": "Спорт",
+      "href": "https://t.me/kohphangan/442419"
+    },
+    {
+      "text": "Барахолка",
+      "href": "https://t.me/kohphangan/442374"
+    },
+    {
+      "text": "Заведения | Где поесть?",
+      "href": "https://t.me/kohphangan/442356"
+    },
+    {
+      "text": "Тыц-тыц | Вечеринки",
+      "href": "https://t.me/kohphangan/442471"
+    },
+    {
+      "text": "Знакомства и общение",
+      "href": "https://t.me/kohphangan/442888"
+    },
+    {
+      "text": "В объективе | Фото и видео острова",
+      "href": "https://t.me/kohphangan/442469"
+    },
+    {
+      "text": "Поиграем? | Игры, настолки",
+      "href": "https://t.me/kohphangan/442467"
+    },
+    {
+      "text": "Женский чат",
+      "href": "https://t.me/kohphangan/442465"
+    },
+    {
+      "text": "Мужской чат",
+      "href": "https://t.me/kohphangan/442463"
+    },
+    {
+      "text": "Места силы | Необычные локации",
+      "href": "https://t.me/kohphangan/442431"
+    },
+    {
+      "text": "Черный список",
+      "href": "https://t.me/kohphangan/442429"
+    },
+    {
+      "text": "Бизнес | Предприниматели",
+      "href": "https://t.me/kohphangan/442425"
+    },
+    {
+      "text": "Родители и дети",
+      "href": "https://t.me/kohphangan/442423"
+    },
+    {
+      "text": "Документы | Визы",
+      "href": "https://t.me/kohphangan/442415"
+    },
+    {
+      "text": "Здоровье",
+      "href": "https://t.me/kohphangan/442411"
+    },
+    {
+      "text": "Руки вверх | Копы",
+      "href": "https://t.me/kohphangan/442393"
+    },
+    {
+      "text": "FAQ",
+      "href": "https://t.me/kohphangan/442388"
+    },
+    {
+      "text": "Отзывы о местах и услугах",
+      "href": "https://t.me/kohphangan/442384"
+    },
+    {
+      "text": "Шопинг | Что где купить?",
+      "href": "https://t.me/kohphangan/442364"
+    },
+    {
+      "text": "Обмен валюты",
+      "href": "https://t.me/kohphangan/442352"
+    },
+    {
+      "text": "Самуи",
+      "href": "https://t.me/adssamui"
+    },
+    {
+      "text": "Пхукет",
+      "href": "https://t.me/Adsphuket"
+    },
+    {
+      "text": "Паттайа",
+      "href": "https://t.me/adspattaya"
+    },
+    {
+      "text": "Бангкок",
+      "href": "https://t.me/adsbangkok"
+    },
+    {
+      "text": "Ко Тао",
+      "href": "https://t.me/kotao"
+    },
+    {
+      "text": "Аренда Панган",
+      "href": "https://t.me/rent_phangan"
+    },
+    {
+      "text": "Байки и авто",
+      "href": "https://t.me/carphangan"
+    },
+    {
+      "text": "Подвезу на Пангане",
+      "href": "https://t.me/ride_phangan"
+    },
+    {
+      "text": "Про Копов",
+      "href": "https://t.me/copsphangan"
+    },
+    {
+      "text": "Мероприятия",
+      "href": "https://t.me/phanganevents"
+    },
+    {
+      "text": "Знакомства на Пангане",
+      "href": "https://t.me/datingphangan"
+    },
+    {
+      "text": "Книги на Пангане",
+      "href": "https://t.me/phanganbooks"
+    },
+    {
+      "text": "Игры в Мафию",
+      "href": "https://t.me/phanganmafia"
+    },
+    {
+      "text": "Фридайвинг",
+      "href": "https://t.me/freediving_phangan"
+    },
+    {
+      "text": "Рыбалка",
+      "href": "https://t.me/phangan_fishing"
+    },
+    {
+      "text": "Социальные танцы",
+      "href": "https://t.me/salsa_bachata_kizomba_phangan"
+    },
+    {
+      "text": "Кайтсерфинг на Пангане",
+      "href": "https://t.me/kite_phangan"
+    },
+    {
+      "text": "Настольный теннис",
+      "href": "https://t.me/phangan_pingpong"
+    },
+    {
+      "text": "Велосипед",
+      "href": "https://t.me/velophangan"
+    },
+    {
+      "text": "Волейбол",
+      "href": "https://t.me/phanganvolleyball"
+    },
+    {
+      "text": "Напишите нам",
+      "href": "https://t.me/ru_phangan"
+    },
+    {
+      "text": "Объявления куплю-продам (барахолка)",
+      "href": "https://t.me/adsphangan"
+    },
+    {
+      "text": "Покупки на Лазаде",
+      "href": "https://t.me/ruslazada"
+    },
+    {
+      "text": "Бьюти чат",
+      "href": "https://t.me/KohPhangan_Beauty"
+    },
+    {
+      "text": "Здоровье и медицина",
+      "href": "https://t.me/healthphangan"
+    },
+    {
+      "text": "Чай на Пангане",
+      "href": "https://t.me/teaonkophangan"
+    },
+    {
+      "text": "Философия Жизни на Пангане",
+      "href": "https://t.me/filosofiazhizni"
+    },
+    {
+      "text": "Чистый Панган",
+      "href": "https://t.me/lovePhangan"
+    },
+    {
+      "text": "Крипто Панган",
+      "href": "https://t.me/cryptophangan"
+    },
+    {
+      "text": "Уведомления из чатов по вашей тематике",
+      "href": "https://phangan.ru/service/chat-monitoring"
+    },
+    {
+      "text": "На главную",
+      "href": "https://phangan.ru/"
+    },
+    {
+      "text": "Экстренная помощь",
+      "href": "https://phangan.ru/emergency"
+    },
+    {
+      "text": "Чаты и группы",
+      "href": "https://phangan.ru/chat"
+    },
+    {
+      "text": "Расписание паромов",
+      "href": "https://phangan.ru/ferry"
+    },
+    {
+      "text": "Обмен валюты",
+      "href": "https://phangan.ru/money"
+    },
+    {
+      "text": "Аренда байка",
+      "href": "https://phangan.ru/bike"
+    },
+    {
+      "text": "Аренда авто",
+      "href": "https://phangan.ru/auto"
+    },
+    {
+      "text": "SIM-карты",
+      "href": "https://phangan.ru/mobile"
+    },
+    {
+      "text": "Визы",
+      "href": "https://phangan.ru/visa"
+    },
+    {
+      "text": "Вызвать такси",
+      "href": "https://phangan.ru/taxi"
+    },
+    {
+      "text": "Поиск жилья",
+      "href": "https://phangan.ru/house"
+    },
+    {
+      "text": "Недвижимость",
+      "href": "https://phangan.ru/realty"
+    },
+    {
+      "text": "Тусовки и развлечения",
+      "href": "https://phangan.ru/party"
+    },
+    {
+      "text": "Расписание вечеринок",
+      "href": "https://phangan.ru/party-schedule"
+    },
+    {
+      "text": "Интересные места",
+      "href": "https://phangan.ru/places"
+    },
+    {
+      "text": "Пляжи",
+      "href": "https://phangan.ru/beach"
+    },
+    {
+      "text": "Водные развлечения",
+      "href": "https://phangan.ru/water"
+    },
+    {
+      "text": "Спорт и игры",
+      "href": "https://phangan.ru/sport"
+    },
+    {
+      "text": "Массаж, сауны и SPA",
+      "href": "https://phangan.ru/massage"
+    },
+    {
+      "text": "Календарь событий",
+      "href": "https://phangan.ru/calendar"
+    },
+    {
+      "text": "Онлайн-камеры (не работают, скоро вернём)",
+      "href": "https://phangan.ru/cameras"
+    },
+    {
+      "text": "Кафе",
+      "href": "https://phangan.ru/cafe"
+    },
+    {
+      "text": "Услуги",
+      "href": "https://phangan.ru/service"
+    },
+    {
+      "text": "Магазины",
+      "href": "https://phangan.ru/shop"
+    },
+    {
+      "text": "Прочие вопросы",
+      "href": "https://phangan.ru/faq"
+    },
+    {
+      "text": "Детский раздел",
+      "href": "https://phangan.ru/kids"
+    },
+    {
+      "text": "Медицинская страховка",
+      "href": "https://phangan.ru/insurance"
+    },
+    {
+      "text": "Блог",
+      "href": "https://phangan.ru/blog"
+    },
+    {
+      "text": "Страница centerpoint",
+      "href": "https://phangan.ru/centerpoint"
+    },
+    {
+      "text": "Новости проекта",
+      "href": "https://phangan.ru/whats-new"
+    },
+    {
+      "text": "Поддержать проект",
+      "href": "https://phangan.ru/donation"
+    },
+    {
+      "text": "Реклама",
+      "href": "https://phangan.ru/adv"
+    },
+    {
+      "text": "Контакты",
+      "href": "https://t.me/ru_phangan"
+    },
+    {
+      "text": "Политика конфиденциальности",
+      "href": "https://phangan.ru/policy"
+    },
+    {
+      "text": "",
+      "href": "https://phangan.ru/chat#x"
+    },
+    {
+      "text": "",
+      "href": "https://phangan.ru/chat#x"
+    },
+    {
+      "text": "",
+      "href": "https://phangan.ru/"
+    },
+    {
+      "text": "Обмен валюты",
+      "href": "https://phangan.ru/phanganexchange"
+    },
+    {
+      "text": "Аренда байка",
+      "href": "https://phangan.ru/bike#arenda_bike"
+    },
+    {
+      "text": "Аренда авто",
+      "href": "https://phangan.ru/auto#rentauto"
+    },
+    {
+      "text": "Аренда жилья",
+      "href": "https://phangan.ru/house"
+    },
+    {
+      "text": "Недвижимость",
+      "href": "https://phangan.ru/realty"
+    },
+    {
+      "text": "Помощь с документами для визы",
+      "href": "https://phangan.ru/viza-ran-v-tailande-pomoshh-s-dokumentami"
+    },
+    {
+      "text": "Коворкинг",
+      "href": "https://phangan.ru/centerpoint#coworking"
+    },
+    {
+      "text": "Аренда студий",
+      "href": "https://phangan.ru/studiorental"
+    },
+    {
+      "text": "Арт центр",
+      "href": "https://phangan.ru/centerpoint#art"
+    },
+    {
+      "text": "Игровая зона",
+      "href": "https://phangan.ru/centerpoint#game"
+    },
+    {
+      "text": "Экстренная помощь",
+      "href": "https://phangan.ru/emergency"
+    },
+    {
+      "text": "Паромы",
+      "href": "https://phangan.ru/ferry"
+    },
+    {
+      "text": "Telegram чаты",
+      "href": "https://phangan.ru/chat"
+    },
+    {
+      "text": "Деньги и обмен валют",
+      "href": "https://phangan.ru/money"
+    },
+    {
+      "text": "Аренда байка",
+      "href": "https://phangan.ru/bike"
+    },
+    {
+      "text": "Аренда авто",
+      "href": "https://phangan.ru/auto"
+    },
+    {
+      "text": "SIM-карты",
+      "href": "https://phangan.ru/mobile"
+    },
+    {
+      "text": "Визы",
+      "href": "https://phangan.ru/visa"
+    },
+    {
+      "text": "Такси",
+      "href": "https://phangan.ru/taxi"
+    },
+    {
+      "text": "Поиск жилья",
+      "href": "https://phangan.ru/house"
+    },
+    {
+      "text": "Недвижимость",
+      "href": "https://phangan.ru/realty"
+    },
+    {
+      "text": "Тусовки и пати",
+      "href": "https://phangan.ru/party"
+    },
+    {
+      "text": "Расписание вечеринок",
+      "href": "https://phangan.ru/party-schedule"
+    },
+    {
+      "text": "Интересные места",
+      "href": "https://phangan.ru/places"
+    },
+    {
+      "text": "Пляжи Пангана",
+      "href": "https://phangan.ru/beach"
+    },
+    {
+      "text": "Водные развлечения",
+      "href": "https://phangan.ru/water"
+    },
+    {
+      "text": "Спорт и игры",
+      "href": "https://phangan.ru/sport"
+    },
+    {
+      "text": "Массаж, сауны и SPA",
+      "href": "https://phangan.ru/massage"
+    },
+    {
+      "text": "Календарь событий",
+      "href": "https://phangan.ru/calendar"
+    },
+    {
+      "text": "Онлайн-камеры (не работают, скоро вернём)",
+      "href": "https://phangan.ru/cameras"
+    },
+    {
+      "text": "Кафе",
+      "href": "https://phangan.ru/cafe"
+    },
+    {
+      "text": "Услуги",
+      "href": "https://phangan.ru/service"
+    },
+    {
+      "text": "Магазины",
+      "href": "https://phangan.ru/shop"
+    },
+    {
+      "text": "Прочие вопросы",
+      "href": "https://phangan.ru/faq"
+    },
+    {
+      "text": "Детский раздел",
+      "href": "https://phangan.ru/kids"
+    },
+    {
+      "text": "Медицинская страховка",
+      "href": "https://phangan.ru/insurance"
+    },
+    {
+      "text": "Как сохранить технику",
+      "href": "https://phangan.ru/blog/kak-sohranit-tehniku-ot-vlazhnosti"
+    },
+    {
+      "text": "Панганский словарь",
+      "href": "https://phangan.ru/blog/slovar"
+    },
+    {
+      "text": "Все статьи",
+      "href": "https://phangan.ru/blog"
+    },
+    {
+      "text": "Сenterpoint",
+      "href": "https://phangan.ru/centerpoint"
+    },
+    {
+      "text": "Новости проекта",
+      "href": "https://phangan.ru/whats-new"
+    },
+    {
+      "text": "Инвестиции в проекты на Пангане",
+      "href": "https://phangan.ru/invest"
+    },
+    {
+      "text": "Поддержать проект",
+      "href": "https://phangan.ru/donation"
+    },
+    {
+      "text": "Реклама",
+      "href": "https://phangan.ru/adv"
+    },
+    {
+      "text": "Контакты",
+      "href": "https://t.me/ru_phangan"
+    }
+  ],
+  "tables": [],
+  "lists": [
+    [
+      "Аренда байков Подробнее",
+      "Аренда авто Подробнее",
+      "Обмен валюты в Тайланде Подробнее"
+    ],
+    [
+      "Панган Ko-Phangan Самый большой чат Пангана",
+      "Услуги | Объявления",
+      "Бьюти Панган",
+      "Жилье | Аренда и продажа",
+      "Транспорт | Аренда и продажа",
+      "Инвестиции в Тайланде",
+      "Куда сходить? | Афиша (Мероприятия)",
+      "Новости",
+      "Йога",
+      "Возьму/отправлю посылку",
+      "Попутчики",
+      "Спорт",
+      "Барахолка",
+      "Заведения | Где поесть?",
+      "Тыц-тыц | Вечеринки",
+      "Знакомства и общение",
+      "В объективе | Фото и видео острова",
+      "Поиграем? | Игры, настолки",
+      "Женский чат",
+      "Мужской чат",
+      "Места силы | Необычные локации",
+      "Черный список",
+      "Бизнес | Предприниматели",
+      "Родители и дети",
+      "Документы | Визы",
+      "Здоровье",
+      "Руки вверх | Копы",
+      "FAQ",
+      "Отзывы о местах и услугах",
+      "Шопинг | Что где купить?",
+      "Обмен валюты"
+    ],
+    [
+      "Самуи Общение и объявления",
+      "Пхукет Общение",
+      "Паттайа Общение и объявления",
+      "Бангкок Общение и объявления",
+      "Ко Тао"
+    ],
+    [
+      "Аренда Панган Объявление о поиске и сдаче жилья",
+      "Байки и авто Аренда и продажа байков и автомобилей",
+      "Подвезу на Пангане Кого подвезти и кто готов подвезти",
+      "Про Копов Засады на дорогах"
+    ],
+    [
+      "Мероприятия Анонсы всех интересных мероприятий",
+      "Знакомства на Пангане Знакомства, встречи свидания и секс",
+      "Книги на Пангане",
+      "Игры в Мафию",
+      "Фридайвинг",
+      "Рыбалка",
+      "Социальные танцы Сальса, бачата, кизомба",
+      "Кайтсерфинг на Пангане",
+      "Настольный теннис Игры и турниры в кафе Multi House",
+      "Велосипед",
+      "Волейбол"
+    ],
+    [
+      "Объявления куплю-продам (барахолка)",
+      "Покупки на Лазаде Делимся качественными находками на Lazada",
+      "Бьюти чат",
+      "Здоровье и медицина",
+      "Чай на Пангане",
+      "Философия Жизни на Пангане Группа для общения на тему философии существования мира, миров и мироздания",
+      "Чистый Панган Делаем остров чище: уборка пляжей и утилизация мусора",
+      "Крипто Панган"
+    ],
+    [
+      "23 тысячи, закрытая группа",
+      "14 тысяч участников",
+      "3 тысячи участников",
+      "2 тысячи участников",
+      "55 тысяч, англоязычная группа"
+    ],
+    [
+      "Уведомления из чатов по вашей тематике Получайте сообщение сразу, как кто-то интересуется вашей темой"
+    ]
+  ],
+  "dates": [
+    "8.16.712"
+  ],
+  "raw_file": "raw/phangan.ru__chat.html",
+  "content_type": "text/html; charset=utf-8"
+}

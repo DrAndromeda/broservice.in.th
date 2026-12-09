@@ -1,0 +1,21 @@
+{
+  "url": "https://phangan.ru/auto/tproduct/710536870-605696792551-ford-fiesta",
+  "final_url": "https://phangan.ru/auto/tproduct/710536870-605696792551-ford-fiesta",
+  "status": 200,
+  "title": "Ford Fiesta",
+  "headings": [],
+  "text": "Ford Fiesta",
+  "word_count": 2,
+  "images": [],
+  "links": [
+    {
+      "text": "Ford Fiesta",
+      "href": "https://phangan.ru/auto"
+    }
+  ],
+  "tables": [],
+  "lists": [],
+  "dates": [],
+  "raw_file": "raw/phangan.ru__auto__tproduct__710536870-605696792551-ford-fiesta.html",
+  "content_type": "text/html; charset=utf-8"
+}

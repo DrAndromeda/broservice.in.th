@@ -72,3 +72,26 @@ LAST COMMIT:
 6. In progress: localized hubs, six category indexes per locale, six more original topic drafts, and source research (separate concurrent work; no production writes).
 7. Live verification: EN hub returns the generated hub, RU/TH/HE hubs return directory listings (not pages); all four /info/shops/ and /info/information/ return 404. Prior recursive copies wrote generated files under unwanted nested info/info and those files are mode 600 (403). No cleanup or server-side permissions changed pending approval. Source phangan.ru humidity and glossary pages fetched and paraphrased independently; glossary is community language, not purely Thai slang.
 8. Responsive article sample (RU humidity): Chrome checked 360, 390, 1440 px, no horizontal document overflow after styling fix; breadcrumb visible in all viewport sizes. Further browser checks pending after hub/category files arrive.
+
+INFO EN REWRITE — 2026-12-09 (this session)
+============================================
+- All 45 English /info/ pages rebuilt from JSON datasets via new
+  tools/build_info_pages.py (commit 2a520de). Every EN page >=1200 words
+  in <main>; hub = 1514 words. Structure: H1 -> Direct Answer -> H2/H3
+  sections -> comparison table -> FAQ (details/summary faq-answer) -> CTA
+  -> related links. Chrome (header/footer) link rebasing fixed by page
+  depth; head assets rebased from page depth.
+- Local verification: builder --all --check failures=0; audit_elements
+  and audit_content filtered to EN info/ = zero findings.
+- Deploy: server backup ~/backup-info-en-2026-12-09-024113.tgz created
+  before upload; only info/ uploaded via tar --no-xattrs pipe; ._*
+  deleted; dirs 755 / files 644. Server nested info/info untouched.
+- Live verification (direct HTTP, base URLs without cache-busting):
+  /info/ 200 words=1514; /info/visas/ 200 words=1487;
+  /info/cameras/?cb=... 200 words=2207; /info/blog/ 1202;
+  /info/whats-new/ 1206. FAQ markup present; no 403.
+- Git: main ahead 2 vs origin/main (6b2520e visual upgrade + 2a520de EN
+  rewrite). Push NOT done yet — pending Kim decision.
+- Remaining for /info/: RU/TH/HE localization (135 pages, still thin
+  ~92-word English stubs with English H1s); raise thin EN pages from
+  ~1200 toward 1500+ words; add 2-4 images per page (currently 1-2).

@@ -1,0 +1,23 @@
+{
+  "url": "https://phangan.ru/r/tripinsurance",
+  "final_url": "https://phangan.ru/r/tripinsurance",
+  "status": 200,
+  "title": "tripinsurance",
+  "headings": [
+    {
+      "level": 2,
+      "text": "Cherehapa"
+    }
+  ],
+  "text": "Cherehapa",
+  "word_count": 1,
+  "images": [],
+  "links": [],
+  "tables": [],
+  "lists": [],
+  "dates": [],
+  "raw_file": "raw/phangan.ru__r__tripinsurance.html",
+  "content_type": "text/html; charset=utf-8",
+  "seed_label": "Купить страховку от TripInsurance",
+  "seed_kind": "discovered-B"
+}
