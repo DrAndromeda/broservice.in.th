@@ -188,3 +188,11 @@ Kim: "Нет инфографика картинки галерея это им�
 - Live verification (cb URLs): 4 langs HTTP 200; canonical per-lang; hreflang en/ru/th/he/x-default; JSON-LD Article+FAQPage(4 entities); badges 21, schedule_unconfirmed exactly 2 (Dudka, 420 Club cards only, NOT in weekly grid); Center Point absent all langs; internal linked pages 0 bad; Last checked 2026-12-09 present EN/TH/HE (RU localized label).
 - Local commit 35810d5 (11 files) on main. NO push (awaiting Kim decision). Remaining uncommitted working tree changes untouched.
 - Open follow-up: regular re-verification mechanism (section 7 of Kim rule) not yet automated — manual re-check before republishing; Eden/Bambu/Waterfall discrepancies honestly flagged on page.
+
+## BroService candy pass — LIVE 2026-12-11 (coordinator, task 29423)
+- Audit: all 240 sitemap URL HTTP 200, canonicals/hreflang correct, no dead internal pages. Main findings: thin core/TH pages, long meta/tiles, EN home + 7 EN services missing JSON-LD.
+- Deployed: 53 changed files. Closed: EN JSON-LD LocalBusiness/FAQPage/BreadcrumbList on home + 7 services; visible FAQ blocks <details class="faq-details"> sitewide where JSON-LD exists; home title fixed to "Home Services on Koh Phangan | BroService"; 34 long meta/titles trimmed; party-schedule JSON-LD synced; RU/TH 404 rebuilt from EN skeleton (full header/footer); EN/HE 404 div balance fixed.
+- Deploy mechanics: server backup `_backup_bro_candy_20261211-011026/pre.tgz` (646KB); tar upload; chmod 644; server md5 53/53 == local; 53/53 changed URLs HTTP 200 on live; nonexistent URL returns 404.
+- Live multi-viewport (coordinator, Playwright direct — QA child failed twice with empty result): home at 2560x1080, 1920x1080, 1440x900, 1280x800, 1024x768, 768x1024, 390x844 — overflowPx=0 at all widths, brokenImgs=0, faqDetails=6 on home; AC service page 1024/390 — overflow 0, broken 0, faqDetails=4; party-schedule 1024 — overflow 0, faqDetails=4, first FAQ opens. Console: 0 errors (1 warning). Browser closed after check.
+- Local commit 99a3c7e on main. Push NOT done in this pass.
+- Open follow-ups (honest): thin-page content expansion to 800+/1500+ words NOT done in this pass (esp. TH core, TH /info/); push to GitHub; screenshots from Playwright MCP landed outside workspace (geometry verified via DOM; visual eyeball by Kim recommended).
