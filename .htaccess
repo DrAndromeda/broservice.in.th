@@ -59,3 +59,11 @@ RewriteRule ^(.*)$ index.php?q=$1 [L,QSA]
   RewriteCond %{DOCUMENT_ROOT}/$1.webp -f
   RewriteRule ^(.+)\.(png|jpe?g)$ $1.webp [NC,T=image/webp]
 </IfModule>
+
+# Added by OpenClaw for Branded 404 and Security Headers (2026-12-11)
+ErrorDocument 404 /404.html
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>
