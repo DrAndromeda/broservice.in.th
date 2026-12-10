@@ -761,7 +761,13 @@ def render_article(data, lang, rel):
             out.append(f'<li><a href="#s{i}">{esc(s["h2"])}</a></li>')
         if _iv2_on and data.get("checklist"):
             out.append(f'<li><a href="#iv2-checklist">{esc(ui.get("check_t", "Checklist"))}</a></li>')
-        out.append("</ul></nav>")
+        out.append("</ul>")
+        if data.get("sections"):
+            out.append(f'<ol class="list-decimal pl-5 space-y-1 mt-3">')
+            for i, s2 in enumerate(data.get("sections", []), 1):
+                out.append(f'<li><a href="#s{i}">{esc(s2["h2"])}</a></li>')
+            out.append("</ol>")
+        out.append("</nav>")
     # party-schedule visual gallery: schematic month map right after TOC, before the weekly grid
     if _is_ps:
         out.append(PS_V2_CSS)
@@ -1110,6 +1116,27 @@ def rebuild(rel, data):
     icon_link = re.sub(r"href=([\"\'])(.*?)\1", _fix_asset, icon_link)
     generic_css = css_links or f'<link rel="stylesheet" href="{_pad}assets/css/common.css">'
     hub_path = "/ru/info/" if lang == "ru" else "/th/info/" if lang == "th" else "/he/info/" if lang == "he" else "/info/"
+    _og_src = ""
+    if data.get("hero_image"):
+        _og_src = data["hero_image"].get("src", "") or ""
+    if not _og_src and data.get("images"):
+        _og_src = data["images"][0].get("src", "") or ""
+    if _og_src.startswith(("http://", "https://")):
+        og_image = _og_src
+    elif _og_src:
+        _base = url_path(rel)
+        _parts = [x for x in _base.split("/") if x]
+        for _seg in _og_src.split("/"):
+            if _seg in ("", "."):
+                continue
+            elif _seg == "..":
+                if _parts:
+                    _parts.pop()
+            else:
+                _parts.append(_seg)
+        og_image = "https://broservice.in.th/" + "/".join(_parts)
+    else:
+        og_image = "https://broservice.in.th/assets/images/hero.jpg"
     head = f"""<!DOCTYPE html>
 <html lang="{lang}"{direction}>
 <head>
@@ -1122,6 +1149,15 @@ def rebuild(rel, data):
 {style_block}
 {generic_css}
 <link rel="canonical" href="{canon}">
+<meta property="og:title" content="{esc(data['title'])}">
+<meta property="og:description" content="{esc(data.get('description',''))}">
+<meta property="og:type" content="article">
+<meta property="og:url" content="{canon}">
+<meta property="og:image" content="{og_image}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(data['title'])}">
+<meta name="twitter:description" content="{esc(data.get('description',''))}">
+<meta name="twitter:image" content="{og_image}">
 {chr(10).join(alt_links)}
 {article_jsonld(data, hub_rel, lang)}{faq_jsonld(data.get("faq", []))}</head>
 <body>
