@@ -1,0 +1,135 @@
+/* 4-20 UI Features for BroService (2026-12-11) */
+
+/* 1. Mobile Responsive Tables with data-label */
+@media (max-width: 768px) {
+  .cw-table-wrap table, table.price-table, .content-area table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .cw-table-wrap table tr, table.price-table tr, .content-area table tr {
+    display: block;
+    margin-bottom: 16px;
+    background: var(--bg-card, #ffffff);
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    padding: 8px 12px;
+  }
+  .cw-table-wrap table th, table.price-table th, .content-area table th {
+    display: none;
+  }
+  .cw-table-wrap table td, table.price-table td, .content-area table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 6px;
+    text-align: right;
+    border-bottom: 1px solid var(--border-subtle, #f1f5f9);
+  }
+  .cw-table-wrap table td:last-child, table.price-table td:last-child, .content-area table td:last-child {
+    border-bottom: none;
+  }
+  .cw-table-wrap table td::before, table.price-table td::before, .content-area table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: var(--text-muted, #64748b);
+    text-align: left;
+    margin-right: 12px;
+  }
+}
+
+/* 2. FAQ Accordion 4-20 Style */
+details.faq-details {
+  background: var(--bg-card, #ffffff);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 12px;
+  margin-bottom: 12px;
+  transition: all 0.25s ease;
+  overflow: hidden;
+}
+details.faq-details[open] {
+  border-color: var(--brand-primary, #0f5f96);
+  box-shadow: 0 4px 16px rgba(15, 95, 150, 0.08);
+}
+details.faq-details summary {
+  padding: 16px 20px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text-main, #1e293b);
+}
+details.faq-details summary::-webkit-details-marker {
+  display: none;
+}
+details.faq-details summary::after {
+  content: "+";
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--brand-primary, #0f5f96);
+  width: 28px;
+  height: 28px;
+  background: rgba(15, 95, 150, 0.08);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+details.faq-details[open] summary::after {
+  content: "−";
+  transform: rotate(180deg);
+  background: var(--brand-primary, #0f5f96);
+  color: #ffffff;
+}
+details.faq-details .faq-content {
+  padding: 0 20px 20px 20px;
+  color: var(--text-muted, #475569);
+  line-height: 1.6;
+}
+
+/* 3. Hero Redesign Elements (Pill + Gradient H1 + Direct Answer) */
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  background: rgba(15, 95, 150, 0.08);
+  border: 1px solid rgba(15, 95, 150, 0.2);
+  border-radius: 50px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--brand-primary, #0f5f96);
+  margin-bottom: 20px;
+}
+.hero-pill .pulse-dot {
+  width: 8px;
+  height: 8px;
+  background: #10b981;
+  border-radius: 50%;
+  box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4);
+  animation: pulse-ring 2s infinite;
+}
+@keyframes pulse-ring {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6); }
+  70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+.gradient-h1 {
+  background: linear-gradient(135deg, #0f5f96 0%, #2563eb 50%, #0d9488 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.direct-answer-box {
+  background: linear-gradient(135deg, rgba(15, 95, 150, 0.04) 0%, rgba(13, 148, 136, 0.04) 100%);
+  border-left: 4px solid var(--brand-primary, #0f5f96);
+  padding: 16px 20px;
+  border-radius: 0 12px 12px 0;
+  margin: 20px 0;
+  font-size: 1.05rem;
+  color: var(--text-main, #334155);
+  line-height: 1.6;
+}

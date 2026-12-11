@@ -4,15 +4,8 @@ import ssl
 
 def audit_site():
     root_dir = "/Users/andromeda/.openclaw/workspace/broservice-site"
-    slugs = [
-        "currency-exchange", "bike-rental", "car-rental", "housing-rental", "real-estate",
-        "visa-assistance", "coworking", "studio-rental", "art-center", "gaming-zone",
-        "emergency", "ferries", "telegram-chats", "money-exchange", "sim-cards", "visas",
-        "taxi", "parties", "party-schedule", "places", "beaches", "water-activities",
-        "sports-games", "massage-spa", "calendar", "cameras", "cafes", "shops", "faq",
-        "kids", "insurance", "blog", "save-equipment", "pangan-dictionary", "centerpoint",
-        "whats-new", "investments", "donation", "advertising"
-    ]
+    en_content_dir = os.path.join(root_dir, "tools", "info_content", "en")
+    slugs = [f[:-5] for f in os.listdir(en_content_dir) if f.endswith(".json") and f != "info.json"]
     
     langs = ["", "ru", "th", "he"]
     total_checked = 0
