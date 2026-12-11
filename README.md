@@ -35,3 +35,11 @@ telegram-chats (3068 B), useful (3576 B).
 Speed → Optimization → Polish: **Off** (or Lossless), then Caching → Purge
 Cache by URL for `https://broservice.in.th/assets/images/info-cards/*.webp`.
 (The API token recorded in Obsidian `Cloudflare.md` returns 401 — invalid.)
+
+## Topic pages /info/<slug>/ — hero photo rule
+
+Every topic page's hero figure must show **its own hub preview photo**:
+`info-cards/<slug>.webp?v=20261211hub` (+ `<slug>.jpg` fallback, same version).
+Do not revert heroes to generic district photos. ⚠️ `build_info_pages.py`
+regenerates topic pages from JSON and will drop this hero on rebuild —
+re-apply after any rebuild until the replacement is baked into the builder.
