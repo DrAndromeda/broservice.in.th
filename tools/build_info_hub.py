@@ -225,7 +225,7 @@ HUB_JS = """
       activeCat=btn.getAttribute('data-filter');apply();
     });
   });
-  search.addEventListener('input',apply);
+  if (search) search.addEventListener('input',apply);
   apply();
 })();
 </script>

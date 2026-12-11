@@ -1199,6 +1199,7 @@ def rebuild(rel, data):
 <body>
 """
     # normalise language switch inside header: keep as-is (chrome has its own links)
+    footer = footer.replace("</body>", f'<script src="{_pad}bs-advanced.js?v=20261212" defer></script>\n</body>', 1) if "bs-advanced.js" not in footer else footer
     doc = head + header + "\n<main id=\"content\">\n" + render_article(data, lang, rel) + "\n</main>\n" + footer
     doc = normalize_relative_links(doc, rel)
     _tw_cfg = "<script>tailwind.config = { corePlugins: { preflight: false } };</script>"
