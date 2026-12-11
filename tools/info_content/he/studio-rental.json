@@ -149,9 +149,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/studio-rental-04.webp",
       "alt": "חוף האולפנים של Srithanu בקו פננגן",
-      "caption": "Srithanu — שאלות, סיפונים וחללי סדנאות לאורך החוף הרגוע."
+      "caption": "Srithanu — שאלות, סיפונים וחללי סדנאות לאורך החוף הרגוע.",
+      "jpg": "../../../assets/images/topic-photos/webp/studio-rental-04.webp"
     }
   ],
   "stats": [
@@ -198,29 +199,51 @@
     "שעות השיעור + ניקיון בכתב"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../../assets/images/info-cards/studio-rental.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/studio-rental.jpg?v=20261211hub",
     "alt": "שילה פתוחה לヨגא על החוף של סרייתנו, קוה פנגאן",
     "caption": "שילות סרייתנו — שכר לשעה/שיעור מזריחה ועד לשקיעה."
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/studio-rental-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/studio-rental-01.webp",
       "alt": "חללUDIO סטודיו בטונג סאלה, קוה פנגאן",
       "caption": "טונג סאלה — חללים פנימיים לפעילות בעונה הגשומה."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/studio-rental-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/studio-rental-02.webp",
       "alt": "גג לחוף בבר טאי, קה פנגאן",
       "caption": "חללים לחוף — גובה המים והרוח מגדירים את האווירה."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/studio-rental-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/studio-rental-03.webp",
       "alt": "חללUDIO לחוף הצפוני, צ'לוקלום, קה פנגאן",
       "caption": "צ'לוקלום — חללים שקטים לחוף הצפוני."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

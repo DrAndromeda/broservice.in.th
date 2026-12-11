@@ -184,14 +184,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/cameras-04.webp",
       "alt": "רציף Thong Sala וטיילת בקו פננגן",
-      "caption": "Thong Sala — נוף רציף החוף המערבי שרוב התושבים בודקים קודם לשמיים ומצב ים."
+      "caption": "Thong Sala — נוף רציף החוף המערבי שרוב התושבים בודקים קודם לשמיים ומצב ים.",
+      "jpg": "../../../assets/images/topic-photos/webp/cameras-04.webp"
     },
     {
-      "src": "../../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/cameras-05.webp",
       "alt": "חוף Haad Rin בחוף המזרחי של קו פננגן",
-      "caption": "Haad Rin — מצלמת החוף המזרחי לזריחה, גלישה ומזג אוויר מונסון."
+      "caption": "Haad Rin — מצלמת החוף המזרחי לזריחה, גלישה ומזג אוויר מונסון.",
+      "jpg": "../../../assets/images/topic-photos/webp/cameras-05.webp"
     }
   ],
   "stats": [
@@ -238,29 +240,51 @@
     "בוקר יום בדיקה מחדש לפני ימי ספינות"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/cameras.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/cameras.jpg?v=20261211hub",
     "alt": "נקודת תצפית חייה של נמל טונג סאלה,เกาะ פנגאן",
     "caption": "מצלמת נמל טונג סאלה — שמים, מצב הים ותנועה של אוניות במבט אחד"
   },
   "gallery": [
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/cameras-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/cameras-01.webp",
       "alt": "נקודת תצפית חייה של שاطע האד רין,เกาะ פנגאן",
       "caption": "האד רין קמ — שמש קפלה, גלגלים ומסיבת לילה על החוף."
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/cameras-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/cameras-02.webp",
       "alt": "שריธนาו חוף נקודת תצפית חיה, קה פנגאן",
       "caption": "שריธนาו קמ — חוף מערבי שקט עם שחייה ושקופים."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/cameras-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/cameras-03.webp",
       "alt": "צלקלום ביי נקודת תצפית חיה, קה פנגאן",
       "caption": "צלקלום קמ — בופט חוף מוגן וספינות במדרכה הצפונית."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

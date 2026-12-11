@@ -149,9 +149,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/whats-new-04.webp",
       "alt": "Обновления Тхонгсала Ко Панган",
-      "caption": "Тхонгсала — где островные изменения проявляются первыми."
+      "caption": "Тхонгсала — где островные изменения проявляются первыми.",
+      "jpg": "../../../assets/images/topic-photos/webp/whats-new-04.webp"
     }
   ],
   "stats": [
@@ -197,29 +198,51 @@
     "Telegram отслеживается для исправлений"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/whats-new.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/whats-new.jpg?v=20261211hub",
     "alt": "Город Тонг Сала в текущем сезоне, остров Ко Пханган",
     "caption": "Этот сезон на острове — гиды и заметки обновлены на месте."
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/whats-new-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/whats-new-01.webp",
       "alt": "Недавние разработки Сритхану, остров Ко Пханган",
       "caption": "Изменения на западном побережье отслеживаются в полевых заметках."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/whats-new-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/whats-new-02.webp",
       "alt": "Сцена этого сезона на Хаад Рин, остров КоПханган",
       "caption": "Обновления недели вечеринок — цены, лодки и очереди"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/whats-new-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/whats-new-03.webp",
       "alt": "Сезонные новости в Чалоклум, остров КоПханган",
       "caption": "Заметки с северного побережья — лодки, рынки и дороги"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — гиды и каталоги Ко Пангана",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Места на Ко Пангане — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — транспорт на острове",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Иммиграционная служба Таиланда",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

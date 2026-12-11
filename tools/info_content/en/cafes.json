@@ -162,14 +162,16 @@
   ],
   "images": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
+      "src": "../../assets/images/topic-photos/webp/cafes-04.webp",
       "alt": "Calm west-coast cafe area near Srithanu, Koh Phangan",
-      "caption": "Srithanu — quiet cafes, power sockets and a sunset that ends the working day."
+      "caption": "Srithanu — quiet cafes, power sockets and a sunset that ends the working day.",
+      "jpg": "../../assets/images/topic-photos/webp/cafes-04.webp"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
+      "src": "../../assets/images/topic-photos/webp/cafes-05.webp",
       "alt": "Fishing boats at Chaloklum on Koh Phangan's north coast",
-      "caption": "Chaloklum's boats land the catch that its seafood restaurants grill the same day."
+      "caption": "Chaloklum's boats land the catch that its seafood restaurants grill the same day.",
+      "jpg": "../../assets/images/topic-photos/webp/cafes-05.webp"
     }
   ],
   "stats": [
@@ -216,29 +218,51 @@
     "Boat-return time noted (Bottle Beach)"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../assets/images/info-cards/cafes.webp?v=20261211hub",
+    "jpg": "../../assets/images/info-cards/cafes.jpg?v=20261211hub",
     "alt": "Café terrace on the Srithanu coast, Koh Phangan",
     "caption": "Srithanu café coast — laptop workdays and sunset dinners."
   },
   "gallery": [
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../assets/images/topic-photos/webp/cafes-01.webp",
+      "jpg": "../../assets/images/topic-photos/webp/cafes-01.webp",
       "alt": "Chaloklum fishing village restaurants, Koh Phangan",
       "caption": "Chaloklum — seafood lunch by the boats."
     },
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../assets/images/topic-photos/webp/cafes-02.webp",
+      "jpg": "../../assets/images/topic-photos/webp/cafes-02.webp",
       "alt": "Thong Sala bakery and market street, Koh Phangan",
       "caption": "Thong Sala — everyday Thai food and bakeries."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../assets/images/topic-photos/webp/cafes-03.webp",
+      "jpg": "../../assets/images/topic-photos/webp/cafes-03.webp",
       "alt": "Haad Rin beachfront restaurants, Koh Phangan",
       "caption": "Haad Rin — grills and late breakfasts in party week."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — Koh Phangan guides & listings",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Koh Phangan places — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — island travel & transport",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Immigration Bureau of Thailand",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

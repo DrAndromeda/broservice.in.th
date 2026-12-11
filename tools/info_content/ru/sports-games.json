@@ -170,9 +170,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/sports-games-04.webp",
       "alt": "Тренировочный и велнес Сритану, Koh Phangan",
-      "caption": "Сритану — спортзалы, залы йоги и школы фридайвинга делят спокойное побережье."
+      "caption": "Сритану — спортзалы, залы йоги и школы фридайвинга делят спокойное побережье.",
+      "jpg": "../../../assets/images/topic-photos/webp/sports-games-04.webp"
     }
   ],
   "stats": [
@@ -219,29 +220,51 @@
     "Даты ретрита + условия пожертвования подтверждены"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../../assets/images/info-cards/sports-games.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/sports-games.jpg?v=20261211hub",
     "alt": "Открытая тренировочная площадка у пляжа Сритану, КоПханган",
     "caption": "Тренировочное побережье Сритану — базы по куай-тай, погружению на свободном дыхании и йоге."
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sports-games-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sports-games-01.webp",
       "alt": "Спортивные залы и небольшие стадионы в Тонг Сала, КоПханган",
       "caption": "Тонг Сала — тренажёрные залы, CrossFit и стадионы для боя в ночь боя."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sports-games-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sports-games-02.webp",
       "alt": "Пляжный волейбол, Хат Рин, Ко Пханган",
       "caption": "Хат Рин — игры на пляже в неделю вечеринок."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sports-games-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sports-games-03.webp",
       "alt": "Бан Тай — тренировочные пробежки по побережью, Ко Пханган",
       "caption": "Бан Тай — здесь также проходят бои; уточните карту."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — гиды и каталоги Ко Пангана",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Места на Ко Пангане — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — транспорт на острове",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Иммиграционная служба Таиланда",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

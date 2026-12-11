@@ -172,9 +172,10 @@
       "caption": "ไปดูด้วยตนเองเมื่อทำได้และถ่ายรูปสภาพตอนส่งมอบ"
     },
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/housing-rental-05.webp",
       "alt": "พื้นที่ศรีธนูบนฝั่งตะวันตกของเกาะพะงัน",
-      "caption": "ศรีธนู — การใช้ชีวิตชายฝั่งเงียบพร้อมวัฒนธรรมคาเฟ่และโยคะที่แข็งแกร่ง"
+      "caption": "ศรีธนู — การใช้ชีวิตชายฝั่งเงียบพร้อมวัฒนธรรมคาเฟ่และโยคะที่แข็งแกร่ง",
+      "jpg": "../../../assets/images/topic-photos/webp/housing-rental-05.webp"
     }
   ],
   "last_checked": "2026-12-09",
@@ -222,29 +223,51 @@
     "รูปภาพมิเตอร์/ความเสียหายขณะเข้าพัก"
   ],
   "hero_image": {
-    "src": "../../assets/images/property-rental.webp",
-    "jpg": "../../assets/images/property-rental.jpg",
+    "src": "../../../assets/images/info-cards/housing-rental.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/housing-rental.jpg?v=20261211hub",
     "alt": "ทรัพย์สินเช่าที่อยู่ริมชายหาดบนเกาะพงัน",
     "caption": "บ้านให้เช่ารายเดือนราคาต่อเดือน + เงินประกัน + ค่าสาธารณูปโภค — ยืนยันอัตราต่อหน่วย"
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/housing-rental-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/housing-rental-01.webp",
       "alt": "บ้านในหมู่บ้านศรีธนู ฝั่งตะวันตกเกาะพงัน",
       "caption": "สฤทธิ์นุ — ห้องเช่ารายเดือนที่มีความหนาแน่นสูงสุดสำหรับผู้อยู่อาศัย"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/housing-rental-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/housing-rental-02.webp",
       "alt": "บ้านในหมู่บ้านชาโลคลุมติดชายหาด เกาะพะงัน",
       "caption": "ชาโลคลุม — บ้านเช่าสำหรับครอบครัวใกล้ชายหาดที่ตื้น"
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/housing-rental-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/housing-rental-03.webp",
       "alt": "บ้านตากลางชายหาดบ้านท้าย เกาะพะงัน",
       "caption": "บ้านท้าย — บ้านติดชายหาดที่มีพระอาทิตย์ตก; โปรดตรวจสอบเส้นทางเข้าถึงในช่วงฝนตก"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — คู่มือและรายชื่อเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "สถานที่บนเกาะพะงัน — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — การเดินทางบนเกาะ",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "สำนักงานตรวจคนเข้าเมือง",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

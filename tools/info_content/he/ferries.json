@@ -161,14 +161,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/ferries-04.webp",
       "alt": "אזור רציף Thong Sala בקו פננגן",
-      "caption": "Thong Sala — רציף ההגעה הראשי למעבורות יבשת ו-Samui."
+      "caption": "Thong Sala — רציף ההגעה הראשי למעבורות יבשת ו-Samui.",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-04.webp"
     },
     {
-      "src": "../../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/ferries-05.webp",
       "alt": "סירות מהירות ליד רציף Haad Rin בקו פננגן",
-      "caption": "סירות מהירות של Haad Rin רצות בעיקר סביב שבוע ירח מלא ולהעברות אתרי נופש."
+      "caption": "סירות מהירות של Haad Rin רצות בעיקר סביב שבוע ירח מלא ולהעברות אתרי נופש.",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-05.webp"
     }
   ],
   "last_checked": "2026-12-09",
@@ -257,29 +259,56 @@
     "Taxi/transfer fare agreed before the vehicle moves"
   ],
   "hero_image": {
-    "src": "../../assets/images/haad-rin-loc.webp",
-    "jpg": "../../assets/images/haad-rin-loc.jpg",
+    "src": "../../../assets/images/info-cards/ferries.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/ferries.jpg?v=20261211hub",
     "alt": "Speedboats near Haad Rin pier on Koh Phangan",
     "caption": "Haad Rin Queen runs scheduled daily sailings to Samui (ferries from 199 THB)."
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/ferries-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-01.webp",
       "alt": "Thong Sala pier area on Koh Phangan",
       "caption": "טונג סאלה — נמל היבוא המרכזי לเส้นทาง ליבשת וסומוי."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/ferries-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-02.webp",
       "alt": "חלולום ביי על החוף הצפוני של ק哦 פהנגאן",
       "caption": "חלולום — ספינות驶往 בוטל ביץ' יוצאות从此处."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/ferries-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-03.webp",
       "alt": "באן טאי חוף על ק哦 פהנגאן",
       "caption": "באן טאי — חוף שקיעה קרוב לנמלים לנוסעים."
+    }
+  ],
+  "sources": [
+    {
+      "title": "מעבורת לקו פנגן — לוחות זמנים וכרטיסים",
+      "url": "https://12go.asia/en/ferry/koh-phangan",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Lomprayah — מסלולים ולוחות זמנים",
+      "url": "https://www.lomprayah.com",
+      "publisher": "Lomprayah High Speed Ferries"
+    },
+    {
+      "title": "Seatran — מעבורת רכבים מדון סאק",
+      "url": "https://www.seatranferry.com",
+      "publisher": "Seatran Ferry"
+    },
+    {
+      "title": "Raja Ferry Port",
+      "url": "https://www.rajaferryport.com/en",
+      "publisher": "Raja Ferry Port"
+    },
+    {
+      "title": "Songserm — לוחות מעבורות לקו פנגן",
+      "url": "https://www.songserm.com/en",
+      "publisher": "Songserm Travel"
     }
   ]
 }

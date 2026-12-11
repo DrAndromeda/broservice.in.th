@@ -130,9 +130,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/parties-04.webp",
       "alt": "สถานที่ปาร์ตี้ชายหาดหาดริ้น เกาะพะงัน",
-      "caption": "หาดริ้นนอก — บ้านของ Full Moon Party"
+      "caption": "หาดริ้นนอก — บ้านของ Full Moon Party",
+      "jpg": "../../../assets/images/topic-photos/webp/parties-04.webp"
     }
   ],
   "stats": [
@@ -179,29 +180,51 @@
     "เลือกช่วงเวลาเงียบแทนหากฝูงชนรบกวนคุณ"
   ],
   "hero_image": {
-    "src": "../../assets/images/haad-rin-loc.webp",
-    "jpg": "../../assets/images/haad-rin-loc.jpg",
+    "src": "../../../assets/images/info-cards/parties.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/parties.jpg?v=20261211hub",
     "alt": "คืนงานปาร์ตี้ชายหาดหาดริน, เกาะพงัน",
     "caption": "หาดรินน็อก — จุดยึดของงานเต็มดวงรายเดือน; คืนป่าเติมเต็มช่วงเวลาว่าง"
   },
   "gallery": [
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/parties-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/parties-01.webp",
       "alt": "ทางเข้าปาร์ตี้ป่าบ้านท้าย, เกาะพงัน",
       "caption": "ภูเขาบ้านไทย — งานปาร์ตี้ในป่าระหว่างวันเต็มดวงจันทร์"
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/parties-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/parties-02.webp",
       "alt": "คลับชายหาดฝั่งตะวันตกตอนเย็น, เกาะพงัน",
       "caption": "คลับสฤทธนู–ท้องศาลา — ช่วงเวลาพระอาทิตย์ตก, วงดนตรีอะคูสติก"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/parties-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/parties-03.webp",
       "alt": "บาร์ในหมู่บ้านตอนเย็น, ชโลคลุ่ม, เกาะพงัน",
       "caption": "บาร์ในหมู่บ้าน — ห้องนั่งเล่นคาราโอเกะของคนท้องถิ่น"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — คู่มือและรายชื่อเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "สถานที่บนเกาะพะงัน — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — การเดินทางบนเกาะ",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "สำนักงานตรวจคนเข้าเมือง",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

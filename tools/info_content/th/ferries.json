@@ -161,14 +161,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/ferries-04.webp",
       "alt": "พื้นที่ท่าเรือท้องศาลาบนเกาะพะงัน",
-      "caption": "ท้องศาลา — ท่าเรือขาเข้าหลักสำหรับเรือเฟอร์รี่จากแผ่นดินใหญ่และสมุย"
+      "caption": "ท้องศาลา — ท่าเรือขาเข้าหลักสำหรับเรือเฟอร์รี่จากแผ่นดินใหญ่และสมุย",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-04.webp"
     },
     {
-      "src": "../../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/ferries-05.webp",
       "alt": "เรือสปีดโบ๊ทใกล้ท่าเรือหาดริ้นบนเกาะพะงัน",
-      "caption": "เรือสปีดโบ๊ทหาดริ้นวิ่งเป็นหลักในช่วงสัปดาห์ Full Moon และสำหรับรับส่งรีสอร์ท"
+      "caption": "เรือสปีดโบ๊ทหาดริ้นวิ่งเป็นหลักในช่วงสัปดาห์ Full Moon และสำหรับรับส่งรีสอร์ท",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-05.webp"
     }
   ],
   "last_checked": "2026-12-09",
@@ -257,29 +259,56 @@
     "ตกลงค่าแท็กซี่/ค่าใช้จ่ายในการขนส่งก่อนที่รถจะเคลื่อนที่"
   ],
   "hero_image": {
-    "src": "../../assets/images/haad-rin-loc.webp",
-    "jpg": "../../assets/images/haad-rin-loc.jpg",
+    "src": "../../../assets/images/info-cards/ferries.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/ferries.jpg?v=20261211hub",
     "alt": "เรือเร็วใกล้เทียบเรือหาดรินบนเกาะพงัน",
     "caption": "เรือเฟอร์รีของ Haad Rin Queen ออกเดินทางทุกวันไปยังเกาะสมุย (ค่าเรือเริ่มต้น 199 บาท)"
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/ferries-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-01.webp",
       "alt": "พื้นที่เทียบเรือท้องศาลาบนเกาะพงัน",
       "caption": "ท้องศาลา — ท่าเรือหลักสำหรับเส้นทางไปยังแผ่นดินใหญ่และเกาะสมุย"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/ferries-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-02.webp",
       "alt": "อ่าวชัลอกลุ่ม อยู่บริเวณชายฝั่งทางเหนือของเกาะพงัน",
       "caption": "ชัลอกลุ่ม — เรือไปหาดขวดออกจากที่นี่"
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/ferries-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-03.webp",
       "alt": "ชายฝั่งบ้านตาย บนเกาะพงัน",
       "caption": "บ้านตาย — ชายฝั่งที่เห็นพระอาทิตย์ตกใกล้กับท่าเรือสำหรับผู้โดยสาร"
+    }
+  ],
+  "sources": [
+    {
+      "title": "เรือเฟอร์รี่ไปเกาะพะงัน — ตารางเวลาและตั๋ว",
+      "url": "https://12go.asia/en/ferry/koh-phangan",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Lomprayah — เส้นทางและตารางเวลา",
+      "url": "https://www.lomprayah.com",
+      "publisher": "Lomprayah High Speed Ferries"
+    },
+    {
+      "title": "Seatran — เรือเฟอร์รี่รถยนต์จากดอนสัก",
+      "url": "https://www.seatranferry.com",
+      "publisher": "Seatran Ferry"
+    },
+    {
+      "title": "Raja Ferry Port",
+      "url": "https://www.rajaferryport.com/en",
+      "publisher": "Raja Ferry Port"
+    },
+    {
+      "title": "Songserm — ตารางเรือเฟอร์รี่เกาะพะงัน",
+      "url": "https://www.songserm.com/en",
+      "publisher": "Songserm Travel"
     }
   ]
 }

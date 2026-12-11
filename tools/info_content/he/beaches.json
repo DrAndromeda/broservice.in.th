@@ -149,14 +149,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/beaches-04.webp",
       "alt": "חוף Haad Rin בקו פננגן",
-      "caption": "Haad Rin — חוף המסיבות של האי בדרום-מזרח."
+      "caption": "Haad Rin — חוף המסיבות של האי בדרום-מזרח.",
+      "jpg": "../../../assets/images/topic-photos/webp/beaches-04.webp"
     },
     {
-      "src": "../../../assets/images/chaloklum-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/beaches-extra.webp",
       "alt": "מפרץ Chaloklum בצפון קו פננגן",
-      "caption": "Chaloklum בצפון — מים רדודים רגועים וקצב כפר דייגים."
+      "caption": "Chaloklum בצפון — מים רדודים רגועים וקצב כפר דייגים.",
+      "jpg": "../../../assets/images/topic-photos/webp/beaches-extra.webp"
     }
   ],
   "stats": [
@@ -203,21 +205,21 @@
     "קרם הגנה על קורל בטוח (אזורים של קורל)"
   ],
   "hero_image": {
-    "src": "../../assets/images/haad-rin-loc.webp",
-    "jpg": "../../assets/images/haad-rin-loc.jpg",
+    "src": "../../../assets/images/info-cards/beaches.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/beaches.jpg?v=20261211hub",
     "alt": "שاطע האד רין, קהה פנגאן",
     "caption": "האד רין — השاطע של המועדון; כoves שקטים נמצאים צפונה בقارب."
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/beaches-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/beaches-01.webp",
       "alt": "שاطע זן ב hoàng hôn, סריטנה, קהה פנגאן",
       "caption": "נאן ביץ' — חוג תופים בפריפר; צ游 בזווית מים גבוהה/בינונית."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/beaches-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/beaches-02.webp",
       "alt": "מלבו ביץ' — מים רכים, צ'לוקלום, קה פנגאן",
       "caption": "צ'לוקלום/מלבו — מים רכים ומאושרים לילדות."
     },
@@ -226,6 +228,28 @@
       "jpg": "../../assets/images/baan-tai-loc.jpg",
       "alt": "בנ טאי ביץ' בזריחה, קה פנגאן",
       "caption": "בנ טאי — ההליכה הארוכה בזריחה לאורך החוף הדרומי."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

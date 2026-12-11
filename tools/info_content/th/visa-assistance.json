@@ -161,14 +161,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-04.webp",
       "alt": "พื้นที่ท่าเรือท้องศาลา เกาะพะงัน",
-      "caption": "ท้องศาลา — วางแผนเยือนตรวจคนเข้าเมืองและธนาคารรอบเช้าวันธรรมดา"
+      "caption": "ท้องศาลา — วางแผนเยือนตรวจคนเข้าเมืองและธนาคารรอบเช้าวันธรรมดา",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-04.webp"
     },
     {
-      "src": "../../../assets/images/phone-repair.webp",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-05.webp",
       "alt": "นักเดินทางจัดเอกสารและสำเนาพาสปอร์ต",
-      "caption": "ถ่ายภาพตราประทับและใบเสร็จทุกใบ — สำเนาดิจิทัลประหยัดทริปล่ม"
+      "caption": "ถ่ายภาพตราประทับและใบเสร็จทุกใบ — สำเนาดิจิทัลประหยัดทริปล่ม",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-05.webp"
     }
   ],
   "stats": [
@@ -215,29 +217,51 @@
     "ถ่ายภาพใบเสร็จ + บันทึกวันที่ในสมุดบันทึกถัดไป"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/visa-assistance.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/visa-assistance.jpg?v=20261211hub",
     "alt": "ท้องศาลา ใกล้สำนักงานตรวจคนเข้าเมืองเกาะพงัน ท้องศาลา",
     "caption": "ท้องศาลา — สำนักงานตรวจคนเข้าเมืองที่ 13/47 หมู่ 2 (โทร 077-377-947 ก่อน)"
   },
   "gallery": [
     {
-      "src": "../../assets/images/phone-repair.webp",
-      "jpg": "../../assets/images/phone-repair.jpg",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-01.webp",
       "alt": "ร้านซ่อมโทรศัพท์และร้านพิมพ์ เกาะพงัน",
       "caption": "ร้านพิมพ์ท้องศาลา — สำเนาเอกสารเร็วโดยกรมตรวจคนเข้าเมือง"
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-02.webp",
       "alt": "หมู่บ้านสรีธนู เกาะพะงัน",
       "caption": "สรีธนู — สำเนาเอกสารก่อนเดินทางไปกรมตรวจคนเข้าเมือง"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-03.webp",
       "alt": "ชโลคลุ่ม หมู่บ้าน ชายฝั่งเหนือเกาะพะงัน",
       "caption": "ชัลโลคลุ่ม — วางแผนใช้เวลาครึ่งวันสำหรับการไปเยี่ยมกรมตรวจคนเข้าเมือง"
+    }
+  ],
+  "sources": [
+    {
+      "title": "สำนักงานตรวจคนเข้าเมือง — กฎวีซ่าและการต่ออายุ",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    },
+    {
+      "title": "พอร์ทัล Thailand e-Visa",
+      "url": "https://www.thaievisa.go.th",
+      "publisher": "Thailand e-Visa (Ministry of Foreign Affairs)"
+    },
+    {
+      "title": "กระทรวงการต่างประเทศ — ข้อมูลวีซ่า",
+      "url": "https://www.mfa.go.th",
+      "publisher": "Ministry of Foreign Affairs, Thailand"
+    },
+    {
+      "title": "Phanganist — คู่มือวีซ่าเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
     }
   ]
 }

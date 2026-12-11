@@ -161,14 +161,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/ferries-04.webp",
       "alt": "Район пирса Тхонгсала на Ко Пангане",
-      "caption": "Тхонгсала — главный пирс прибытия материковых паромов и паромов с Самуи."
+      "caption": "Тхонгсала — главный пирс прибытия материковых паромов и паромов с Самуи.",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-04.webp"
     },
     {
-      "src": "../../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/ferries-05.webp",
       "alt": "Скоростные катера у пирса Хаадрин на Ко Пангане",
-      "caption": "Скоростные катера Хаадрина ходят главным образом в неделю Full Moon и для трансферов в курорты."
+      "caption": "Скоростные катера Хаадрина ходят главным образом в неделю Full Moon и для трансферов в курорты.",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-05.webp"
     }
   ],
   "last_checked": "2026-12-09",
@@ -216,29 +218,56 @@
     "Стоимость такси/трансфера согласована до того, как автомобиль поедет"
   ],
   "hero_image": {
-    "src": "../../assets/images/haad-rin-loc.webp",
-    "jpg": "../../assets/images/haad-rin-loc.jpg",
+    "src": "../../../assets/images/info-cards/ferries.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/ferries.jpg?v=20261211hub",
     "alt": "Скоростные лодки рядом с пристанью Хад Рин на острове Пханган",
     "caption": "Хад Рин Квин совершает регулярные рейсы ежедневно на Самуй (ферries от 199 ТХБ)"
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/ferries-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-01.webp",
       "alt": "Область пристани Тонг Сала на острове Пханган",
       "caption": "Тонг Сала — основной причал прибытия для маршрутов на материк и остров Самуй."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/ferries-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-02.webp",
       "alt": "Бухта Чалоклум на северном побережье КоПханган",
       "caption": "Чалоклум — здесь отправляются лодки в Бутылочный пляж."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/ferries-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/ferries-03.webp",
       "alt": "Бан Тай, побережье острова Пханган",
       "caption": "Бан Тай — закатное побережье рядом с пассажирскими причалами."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Паромы на Ко Панган — расписание и билеты",
+      "url": "https://12go.asia/en/ferry/koh-phangan",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Lomprayah — маршруты и расписание",
+      "url": "https://www.lomprayah.com",
+      "publisher": "Lomprayah High Speed Ferries"
+    },
+    {
+      "title": "Seatran — автомобильный паром с Don Sak",
+      "url": "https://www.seatranferry.com",
+      "publisher": "Seatran Ferry"
+    },
+    {
+      "title": "Raja Ferry Port",
+      "url": "https://www.rajaferryport.com/en",
+      "publisher": "Raja Ferry Port"
+    },
+    {
+      "title": "Songserm — расписание паромов на Ко Панган",
+      "url": "https://www.songserm.com/en",
+      "publisher": "Songserm Travel"
     }
   ]
 }

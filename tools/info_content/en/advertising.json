@@ -157,9 +157,10 @@
   ],
   "images": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
+      "src": "../../assets/images/topic-photos/webp/advertising-extra.webp",
       "alt": "Street in Thong Sala, Koh Phangan",
-      "caption": "Thong Sala around the pier and main junction carries the heaviest foot traffic for local businesses."
+      "caption": "Thong Sala around the pier and main junction carries the heaviest foot traffic for local businesses.",
+      "jpg": "../../assets/images/topic-photos/webp/advertising-extra.webp"
     },
     {
       "src": "../../assets/images/haad-rin-loc.webp",
@@ -211,8 +212,8 @@
     "Cards restocked weekly (peak)"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../assets/images/info-cards/advertising.webp?v=20261211uniq1",
+    "jpg": "../../assets/images/info-cards/advertising.jpg?v=20261211uniq1",
     "alt": "Thong Sala walking street businesses, Koh Phangan",
     "caption": "Walking-street Saturday — where island businesses get found face to face."
   },
@@ -234,6 +235,28 @@
       "jpg": "../../assets/images/chaloklum-loc.jpg",
       "alt": "Chaloklum village businesses, Koh Phangan",
       "caption": "Village businesses — neighbour trust beats ads."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — Koh Phangan guides & listings",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Koh Phangan places — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — island travel & transport",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Immigration Bureau of Thailand",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

@@ -143,9 +143,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/faq-04.webp",
       "alt": "Жизнь резидентов деревни Сритану Ко Панган",
-      "caption": "Сритану — где живёт большая часть долгосрочного сообщества острова."
+      "caption": "Сритану — где живёт большая часть долгосрочного сообщества острова.",
+      "jpg": "../../../assets/images/topic-photos/webp/faq-04.webp"
     }
   ],
   "stats": [
@@ -192,29 +193,51 @@
     "Договор + фотографии при въезде сохранены"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../../assets/images/info-cards/faq.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/faq.jpg?v=20261211hub",
     "alt": "Жизнь жителя на побережье Сритану, остров Ко Пханган",
     "caption": "Системы для длительного пребывания — скучные документы делают жизнь на острове возможной"
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/faq-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/faq-01.webp",
       "alt": "Банки и район иммиграции, Тонг Сала, Ко Пханган",
       "caption": "Район Тонг Сала — банки и иммиграция за один рейс."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/faq-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/faq-02.webp",
       "alt": "Жилые дома в Бан Тай, Ко Пханган",
       "caption": "Дома — договоры, счетчики и квитанции TM30 сохранены."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/faq-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/faq-03.webp",
       "alt": "Жизнь в деревне, Чалоклум, Ко Пханган",
       "caption": "Деревни — регистрация в клинике и школьные документы."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — гиды и каталоги Ко Пангана",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Места на Ко Пангане — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — транспорт на острове",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Иммиграционная служба Таиланда",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

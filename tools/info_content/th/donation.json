@@ -155,9 +155,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/chaloklum-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/donation-04.webp",
       "alt": "ชุมชนหมู่บ้านโฉลกหลำเกาะพะงัน",
-      "caption": "โฉลกหลำ — ชุมชนเกาะที่ดำเนินงานด้วยความสัมพันธ์ภาพร่วม"
+      "caption": "โฉลกหลำ — ชุมชนเกาะที่ดำเนินงานด้วยความสัมพันธ์ภาพร่วม",
+      "jpg": "../../../assets/images/topic-photos/webp/donation-04.webp"
     }
   ],
   "stats": [
@@ -203,29 +204,51 @@
     "ยินดีรับการแก้ไขทุกเมื่อ"
   ],
   "hero_image": {
-    "src": "../../assets/images/chaloklum-loc.webp",
-    "jpg": "../../assets/images/chaloklum-loc.jpg",
+    "src": "../../../assets/images/info-cards/donation.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/donation.jpg?v=20261211hub",
     "alt": "หมู่บ้านประมงชาโลคลุ่มกำลังทำงาน จังหวัดเกาะพงัน",
     "caption": "การตรวจสอบภาคสนามเริ่มต้นจากระดับหมู่บ้าน — สะพาน ลมพายุ รอบราคา"
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/donation-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/donation-01.webp",
       "alt": "สะพานท้องศาลาขณะทำรอบราคา จังหวัดเกาะพงัน",
       "caption": "การทำรอบราคาที่สะพานช่วยให้ค่าโดยสารเป็นธรรม"
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/donation-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/donation-02.webp",
       "alt": "ผู้อ่านและผู้เขียน Srithanu บนเกาะพงัน",
       "caption": "ความสนับสนุนจากผู้อ่านช่วยให้เกิดการแปลภาษาและการตรวจสอบ"
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/donation-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/donation-03.webp",
       "alt": "หาดริน ในสภาพอากาศที่เปลี่ยนไป บนเกาะพงัน",
       "caption": "การเดินสำรวจพายุยืนยันสิ่งที่ไกด์สัญญาไว้หลังจากลมสงบ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — คู่มือและรายชื่อเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "สถานที่บนเกาะพะงัน — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — การเดินทางบนเกาะ",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "สำนักงานตรวจคนเข้าเมือง",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

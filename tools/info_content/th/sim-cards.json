@@ -161,14 +161,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/phone-repair.webp",
+      "src": "../../../assets/images/topic-photos/webp/sim-extra.webp",
       "alt": "นักเดินทางตั้งซิมโทรศัพท์บนเกาะพะงัน",
-      "caption": "ลงทะเบียนซิมด้วยพาสปอร์ตและเก็บรหัสธนาคารบนบรรทัดที่เคลื่อนไหว"
+      "caption": "ลงทะเบียนซิมด้วยพาสปอร์ตและเก็บรหัสธนาคารบนบรรทัดที่เคลื่อนไหว",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-extra.webp"
     },
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/sim-cards-05.webp",
       "alt": "หมู่บ้านฝั่งตะวันตกเกาะพะงันพร้อมสัญญาณมือถือ",
-      "caption": "ทดสอบสัญญาณที่บ้านจริงของคุณ — สัญญาณต่างหมู่บ้าน"
+      "caption": "ทดสอบสัญญาณที่บ้านจริงของคุณ — สัญญาณต่างหมู่บ้าน",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-cards-05.webp"
     }
   ],
   "stats": [
@@ -215,29 +217,51 @@
     "แผนที่แบบออฟไลน์สำรองดาวน์โหลดไว้แล้ว"
   ],
   "hero_image": {
-    "src": "../../assets/images/phone-repair.webp",
-    "jpg": "../../assets/images/phone-repair.jpg",
+    "src": "../../../assets/images/info-cards/sim-cards.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/sim-cards.jpg?v=20261211hub",
     "alt": "เคาน์เตอร์ร้านขายโทรศัพท์ที่ท้องศาลา คูหาพังัน",
     "caption": "ร้านค้าท้องศาลา — ใช้หนังสือเดินทางและสแกนใบหน้าเปิดใช้งานภายในไม่กี่นาที"
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sim-cards-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-cards-01.webp",
       "alt": "หมู่บ้านสฤทธิ์นุ ที่มีอินเทอร์เน็ตไฟเบอร์ คูหาพังัน",
       "caption": "สฤทธิ์นุ — เฟิร์บและ 5G ครอบคลุมชายหาดคาเฟ่"
     },
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sim-cards-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-cards-02.webp",
       "alt": "ท้องศาลา ตำบลเกาะพงัน",
       "caption": "ท้องศาลา — ร้านค้าผู้ให้บริการบริเวณใกล้ท่าเรือ"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sim-cards-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-cards-03.webp",
       "alt": "ชโลคลุ่ม หมู่บ้าน ชายฝั่งเหนือเกาะพะงัน",
       "caption": "ชลลุม — บริการครอบคลุมพื้นที่ในแผ่นดินแตกต่างกัน; ตรวจสอบสัญญาณที่บ้าน"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AIS — เว็บไซต์ทางการและซิมนักท่องเที่ยว",
+      "url": "https://www.ais.th",
+      "publisher": "AIS"
+    },
+    {
+      "title": "True — เว็บไซต์ทางการ",
+      "url": "https://www.true.th",
+      "publisher": "True"
+    },
+    {
+      "title": "dtac — เว็บไซต์ทางการ",
+      "url": "https://www.dtac.co.th",
+      "publisher": "dtac"
+    },
+    {
+      "title": "Phanganist — คู่มือปฏิบัติเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
     }
   ]
 }

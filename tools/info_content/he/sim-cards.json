@@ -161,14 +161,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/phone-repair.webp",
+      "src": "../../../assets/images/topic-photos/webp/sim-extra.webp",
       "alt": "מטייל מגדיר SIM בטלפון בקו פננגן",
-      "caption": "רשמו את ה-SIM עם הדרכון ושמרו קודי בנקאות בקו פעיל."
+      "caption": "רשמו את ה-SIM עם הדרכון ושמרו קודי בנקאות בקו פעיל.",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-extra.webp"
     },
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/sim-cards-05.webp",
       "alt": "כפר חוף מערבי בקו פננגן עם כיסוי סלולרי",
-      "caption": "בדקו אות בביתכם האמיתי — כיסוי משתנה מכפר לכפר."
+      "caption": "בדקו אות בביתכם האמיתי — כיסוי משתנה מכפר לכפר.",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-cards-05.webp"
     }
   ],
   "stats": [
@@ -215,29 +217,51 @@
     "מפות מקוונות מותאמות לلاונלי"
   ],
   "hero_image": {
-    "src": "../../assets/images/phone-repair.webp",
-    "jpg": "../../assets/images/phone-repair.jpg",
+    "src": "../../../assets/images/info-cards/sim-cards.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/sim-cards.jpg?v=20261211hub",
     "alt": "עמדת חנות טלפון בטונג סאלה, קה פנגאן",
     "caption": "חנויות מותג טונג סאלה — דרכון + סריקה פנימית מפעילה תוך דקות."
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sim-cards-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-cards-01.webp",
       "alt": "כפר סריטנוא עם אינטרנט אופטי, קה פנגאן",
       "caption": "סריטנהו — סיבים ו-5G מכסים את החוף הקפה."
     },
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sim-cards-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-cards-02.webp",
       "alt": "טונג סאלה, קוה פנגאן",
       "caption": "טונג סאלה — חנויות נושאות מסביב למש泊."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sim-cards-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-cards-03.webp",
       "alt": "הכפר צלקלום, побrzeże צפוני של קה פנגאן",
       "caption": "צ'לוקלום — שטח של גיבור משתנה בפנים; בדוק סัญן בבית."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AIS — האתר הרשמי ו-SIM לתיירים",
+      "url": "https://www.ais.th",
+      "publisher": "AIS"
+    },
+    {
+      "title": "True — האתר הרשמי",
+      "url": "https://www.true.th",
+      "publisher": "True"
+    },
+    {
+      "title": "dtac — האתר הרשמי",
+      "url": "https://www.dtac.co.th",
+      "publisher": "dtac"
+    },
+    {
+      "title": "Phanganist — מדריכים מעשיים לקו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
     }
   ]
 }

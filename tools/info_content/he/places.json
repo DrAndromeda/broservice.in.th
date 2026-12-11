@@ -183,9 +183,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/places-04.webp",
       "alt": "חוף Srithanu ואזור תצפית בקו פננגן",
-      "caption": "החוף המערבי ליד Srithanu — תצפית Phaeng מעל, חוף שקיעה מתחת."
+      "caption": "החוף המערבי ליד Srithanu — תצפית Phaeng מעל, חוף שקיעה מתחת.",
+      "jpg": "../../../assets/images/topic-photos/webp/places-04.webp"
     }
   ],
   "stats": [
@@ -232,29 +233,56 @@
     "לבוש 寺 + אזור שקט מוערכים"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../../assets/images/info-cards/places.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/places.jpg?v=20261211hub",
     "alt": "נקודת תצפית פהנג מעל סריטנה, קה פנגאן",
     "caption": "נקודת תצפית פהנג — התרת ההליכה קצרה, תצפית על פני האiland."
   },
   "gallery": [
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/places-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/places-01.webp",
       "alt": "חוף צ'לוקלום מהชายת הצפונית, קה פנגאן",
       "caption": "חוף צ'לוקלום — טרפסים של טemplo הסיני מעל החוף."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/places-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/places-02.webp",
       "alt": "דרך הרים בנטאי לכיוון וואט כاو תאם, קוה פנגאן",
       "caption": "וואט כאו תאם (הר בנטאי) — נקודת תצפית בלבד משנת 2024."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/places-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/places-03.webp",
       "alt": "תצפית מהניצוץ של האד רין, קוה פנגאן",
       "caption": "ניצוץ דרום-מזרח — צד השמש של האiland."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    },
+    {
+      "title": "הפארקים הלאומיים של תאילנד — אזור תאן סאדט",
+      "url": "https://www.thainationalparks.com",
+      "publisher": "Thailand National Parks"
     }
   ]
 }

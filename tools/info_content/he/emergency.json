@@ -163,9 +163,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/emergency-04.webp",
       "alt": "אזור בית החולים של Thong Sala בקו פננגן",
-      "caption": "Thong Sala — בית חולים, תחנת משטרה ועיירת השירותים המרכזית."
+      "caption": "Thong Sala — בית חולים, תחנת משטרה ועיירת השירותים המרכזית.",
+      "jpg": "../../../assets/images/topic-photos/webp/emergency-04.webp"
     }
   ],
   "stats": [
@@ -212,29 +213,51 @@
     "טלגרם של ברוסרוויס שמור (@BroService_kpg_bot)"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/emergency.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/emergency.jpg?v=20261211hub",
     "alt": "טונג סאלה, עיר ותחנת מחלות, קהה פנגאן",
     "caption": "טונג סאלה — קבוצת מחלות ומרפאות על האי נמצאת כאן."
   },
   "gallery": [
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/emergency-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/emergency-01.webp",
       "alt": "דרך החוף של באן טאי, קה פנגאן",
       "caption": "בנטאי — בית חולים בינלאומי פנגאן (פרטי 24 שעות, בדמס)."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/emergency-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/emergency-02.webp",
       "alt": "שרטון רין בלילה, קה פנגאן",
       "caption": "שרטון רין — מחלקת טיפול חירום 24 שעות מכסה לילות ירח מלא."
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/emergency-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/emergency-03.webp",
       "alt": "סריטאןו, כפר חוף המערב, קה פנגאן",
       "caption": "סריטאןו — מחלקות בתי חולים בקפר; מקרים חלשים נשלחים לטונג סאלה/סמי."
+    }
+  ],
+  "sources": [
+    {
+      "title": "בתי חולים בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/hospitals+Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "Phanganist — מידע חירום ומעשי",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "לשכת ההגירה — אנשי קשר",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    },
+    {
+      "title": "קו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
     }
   ]
 }

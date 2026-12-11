@@ -140,9 +140,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/services-04.webp",
       "alt": "עיירת השירותים Thong Sala בקו פננגן",
-      "caption": "Thong Sala — צוותים, סדנאות ומרכז תיאום."
+      "caption": "Thong Sala — צוותים, סדנאות ומרכז תיאום.",
+      "jpg": "../../../assets/images/topic-photos/webp/services-04.webp"
     }
   ],
   "stats": [
@@ -189,8 +190,8 @@
     "מבקשים תמונות לפני / אחרי"
   ],
   "hero_image": {
-    "src": "../../assets/images/handyman.webp",
-    "jpg": "../../assets/images/handyman.jpg",
+    "src": "../../../assets/images/info-cards/services.webp?v=20261211uniq1",
+    "jpg": "../../../assets/images/info-cards/services.jpg?v=20261211uniq1",
     "alt": "טכנאי חכם בعمل עלเกาะ קוף פנגאן",
     "caption": "טכנאי ותקלות — תמצית צילום בטלגרם, טיפול בזיהוי ביום-אותו לפגמים חירומים."
   },
@@ -208,10 +209,32 @@
       "caption": "שירות מזגן — רישום לפני עונת החום; תקלות בהסברים ראשונים."
     },
     {
-      "src": "../../assets/images/bike-service.webp",
-      "jpg": "../../assets/images/bike-service.jpg",
+      "src": "../../../assets/images/topic-photos/webp/services-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/services-03.webp",
       "alt": "שירות סקוטר עלเกาะ פנגאן",
       "caption": "שירות אופניים — גומי,煞車, חשמל בקצב חודשי."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

@@ -141,9 +141,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/investments-04.webp",
       "alt": "พื้นที่ทรัพย์สินศรีธนู เกาะพะงัน",
-      "caption": "ทรัพย์สินฝั่งตะวันตก — ที่ที่ความต้องการเช่าตลอดปีอาศัยอยู่จริง"
+      "caption": "ทรัพย์สินฝั่งตะวันตก — ที่ที่ความต้องการเช่าตลอดปีอาศัยอยู่จริง",
+      "jpg": "../../../assets/images/topic-photos/webp/investments-04.webp"
     }
   ],
   "stats": [
@@ -190,29 +191,51 @@
     "ทนายความได้รับการจ้างตั้งแต่เนิ่น ๆ"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../../assets/images/info-cards/investments.webp?v=20261211uniq1",
+    "jpg": "../../../assets/images/info-cards/investments.jpg?v=20261211uniq1",
     "alt": "บ้านพักเช่าริมชายฝั่งทางตะวันตกเหนือบริเวณ Srithanu, เกาะพงัน",
     "caption": "ทรัพย์สินเช่าระยะยาว — คุณภาพการบริหารจัดการเป็นสิ่งที่กำหนดรายได้"
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/investments-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/investments-01.webp",
       "alt": "ร้านค้าและบริการด้านการท่องเที่ยวในท้องศาลา, เกาะพงัน",
       "caption": "ความเป็นมิตรของเมือง — ช่วงฤดูกาลที่มีผู้คนพลุกพล่าน ระบบโลจิสติกส์ตลอดทั้งปี"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/investments-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/investments-02.webp",
       "alt": "บ้านเช่าสำหรับครอบครัวริมฝั่งเหนือ จังหวัดชัลอกลูม เกาะพงัน",
       "caption": "หมู่บ้านเช่าสำหรับครอบครัว — ความต้องการของผู้อยู่อาศัยที่มากกว่าช่วงเทศกาลปาร์ตี้"
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/investments-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/investments-03.webp",
       "alt": "สถานบริการด้านสุขภาพ บ้านท้าย เกาะพงัน",
       "caption": "บริการด้านสุขภาพ — ผู้อยู่อาศัยและผู้มาเยือน ตลอดทั้งปี"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — คู่มือและรายชื่อเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "สถานที่บนเกาะพะงัน — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — การเดินทางบนเกาะ",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "สำนักงานตรวจคนเข้าเมือง",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

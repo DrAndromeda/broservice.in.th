@@ -1,225 +1,248 @@
 {
- "title": "Currency Exchange & Crypto on Koh Phangan — BroService",
- "description": "Where to exchange money on Koh Phangan in 2027: banks, exchange booths, ATMs, Wise and crypto cash-out, with fees, hours and safety tips.",
- "h1": "Currency Exchange & Crypto on Koh Phangan",
- "direct_answer": [
-  "On Koh Phangan you exchange cash at bank branches in Thong Sala, licensed exchange booths, and ATMs. Thai baht (THB) is used everywhere; US dollars and euros are widely exchanged, other currencies less so. For large amounts compare the booth rate with the ATM rate after fees, and keep the exchange receipt.",
-  "Crypto can be cashed out through Thai exchanges or peer-to-peer desks, but same-day cash for large sums is unreliable on the island — plan ahead and never hand over cash before confirming the transfer."
- ],
- "sections": [
-  {
-   "h2": "Banks, booths and ATMs",
-   "paras": [
-    "Thong Sala is the island's financial centre. Bank branches (Bangkok Bank, Kasikornbank, SCB, Krungsri, CIMB Thai) cluster around the pier and the main junction, and most open Monday to Friday roughly 8:30–15:30, some with Saturday morning hours. Bring your passport for any transaction above a small daily amount, and note that exchange counters inside branches usually close earlier than the branch itself.",
-    "Licensed exchange booths operate in Thong Sala, Haad Rin and near the bigger piers. They typically offer better rates on USD, EUR and GBP than a bank counter for walk-in cash, but rates change daily and weekend booths may be closed. Unlicensed money changers at markets exist — avoid them for anything beyond a few hundred baht, because counterfeit notes and short-changing are real risks.",
-    "ATMs (Kasikorn green, Bangkok Bank blue, SCB purple, Krungsri yellow) are spread across every village. Foreign-card withdrawals usually cost a flat fee of about 220 THB plus your home bank's fee, and most machines limit a single withdrawal to 20,000–30,000 THB. Declining conversion at the ATM screen — choosing to be charged in your home currency by your own bank — is usually cheaper than accepting the ATM's rate."
-   ],
-   "h3s": [
-    {
-     "h3": "Which currency to bring",
-     "paras": [
-      "Bring USD or EUR in clean, undamaged notes; large denominations (50s and 100s) generally get the best rate. British pounds are accepted in Thong Sala and Haad Rin. Australian dollars, Singapore dollars and Malaysian ringgit are sometimes taken, but with worse rates. Russian rubles, hryvnias and most other currencies cannot be exchanged on the island at any booth — convert before you arrive or rely on cards and ATMs.",
-      "Keep small baht cash for songthaews, ferries, markets and beach bars: many of them do not accept cards, and the nearest ATM may be a ride away."
-     ]
-    }
-   ]
-  },
-  {
-   "h2": "Cards, transfers and crypto",
-   "paras": [
-    "Visa and Mastercard are accepted at supermarkets (Big C, Makro, Lotus's), larger restaurants, hotels and rental offices. Contactless limits are modest, chip-and-PIN works everywhere, and 3D Secure may fail with online-banking cards — carry a physical backup card and some cash at all times.",
-    "For transfers from abroad, Wise (formerly TransferWise) to a Thai bank account is usually the cheapest and fastest reliable route; funds typically land the same or next business day. If you are paid remotely, receive salary into a Thai account opened with a work permit or a long-stay visa, and keep a simple record of source and purpose for the bank.",
-    "Cryptocurrency on Koh Phangan: Thai residents cash out via regulated Thai exchanges (Bitkub, Orbix (formerly Satang Pro)) after full KYC. Visitors can sometimes use peer-to-peer platforms or island desks, but liquidity is thin, spreads are wide, and there is no consumer protection if a counterparty disappears. Never pay a peer-to-peer buyer in advance, meet in a public place, and confirm cleared funds before releasing anything. For rent and services, baht remains the practical currency; BroService can help you plan a safe cash-out route for a specific amount and date."
-   ],
-   "h3s": [
-    {
-     "h3": "Safety checklist for cash handling",
-     "bullets": [
-      "Count cash at the counter before leaving; ask for a receipt (you may need it for a same-day dispute).",
-      "Refuse torn or marked notes for your own spending — shops can refuse them back.",
-      "Use ATMs attached to banks or inside supermarkets, preferably in daylight.",
-      "Split cash between bag and room safe; carry no more than a day's budget on the scooter.",
-      "Never exchange large sums from an unlicensed changer or a stranger offering a 'better rate'."
-     ],
-     "paras": []
-    }
-   ]
-  },
-  {
-   "h2": "Rates, fees and timing",
-   "paras": [
-    "The 'rate' you see is only half the cost. A booth may quote a strong headline rate but add a service fee; an ATM may show a poor conversion rate on top of the 220 THB fee. For amounts under about 5,000 THB the difference is small — convenience wins. For 20,000 THB and above, spend two minutes comparing: booth quote, bank counter quote, and your ATM's all-in cost.",
-    "Rates follow global markets with a daily lag of a few satang; Thai public holidays can freeze booth rates while ATMs keep working. If you are moving a large sum, exchange during bank hours on a weekday when both booths and branches can verify notes, and photograph the receipt.",
-    "If you run a business and need baht monthly, open a Thai account early, keep tidy paperwork, and use transfers rather than suitcases of cash — customs declarations apply above 20,000 USD equivalent — check current Thai Customs rules before carrying large cash sums, and unexplained cash attracts questions at Thai banks."
-   ]
-  },
-  {
-   "h2": "Practical scenarios",
-   "paras": [
-    "Short stay, card-based: bring one Visa/Mastercard, withdraw 10,000–20,000 THB once on arrival for cash-only expenses, and use contactless elsewhere.",
-    "Long stay or remote work: open a Thai account, receive salary via Wise, keep a local ATM card for daily spending, and use a foreign card only for big purchases where the exchange cost is proportionally smaller.",
-    "Selling a vehicle, villa deposit, or paying a large invoice: agree payment by bank transfer in writing, confirm receipt before handing over keys or documents, and avoid same-day crypto-to-cash deals for five-figure sums."
-   ]
-  },
-  {
-   "h2": "When to ask BroService",
-   "paras": [
-    "BroService helps with payment planning for property, vehicle and long-stay arrangements: which channel is cheapest for your amount, how to document a transfer, and how to avoid the common traps — ATM conversion fees, weak booth rates on exotic currencies, and unsafe peer-to-peer cash deals.",
-    "Message us on Telegram with the amount, currency and deadline; we will outline the practical route locals actually use, and flag anything that needs a bank visit in person."
-   ]
-  }
- ],
- "table": {
-  "caption": "Where to get baht on Koh Phangan — quick comparison",
-  "head": [
-   "Channel",
-   "Best for",
-   "Typical cost",
-   "Notes"
+  "title": "Currency Exchange & Crypto on Koh Phangan — BroService",
+  "description": "Where to exchange money on Koh Phangan in 2027: banks, exchange booths, ATMs, Wise and crypto cash-out, with fees, hours and safety tips.",
+  "h1": "Currency Exchange & Crypto on Koh Phangan",
+  "direct_answer": [
+    "On Koh Phangan you exchange cash at bank branches in Thong Sala, licensed exchange booths, and ATMs. Thai baht (THB) is used everywhere; US dollars and euros are widely exchanged, other currencies less so. For large amounts compare the booth rate with the ATM rate after fees, and keep the exchange receipt.",
+    "Crypto can be cashed out through Thai exchanges or peer-to-peer desks, but same-day cash for large sums is unreliable on the island — plan ahead and never hand over cash before confirming the transfer."
   ],
-  "rows": [
-   [
-    "Licensed booth",
-    "USD/EUR/GBP cash",
-    "Spread vs mid-market; no flat fee",
-    "Best rates on weekdays; keep receipt"
-   ],
-   [
-    "Bank branch",
-    "Large/exotic amounts",
-    "Official rate; passport required",
-    "Weekday hours; verify notes in person"
-   ],
-   [
-    "ATM (foreign card)",
-    "Any currency account",
-    "~220 THB fee (checked Dec 2026) + home-bank fee",
-    "Decline ATM conversion for better rate"
-   ],
-   [
-    "Wise → Thai bank",
-    "Salary / regular transfers",
-    "Low % fee, near mid-market rate",
-    "Same/next business day"
-   ],
-   [
-    "Crypto cash-out",
-    "USDT/BTC holders",
-    "Wide spreads on island P2P",
-    "Use regulated exchanges; meet safely"
-   ]
+  "sections": [
+    {
+      "h2": "Banks, booths and ATMs",
+      "paras": [
+        "Thong Sala is the island's financial centre. Bank branches (Bangkok Bank, Kasikornbank, SCB, Krungsri, CIMB Thai) cluster around the pier and the main junction, and most open Monday to Friday roughly 8:30–15:30, some with Saturday morning hours. Bring your passport for any transaction above a small daily amount, and note that exchange counters inside branches usually close earlier than the branch itself.",
+        "Licensed exchange booths operate in Thong Sala, Haad Rin and near the bigger piers. They typically offer better rates on USD, EUR and GBP than a bank counter for walk-in cash, but rates change daily and weekend booths may be closed. Unlicensed money changers at markets exist — avoid them for anything beyond a few hundred baht, because counterfeit notes and short-changing are real risks.",
+        "ATMs (Kasikorn green, Bangkok Bank blue, SCB purple, Krungsri yellow) are spread across every village. Foreign-card withdrawals usually cost a flat fee of about 220 THB plus your home bank's fee, and most machines limit a single withdrawal to 20,000–30,000 THB. Declining conversion at the ATM screen — choosing to be charged in your home currency by your own bank — is usually cheaper than accepting the ATM's rate."
+      ],
+      "h3s": [
+        {
+          "h3": "Which currency to bring",
+          "paras": [
+            "Bring USD or EUR in clean, undamaged notes; large denominations (50s and 100s) generally get the best rate. British pounds are accepted in Thong Sala and Haad Rin. Australian dollars, Singapore dollars and Malaysian ringgit are sometimes taken, but with worse rates. Russian rubles, hryvnias and most other currencies cannot be exchanged on the island at any booth — convert before you arrive or rely on cards and ATMs.",
+            "Keep small baht cash for songthaews, ferries, markets and beach bars: many of them do not accept cards, and the nearest ATM may be a ride away."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Cards, transfers and crypto",
+      "paras": [
+        "Visa and Mastercard are accepted at supermarkets (Big C, Makro, Lotus's), larger restaurants, hotels and rental offices. Contactless limits are modest, chip-and-PIN works everywhere, and 3D Secure may fail with online-banking cards — carry a physical backup card and some cash at all times.",
+        "For transfers from abroad, Wise (formerly TransferWise) to a Thai bank account is usually the cheapest and fastest reliable route; funds typically land the same or next business day. If you are paid remotely, receive salary into a Thai account opened with a work permit or a long-stay visa, and keep a simple record of source and purpose for the bank.",
+        "Cryptocurrency on Koh Phangan: Thai residents cash out via regulated Thai exchanges (Bitkub, Orbix (formerly Satang Pro)) after full KYC. Visitors can sometimes use peer-to-peer platforms or island desks, but liquidity is thin, spreads are wide, and there is no consumer protection if a counterparty disappears. Never pay a peer-to-peer buyer in advance, meet in a public place, and confirm cleared funds before releasing anything. For rent and services, baht remains the practical currency; BroService can help you plan a safe cash-out route for a specific amount and date."
+      ],
+      "h3s": [
+        {
+          "h3": "Safety checklist for cash handling",
+          "bullets": [
+            "Count cash at the counter before leaving; ask for a receipt (you may need it for a same-day dispute).",
+            "Refuse torn or marked notes for your own spending — shops can refuse them back.",
+            "Use ATMs attached to banks or inside supermarkets, preferably in daylight.",
+            "Split cash between bag and room safe; carry no more than a day's budget on the scooter.",
+            "Never exchange large sums from an unlicensed changer or a stranger offering a 'better rate'."
+          ],
+          "paras": []
+        }
+      ]
+    },
+    {
+      "h2": "Rates, fees and timing",
+      "paras": [
+        "The 'rate' you see is only half the cost. A booth may quote a strong headline rate but add a service fee; an ATM may show a poor conversion rate on top of the 220 THB fee. For amounts under about 5,000 THB the difference is small — convenience wins. For 20,000 THB and above, spend two minutes comparing: booth quote, bank counter quote, and your ATM's all-in cost.",
+        "Rates follow global markets with a daily lag of a few satang; Thai public holidays can freeze booth rates while ATMs keep working. If you are moving a large sum, exchange during bank hours on a weekday when both booths and branches can verify notes, and photograph the receipt.",
+        "If you run a business and need baht monthly, open a Thai account early, keep tidy paperwork, and use transfers rather than suitcases of cash — customs declarations apply above 20,000 USD equivalent — check current Thai Customs rules before carrying large cash sums, and unexplained cash attracts questions at Thai banks."
+      ]
+    },
+    {
+      "h2": "Practical scenarios",
+      "paras": [
+        "Short stay, card-based: bring one Visa/Mastercard, withdraw 10,000–20,000 THB once on arrival for cash-only expenses, and use contactless elsewhere.",
+        "Long stay or remote work: open a Thai account, receive salary via Wise, keep a local ATM card for daily spending, and use a foreign card only for big purchases where the exchange cost is proportionally smaller.",
+        "Selling a vehicle, villa deposit, or paying a large invoice: agree payment by bank transfer in writing, confirm receipt before handing over keys or documents, and avoid same-day crypto-to-cash deals for five-figure sums."
+      ]
+    },
+    {
+      "h2": "When to ask BroService",
+      "paras": [
+        "BroService helps with payment planning for property, vehicle and long-stay arrangements: which channel is cheapest for your amount, how to document a transfer, and how to avoid the common traps — ATM conversion fees, weak booth rates on exotic currencies, and unsafe peer-to-peer cash deals.",
+        "Message us on Telegram with the amount, currency and deadline; we will outline the practical route locals actually use, and flag anything that needs a bank visit in person."
+      ]
+    }
+  ],
+  "table": {
+    "caption": "Where to get baht on Koh Phangan — quick comparison",
+    "head": [
+      "Channel",
+      "Best for",
+      "Typical cost",
+      "Notes"
+    ],
+    "rows": [
+      [
+        "Licensed booth",
+        "USD/EUR/GBP cash",
+        "Spread vs mid-market; no flat fee",
+        "Best rates on weekdays; keep receipt"
+      ],
+      [
+        "Bank branch",
+        "Large/exotic amounts",
+        "Official rate; passport required",
+        "Weekday hours; verify notes in person"
+      ],
+      [
+        "ATM (foreign card)",
+        "Any currency account",
+        "~220 THB fee (checked Dec 2026) + home-bank fee",
+        "Decline ATM conversion for better rate"
+      ],
+      [
+        "Wise → Thai bank",
+        "Salary / regular transfers",
+        "Low % fee, near mid-market rate",
+        "Same/next business day"
+      ],
+      [
+        "Crypto cash-out",
+        "USDT/BTC holders",
+        "Wide spreads on island P2P",
+        "Use regulated exchanges; meet safely"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Can I exchange Russian rubles or hryvnias on Koh Phangan?",
+      "a": "No booth on the island exchanges RUB or UAH. Convert to USD or EUR before arrival, or withdraw baht from an ATM with a foreign card."
+    },
+    {
+      "q": "What is the ATM fee for foreign cards in Thailand?",
+      "a": "Most ATMs charge a flat 220 THB per withdrawal (the standard Thai foreign-card ATM fee, checked Dec 2026 — banks can revise it; confirm at the machine) plus your home bank's fee. Always decline the ATM's currency conversion offer and let your own bank convert."
+    },
+    {
+      "q": "Where are the best exchange rates?",
+      "a": "Licensed booths in Thong Sala usually beat bank counters for USD/EUR/GBP cash. Compare the all-in cost for amounts over 20,000 THB; for small sums convenience matters more."
+    },
+    {
+      "q": "Can I pay for rent or services with crypto?",
+      "a": "Most landlords and services require baht by transfer or cash. Crypto cash-out on the island is possible but slow and risky for large sums — plan ahead via a regulated Thai exchange."
+    },
+    {
+      "q": "Do I need a receipt when exchanging cash?",
+      "a": "Yes — keep it. It proves the rate and amount if there is a dispute, and some banks ask for it when you deposit a large cash sum."
+    }
+  ],
+  "related": [
+    {
+      "href": "../money-exchange/",
+      "label": "Money, ATMs & fees — full guide"
+    },
+    {
+      "href": "../sim-cards/",
+      "label": "SIM cards & mobile banking on the island"
+    },
+    {
+      "href": "../housing-rental/",
+      "label": "Paying rent: deposits, transfers and receipts"
+    }
+  ],
+  "images": [
+    {
+      "src": "../../assets/images/topic-photos/webp/currency-exchange-04.webp",
+      "alt": "Thong Sala street on Koh Phangan",
+      "caption": "Thong Sala — banks and exchange booths cluster around the pier and main junction.",
+      "jpg": "../../assets/images/topic-photos/webp/currency-exchange-04.webp"
+    }
+  ],
+  "stats": [
+    {
+      "v": "~220 THB",
+      "k": "ATM fee per foreign-card withdrawal (checked Dec 2026) + home-bank fee"
+    },
+    {
+      "v": "Decline DCC",
+      "k": "Always decline ATM ‘conversion’ — your bank rate beats the machine's"
+    },
+    {
+      "v": "USD/EUR best",
+      "k": "Booth rates strongest on USD, EUR, GBP cash; other currencies weaker"
+    },
+    {
+      "v": "Keep receipts",
+      "k": "Exchange + ATM receipts settle disputes and support tax records"
+    }
+  ],
+  "steps": [
+    {
+      "t": "Bring USD/EUR cash",
+      "d": "Booths in Thong Sala/Haad Rin exchange major currencies cash-in-hand."
+    },
+    {
+      "t": "Compare booth vs ATM",
+      "d": "For large amounts compare the booth rate with the ATM all-in cost (fee + rate)."
+    },
+    {
+      "t": "Decline conversion",
+      "d": "At ATMs choose ‘pay in THB, no conversion’ for the better rate."
+    },
+    {
+      "t": "Keep baht buffer",
+      "d": "Markets, songthaews and landlords run on cash; 7-Eleven top-ups only for SIM credit."
+    }
+  ],
+  "checklist": [
+    "USD/EUR/GBP cash for booths",
+    "Passport for bank-branch exchange",
+    "Receipt kept for every exchange",
+    "ATM: decline conversion, expect ~220 THB fee",
+    "Wise → Thai bank for salary/large transfers"
+  ],
+  "hero_image": {
+    "src": "../../assets/images/info-cards/currency-exchange.webp?v=20261211hub",
+    "jpg": "../../assets/images/info-cards/currency-exchange.jpg?v=20261211hub",
+    "alt": "Thong Sala street with banks and exchange booths, Koh Phangan",
+    "caption": "Thong Sala bank row — booths, branches and ATMs in one walk."
+  },
+  "gallery": [
+    {
+      "src": "../../assets/images/topic-photos/webp/currency-exchange-01.webp",
+      "jpg": "../../assets/images/topic-photos/webp/currency-exchange-01.webp",
+      "alt": "Haad Rin walking street, Koh Phangan",
+      "caption": "Haad Rin — booths and ATMs near the pier road."
+    },
+    {
+      "src": "../../assets/images/topic-photos/webp/currency-exchange-02.webp",
+      "jpg": "../../assets/images/topic-photos/webp/currency-exchange-02.webp",
+      "alt": "Srithanu village centre, Koh Phangan",
+      "caption": "Srithanu — fewer booths; plan cash before sunset."
+    },
+    {
+      "src": "../../assets/images/topic-photos/webp/currency-exchange-03.webp",
+      "jpg": "../../assets/images/topic-photos/webp/currency-exchange-03.webp",
+      "alt": "Chaloklum village, north coast Koh Phangan",
+      "caption": "Chaloklum — village minimarts and ATMs cover basics."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bank of Thailand — official FX reference rates",
+      "url": "https://www.bot.or.th",
+      "publisher": "Bank of Thailand"
+    },
+    {
+      "title": "XE Currency Converter",
+      "url": "https://www.xe.com",
+      "publisher": "XE Currency"
+    },
+    {
+      "title": "Wise — international money transfers",
+      "url": "https://www.wise.com",
+      "publisher": "Wise"
+    },
+    {
+      "title": "Phanganist — Koh Phangan money & practical info",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    }
   ]
- },
- "faq": [
-  {
-   "q": "Can I exchange Russian rubles or hryvnias on Koh Phangan?",
-   "a": "No booth on the island exchanges RUB or UAH. Convert to USD or EUR before arrival, or withdraw baht from an ATM with a foreign card."
-  },
-  {
-   "q": "What is the ATM fee for foreign cards in Thailand?",
-   "a": "Most ATMs charge a flat 220 THB per withdrawal (the standard Thai foreign-card ATM fee, checked Dec 2026 — banks can revise it; confirm at the machine) plus your home bank's fee. Always decline the ATM's currency conversion offer and let your own bank convert."
-  },
-  {
-   "q": "Where are the best exchange rates?",
-   "a": "Licensed booths in Thong Sala usually beat bank counters for USD/EUR/GBP cash. Compare the all-in cost for amounts over 20,000 THB; for small sums convenience matters more."
-  },
-  {
-   "q": "Can I pay for rent or services with crypto?",
-   "a": "Most landlords and services require baht by transfer or cash. Crypto cash-out on the island is possible but slow and risky for large sums — plan ahead via a regulated Thai exchange."
-  },
-  {
-   "q": "Do I need a receipt when exchanging cash?",
-   "a": "Yes — keep it. It proves the rate and amount if there is a dispute, and some banks ask for it when you deposit a large cash sum."
-  }
- ],
- "related": [
-  {
-   "href": "../money-exchange/",
-   "label": "Money, ATMs & fees — full guide"
-  },
-  {
-   "href": "../sim-cards/",
-   "label": "SIM cards & mobile banking on the island"
-  },
-  {
-   "href": "../housing-rental/",
-   "label": "Paying rent: deposits, transfers and receipts"
-  }
- ],
- "images": [
-  {
-   "src": "../../assets/images/thong-sala-loc.webp",
-   "alt": "Thong Sala street on Koh Phangan",
-   "caption": "Thong Sala — banks and exchange booths cluster around the pier and main junction."
-  }
- ],
- "stats": [
-  {
-   "v": "~220 THB",
-   "k": "ATM fee per foreign-card withdrawal (checked Dec 2026) + home-bank fee"
-  },
-  {
-   "v": "Decline DCC",
-   "k": "Always decline ATM ‘conversion’ — your bank rate beats the machine's"
-  },
-  {
-   "v": "USD/EUR best",
-   "k": "Booth rates strongest on USD, EUR, GBP cash; other currencies weaker"
-  },
-  {
-   "v": "Keep receipts",
-   "k": "Exchange + ATM receipts settle disputes and support tax records"
-  }
- ],
- "steps": [
-  {
-   "t": "Bring USD/EUR cash",
-   "d": "Booths in Thong Sala/Haad Rin exchange major currencies cash-in-hand."
-  },
-  {
-   "t": "Compare booth vs ATM",
-   "d": "For large amounts compare the booth rate with the ATM all-in cost (fee + rate)."
-  },
-  {
-   "t": "Decline conversion",
-   "d": "At ATMs choose ‘pay in THB, no conversion’ for the better rate."
-  },
-  {
-   "t": "Keep baht buffer",
-   "d": "Markets, songthaews and landlords run on cash; 7-Eleven top-ups only for SIM credit."
-  }
- ],
- "checklist": [
-  "USD/EUR/GBP cash for booths",
-  "Passport for bank-branch exchange",
-  "Receipt kept for every exchange",
-  "ATM: decline conversion, expect ~220 THB fee",
-  "Wise → Thai bank for salary/large transfers"
- ],
- "hero_image": {
-  "src": "../../assets/images/thong-sala-loc.webp",
-  "jpg": "../../assets/images/thong-sala-loc.jpg",
-  "alt": "Thong Sala street with banks and exchange booths, Koh Phangan",
-  "caption": "Thong Sala bank row — booths, branches and ATMs in one walk."
- },
- "gallery": [
-  {
-   "src": "../../assets/images/haad-rin-loc.webp",
-   "jpg": "../../assets/images/haad-rin-loc.jpg",
-   "alt": "Haad Rin walking street, Koh Phangan",
-   "caption": "Haad Rin — booths and ATMs near the pier road."
-  },
-  {
-   "src": "../../assets/images/srithanu-loc.webp",
-   "jpg": "../../assets/images/srithanu-loc.jpg",
-   "alt": "Srithanu village centre, Koh Phangan",
-   "caption": "Srithanu — fewer booths; plan cash before sunset."
-  },
-  {
-   "src": "../../assets/images/chaloklum-loc.webp",
-   "jpg": "../../assets/images/chaloklum-loc.jpg",
-   "alt": "Chaloklum village, north coast Koh Phangan",
-   "caption": "Chaloklum — village minimarts and ATMs cover basics."
-  }
- ]
 }

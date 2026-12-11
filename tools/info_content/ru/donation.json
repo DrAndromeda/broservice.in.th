@@ -155,9 +155,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/chaloklum-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/donation-04.webp",
       "alt": "Сообщество деревни Чалоклум, Ко Панган",
-      "caption": "Чалоклум — островное сообщество, живущее взаимностью."
+      "caption": "Чалоклум — островное сообщество, живущее взаимностью.",
+      "jpg": "../../../assets/images/topic-photos/webp/donation-04.webp"
     }
   ],
   "stats": [
@@ -203,29 +204,51 @@
     "Исправления приветствуются в любое время"
   ],
   "hero_image": {
-    "src": "../../assets/images/chaloklum-loc.webp",
-    "jpg": "../../assets/images/chaloklum-loc.jpg",
+    "src": "../../../assets/images/info-cards/donation.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/donation.jpg?v=20261211hub",
     "alt": "Рыбное село Чалоклум в работе, остров Ко Пханган",
     "caption": "Проверка на месте начинается на уровне деревни — причалы, штормы, проверки цен."
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/donation-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/donation-01.webp",
       "alt": "Причал Тонг Сала во время проверки цен, остров Ко Пханган",
       "caption": "Проверки цен на причале поддерживают честность тарифов."
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/donation-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/donation-02.webp",
       "alt": "Читатели и авторы Srithanu, КоФанган",
       "caption": "Поддержка читателей финансирует локализацию и аудиты."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/donation-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/donation-03.webp",
       "alt": "Хад Рин в изменяющейся погоде, КоФанган",
       "caption": "Пешеходные прогулки во время шторма проверяют, что обещают гиды после ветра."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — гиды и каталоги Ко Пангана",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Места на Ко Пангане — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — транспорт на острове",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Иммиграционная служба Таиланда",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

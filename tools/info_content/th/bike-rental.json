@@ -152,14 +152,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/bike-rental-04.webp",
       "alt": "ที่จอดรถบนถนนทองศาลา เกาะพะงัน",
-      "caption": "ทองศาลาเป็นที่ที่การเช่าสกู๊ตเตอร์ส่วนใหญ่เริ่ม — ถ่ายภาพรถก่อนขับไป"
+      "caption": "ทองศาลาเป็นที่ที่การเช่าสกู๊ตเตอร์ส่วนใหญ่เริ่ม — ถ่ายภาพรถก่อนขับไป",
+      "jpg": "../../../assets/images/topic-photos/webp/bike-rental-04.webp"
     },
     {
-      "src": "../../../assets/images/chaloklum-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/bike-rental-05.webp",
       "alt": "ถนนชายฝั่งใกล้โฉลกหลำ เกาะพะงัน",
-      "caption": "ถนนตะวันออกเฉียงเหนือให้รางวัลกับรถที่แข็งแรง ยางใหม่ และเช้าแห้ง"
+      "caption": "ถนนตะวันออกเฉียงเหนือให้รางวัลกับรถที่แข็งแรง ยางใหม่ และเช้าแห้ง",
+      "jpg": "../../../assets/images/topic-photos/webp/bike-rental-05.webp"
     }
   ],
   "last_checked": "2026-12-09",
@@ -207,29 +209,56 @@
     "สายหมวกกันน็อกต้องมัดให้แน่น; คืนภายในช่วงแสงวัน"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/bike-rental.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/bike-rental.jpg?v=20261211hub",
     "alt": "จักรยานยนต์จอดอยู่บนถนนท้องศาลา เกาะพงัน",
     "caption": "ถนนเช่ารถท้องศาลา — ทดสอบเบรกและยางก่อนออกจากลาน"
   },
   "gallery": [
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/bike-rental-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/bike-rental-01.webp",
       "alt": "ถนนชายฝั่งใกล้จัลอกลุ่ม เกาะพงัน",
       "caption": "ถนนชายฝั่งชาโลคลุม — การขี่ในวันแรกที่ง่ายและนุ่มนวล"
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/bike-rental-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/bike-rental-02.webp",
       "alt": "ถนนชายฝั่งบ้านไทย เกาะพะงัน",
       "caption": "ถนนชายฝั่งบ้านไทย — วงโค้งฝึกขี่ที่นุ่มนวลที่สุดของเกาะ"
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/bike-rental-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/bike-rental-03.webp",
       "alt": "ถนนในหมู่บ้านสฤทธิ์นุ เกาะพะงัน",
       "caption": "สฤทธิ์นุ — ชายฝั่งที่มีที่ตั้งของร้านเช่าและคาเฟ่ พร้อมทัศนียภาพพระอาทิตย์ตก"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — คู่มือและรายชื่อเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "สถานที่บนเกาะพะงัน — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — การเดินทางบนเกาะ",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "สำนักงานตรวจคนเข้าเมือง",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    },
+    {
+      "title": "กรมการขนส่งทางบก — ใบขับขี่และกฎเช่ารถ",
+      "url": "https://www.dlt.go.th",
+      "publisher": "Department of Land Transport, Thailand"
     }
   ]
 }

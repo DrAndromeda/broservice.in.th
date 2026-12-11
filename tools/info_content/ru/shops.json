@@ -155,9 +155,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/shops-04.webp",
       "alt": "Торговые улицы Тхонгсалы Ко Панган",
-      "caption": "Тхонгсала — супермаркеты, банки и ежедневный рынок."
+      "caption": "Тхонгсала — супермаркеты, банки и ежедневный рынок.",
+      "jpg": "../../../assets/images/topic-photos/webp/shops-04.webp"
     }
   ],
   "stats": [
@@ -204,29 +205,51 @@
     "Сезонные цены проверяйте на ярмарке"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/shops.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/shops.jpg?v=20261211hub",
     "alt": "Улица рынка Тонг Сала, остров Ко Пханган",
     "caption": "Тонг Сала — супермаркеты, свежий рынок и минимаркты в одном городе."
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/shops-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/shops-01.webp",
       "alt": "Магазины деревни Сритхану, остров Ко Пханган",
       "caption": "Сритхану — уличные рынки Mama Market вечером с ~16:00."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/shops-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/shops-02.webp",
       "alt": "Магазины деревни Чалоклум, остров Ко Пханган",
       "caption": "Чалоклум — утренняя рыба, где приходят лодки."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/shops-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/shops-03.webp",
       "alt": "Магазины ходячей улицы Хад Рин, остров Ко Пханган",
       "caption": "Хад Рин — магазины недели вечеринок; цены растут с увеличением толпы."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — гиды и каталоги Ко Пангана",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Места на Ко Пангане — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — транспорт на острове",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Иммиграционная служба Таиланда",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

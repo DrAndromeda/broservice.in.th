@@ -184,9 +184,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/contacts-04.webp",
       "alt": "Thong Sala בקו פננגן, אזור בסיס BroService",
-      "caption": "מבוססים סביב Thong Sala — מכסים את כל האי בסירה ובכביש."
+      "caption": "מבוססים סביב Thong Sala — מכסים את כל האי בסירה ובכביש.",
+      "jpg": "../../../assets/images/topic-photos/webp/contacts-04.webp"
     },
     {
       "src": "../../../assets/images/handyman.webp",
@@ -238,8 +239,8 @@
     "תמונות מצורפות לעבודות תיקון/תאמה"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/contacts.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/contacts.jpg?v=20261211hub",
     "alt": "נקודת מגע בטונג סאלה, קהה פנגאן",
     "caption": "נקודת מגע בטונג סאלה — תשובות מהירות ביותר מתחילות עם כפר + תאריכים."
   },
@@ -251,16 +252,38 @@
       "caption": "שיתוף פעולה במקום — תמצית תמונות למחירים קבועים."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/contacts-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/contacts-02.webp",
       "alt": "האד רין בלילה, קוה פנגאן",
       "caption": "לילות ירח מלא — קראו תחילה 1669, שלחו הודעה במקביל."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/contacts-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/contacts-03.webp",
       "alt": "אזור בית חולים פרטי בנטאי, קוה פנגאן",
       "caption": "בנטאי — טיפול פרטי 24 שעות; בדקו תחילה אם הביטוח מכסה."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

@@ -162,9 +162,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/taxi-04.webp",
       "alt": "แท็กซี่รอใกล้ท่าเรือท้องศาลา เกาะพะงัน",
-      "caption": "ท่าเรือท้องศาลา — แท็กซี่พบผู้มาถึงเฟอร์รี่ส่วนใหญ่ที่ประตูหลัก"
+      "caption": "ท่าเรือท้องศาลา — แท็กซี่พบผู้มาถึงเฟอร์รี่ส่วนใหญ่ที่ประตูหลัก",
+      "jpg": "../../../assets/images/topic-photos/webp/taxi-04.webp"
     }
   ],
   "last_checked": "2026-12-09",
@@ -241,29 +242,56 @@
     "เตรียมธนบัตรใบเล็กไว้จ่ายค่าโดยสาร"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/taxi.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/taxi.jpg?v=20261211hub",
     "alt": "แท็กซี่รออยู่ใกล้ท่าเรือท้องศาลาบนเกาะพะงัน",
     "caption": "ท่าเรือท้องศาลา — รถส่งผู้โดยสารและรถยนต์รอรับผู้โดยสารที่ลงจากเรือส่วนใหญ่"
   },
   "gallery": [
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/taxi-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/taxi-01.webp",
       "alt": "ถนนหาดรินบนเกาะพะงัน",
       "caption": "หาดริน — ค่าแท็กซี่เพิ่มขึ้นในคืนพระจันทร์เต็มดวง"
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/taxi-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/taxi-02.webp",
       "alt": "หมู่บ้านสฤทธิ์นุ อยู่ทางฝั่งตะวันตกของเกาะพงัน",
       "caption": "สฤทธิ์นุ — หมู่บ้านชายฝั่งตะวันตก"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/taxi-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/taxi-03.webp",
       "alt": "อ่าวชัลอกลุ่ม อยู่บริเวณชายฝั่งทางเหนือของเกาะพงัน",
       "caption": "ชัลอกลุ่ม — หมู่บ้านประมงฝั่งเหนือ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — คู่มือและรายชื่อเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "สถานที่บนเกาะพะงัน — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — การเดินทางบนเกาะ",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "สำนักงานตรวจคนเข้าเมือง",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    },
+    {
+      "title": "กรมการขนส่งทางบก — กฎแท็กซี่และขนส่ง",
+      "url": "https://www.dlt.go.th",
+      "publisher": "Department of Land Transport, Thailand"
     }
   ]
 }

@@ -162,14 +162,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/cafes-04.webp",
       "alt": "אזור בית קפה שקט בחוף המערבי ליד Srithanu, קו פננגן",
-      "caption": "Srithanu — בתי קפה שקטים, שקעי חשמל ושקיעה שמסיימת את יום העבודה."
+      "caption": "Srithanu — בתי קפה שקטים, שקעי חשמל ושקיעה שמסיימת את יום העבודה.",
+      "jpg": "../../../assets/images/topic-photos/webp/cafes-04.webp"
     },
     {
-      "src": "../../../assets/images/chaloklum-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/cafes-05.webp",
       "alt": "סירות דייגים ב-Chaloklum בחוף הצפוני של קו פננגן",
-      "caption": "הסירות של Chaloklum נוחתות את השלל שמסעדות פירות הים שלה צולות באותו יום."
+      "caption": "הסירות של Chaloklum נוחתות את השלל שמסעדות פירות הים שלה צולות באותו יום.",
+      "jpg": "../../../assets/images/topic-photos/webp/cafes-05.webp"
     }
   ],
   "stats": [
@@ -216,29 +218,51 @@
     "זמן חזרה של הقارب נרשמו (חוף בקבוק)"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../../assets/images/info-cards/cafes.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/cafes.jpg?v=20261211hub",
     "alt": "טרסי קפה על החוף של סריธนาו, קהו פנגאן",
     "caption": "חוף קפה סריธนาו — ימי עבודה עם מחשב וعشשות לשמש"
   },
   "gallery": [
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/cafes-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/cafes-01.webp",
       "alt": "מסעדות הכפר הanglingי של צלקלום, קהו פנגאן",
       "caption": "Chaloklum — seafood lunch by the boats."
     },
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/cafes-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/cafes-02.webp",
       "alt": "Thong Sala bakery and market street, Koh Phangan",
       "caption": "Thong Sala — everyday Thai food and bakeries."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/cafes-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/cafes-03.webp",
       "alt": "Haad Rin beachfront restaurants, Koh Phangan",
       "caption": "Haad Rin — grills and late breakfasts in party week."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

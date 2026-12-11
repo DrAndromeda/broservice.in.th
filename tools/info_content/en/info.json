@@ -1,158 +1,180 @@
 {
- "title": "Koh Phangan Information Hub — Guides, Prices & Local Help — BroService",
- "description": "BroService Koh Phangan info hub: ferries, visas, beaches, transport, money, housing and everyday services — practical guides written from life on the island.",
- "h1": "Koh Phangan Island Guide & Info Hub",
- "direct_answer": [
-  "Everything practical about living on and visiting Koh Phangan lives in this hub: ferries and piers, visas and immigration, beaches and places, transport, money and SIM cards, housing, shops and cafés, parties, emergencies and community contacts. Each guide is written for 2027 conditions — schedules change, prices move, and paperwork rules tighten, so confirm time-sensitive details before you travel.",
-  "If you cannot find your answer, message BroService on Telegram: we help with bookings, urgent requests and local advice across the island."
- ],
- "sections": [
-  {
-   "h2": "Start here: arriving and settling in",
-   "paras": [
-    "Most visitors arrive by ferry — either the big car ferries from Surat Thani (Don Sak pier) to Thong Sala, or the fast passenger boats from Koh Samui (Nathon) and Koh Tao. Piers differ: Thong Sala is the island's main port and transport hub, Haad Rin pier serves the party beach in the south, and the quieter east-coast piers serve resort boats. The ferries guide lists the main operators, crossing times and what actually happens on the quay, so you are not guessing at the ticket window.",
-    "Visas deserve attention before travel, not after. Thailand's rules for tourists, border runs, retirement, education, remote work and marriage visas change often, and a wrong plan can cost you your flight. Our visa guides explain the documents island immigration offices actually ask for, the 90-day reporting rhythm for long-stay residents, and when to use professional help rather than informal advice.",
-    "Money and connectivity come next: where to exchange cash, which ATMs charge what, how to buy a SIM or eSIM at the pier, and how mobile banking works once you have a Thai account. Set these three things up in your first week and the rest of island life gets noticeably easier."
-   ],
-   "h3s": [
-    {
-     "h3": "Your first 72 hours on the island",
-     "bullets": [
-      "Convert or withdraw enough baht for the first days; rural vendors and songthaew drivers do not take cards.",
-      "Buy a Thai SIM/eSIM or confirm roaming; you will need data for maps, Grab-style coordination and ferry updates.",
-      "Save the pier names and a location pin of your accommodation — spellings of Thai place names vary wildly.",
-      "Keep digital and printed copies of passport bio page, visa and insurance."
-     ],
-     "paras": []
-    }
-   ]
-  },
-  {
-   "h2": "Moving around the island",
-   "paras": [
-    "Koh Phangan has no trains and no metro; movement is by songthaew (shared pickup taxis), private taxis, rented scooters and boats. The ring road connects the main bays, but the west coast around Srithanu and Haad Chao is gentler riding than the steep, winding east-coast tracks. Renting a scooter is freedom and responsibility at once: helmets matter, the licence question matters more than most visitors expect, and rainy-season roads test tyres and nerve alike.",
-    "Beaches are the island's real geography lesson. Haad Rin is the party crescent; Thong Sala is the working port town; Srithanu is the café and wellness village; Chaloklum is the fishing-village north with calm water; Bottle Beach and the east coast are reached by boat or rough track. Choose your base by what you will actually do each day — the island is small, but a daily mountain crossing turns a holiday into a commute."
-   ]
-  },
-  {
-   "h2": "Everyday life: shops, cafés, services",
-   "paras": [
-    "Thong Sala holds the supermarkets (Big C, Makro, Tesco Lotus), banks, pharmacies and the Saturday walking-street market. Every village has its own rhythm of family shops, bakeries and minimarts, and 7-Eleven functions as ATM, bill-payment point and late-night lifeline. Our shops and cafés guides map the practical shopping landscape without pretending prices are stable — they are not, so they give ranges and strategies rather than fake precision.",
-    "Coworking spaces cluster around Srithanu and Thong Sala, with fibre internet that is usually better than the power supply. Laundry, massage, gyms, muay Thai camps and children's activities round out a surprisingly complete service life for an island of this size. BroService itself sits in this layer: the service pages on the main site cover cleaning, handyman work, repairs, flower and water delivery, and the guides here explain how island services actually operate."
-   ]
-  },
-  {
-   "h2": "Money, work and long stays",
-   "paras": [
-    "Long-stay residents settle into a rhythm of monthly rent paid by transfer, 90-day immigration reports, visa extensions and paperwork that rewards organisation. Remote workers need three things: reliable internet, a legal stay basis, and a banking setup that survives audits. Students, retirees, Thai spouses and investors each face different document sets; the visa and insurance guides separate the routes instead of blending them into one reassuring fiction.",
-    "Property questions — renting a house, buying land through a Thai company, building — carry legal weight that no blog post can replace. Use the real-estate and investment guides to understand the shape of each process, then take contracts to a lawyer before money moves."
-   ]
-  },
-  {
-   "h2": "Fun, events and community",
-   "paras": [
-    "The island's event calendar is famous: the Full Moon Party at Haad Rin draws thousands each lunar month, jungle parties run through the month, and the quieter weeks belong to yoga teacher trainings, ecstatic dances, ice-bath mornings and café meetups. Our party schedule tracks the major recurring events with the practical notes locals actually use — transport home, what to carry, and which nights the island feels full.",
-    "Community runs through Telegram chats, Facebook groups and a dense web of small businesses: dive schools, boat trips, scooter rentals, art studios, kids' clubs and gaming lounges. The telegram-chats and interesting-places guides help newcomers find their people without wading through months of old posts."
-   ]
-  },
-  {
-   "h2": "How to use BroService beyond reading",
-   "paras": [
-    "The guides here are the knowledge layer; the service layer is the main site. Cleaning, handyman repairs, bike service, air-conditioning work, flower delivery and water supply are bookable island services with local crews — useful whether you live here or host guests here.",
-    "For anything the pages cannot answer — a specific ferry-day plan, a landlord negotiation, a translation, a wedding bouquet for a beach ceremony — one Telegram message to @BroService_kpg_bot starts the conversation. Honest scoping is part of the service: if a task needs a lawyer, an immigration agent or a boat captain at dawn, we will say so and point you the right way."
-   ],
-   "h3s": []
-  },
-  {
-   "h2": "When something goes wrong",
-   "paras": [
-    "Emergencies on a small island are handled by a small network: the hospital in Thong Sala, private clinics, marine rescue coordination, and a handful of people who actually answer the phone at 3 a.m. Keep the emergency contacts page saved offline, photograph your insurance documents, and know which pier or road junction you would describe to an ambulance driver. The emergency guide lists numbers in the order you would dial them.",
-    "BroService exists for the in-between problems too: a booking that fell through, a landlord who disappeared, a document nobody can translate, a boat that stopped running. Send one message with the facts and we will tell you honestly whether we can fix it, who on the island can, or what to do next."
-   ]
-  }
- ],
- "table": {
-  "caption": "Info hub at a glance — find your guide",
-  "head": [
-   "Topic",
-   "Guide",
-   "When you need it"
+  "title": "Koh Phangan Information Hub — Guides, Prices & Local Help — BroService",
+  "description": "BroService Koh Phangan info hub: ferries, visas, beaches, transport, money, housing and everyday services — practical guides written from life on the island.",
+  "h1": "Koh Phangan Island Guide & Info Hub",
+  "direct_answer": [
+    "Everything practical about living on and visiting Koh Phangan lives in this hub: ferries and piers, visas and immigration, beaches and places, transport, money and SIM cards, housing, shops and cafés, parties, emergencies and community contacts. Each guide is written for 2027 conditions — schedules change, prices move, and paperwork rules tighten, so confirm time-sensitive details before you travel.",
+    "If you cannot find your answer, message BroService on Telegram: we help with bookings, urgent requests and local advice across the island."
   ],
-  "rows": [
-   [
-    "Arrival",
-    "Ferries & piers",
-    "Booking boats, crossing times, pier logistics"
-   ],
-   [
-    "Legal stay",
-    "Visas & visa assistance",
-    "Tourist, retirement, education, visa runs"
-   ],
-   [
-    "Getting around",
-    "Taxi & transport",
-    "Songthaews, scooter rental, ring road"
-   ],
-   [
-    "Daily life",
-    "Shops, cafés, useful info",
-    "Supermarkets, markets, services, essentials"
-   ],
-   [
-    "Money & SIM",
-    "Currency exchange, SIM cards",
-    "ATMs, booths, banking, mobile data"
-   ],
-   [
-    "Emergencies",
-    "Emergency contacts",
-    "Hospital, police, marine rescue, BroService"
-   ]
+  "sections": [
+    {
+      "h2": "Start here: arriving and settling in",
+      "paras": [
+        "Most visitors arrive by ferry — either the big car ferries from Surat Thani (Don Sak pier) to Thong Sala, or the fast passenger boats from Koh Samui (Nathon) and Koh Tao. Piers differ: Thong Sala is the island's main port and transport hub, Haad Rin pier serves the party beach in the south, and the quieter east-coast piers serve resort boats. The ferries guide lists the main operators, crossing times and what actually happens on the quay, so you are not guessing at the ticket window.",
+        "Visas deserve attention before travel, not after. Thailand's rules for tourists, border runs, retirement, education, remote work and marriage visas change often, and a wrong plan can cost you your flight. Our visa guides explain the documents island immigration offices actually ask for, the 90-day reporting rhythm for long-stay residents, and when to use professional help rather than informal advice.",
+        "Money and connectivity come next: where to exchange cash, which ATMs charge what, how to buy a SIM or eSIM at the pier, and how mobile banking works once you have a Thai account. Set these three things up in your first week and the rest of island life gets noticeably easier."
+      ],
+      "h3s": [
+        {
+          "h3": "Your first 72 hours on the island",
+          "bullets": [
+            "Convert or withdraw enough baht for the first days; rural vendors and songthaew drivers do not take cards.",
+            "Buy a Thai SIM/eSIM or confirm roaming; you will need data for maps, Grab-style coordination and ferry updates.",
+            "Save the pier names and a location pin of your accommodation — spellings of Thai place names vary wildly.",
+            "Keep digital and printed copies of passport bio page, visa and insurance."
+          ],
+          "paras": []
+        }
+      ]
+    },
+    {
+      "h2": "Moving around the island",
+      "paras": [
+        "Koh Phangan has no trains and no metro; movement is by songthaew (shared pickup taxis), private taxis, rented scooters and boats. The ring road connects the main bays, but the west coast around Srithanu and Haad Chao is gentler riding than the steep, winding east-coast tracks. Renting a scooter is freedom and responsibility at once: helmets matter, the licence question matters more than most visitors expect, and rainy-season roads test tyres and nerve alike.",
+        "Beaches are the island's real geography lesson. Haad Rin is the party crescent; Thong Sala is the working port town; Srithanu is the café and wellness village; Chaloklum is the fishing-village north with calm water; Bottle Beach and the east coast are reached by boat or rough track. Choose your base by what you will actually do each day — the island is small, but a daily mountain crossing turns a holiday into a commute."
+      ]
+    },
+    {
+      "h2": "Everyday life: shops, cafés, services",
+      "paras": [
+        "Thong Sala holds the supermarkets (Big C, Makro, Tesco Lotus), banks, pharmacies and the Saturday walking-street market. Every village has its own rhythm of family shops, bakeries and minimarts, and 7-Eleven functions as ATM, bill-payment point and late-night lifeline. Our shops and cafés guides map the practical shopping landscape without pretending prices are stable — they are not, so they give ranges and strategies rather than fake precision.",
+        "Coworking spaces cluster around Srithanu and Thong Sala, with fibre internet that is usually better than the power supply. Laundry, massage, gyms, muay Thai camps and children's activities round out a surprisingly complete service life for an island of this size. BroService itself sits in this layer: the service pages on the main site cover cleaning, handyman work, repairs, flower and water delivery, and the guides here explain how island services actually operate."
+      ]
+    },
+    {
+      "h2": "Money, work and long stays",
+      "paras": [
+        "Long-stay residents settle into a rhythm of monthly rent paid by transfer, 90-day immigration reports, visa extensions and paperwork that rewards organisation. Remote workers need three things: reliable internet, a legal stay basis, and a banking setup that survives audits. Students, retirees, Thai spouses and investors each face different document sets; the visa and insurance guides separate the routes instead of blending them into one reassuring fiction.",
+        "Property questions — renting a house, buying land through a Thai company, building — carry legal weight that no blog post can replace. Use the real-estate and investment guides to understand the shape of each process, then take contracts to a lawyer before money moves."
+      ]
+    },
+    {
+      "h2": "Fun, events and community",
+      "paras": [
+        "The island's event calendar is famous: the Full Moon Party at Haad Rin draws thousands each lunar month, jungle parties run through the month, and the quieter weeks belong to yoga teacher trainings, ecstatic dances, ice-bath mornings and café meetups. Our party schedule tracks the major recurring events with the practical notes locals actually use — transport home, what to carry, and which nights the island feels full.",
+        "Community runs through Telegram chats, Facebook groups and a dense web of small businesses: dive schools, boat trips, scooter rentals, art studios, kids' clubs and gaming lounges. The telegram-chats and interesting-places guides help newcomers find their people without wading through months of old posts."
+      ]
+    },
+    {
+      "h2": "How to use BroService beyond reading",
+      "paras": [
+        "The guides here are the knowledge layer; the service layer is the main site. Cleaning, handyman repairs, bike service, air-conditioning work, flower delivery and water supply are bookable island services with local crews — useful whether you live here or host guests here.",
+        "For anything the pages cannot answer — a specific ferry-day plan, a landlord negotiation, a translation, a wedding bouquet for a beach ceremony — one Telegram message to @BroService_kpg_bot starts the conversation. Honest scoping is part of the service: if a task needs a lawyer, an immigration agent or a boat captain at dawn, we will say so and point you the right way."
+      ],
+      "h3s": []
+    },
+    {
+      "h2": "When something goes wrong",
+      "paras": [
+        "Emergencies on a small island are handled by a small network: the hospital in Thong Sala, private clinics, marine rescue coordination, and a handful of people who actually answer the phone at 3 a.m. Keep the emergency contacts page saved offline, photograph your insurance documents, and know which pier or road junction you would describe to an ambulance driver. The emergency guide lists numbers in the order you would dial them.",
+        "BroService exists for the in-between problems too: a booking that fell through, a landlord who disappeared, a document nobody can translate, a boat that stopped running. Send one message with the facts and we will tell you honestly whether we can fix it, who on the island can, or what to do next."
+      ]
+    }
+  ],
+  "table": {
+    "caption": "Info hub at a glance — find your guide",
+    "head": [
+      "Topic",
+      "Guide",
+      "When you need it"
+    ],
+    "rows": [
+      [
+        "Arrival",
+        "Ferries & piers",
+        "Booking boats, crossing times, pier logistics"
+      ],
+      [
+        "Legal stay",
+        "Visas & visa assistance",
+        "Tourist, retirement, education, visa runs"
+      ],
+      [
+        "Getting around",
+        "Taxi & transport",
+        "Songthaews, scooter rental, ring road"
+      ],
+      [
+        "Daily life",
+        "Shops, cafés, useful info",
+        "Supermarkets, markets, services, essentials"
+      ],
+      [
+        "Money & SIM",
+        "Currency exchange, SIM cards",
+        "ATMs, booths, banking, mobile data"
+      ],
+      [
+        "Emergencies",
+        "Emergency contacts",
+        "Hospital, police, marine rescue, BroService"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Where is everything on Koh Phangan located?",
+      "a": "Thong Sala in the west is the main port and service town. Haad Rin in the south-east is the party beach, Srithanu on the west coast is the wellness and café village, and Chaloklum in the north is the quiet fishing bay. The beaches and places guides map each area in detail."
+    },
+    {
+      "q": "How do I get to Koh Phangan?",
+      "a": "By ferry or fast boat. Car ferries run from Don Sak pier near Surat Thani to Thong Sala; passenger boats connect Nathon (Koh Samui) and Mae Haad (Koh Tao). Check the ferries guide for schedules and pier notes, and allow buffer time in rough season."
+    },
+    {
+      "q": "Can BroService help with something not covered here?",
+      "a": "Yes — message @BroService_kpg_bot on Telegram with the situation. We handle bookings, urgent requests, document translation help and local introductions, and we will say plainly if a task needs a lawyer or an immigration agent instead."
+    },
+    {
+      "q": "Are prices and schedules on these pages exact?",
+      "a": "They are practical 2027 ranges and current patterns, not guarantees. Island prices move with season and fuel costs; confirm before committing large sums, and keep receipts for payments."
+    }
+  ],
+  "related": [
+    {
+      "href": "ferries/",
+      "label": "Ferries, piers & schedules"
+    },
+    {
+      "href": "visas/",
+      "label": "Visas & immigration basics"
+    },
+    {
+      "href": "emergency/",
+      "label": "Emergency contacts"
+    }
+  ],
+  "images": [
+    {
+      "src": "../assets/images/thong-sala-loc.webp",
+      "alt": "Thong Sala pier town on Koh Phangan",
+      "caption": "Thong Sala — the island's port, banks, supermarkets and transport hub."
+    },
+    {
+      "src": "../assets/images/haad-rin-loc.webp",
+      "alt": "Haad Rin beach on Koh Phangan",
+      "caption": "Haad Rin in the south-east — party beach and ferry pier."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — Koh Phangan guides & listings",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Koh Phangan places — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — island travel & transport",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Immigration Bureau of Thailand",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    }
   ]
- },
- "faq": [
-  {
-   "q": "Where is everything on Koh Phangan located?",
-   "a": "Thong Sala in the west is the main port and service town. Haad Rin in the south-east is the party beach, Srithanu on the west coast is the wellness and café village, and Chaloklum in the north is the quiet fishing bay. The beaches and places guides map each area in detail."
-  },
-  {
-   "q": "How do I get to Koh Phangan?",
-   "a": "By ferry or fast boat. Car ferries run from Don Sak pier near Surat Thani to Thong Sala; passenger boats connect Nathon (Koh Samui) and Mae Haad (Koh Tao). Check the ferries guide for schedules and pier notes, and allow buffer time in rough season."
-  },
-  {
-   "q": "Can BroService help with something not covered here?",
-   "a": "Yes — message @BroService_kpg_bot on Telegram with the situation. We handle bookings, urgent requests, document translation help and local introductions, and we will say plainly if a task needs a lawyer or an immigration agent instead."
-  },
-  {
-   "q": "Are prices and schedules on these pages exact?",
-   "a": "They are practical 2027 ranges and current patterns, not guarantees. Island prices move with season and fuel costs; confirm before committing large sums, and keep receipts for payments."
-  }
- ],
- "related": [
-  {
-   "href": "ferries/",
-   "label": "Ferries, piers & schedules"
-  },
-  {
-   "href": "visas/",
-   "label": "Visas & immigration basics"
-  },
-  {
-   "href": "emergency/",
-   "label": "Emergency contacts"
-  }
- ],
- "images": [
-  {
-   "src": "../assets/images/thong-sala-loc.webp",
-   "alt": "Thong Sala pier town on Koh Phangan",
-   "caption": "Thong Sala — the island's port, banks, supermarkets and transport hub."
-  },
-  {
-   "src": "../assets/images/haad-rin-loc.webp",
-   "alt": "Haad Rin beach on Koh Phangan",
-   "caption": "Haad Rin in the south-east — party beach and ferry pier."
-  }
- ]
 }

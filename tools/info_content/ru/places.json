@@ -183,9 +183,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/places-04.webp",
       "alt": "Побережье и район смотровой площадки Сритану, Koh Phangan",
-      "caption": "Западное побережье у Сритану — смотровая Пхаэнг наверху, закатный берег внизу."
+      "caption": "Западное побережье у Сритану — смотровая Пхаэнг наверху, закатный берег внизу.",
+      "jpg": "../../../assets/images/topic-photos/webp/places-04.webp"
     }
   ],
   "stats": [
@@ -232,29 +233,56 @@
     "Одежда для храма + уважение к тихой зоне"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../../assets/images/info-cards/places.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/places.jpg?v=20261211hub",
     "alt": "Смотровая точка Фаэнг над Сритхану, Кхо Пханган",
     "caption": "Смотровая точка Фаэнг — короткая прогулка, виды, охватывающие весь остров."
   },
   "gallery": [
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/places-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/places-01.webp",
       "alt": "Бухта Чалоклум с северного побережья, Кхо Пханган",
       "caption": "Побережье Чалоклум — террасы китайского храма над бухтой."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/places-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/places-02.webp",
       "alt": "Дорога на холм Бан Тай к Ват Хао Там, остров Ко Фанган",
       "caption": "Ват Хао Там (холм Бан Тай) — место для обзора с 2024 года."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/places-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/places-03.webp",
       "alt": "Вид на мыс Хад Рин, остров Ко Фанган",
       "caption": "Юго-восточные мысы — сторона острова с восходом солнца."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — гиды и каталоги Ко Пангана",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Места на Ко Пангане — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — транспорт на острове",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Иммиграционная служба Таиланда",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    },
+    {
+      "title": "Национальные парки Таиланда — район Than Sadet",
+      "url": "https://www.thainationalparks.com",
+      "publisher": "Thailand National Parks"
     }
   ]
 }

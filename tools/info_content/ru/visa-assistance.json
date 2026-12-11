@@ -161,14 +161,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-04.webp",
       "alt": "Район пирса Тхонгсалы на Koh Phangan",
-      "caption": "Тхонгсала — планируйте визиты в иммиграцию и банк на будние утра."
+      "caption": "Тхонгсала — планируйте визиты в иммиграцию и банк на будние утра.",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-04.webp"
     },
     {
-      "src": "../../../assets/images/phone-repair.webp",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-05.webp",
       "alt": "Путешественник организует документы и копии паспорта",
-      "caption": "Фотографируйте каждый штамп и чек — цифровые копии спасают неудачные поездки."
+      "caption": "Фотографируйте каждый штамп и чек — цифровые копии спасают неудачные поездки.",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-05.webp"
     }
   ],
   "stats": [
@@ -215,29 +217,51 @@
     "Фотографии чеков + запись в дневнике следующей даты"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/visa-assistance.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/visa-assistance.jpg?v=20261211hub",
     "alt": "Город Тонг Сала рядом с иммиграционным отделом острова Ко Пханган, Тонг Сала",
     "caption": "Тонг Сала — иммиграционный отдел по адресу 13/47 Moo 2 (сначала звоните по телефону 077-377-947)."
   },
   "gallery": [
     {
-      "src": "../../assets/images/phone-repair.webp",
-      "jpg": "../../assets/images/phone-repair.jpg",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-01.webp",
       "alt": "Магазин по ремонту телефонов и печати, остров Ко Пханган",
       "caption": "Печатные мастерские Тонг Сала — быстрые копии для иммиграции."
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-02.webp",
       "alt": "Сритхану, Кхо Пханган",
       "caption": "Сритхану — копии документов до поездки в иммиграцию."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-03.webp",
       "alt": "Чалоклум, деревня, северный берег Ко Пханган",
       "caption": "Чалоклум — запланируйте полдня на посещение иммиграции."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Иммиграционная служба Таиланда — правила виз и продлений",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    },
+    {
+      "title": "Портал Thailand e-Visa",
+      "url": "https://www.thaievisa.go.th",
+      "publisher": "Thailand e-Visa (Ministry of Foreign Affairs)"
+    },
+    {
+      "title": "МИД Таиланда — информация о визах",
+      "url": "https://www.mfa.go.th",
+      "publisher": "Ministry of Foreign Affairs, Thailand"
+    },
+    {
+      "title": "Phanganist — гиды по визам на Ко Пангане",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
     }
   ]
 }

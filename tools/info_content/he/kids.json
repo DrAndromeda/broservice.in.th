@@ -199,14 +199,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/kids-04.webp",
       "alt": "חוף Srithanu וכפר בקו פננגן",
-      "caption": "Srithanu — קבוצות קדם־יסודי, בתי קפה וערבי חוף מערבי רגועים מתאימים למשפחות רבות."
+      "caption": "Srithanu — קבוצות קדם־יסודי, בתי קפה וערבי חוף מערבי רגועים מתאימים למשפחות רבות.",
+      "jpg": "../../../assets/images/topic-photos/webp/kids-04.webp"
     },
     {
-      "src": "../../../assets/images/chaloklum-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/kids-05.webp",
       "alt": "מפרץ Chaloklum בחוף הצפוני של קו פננגן",
-      "caption": "Chaloklum — מפרץ ארוך עם מים רדודים במזג רגוע, פופולרי למשחק חול."
+      "caption": "Chaloklum — מפרץ ארוך עם מים רדודים במזג רגוע, פופולרי למשחק חול.",
+      "jpg": "../../../assets/images/topic-photos/webp/kids-05.webp"
     }
   ],
   "stats": [
@@ -253,29 +255,51 @@
     "מסלול החוף המשפחתי בדוק לפי גליים"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../../assets/images/info-cards/kids.webp?v=20261211uniq1",
+    "jpg": "../../../assets/images/info-cards/kids.jpg?v=20261211uniq1",
     "alt": "מסלול החוף המשפחתי בוקר בسريתנו, קה פנגאן",
     "caption": "سريתנו — ערבות רגועות וקבוצות בית ספר יסודי לאורך החוף של הקפה"
   },
   "gallery": [
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/kids-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/kids-01.webp",
       "alt": "ילדים שוחים בחלקות צלקלום, קה פנגאן",
       "caption": "חלוקלום — ביצות רחבות, קהילה מוקדמת לрыба."
     },
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/kids-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/kids-02.webp",
       "alt": "טונג סאלה, עיר עם בתי ספר ומרפאות, קהה פנגאן",
       "caption": "טונג סאלה — מרכז לוגיסטי יומי למשפחות."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/kids-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/kids-03.webp",
       "alt": "הליכה ארוכה על החוף בבר טאי, קהה פנגאן",
       "caption": "בר טאי — הליכות משפחתיות ארוכות; בחרו חלון של גל."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

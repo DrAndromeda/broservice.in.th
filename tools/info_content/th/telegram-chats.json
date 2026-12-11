@@ -139,9 +139,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/telegram-chats-04.webp",
       "alt": "ชุมชนคาเฟ่ศรีธนู เกาะพะงัน",
-      "caption": "คาเฟ่ศรีธนู — ที่แผนแชทกลายเป็นมิตรภาพเกาะ"
+      "caption": "คาเฟ่ศรีธนู — ที่แผนแชทกลายเป็นมิตรภาพเกาะ",
+      "jpg": "../../../assets/images/topic-photos/webp/telegram-chats-04.webp"
     }
   ],
   "stats": [
@@ -188,29 +189,51 @@
     "ปฏิบัติตามมารยาทของหมู่บ้าน"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../../assets/images/info-cards/telegram-chats.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/telegram-chats.jpg?v=20261211hub",
     "alt": "ผู้อยู่อาศัยพบกันที่คาเฟ่ Srithanu บนเกาะพงัน",
     "caption": "กลุ่มหมู่บ้านดำเนินงานโดยใช้คนเดียวกันที่คุณพบเจอที่คาเฟ่และท่าเรือ"
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/telegram-chats-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/telegram-chats-01.webp",
       "alt": "ป้ายประกาศที่ท่าเรือท้องศาลา เกาะพงัน",
       "caption": "กระดานข่าวและกระดานพูดคุยสะท้อนภาพของกันและกัน"
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/telegram-chats-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/telegram-chats-02.webp",
       "alt": "โปสเตอร์งานบนถนนหาดริน เกาะพงัน",
       "caption": "แชทเกี่ยวกับงานและปาร์ตี้จะแสดงปินที่อยู่ด้านหลังโปสเตอร์"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/telegram-chats-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/telegram-chats-03.webp",
       "alt": "มุมประกาศของหมู่บ้านชาโลคลุ่ม เกาะพงัน",
       "caption": "กลุ่มหมู่บ้านจัดการเรื่องถนน วันน้ำ และสิ่งของสูญหาย"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — คู่มือและรายชื่อเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "สถานที่บนเกาะพะงัน — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — การเดินทางบนเกาะ",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "สำนักงานตรวจคนเข้าเมือง",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

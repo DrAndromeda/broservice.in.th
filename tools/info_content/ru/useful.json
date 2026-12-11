@@ -183,14 +183,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/phone-repair.webp",
+      "src": "../../../assets/images/topic-photos/webp/useful-04.webp",
       "alt": "Прилавок мастерской ремонта телефонов на Koh Phangan",
-      "caption": "Делайте резервную копию до ремонта устройств и согласовывайте цену до начала работ."
+      "caption": "Делайте резервную копию до ремонта устройств и согласовывайте цену до начала работ.",
+      "jpg": "../../../assets/images/topic-photos/webp/useful-04.webp"
     },
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/useful-05.webp",
       "alt": "Центр города Тхонгсала на Koh Phangan",
-      "caption": "Тхонгсала концентрирует больницу, иммиграцию, банки и услуги."
+      "caption": "Тхонгсала концентрирует больницу, иммиграцию, банки и услуги.",
+      "jpg": "../../../assets/images/topic-photos/webp/useful-05.webp"
     }
   ],
   "stats": [
@@ -237,29 +239,51 @@
     "Даты пропуска для совместной работы подтверждены"
   ],
   "hero_image": {
-    "src": "../../assets/images/phone-repair.webp",
-    "jpg": "../../assets/images/phone-repair.jpg",
+    "src": "../../../assets/images/info-cards/useful.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/useful.jpg?v=20261211hub",
     "alt": "Магазин по ремонту телефонов и ноутбуков, Тонг Сала, КоПханган",
     "caption": "Ряд сервисов Тонг Сала — мастерские по ремонту, печати и фотографии рядом с иммиграцией."
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/useful-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/useful-01.webp",
       "alt": "Центр города Тонг Сала, КоПханган",
       "caption": "Тонг Сала — административный центр острова."
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/useful-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/useful-02.webp",
       "alt": "Кафе Srithanu, побережье, остров КоФанган",
       "caption": "Srithanu — коллеги, кафе и клиники."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/useful-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/useful-03.webp",
       "alt": "Город Хат Рин, остров КоФанган",
       "caption": "Хат Рин — круглосуточная клиника и услуги недели вечеринок."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — гиды и каталоги Ко Пангана",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Места на Ко Пангане — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — транспорт на острове",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Иммиграционная служба Таиланда",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

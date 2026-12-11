@@ -1,240 +1,263 @@
 {
- "title": "Emergency Help & Contacts on Koh Phangan — BroService",
- "description": "Emergency numbers and steps for Koh Phangan: hospital, police, marine rescue, embassies and BroService urgent help — save before you need them.",
- "h1": "Emergency Help & Useful Contacts on Koh Phangan",
- "direct_answer": [
-  "In a life-threatening emergency on Koh Phangan call 1669 (medical ambulance) or 191 (police) first. The island hospital is in Thong Sala; marine emergencies go through the Tourist Police and the pier network. Save BroService on Telegram (@BroService_kpg_bot) for the urgent-but-not-ambulance problems: lost bookings, broken transport, document trouble at midnight.",
-  "Photograph your passport, visa and insurance now, and keep copies offline — island emergencies reward preparation."
- ],
- "sections": [
-  {
-   "h2": "The numbers that matter",
-   "paras": [
-    "Thailand's emergency medical line is 1669; police emergency is 191; Tourist Police (English-speaking assistance for visitors) is 1155. Fire services answer on 199. These lines work island-wide, but on Koh Phangan the practical network behind them is small — the Thong Sala hospital, private clinics in the villages, and the rescue volunteers who know every pier and track by name.",
-    "When you call, state three things first: where you are (a pier, a named beach, a road junction — island addresses are useless), what has happened, and a callback number. A dropped pin in Google Maps or LINE solves the 'where' problem instantly; learn to share your live location before you ever need it."
-   ],
-   "h3s": [
-    {
-     "h3": "BroService urgent help",
-     "paras": [
-      "For problems that are urgent but not ambulance-grade — a ferry cancelled at midnight, a villa lockout, a scooter breakdown on the east coast, a document you cannot translate for the hospital desk — message @BroService_kpg_bot on Telegram. We coordinate island drivers, boat captains, repair shops and translators, and we will redirect you to emergency services immediately whenever the situation needs them."
-     ]
-    }
-   ]
-  },
-  {
-   "h2": "Hospital, clinics and medical evacuation",
-   "paras": [
-    "Koh Phangan Hospital in Thong Sala handles emergencies, outpatients and basic surgery; private clinics in Thong Sala, Srithanu and Haad Rin cover daily medicine, IV hydration and minor injuries. Serious cases transfer by boat to Koh Samui's hospitals or by air ambulance to Surat Thani and Bangkok — a journey that takes hours in good weather and is impossible in a storm.",
-    "Travel insurance with medical evacuation cover is not a luxury on an island; it is the difference between a bill and a catastrophe. Confirm your policy covers boat transfers and air ambulance before you swim, since standard policies often exclude both. Keep the insurer's assistance number saved separately from the policy PDF.",
-    "Named private care to save before you need it: Phangan International Hospital, Ban Tai — private 24h (BDMS/Bangkok Hospital Samui group; insurance and transfers to Samui). Thai International Hospital, Thong Sala — private 24h, tel. 077 377 474; note the branding conflict (some guides call it ‘Bangkok Hospital Koh Phangan’), so ground-check the signage. In Haad Rin: Takecare Clinic 24h (tel. 080 575 7779) is the only 24h option on Full Moon nights, and Ocean Medical Clinic runs daily 09:00–24:00 (tel. 077 374 668). Bluecross International Clinic, Ban Tai, daily 10:00–21:00 (tel. 080 282 8163); United Medical Center, Srithanu, daily 09:00–20:00 (tel. 077 375 163)."
-   ]
-  },
-  {
-   "h2": "Marine emergencies: boats, tides and weather",
-   "paras": [
-    "The sea is the island's highway and its main hazard. Boat accidents, divers in trouble and swimmers caught by rips are handled by the Tourist Police, dive-shop rescue networks and the pier masters at Thong Sala and Chaloklum. In the November to January monsoon, ferries cancel and east-coast boats stay in — a stranded traveller's problem becomes a logistics problem BroService solves daily.",
-    "Prevention is the real safety page: check the sea state at the pier each morning in rough season, never swim alone at unguarded beaches after storms, and treat jellyfish season (warm months) with a rash guard and vinegar awareness. Dive and snorkel boats carry oxygen and first aid; if a captain pressures you to sail in bad weather, decline and wait."
-   ]
-  },
-  {
-   "h2": "Police, loss and documents",
-   "paras": [
-    "Report thefts and accidents to the Tourist Police or the Thong Sala station the same day — insurance claims and passport replacements both need the report, and island cases often resolve quickly because everyone knows everyone. For a lost passport, the report is step one; your embassy (Bangkok-based for most nationalities, with consular days on Samui) issues the emergency document.",
-    "Road accidents are the island's most common emergency: the pattern is a rented scooter, a wet curve, a gravel shoulder. Police reports, hospital bills and the rental agreement decide settlements; photograph everything. Helmets and the right licence category are not bureaucracy here — they are how claims get paid."
-   ],
-   "h3s": [
-    {
-     "h3": "Keep an emergency kit ready",
-     "bullets": [
-      "Phone with offline maps and location sharing enabled; power bank charged.",
-      "Photos of passport, visa, insurance and driving licence — paper copies in your bag, digital in cloud.",
-      "Small cash reserve: card machines and ATMs fail in storms and power cuts.",
-      "Blood type and allergy list on your phone lock screen notes."
-     ],
-     "paras": []
-    }
-   ]
-  },
-  {
-   "h2": "Power, storms and island resilience",
-   "paras": [
-    "The island's grid sags in storm season: trees come down, lines part, and whole bays go dark for hours or days. Villas with inverters and generators ride through; everyone else learns the island's low-tech fallbacks — candle-lit card games, the 7-Eleven generator queue, neighbours sharing phone signal hotspots.",
-    "Storm protocol is simple and worth rehearsing before November: charge phones and power banks, draw cash while ATMs work, secure balcony furniture, move scooters under cover, and fill water containers. Ferries stop, boats stay in, and the island briefly reverts to the self-sufficient place it was a generation ago.",
-    "BroService maintains storm-season watch for residents: generator hire, emergency repairs, transfers when the sea allows, and the phone call that says the road to your bay is open again. Add us on Telegram before the season, not during it."
-   ],
-   "h3s": [
-    {
-     "h3": "If you are a visitor during a storm",
-     "paras": [],
-     "bullets": []
-    }
-   ]
-  },
-  {
-   "h2": "Embassies, consulates and official help",
-   "paras": [
-    "Most embassies sit in Bangkok; several run honorary consulates or periodic consular visits on Koh Samui. The practical island sequence for a lost passport is: police report in Thong Sala, then embassy emergency line, then the ferry or flight to complete paperwork. BroService can help with the translation and sequencing so a bad day does not become a lost week.",
-    "Immigration emergencies — overstay discovered at the pier, visa refused at extension — need an immigration professional, not a forum thread. The visa-assistance page outlines when to escalate, and BroService coordinates appointments and document preparation for residents."
-   ]
-  }
- ],
- "table": {
-  "caption": "Emergency contacts for Koh Phangan",
-  "head": [
-   "Service",
-   "Number / where",
-   "When"
+  "title": "Emergency Help & Contacts on Koh Phangan — BroService",
+  "description": "Emergency numbers and steps for Koh Phangan: hospital, police, marine rescue, embassies and BroService urgent help — save before you need them.",
+  "h1": "Emergency Help & Useful Contacts on Koh Phangan",
+  "direct_answer": [
+    "In a life-threatening emergency on Koh Phangan call 1669 (medical ambulance) or 191 (police) first. The island hospital is in Thong Sala; marine emergencies go through the Tourist Police and the pier network. Save BroService on Telegram (@BroService_kpg_bot) for the urgent-but-not-ambulance problems: lost bookings, broken transport, document trouble at midnight.",
+    "Photograph your passport, visa and insurance now, and keep copies offline — island emergencies reward preparation."
   ],
-  "rows": [
-   [
-    "Medical ambulance",
-    "1669",
-    "Life-threatening injury or illness"
-   ],
-   [
-    "Police emergency",
-    "191",
-    "Crime, accident, danger"
-   ],
-   [
-    "Tourist Police",
-    "1155",
-    "Visitor assistance, reports, lost property"
-   ],
-   [
-    "Koh Phangan Hospital",
-    "Thong Sala town",
-    "Emergencies, outpatients, transfers"
-   ],
-   [
-    "Phangan International Hospital",
-    "Ban Tai — private 24h (BDMS group)",
-    "Insurance and Samui transfers; confirm cover first"
-   ],
-   [
-    "Thai International Hospital",
-    "Thong Sala — private 24h, tel. 077 377 474",
-    "Branding name varies between guides — ground-check signage"
-   ],
-   [
-    "Takecare Clinic (Haad Rin)",
-    "24h — tel. 080 575 7779",
-    "Only 24h care in Haad Rin / Full Moon nights"
-   ],
-   [
-    "BroService urgent help",
-    "@BroService_kpg_bot (Telegram)",
-    "Island logistics, bookings, translations, coordination"
-   ]
+  "sections": [
+    {
+      "h2": "The numbers that matter",
+      "paras": [
+        "Thailand's emergency medical line is 1669; police emergency is 191; Tourist Police (English-speaking assistance for visitors) is 1155. Fire services answer on 199. These lines work island-wide, but on Koh Phangan the practical network behind them is small — the Thong Sala hospital, private clinics in the villages, and the rescue volunteers who know every pier and track by name.",
+        "When you call, state three things first: where you are (a pier, a named beach, a road junction — island addresses are useless), what has happened, and a callback number. A dropped pin in Google Maps or LINE solves the 'where' problem instantly; learn to share your live location before you ever need it."
+      ],
+      "h3s": [
+        {
+          "h3": "BroService urgent help",
+          "paras": [
+            "For problems that are urgent but not ambulance-grade — a ferry cancelled at midnight, a villa lockout, a scooter breakdown on the east coast, a document you cannot translate for the hospital desk — message @BroService_kpg_bot on Telegram. We coordinate island drivers, boat captains, repair shops and translators, and we will redirect you to emergency services immediately whenever the situation needs them."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Hospital, clinics and medical evacuation",
+      "paras": [
+        "Koh Phangan Hospital in Thong Sala handles emergencies, outpatients and basic surgery; private clinics in Thong Sala, Srithanu and Haad Rin cover daily medicine, IV hydration and minor injuries. Serious cases transfer by boat to Koh Samui's hospitals or by air ambulance to Surat Thani and Bangkok — a journey that takes hours in good weather and is impossible in a storm.",
+        "Travel insurance with medical evacuation cover is not a luxury on an island; it is the difference between a bill and a catastrophe. Confirm your policy covers boat transfers and air ambulance before you swim, since standard policies often exclude both. Keep the insurer's assistance number saved separately from the policy PDF.",
+        "Named private care to save before you need it: Phangan International Hospital, Ban Tai — private 24h (BDMS/Bangkok Hospital Samui group; insurance and transfers to Samui). Thai International Hospital, Thong Sala — private 24h, tel. 077 377 474; note the branding conflict (some guides call it ‘Bangkok Hospital Koh Phangan’), so ground-check the signage. In Haad Rin: Takecare Clinic 24h (tel. 080 575 7779) is the only 24h option on Full Moon nights, and Ocean Medical Clinic runs daily 09:00–24:00 (tel. 077 374 668). Bluecross International Clinic, Ban Tai, daily 10:00–21:00 (tel. 080 282 8163); United Medical Center, Srithanu, daily 09:00–20:00 (tel. 077 375 163)."
+      ]
+    },
+    {
+      "h2": "Marine emergencies: boats, tides and weather",
+      "paras": [
+        "The sea is the island's highway and its main hazard. Boat accidents, divers in trouble and swimmers caught by rips are handled by the Tourist Police, dive-shop rescue networks and the pier masters at Thong Sala and Chaloklum. In the November to January monsoon, ferries cancel and east-coast boats stay in — a stranded traveller's problem becomes a logistics problem BroService solves daily.",
+        "Prevention is the real safety page: check the sea state at the pier each morning in rough season, never swim alone at unguarded beaches after storms, and treat jellyfish season (warm months) with a rash guard and vinegar awareness. Dive and snorkel boats carry oxygen and first aid; if a captain pressures you to sail in bad weather, decline and wait."
+      ]
+    },
+    {
+      "h2": "Police, loss and documents",
+      "paras": [
+        "Report thefts and accidents to the Tourist Police or the Thong Sala station the same day — insurance claims and passport replacements both need the report, and island cases often resolve quickly because everyone knows everyone. For a lost passport, the report is step one; your embassy (Bangkok-based for most nationalities, with consular days on Samui) issues the emergency document.",
+        "Road accidents are the island's most common emergency: the pattern is a rented scooter, a wet curve, a gravel shoulder. Police reports, hospital bills and the rental agreement decide settlements; photograph everything. Helmets and the right licence category are not bureaucracy here — they are how claims get paid."
+      ],
+      "h3s": [
+        {
+          "h3": "Keep an emergency kit ready",
+          "bullets": [
+            "Phone with offline maps and location sharing enabled; power bank charged.",
+            "Photos of passport, visa, insurance and driving licence — paper copies in your bag, digital in cloud.",
+            "Small cash reserve: card machines and ATMs fail in storms and power cuts.",
+            "Blood type and allergy list on your phone lock screen notes."
+          ],
+          "paras": []
+        }
+      ]
+    },
+    {
+      "h2": "Power, storms and island resilience",
+      "paras": [
+        "The island's grid sags in storm season: trees come down, lines part, and whole bays go dark for hours or days. Villas with inverters and generators ride through; everyone else learns the island's low-tech fallbacks — candle-lit card games, the 7-Eleven generator queue, neighbours sharing phone signal hotspots.",
+        "Storm protocol is simple and worth rehearsing before November: charge phones and power banks, draw cash while ATMs work, secure balcony furniture, move scooters under cover, and fill water containers. Ferries stop, boats stay in, and the island briefly reverts to the self-sufficient place it was a generation ago.",
+        "BroService maintains storm-season watch for residents: generator hire, emergency repairs, transfers when the sea allows, and the phone call that says the road to your bay is open again. Add us on Telegram before the season, not during it."
+      ],
+      "h3s": [
+        {
+          "h3": "If you are a visitor during a storm",
+          "paras": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "h2": "Embassies, consulates and official help",
+      "paras": [
+        "Most embassies sit in Bangkok; several run honorary consulates or periodic consular visits on Koh Samui. The practical island sequence for a lost passport is: police report in Thong Sala, then embassy emergency line, then the ferry or flight to complete paperwork. BroService can help with the translation and sequencing so a bad day does not become a lost week.",
+        "Immigration emergencies — overstay discovered at the pier, visa refused at extension — need an immigration professional, not a forum thread. The visa-assistance page outlines when to escalate, and BroService coordinates appointments and document preparation for residents."
+      ]
+    }
+  ],
+  "table": {
+    "caption": "Emergency contacts for Koh Phangan",
+    "head": [
+      "Service",
+      "Number / where",
+      "When"
+    ],
+    "rows": [
+      [
+        "Medical ambulance",
+        "1669",
+        "Life-threatening injury or illness"
+      ],
+      [
+        "Police emergency",
+        "191",
+        "Crime, accident, danger"
+      ],
+      [
+        "Tourist Police",
+        "1155",
+        "Visitor assistance, reports, lost property"
+      ],
+      [
+        "Koh Phangan Hospital",
+        "Thong Sala town",
+        "Emergencies, outpatients, transfers"
+      ],
+      [
+        "Phangan International Hospital",
+        "Ban Tai — private 24h (BDMS group)",
+        "Insurance and Samui transfers; confirm cover first"
+      ],
+      [
+        "Thai International Hospital",
+        "Thong Sala — private 24h, tel. 077 377 474",
+        "Branding name varies between guides — ground-check signage"
+      ],
+      [
+        "Takecare Clinic (Haad Rin)",
+        "24h — tel. 080 575 7779",
+        "Only 24h care in Haad Rin / Full Moon nights"
+      ],
+      [
+        "BroService urgent help",
+        "@BroService_kpg_bot (Telegram)",
+        "Island logistics, bookings, translations, coordination"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "What numbers do I dial in an emergency in Thailand?",
+      "a": "1669 for medical ambulance, 191 for police, 1155 for Tourist Police (visitor assistance), 199 for fire. If you cannot get through on 1669, dial 191 and ask for an ambulance — police dispatch can also send medical help. Give your location as a pier, beach or junction, describe the problem, and share a live location pin if possible."
+    },
+    {
+      "q": "Where is the hospital on Koh Phangan?",
+      "a": "Koh Phangan Hospital is in Thong Sala, the main port town. Serious cases transfer by boat to Koh Samui or by air ambulance to the mainland — which is why evacuation-cover travel insurance matters."
+    },
+    {
+      "q": "What happens if ferries are cancelled in a storm?",
+      "a": "During the November to January monsoon, crossings can stop for days. BroService helps stranded travellers rebook, find alternative boats when conditions allow, and reach the mainland as soon as services resume."
+    },
+    {
+      "q": "How do I replace a lost passport on the island?",
+      "a": "File a police report in Thong Sala first, then contact your embassy's emergency line (most are Bangkok-based). BroService can help with translations and travel arrangements to complete the process."
+    }
+  ],
+  "related": [
+    {
+      "href": "../contacts/",
+      "label": "All useful contacts"
+    },
+    {
+      "href": "../insurance/",
+      "label": "Health insurance guide"
+    },
+    {
+      "href": "../visas/",
+      "label": "Visas & immigration"
+    }
+  ],
+  "images": [
+    {
+      "src": "../../assets/images/topic-photos/webp/emergency-04.webp",
+      "alt": "Thong Sala hospital area Koh Phangan",
+      "caption": "Thong Sala — hospital, police station and main services town.",
+      "jpg": "../../assets/images/topic-photos/webp/emergency-04.webp"
+    }
+  ],
+  "stats": [
+    {
+      "v": "1669",
+      "k": "Medical ambulance — life-threatening injury or illness"
+    },
+    {
+      "v": "191 / 1155",
+      "k": "Police emergency / Tourist Police (visitor assistance, reports)"
+    },
+    {
+      "v": "Thong Sala",
+      "k": "Island hospital in town; serious cases transfer to Samui/mainland"
+    },
+    {
+      "v": "24h Haad Rin",
+      "k": "Takecare Clinic — only 24h care in Haad Rin / Full Moon nights (080 575 7779)"
+    }
+  ],
+  "steps": [
+    {
+      "t": "Call first",
+      "d": "1669 medical / 191 police — state village + landmark, not just a beach name."
+    },
+    {
+      "t": "Stabilise on-island",
+      "d": "Koh Phangan Hospital (Thong Sala) or private 24h clinics in Ban Tai/Haad Rin."
+    },
+    {
+      "t": "Authorise transfer early",
+      "d": "Call insurer before boat/helicopter evacuation — pre-authorisation rules apply."
+    },
+    {
+      "t": "Coordinate logistics",
+      "d": "Message BroService in parallel: boats, drivers, translations, pier timing."
+    }
+  ],
+  "checklist": [
+    "1669 + 191 + 1155 saved in phone",
+    "Insurer assistance number saved + policy copy offline",
+    "Passport + insurance card carried on boat days",
+    "Landlord/hotel number saved",
+    "BroService Telegram saved (@BroService_kpg_bot)"
+  ],
+  "hero_image": {
+    "src": "../../assets/images/info-cards/emergency.webp?v=20261211hub",
+    "jpg": "../../assets/images/info-cards/emergency.jpg?v=20261211hub",
+    "alt": "Thong Sala town and hospital area, Koh Phangan",
+    "caption": "Thong Sala — island hospital and clinics cluster here."
+  },
+  "gallery": [
+    {
+      "src": "../../assets/images/topic-photos/webp/emergency-01.webp",
+      "jpg": "../../assets/images/topic-photos/webp/emergency-01.webp",
+      "alt": "Ban Tai coast road, Koh Phangan",
+      "caption": "Ban Tai — Phangan International Hospital (private 24h, BDMS)."
+    },
+    {
+      "src": "../../assets/images/topic-photos/webp/emergency-02.webp",
+      "jpg": "../../assets/images/topic-photos/webp/emergency-02.webp",
+      "alt": "Haad Rin beach at night, Koh Phangan",
+      "caption": "Haad Rin — Takecare 24h clinic covers Full Moon nights."
+    },
+    {
+      "src": "../../assets/images/topic-photos/webp/emergency-03.webp",
+      "jpg": "../../assets/images/topic-photos/webp/emergency-03.webp",
+      "alt": "Srithanu west-coast village, Koh Phangan",
+      "caption": "Srithanu — village clinics; serious cases go to Thong Sala/Samui."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hospitals on Koh Phangan — Google Maps",
+      "url": "https://www.google.com/maps/search/hospitals+Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "Phanganist — emergency & practical info",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Immigration Bureau — contacts",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    },
+    {
+      "title": "Koh Phangan — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    }
   ]
- },
- "faq": [
-  {
-   "q": "What numbers do I dial in an emergency in Thailand?",
-   "a": "1669 for medical ambulance, 191 for police, 1155 for Tourist Police (visitor assistance), 199 for fire. If you cannot get through on 1669, dial 191 and ask for an ambulance — police dispatch can also send medical help. Give your location as a pier, beach or junction, describe the problem, and share a live location pin if possible."
-  },
-  {
-   "q": "Where is the hospital on Koh Phangan?",
-   "a": "Koh Phangan Hospital is in Thong Sala, the main port town. Serious cases transfer by boat to Koh Samui or by air ambulance to the mainland — which is why evacuation-cover travel insurance matters."
-  },
-  {
-   "q": "What happens if ferries are cancelled in a storm?",
-   "a": "During the November to January monsoon, crossings can stop for days. BroService helps stranded travellers rebook, find alternative boats when conditions allow, and reach the mainland as soon as services resume."
-  },
-  {
-   "q": "How do I replace a lost passport on the island?",
-   "a": "File a police report in Thong Sala first, then contact your embassy's emergency line (most are Bangkok-based). BroService can help with translations and travel arrangements to complete the process."
-  }
- ],
- "related": [
-  {
-   "href": "../contacts/",
-   "label": "All useful contacts"
-  },
-  {
-   "href": "../insurance/",
-   "label": "Health insurance guide"
-  },
-  {
-   "href": "../visas/",
-   "label": "Visas & immigration"
-  }
- ],
- "images": [
-  {
-   "src": "../../assets/images/thong-sala-loc.webp",
-   "alt": "Thong Sala hospital area Koh Phangan",
-   "caption": "Thong Sala — hospital, police station and main services town."
-  }
- ],
- "stats": [
-  {
-   "v": "1669",
-   "k": "Medical ambulance — life-threatening injury or illness"
-  },
-  {
-   "v": "191 / 1155",
-   "k": "Police emergency / Tourist Police (visitor assistance, reports)"
-  },
-  {
-   "v": "Thong Sala",
-   "k": "Island hospital in town; serious cases transfer to Samui/mainland"
-  },
-  {
-   "v": "24h Haad Rin",
-   "k": "Takecare Clinic — only 24h care in Haad Rin / Full Moon nights (080 575 7779)"
-  }
- ],
- "steps": [
-  {
-   "t": "Call first",
-   "d": "1669 medical / 191 police — state village + landmark, not just a beach name."
-  },
-  {
-   "t": "Stabilise on-island",
-   "d": "Koh Phangan Hospital (Thong Sala) or private 24h clinics in Ban Tai/Haad Rin."
-  },
-  {
-   "t": "Authorise transfer early",
-   "d": "Call insurer before boat/helicopter evacuation — pre-authorisation rules apply."
-  },
-  {
-   "t": "Coordinate logistics",
-   "d": "Message BroService in parallel: boats, drivers, translations, pier timing."
-  }
- ],
- "checklist": [
-  "1669 + 191 + 1155 saved in phone",
-  "Insurer assistance number saved + policy copy offline",
-  "Passport + insurance card carried on boat days",
-  "Landlord/hotel number saved",
-  "BroService Telegram saved (@BroService_kpg_bot)"
- ],
- "hero_image": {
-  "src": "../../assets/images/thong-sala-loc.webp",
-  "jpg": "../../assets/images/thong-sala-loc.jpg",
-  "alt": "Thong Sala town and hospital area, Koh Phangan",
-  "caption": "Thong Sala — island hospital and clinics cluster here."
- },
- "gallery": [
-  {
-   "src": "../../assets/images/baan-tai-loc.webp",
-   "jpg": "../../assets/images/baan-tai-loc.jpg",
-   "alt": "Ban Tai coast road, Koh Phangan",
-   "caption": "Ban Tai — Phangan International Hospital (private 24h, BDMS)."
-  },
-  {
-   "src": "../../assets/images/haad-rin-loc.webp",
-   "jpg": "../../assets/images/haad-rin-loc.jpg",
-   "alt": "Haad Rin beach at night, Koh Phangan",
-   "caption": "Haad Rin — Takecare 24h clinic covers Full Moon nights."
-  },
-  {
-   "src": "../../assets/images/srithanu-loc.webp",
-   "jpg": "../../assets/images/srithanu-loc.jpg",
-   "alt": "Srithanu west-coast village, Koh Phangan",
-   "caption": "Srithanu — village clinics; serious cases go to Thong Sala/Samui."
-  }
- ]
 }

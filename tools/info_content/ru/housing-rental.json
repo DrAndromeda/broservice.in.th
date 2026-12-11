@@ -172,9 +172,10 @@
       "caption": "Осматривайте лично, где возможно, и фотографируйте состояние при передаче."
     },
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/housing-rental-05.webp",
       "alt": "Район Сритану на западном побережье Ко Пангана",
-      "caption": "Сритану — жизнь на тихом берегу с сильной культурой кафе и йоги."
+      "caption": "Сритану — жизнь на тихом берегу с сильной культурой кафе и йоги.",
+      "jpg": "../../../assets/images/topic-photos/webp/housing-rental-05.webp"
     }
   ],
   "last_checked": "2026-12-09",
@@ -222,29 +223,51 @@
     "Фотографии счетчика/повреждений при въезде"
   ],
   "hero_image": {
-    "src": "../../assets/images/property-rental.webp",
-    "jpg": "../../assets/images/property-rental.jpg",
+    "src": "../../../assets/images/info-cards/housing-rental.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/housing-rental.jpg?v=20261211hub",
     "alt": "Арендуемое жилье на берегу моря на острове Ко Пханган",
     "caption": "Ежемесячная стоимость домов за месяц + депозит + коммунальные услуги — подтвердите стоимость за единицу."
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/housing-rental-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/housing-rental-01.webp",
       "alt": "Дома в деревне Сритану, западное побережье Ко Пханган",
       "caption": "Сритхану — наиболее плотный месячный арендуемый запас для жителей."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/housing-rental-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/housing-rental-02.webp",
       "alt": "Дома в деревне Чалоклум у бухты, остров Ко Пханган",
       "caption": "Чалоклум — семейные аренды рядом с мелководной бухтой."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/housing-rental-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/housing-rental-03.webp",
       "alt": "Дома на пляже Бан Тай, остров Ко Пханган",
       "caption": "Бан Тай — дома на закатном побережье; проверьте доступ по дорогам во время дождей."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — гиды и каталоги Ко Пангана",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Места на Ко Пангане — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — транспорт на острове",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Иммиграционная служба Таиланда",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

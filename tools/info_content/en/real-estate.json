@@ -137,9 +137,10 @@
   ],
   "images": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
+      "src": "../../assets/images/topic-photos/webp/real-estate-04.webp",
       "alt": "Srithanu hillside houses Koh Phangan",
-      "caption": "Srithanu hillsides — where legal structuring matters as much as the view."
+      "caption": "Srithanu hillsides — where legal structuring matters as much as the view.",
+      "jpg": "../../assets/images/topic-photos/webp/real-estate-04.webp"
     }
   ],
   "last_checked": "2026-12-09",
@@ -187,29 +188,51 @@
     "No nominee shortcuts"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../assets/images/info-cards/real-estate.webp?v=20261211hub",
+    "jpg": "../../assets/images/info-cards/real-estate.jpg?v=20261211hub",
     "alt": "Hillside property plots above Srithanu, Koh Phangan",
     "caption": "West-coast ridges — slope, access and title decide value before price."
   },
   "gallery": [
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../assets/images/topic-photos/webp/real-estate-01.webp",
+      "jpg": "../../assets/images/topic-photos/webp/real-estate-01.webp",
       "alt": "Chaloklum bay properties, Koh Phangan",
       "caption": "Chaloklum — village plots near the fishing bay."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../assets/images/topic-photos/webp/real-estate-02.webp",
+      "jpg": "../../assets/images/topic-photos/webp/real-estate-02.webp",
       "alt": "Ban Tai coast land, Koh Phangan",
       "caption": "Ban Tai — sunset-coast land; verify flood and road access."
     },
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../assets/images/topic-photos/webp/real-estate-03.webp",
+      "jpg": "../../assets/images/topic-photos/webp/real-estate-03.webp",
       "alt": "Thong Sala town plots, Koh Phangan",
       "caption": "Thong Sala — services and Land Office runs are shortest here."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — Koh Phangan guides & listings",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Koh Phangan places — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — island travel & transport",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Immigration Bureau of Thailand",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

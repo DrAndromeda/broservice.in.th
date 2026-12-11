@@ -149,14 +149,16 @@
   ],
   "images": [
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
+      "src": "../../assets/images/topic-photos/webp/beaches-04.webp",
       "alt": "Haad Rin beach Koh Phangan",
-      "caption": "Haad Rin — the island's party beach in the south-east."
+      "caption": "Haad Rin — the island's party beach in the south-east.",
+      "jpg": "../../assets/images/topic-photos/webp/beaches-04.webp"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
+      "src": "../../assets/images/topic-photos/webp/beaches-extra.webp",
       "alt": "Chaloklum bay north Koh Phangan",
-      "caption": "Chaloklum in the north — calm shallows and fishing-village rhythm."
+      "caption": "Chaloklum in the north — calm shallows and fishing-village rhythm.",
+      "jpg": "../../assets/images/topic-photos/webp/beaches-extra.webp"
     }
   ],
   "stats": [
@@ -203,21 +205,21 @@
     "Coral-safe sunscreen (reef areas)"
   ],
   "hero_image": {
-    "src": "../../assets/images/haad-rin-loc.webp",
-    "jpg": "../../assets/images/haad-rin-loc.jpg",
+    "src": "../../assets/images/info-cards/beaches.webp?v=20261211hub",
+    "jpg": "../../assets/images/info-cards/beaches.jpg?v=20261211hub",
     "alt": "Haad Rin beach, Koh Phangan",
     "caption": "Haad Rin — the party beach; quiet coves lie north by boat."
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../assets/images/topic-photos/webp/beaches-01.webp",
+      "jpg": "../../assets/images/topic-photos/webp/beaches-01.webp",
       "alt": "Zen Beach at sunset, Srithanu, Koh Phangan",
       "caption": "Zen Beach — Friday drum circle; swim at mid/high tide."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../assets/images/topic-photos/webp/beaches-02.webp",
+      "jpg": "../../assets/images/topic-photos/webp/beaches-02.webp",
       "alt": "Malibu Beach shallows, Chaloklum, Koh Phangan",
       "caption": "Chaloklum/Malibu — calm shallows for children."
     },
@@ -226,6 +228,28 @@
       "jpg": "../../assets/images/baan-tai-loc.jpg",
       "alt": "Ban Tai beach at sunset, Koh Phangan",
       "caption": "Ban Tai — long sunset walks on the south coast."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — Koh Phangan guides & listings",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Koh Phangan places — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — island travel & transport",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Immigration Bureau of Thailand",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

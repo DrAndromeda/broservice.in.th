@@ -139,9 +139,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/telegram-chats-04.webp",
       "alt": "Сообщество кафе Сритану, Koh Phangan",
-      "caption": "Кафе Сритану — где планы из чатов становятся островными дружествами."
+      "caption": "Кафе Сритану — где планы из чатов становятся островными дружествами.",
+      "jpg": "../../../assets/images/topic-photos/webp/telegram-chats-04.webp"
     }
   ],
   "stats": [
@@ -188,29 +189,51 @@
     "Уважение к этикету групп деревень"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../../assets/images/info-cards/telegram-chats.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/telegram-chats.jpg?v=20261211hub",
     "alt": "Жители встречаются в кафе Srithanu, Koh Phangan",
     "caption": "Группы деревень работают на тех же лицах, которых вы встречаете в кафе и на пристанях."
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/telegram-chats-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/telegram-chats-01.webp",
       "alt": "Доски объявлений на пристани Thong Sala, Koh Phangan",
       "caption": "Доски для пирсов и доски для общения зеркально отражают друг друга."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/telegram-chats-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/telegram-chats-02.webp",
       "alt": "Постеры мероприятий на улице Хад Рин, Ко Пханган",
       "caption": "Чаты мероприятий и вечеринок несут значки за постерами."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/telegram-chats-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/telegram-chats-03.webp",
       "alt": "Уголок объявлений в деревне Чалоклум, Ко Пханган",
       "caption": "Группы деревни занимаются дорогами, днями воды, потерянным и найденным."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — гиды и каталоги Ко Пангана",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Места на Ко Пангане — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — транспорт на острове",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Иммиграционная служба Таиланда",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

@@ -162,14 +162,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/important-04.webp",
       "alt": "Главный перекрёсток Тхонгсалы на Ко Пангане",
-      "caption": "Тхонгсала — больница, миграционная служба и сервисы в одном практичном узле."
+      "caption": "Тхонгсала — больница, миграционная служба и сервисы в одном практичном узле.",
+      "jpg": "../../../assets/images/topic-photos/webp/important-04.webp"
     },
     {
-      "src": "../../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/important-05.webp",
       "alt": "Пляж Хаадрин днём на Ко Пангане",
-      "caption": "Хаадрин спокоен днём — ночи Full Moon требуют особой осторожности."
+      "caption": "Хаадрин спокоен днём — ночи Full Moon требуют особой осторожности.",
+      "jpg": "../../../assets/images/topic-photos/webp/important-05.webp"
     }
   ],
   "stats": [
@@ -216,29 +218,51 @@
     "Офлайн-копии ключевых документов"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/important.webp?v=20261211uniq1",
+    "jpg": "../../../assets/images/info-cards/important.jpg?v=20261211uniq1",
     "alt": "Область экстренных услуг Тонг Сала, остров Ко Пханган",
     "caption": "Тонг Сала — больница, полиция и пристань находятся в одном городе."
   },
   "gallery": [
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/important-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/important-01.webp",
       "alt": "Простор пристани и клиники Хад Рин, остров Ко Пханган",
       "caption": "Хад Рин — круглосуточная клиника охватывает ночь полного месяца."
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/important-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/important-02.webp",
       "alt": "Дорога к клинике деревни Сритхану, остров Ко Пханган",
       "caption": "Серьезные случаи направляются на Самуй/мать-остров — разрешайте заранее."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/important-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/important-03.webp",
       "alt": "Дорога к деревне Чалоклум, остров Ко Пханган",
       "caption": "Северные деревни — узнайте расположение ближайшей клиники до поездки."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — гиды и каталоги Ко Пангана",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Места на Ко Пангане — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — транспорт на острове",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Иммиграционная служба Таиланда",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

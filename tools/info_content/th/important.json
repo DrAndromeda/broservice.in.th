@@ -162,14 +162,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/important-04.webp",
       "alt": "แยกหลักท้องศาลาบนเกาะพะงัน",
-      "caption": "ท้องศาลา — โรงพยาบาล, สำนักงานตรวจคนเข้าเมือง และบริการในศูนย์กลางปฏิบัติแห่งเดียว"
+      "caption": "ท้องศาลา — โรงพยาบาล, สำนักงานตรวจคนเข้าเมือง และบริการในศูนย์กลางปฏิบัติแห่งเดียว",
+      "jpg": "../../../assets/images/topic-photos/webp/important-04.webp"
     },
     {
-      "src": "../../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/important-05.webp",
       "alt": "ชายหาดหาดริ้นในเวลากลางวันบนเกาะพะงัน",
-      "caption": "หาดริ้น (Haad Rin) สงบในเวลากลางวัน — คืน Full Moon ต้องการการดูแลเป็นพิเศษ"
+      "caption": "หาดริ้น (Haad Rin) สงบในเวลากลางวัน — คืน Full Moon ต้องการการดูแลเป็นพิเศษ",
+      "jpg": "../../../assets/images/topic-photos/webp/important-05.webp"
     }
   ],
   "stats": [
@@ -216,29 +218,51 @@
     "สำเนาของเอกสารสำคัญแบบออฟไลน์"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/important.webp?v=20261211uniq1",
+    "jpg": "../../../assets/images/info-cards/important.jpg?v=20261211uniq1",
     "alt": "พื้นที่บริการฉุกเฉินท้องศาลา เกาะพะงัน",
     "caption": "ท้องศาลา — โรงพยาบาล สถานีตำรวจ และบริการเรือข้ามฟากอยู่ในเมืองเดียวกัน"
   },
   "gallery": [
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/important-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/important-01.webp",
       "alt": "ท่าเรือหาดรินและพื้นที่คลินิก เกาะพะงัน",
       "caption": "หาดริน — คลินิกเปิด 24 ชั่วโมงครอบคลุมคืนเต็มดวง"
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/important-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/important-02.webp",
       "alt": "ถนนคลินิกหมู่บ้านสฤทธิ์นุ เกาะพะงัน",
       "caption": "กรณีร้ายแรงให้ส่งต่อไปยังเกาะสมุย/แผ่นดินใหญ่ — ให้สั่งการเร็ว"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/important-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/important-03.webp",
       "alt": "ถนนหมู่บ้านชาโลคลุ่ม เกาะพะงัน",
       "caption": "หมู่บ้านฝั่งเหนือ — รู้จักคลินิกใกล้บ้านที่สุดก่อนเดินทาง"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — คู่มือและรายชื่อเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "สถานที่บนเกาะพะงัน — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — การเดินทางบนเกาะ",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "สำนักงานตรวจคนเข้าเมือง",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

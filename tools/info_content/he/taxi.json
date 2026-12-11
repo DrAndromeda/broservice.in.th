@@ -162,9 +162,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/taxi-04.webp",
       "alt": "מוניות ממתינות ליד מזח Thong Sala בקו פננגן",
-      "caption": "מזח Thong Sala — מוניות פוגשות רוב הגעות המעבורת בשערים הראשיים."
+      "caption": "מזח Thong Sala — מוניות פוגשות רוב הגעות המעבורת בשערים הראשיים.",
+      "jpg": "../../../assets/images/topic-photos/webp/taxi-04.webp"
     }
   ],
   "last_checked": "2026-12-09",
@@ -241,29 +242,56 @@
     "מטבעות קטנים מוכנים למחיר"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/taxi.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/taxi.jpg?v=20261211hub",
     "alt": "טxis ממתינים קרוב לנקודת המוקף טונג סאלה עלเกาะ פנגאן",
     "caption": "נקודת המוקף טונג סאלה — סונטאוויים ומכוניות נפגשים עם מרבית הגעתם של אוניות."
   },
   "gallery": [
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/taxi-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/taxi-01.webp",
       "alt": "רחוב החוף האד רין עלเกาะ פנגאן",
       "caption": "האד רין — מחירי מונית עולים בלילה ל满月."
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/taxi-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/taxi-02.webp",
       "alt": "כפר סריטאןו על החוף המערבי של ק哦 פנגאן",
       "caption": "סריטאןו — כפר החוף לסנט."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/taxi-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/taxi-03.webp",
       "alt": "חלולום ביי על החוף הצפוני של ק哦 פהנגאן",
       "caption": "צ'לוקלום — כפר דייג לחוף הצפוני."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    },
+    {
+      "title": "מחלקת תחבורה יבשתית — חוקי מוניות",
+      "url": "https://www.dlt.go.th",
+      "publisher": "Department of Land Transport, Thailand"
     }
   ]
 }

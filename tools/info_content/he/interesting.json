@@ -137,9 +137,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/chaloklum-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/interesting-04.webp",
       "alt": "כפר הדיגים Chaloklum בקו פננגן",
-      "caption": "Chaloklum — כפר הדיגים שעדיין פועל על סירות שחר."
+      "caption": "Chaloklum — כפר הדיגים שעדיין פועל על סירות שחר.",
+      "jpg": "../../../assets/images/topic-photos/webp/interesting-04.webp"
     }
   ],
   "stats": [
@@ -186,29 +187,51 @@
     "דרכון איטי בדרכים פנימיות"
   ],
   "hero_image": {
-    "src": "../../assets/images/chaloklum-loc.webp",
-    "jpg": "../../assets/images/chaloklum-loc.jpg",
+    "src": "../../../assets/images/info-cards/interesting.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/interesting.jpg?v=20261211hub",
     "alt": "מuelle ל漁捕 בchaloklum בזריחה, קה פנגאן",
     "caption": "זריחה בchaloklum — ספינות ל漁捕 מ卸下 the day's catch."
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/interesting-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/interesting-01.webp",
       "alt": "דרך פנימית ביער, קה פנגאן",
       "caption": "דרכים פנימיות — כלכלה של קוקוס וgom (gom) תחת קורת עץ."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/interesting-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/interesting-02.webp",
       "alt": "ביצות קיימות של טן סדט, קה פנגאן",
       "caption": "טן סדט — אזור של נופי מים קרים בצל הים."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/interesting-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/interesting-03.webp",
       "alt": "דרך צלולות של בן טאי, קה פנגאן",
       "caption": "דרכים לאורך גב האiland בין הביצות."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

@@ -147,9 +147,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/blog-extra.webp",
       "alt": "Жизнь острова Сритану Ко Панган",
-      "caption": "Сритану — где происходит большая часть полевых отчётов блога."
+      "caption": "Сритану — где происходит большая часть полевых отчётов блога.",
+      "jpg": "../../../assets/images/topic-photos/webp/blog-extra.webp"
     }
   ],
   "stats": [
@@ -195,29 +196,51 @@
     "Исправление отправлено через Telegram, если устарело"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../../assets/images/info-cards/blog.webp?v=20261211uniq1",
+    "jpg": "../../../assets/images/info-cards/blog.jpg?v=20261211uniq1",
     "alt": "Место для записи полевых заметок в Srithanu, Koh Phangan",
     "caption": "Полевые заметки с берега кафе — условия меняются быстрее, чем в гидах."
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/blog-extra2.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/blog-extra2.webp",
       "alt": "Пристань Тонг Сала в изменяющейся погоде, Koh Phangan",
       "caption": "Заметки о пристани — паромы, состояние моря и цены."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/blog-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/blog-02.webp",
       "alt": "Лодки Чалоклум на рассвете, КоФанган",
       "caption": "Заметки о деревне — рыбалка утром и цены на рынке."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/blog-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/blog-03.webp",
       "alt": "Хад Рин в неделю полнолуния, КоФанган",
       "caption": "Заметки о неделе вечеринок — толпы, цены и очереди на лодки."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — гиды и каталоги Ко Пангана",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Места на Ко Пангане — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — транспорт на острове",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Иммиграционная служба Таиланда",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

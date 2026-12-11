@@ -1,218 +1,241 @@
 {
- "title": "Investment Opportunities on Koh Phangan — BroService",
- "description": "Investing on Koh Phangan honestly: rentals, hospitality, island businesses and land — returns, risks, seasonality and due diligence before money moves.",
- "h1": "Investment Opportunities on Koh Phangan",
- "direct_answer": [
-  "Koh Phangan rewards operators, not spectators. The island's proven investment themes — long-stay rentals, hospitality and experiences, wellness services, and carefully structured land — all demand presence, paperwork discipline and respect for seasonality. Returns exist; passive island income bought from a brochure rarely survives contact with the monsoon.",
-  "Verify titles, price the structure (lease vs company), and budget for the rainy season before the view seduces you."
- ],
- "sections": [
-  {
-   "h2": "The island economy in one paragraph",
-   "paras": [
-    "Koh Phangan sells three things to the world: beach seasons, parties, and transformation — in that order by volume, reversed by margin. Tourism fills Haad Rin and the boats; wellness fills Srithanu's shalas and cafés; long-stay residents quietly rent the island's houses all year. Revenue concentrates in dry-season weeks, costs run twelve months, and the monsoon tests every spreadsheet.",
-    "Investors who thrive here run operations — rentals they inspect, boats they maintain, cafés they staff — or they hold land patiently through structures their lawyer designed. Investors who buy a view and a story usually end up selling both at a discount."
-   ]
-  },
-  {
-   "h2": "Rental property: the resident market",
-   "paras": [
-    "The steadiest island income is boring: houses and villas rented monthly to residents, remote workers and seasonal staff. West-coast and Thong Sala locations near services rent year-round; east-coast view properties shine in high season and sit empty in the rains. Monthly yield beats nightly yield once cleaning, vacancies and party-week behaviour are priced in.",
-    "Management is the investment. Island rentals need a local operator for turnovers, repairs, meter readings and the 2 a.m. phone calls. BroService runs island rental support — inspections, cleaning, handyman coordination and guest logistics — for owners who cannot be on the island full-time."
-   ],
-   "h3s": [
-    {
-     "h3": "Short-stay reality check",
-     "paras": [
-      "Nightly rentals near Haad Rin earn party-week premiums and monsoon vacancies; licensing, neighbour relations and platform rules apply. Model the year honestly: high weeks subsidize empty ones, and maintenance in salt air is a permanent line item."
-     ]
-    }
-   ]
-  },
-  {
-   "h2": "Businesses and operating investments",
-   "paras": [
-    "Island businesses that work share traits: they serve residents as well as visitors (cafés, gyms, repair services), they keep Thai staff relationships strong, and their owners live within boat distance of the till. Dive operations, boat trips, scooter fleets and wellness services are the proven categories — each with licensing, insurance and seasonality homework.",
-    "Work permits for foreign operators are real requirements, not formalities; businesses structured around nominee permits collapse at the first audit. Budget for the legal architecture — company, permits, accounting — as part of the investment, because on this island it is."
-   ]
-  },
-  {
-   "h2": "Land and development: patience required",
-   "paras": [
-    "Land banking on Koh Phangan is a decade-scale patience game under lease or company structures: verified chanote titles, deeded access, water and power plans, and appreciation driven by the island's limited serviced plots. Development adds contractor risk, permit timelines and rain-season schedules — profitable for operators, expensive for dabblers.",
-    "The due-diligence routine never changes: Land Office verification, surveyed boundaries, zoning checks, independent lawyer, staged payments. BroService supports the ground truth — plot visits, access and utility checks, contractor vetting — while legal structuring stays with professionals."
-   ]
-  },
-  {
-   "h2": "Exiting gracefully: resale realities and paperwork premiums",
-   "paras": [
-    "Island exits reward clean files. A property with verified chanote title, registered lease or tidy company books, building permits and a decade of utility receipts sells at asking prices to the next foreign buyer; the same view with improvised paperwork sells at a negotiation discount — if it sells at all.",
-    "Plan the buyer pool before you buy: long-stay residents, rental investors and operators each want different structures. Resale through BroService's rental and management network reaches the resident market that actually pays island prices all year.",
-    "Keep the investment folder as an asset from day one: titles, contracts, receipts, permits, photos of every improvement. On Koh Phangan, organisation is not administration — it is margin."
-   ],
-   "h3s": [
-    {
-     "h3": "Season-proofing the numbers",
-     "paras": [],
-     "bullets": []
-    }
-   ]
-  },
-  {
-   "h2": "Working with local partners: contracts, culture and continuity",
-   "paras": [
-    "Island investments run on Thai relationships as much as contracts. Staff, contractors, boat captains and village officials are long-term counterparties whose cooperation decides your season; contracts decide the disputes. Invest in both: written agreements with people you also treat properly.",
-    "Continuity planning matters because islands concentrate risk: one illness, one storm season, one staff departure can idle an operation. Document systems, cross-train staff, keep supplier backups, and keep a local operator who can run things when the ferry does not.",
-    "BroService sits in this continuity layer for absentee owners: inspections, payments, repairs and guest handling with weekly reporting — the operational memory your investment needs between your visits."
-   ],
-   "h3s": []
-  },
-  {
-   "h2": "Risks worth pricing in advance",
-   "paras": [
-    "Seasonality, ferry dependence, salt-air maintenance, staff turnover in peak weeks, and regulatory shifts in visas and company oversight — island investments carry these as standard equipment. Currency swings between your income base and baht costs cut both ways; transfer pricing on the way in matters.",
-    "Diversify by staying liquid where possible: fewer, better-understood assets beat a portfolio of island enthusiasms. And keep the paperwork folder immaculate — on this island, the investor with clean documents sells, leases and exits first.",
-    "Start smaller than your ambition suggests: one well-run rental teaches more about island returns than three improvised ventures, and it teaches them while paying rent.",
-    "Review the numbers each season with fresh eyes: island costs drift with fuel, ferry fares and exchange rates, and the operations that reprice annually are the ones still standing after the rains."
-   ]
-  }
- ],
- "table": {
-  "caption": "Koh Phangan investment themes",
-  "head": [
-   "Theme",
-   "Income shape",
-   "Watch out"
+  "title": "Investment Opportunities on Koh Phangan — BroService",
+  "description": "Investing on Koh Phangan honestly: rentals, hospitality, island businesses and land — returns, risks, seasonality and due diligence before money moves.",
+  "h1": "Investment Opportunities on Koh Phangan",
+  "direct_answer": [
+    "Koh Phangan rewards operators, not spectators. The island's proven investment themes — long-stay rentals, hospitality and experiences, wellness services, and carefully structured land — all demand presence, paperwork discipline and respect for seasonality. Returns exist; passive island income bought from a brochure rarely survives contact with the monsoon.",
+    "Verify titles, price the structure (lease vs company), and budget for the rainy season before the view seduces you."
   ],
-  "rows": [
-   [
-    "Long-stay rentals (west coast)",
-    "Steady monthly rent, resident demand",
-    "Management quality decides yield"
-   ],
-   [
-    "Hospitality & experiences",
-    "Seasonal peaks, strong margins in high season",
-    "Licensing, staffing, monsoon gaps"
-   ],
-   [
-    "Island services & wellness",
-    "Resident + visitor demand year-round",
-    "Work permits, staff retention"
-   ],
-   [
-    "Land (structured, verified)",
-    "Long-term appreciation",
-    "Title, access and zoning diligence first"
-   ]
+  "sections": [
+    {
+      "h2": "The island economy in one paragraph",
+      "paras": [
+        "Koh Phangan sells three things to the world: beach seasons, parties, and transformation — in that order by volume, reversed by margin. Tourism fills Haad Rin and the boats; wellness fills Srithanu's shalas and cafés; long-stay residents quietly rent the island's houses all year. Revenue concentrates in dry-season weeks, costs run twelve months, and the monsoon tests every spreadsheet.",
+        "Investors who thrive here run operations — rentals they inspect, boats they maintain, cafés they staff — or they hold land patiently through structures their lawyer designed. Investors who buy a view and a story usually end up selling both at a discount."
+      ]
+    },
+    {
+      "h2": "Rental property: the resident market",
+      "paras": [
+        "The steadiest island income is boring: houses and villas rented monthly to residents, remote workers and seasonal staff. West-coast and Thong Sala locations near services rent year-round; east-coast view properties shine in high season and sit empty in the rains. Monthly yield beats nightly yield once cleaning, vacancies and party-week behaviour are priced in.",
+        "Management is the investment. Island rentals need a local operator for turnovers, repairs, meter readings and the 2 a.m. phone calls. BroService runs island rental support — inspections, cleaning, handyman coordination and guest logistics — for owners who cannot be on the island full-time."
+      ],
+      "h3s": [
+        {
+          "h3": "Short-stay reality check",
+          "paras": [
+            "Nightly rentals near Haad Rin earn party-week premiums and monsoon vacancies; licensing, neighbour relations and platform rules apply. Model the year honestly: high weeks subsidize empty ones, and maintenance in salt air is a permanent line item."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Businesses and operating investments",
+      "paras": [
+        "Island businesses that work share traits: they serve residents as well as visitors (cafés, gyms, repair services), they keep Thai staff relationships strong, and their owners live within boat distance of the till. Dive operations, boat trips, scooter fleets and wellness services are the proven categories — each with licensing, insurance and seasonality homework.",
+        "Work permits for foreign operators are real requirements, not formalities; businesses structured around nominee permits collapse at the first audit. Budget for the legal architecture — company, permits, accounting — as part of the investment, because on this island it is."
+      ]
+    },
+    {
+      "h2": "Land and development: patience required",
+      "paras": [
+        "Land banking on Koh Phangan is a decade-scale patience game under lease or company structures: verified chanote titles, deeded access, water and power plans, and appreciation driven by the island's limited serviced plots. Development adds contractor risk, permit timelines and rain-season schedules — profitable for operators, expensive for dabblers.",
+        "The due-diligence routine never changes: Land Office verification, surveyed boundaries, zoning checks, independent lawyer, staged payments. BroService supports the ground truth — plot visits, access and utility checks, contractor vetting — while legal structuring stays with professionals."
+      ]
+    },
+    {
+      "h2": "Exiting gracefully: resale realities and paperwork premiums",
+      "paras": [
+        "Island exits reward clean files. A property with verified chanote title, registered lease or tidy company books, building permits and a decade of utility receipts sells at asking prices to the next foreign buyer; the same view with improvised paperwork sells at a negotiation discount — if it sells at all.",
+        "Plan the buyer pool before you buy: long-stay residents, rental investors and operators each want different structures. Resale through BroService's rental and management network reaches the resident market that actually pays island prices all year.",
+        "Keep the investment folder as an asset from day one: titles, contracts, receipts, permits, photos of every improvement. On Koh Phangan, organisation is not administration — it is margin."
+      ],
+      "h3s": [
+        {
+          "h3": "Season-proofing the numbers",
+          "paras": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "h2": "Working with local partners: contracts, culture and continuity",
+      "paras": [
+        "Island investments run on Thai relationships as much as contracts. Staff, contractors, boat captains and village officials are long-term counterparties whose cooperation decides your season; contracts decide the disputes. Invest in both: written agreements with people you also treat properly.",
+        "Continuity planning matters because islands concentrate risk: one illness, one storm season, one staff departure can idle an operation. Document systems, cross-train staff, keep supplier backups, and keep a local operator who can run things when the ferry does not.",
+        "BroService sits in this continuity layer for absentee owners: inspections, payments, repairs and guest handling with weekly reporting — the operational memory your investment needs between your visits."
+      ],
+      "h3s": []
+    },
+    {
+      "h2": "Risks worth pricing in advance",
+      "paras": [
+        "Seasonality, ferry dependence, salt-air maintenance, staff turnover in peak weeks, and regulatory shifts in visas and company oversight — island investments carry these as standard equipment. Currency swings between your income base and baht costs cut both ways; transfer pricing on the way in matters.",
+        "Diversify by staying liquid where possible: fewer, better-understood assets beat a portfolio of island enthusiasms. And keep the paperwork folder immaculate — on this island, the investor with clean documents sells, leases and exits first.",
+        "Start smaller than your ambition suggests: one well-run rental teaches more about island returns than three improvised ventures, and it teaches them while paying rent.",
+        "Review the numbers each season with fresh eyes: island costs drift with fuel, ferry fares and exchange rates, and the operations that reprice annually are the ones still standing after the rains."
+      ]
+    }
+  ],
+  "table": {
+    "caption": "Koh Phangan investment themes",
+    "head": [
+      "Theme",
+      "Income shape",
+      "Watch out"
+    ],
+    "rows": [
+      [
+        "Long-stay rentals (west coast)",
+        "Steady monthly rent, resident demand",
+        "Management quality decides yield"
+      ],
+      [
+        "Hospitality & experiences",
+        "Seasonal peaks, strong margins in high season",
+        "Licensing, staffing, monsoon gaps"
+      ],
+      [
+        "Island services & wellness",
+        "Resident + visitor demand year-round",
+        "Work permits, staff retention"
+      ],
+      [
+        "Land (structured, verified)",
+        "Long-term appreciation",
+        "Title, access and zoning diligence first"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "What is the safest island investment for a foreigner?",
+      "a": "There is no risk-free option; the steadiest proven theme is long-stay rental property near services on the west coast, legally structured and locally managed. Verify titles and price management before buying views."
+    },
+    {
+      "q": "Can I run a business on Koh Phangan as a foreigner?",
+      "a": "Yes with proper company structure, work permits and accounting — the same legal architecture as any Thai business. Budget for compliance from day one; nominee improvisation is not a structure."
+    },
+    {
+      "q": "How seasonal are island returns?",
+      "a": "Strongly. Dry-season weeks and Full Moon peaks carry the year; the rainy months test cash reserves. Model annual occupancy honestly and keep liquidity for the trough."
+    },
+    {
+      "q": "How does BroService help investors?",
+      "a": "Ground operations: property inspections, rental management support, contractor vetting, payment structuring and local introductions. Legal structuring always goes to independent lawyers and the Land Office."
+    }
+  ],
+  "related": [
+    {
+      "href": "../real-estate/",
+      "label": "Real estate structures & titles"
+    },
+    {
+      "href": "../housing-rental/",
+      "label": "Renting: the tenant's side"
+    },
+    {
+      "href": "../services/",
+      "label": "Island services & management"
+    }
+  ],
+  "images": [
+    {
+      "src": "../../assets/images/topic-photos/webp/investments-04.webp",
+      "alt": "Srithanu property area Koh Phangan",
+      "caption": "West-coast property — where year-round rental demand actually lives.",
+      "jpg": "../../assets/images/topic-photos/webp/investments-04.webp"
+    }
+  ],
+  "stats": [
+    {
+      "v": "Operators win",
+      "k": "Proven themes: long-stay rentals, hospitality, wellness, structured land"
+    },
+    {
+      "v": "Presence matters",
+      "k": "Management quality decides yield — remote absentee models underperform"
+    },
+    {
+      "v": "Paperwork first",
+      "k": "Titles, licences, work permits before money moves"
+    },
+    {
+      "v": "Seasonal peaks",
+      "k": "Hospitality margins peak high season; monsoon gaps are real"
+    }
+  ],
+  "steps": [
+    {
+      "t": "Pick operator theme",
+      "d": "Rentals / hospitality / wellness services — resident demand year-round for services."
+    },
+    {
+      "t": "Verify structure",
+      "d": "Title, access, zoning, licensing — counsel before deposits (nominees are criminal)."
+    },
+    {
+      "t": "Staff + permits",
+      "d": "Work permits and retention planned; seasonal staffing modelled honestly."
+    },
+    {
+      "t": "Manage on-island",
+      "d": "Local management rhythm turns occupancy into yield."
+    }
+  ],
+  "checklist": [
+    "Title/access/zoning verified",
+    "Licences + permits mapped",
+    "Management plan on-island",
+    "Seasonal cash-flow modelled",
+    "Legal counsel engaged early"
+  ],
+  "hero_image": {
+    "src": "../../assets/images/info-cards/investments.webp?v=20261211uniq1",
+    "jpg": "../../assets/images/info-cards/investments.jpg?v=20261211uniq1",
+    "alt": "West-coast rental villas above Srithanu, Koh Phangan",
+    "caption": "Long-stay rental stock — management quality decides the yield."
+  },
+  "gallery": [
+    {
+      "src": "../../assets/images/topic-photos/webp/investments-01.webp",
+      "jpg": "../../assets/images/topic-photos/webp/investments-01.webp",
+      "alt": "Hospitality businesses in Thong Sala, Koh Phangan",
+      "caption": "Town hospitality — seasonal peaks, year-round logistics."
+    },
+    {
+      "src": "../../assets/images/topic-photos/webp/investments-02.webp",
+      "jpg": "../../assets/images/topic-photos/webp/investments-02.webp",
+      "alt": "North-coast family rentals, Chaloklum, Koh Phangan",
+      "caption": "Family-rental villages — resident demand beyond party weeks."
+    },
+    {
+      "src": "../../assets/images/topic-photos/webp/investments-03.webp",
+      "jpg": "../../assets/images/topic-photos/webp/investments-03.webp",
+      "alt": "Ban Tai wellness businesses, Koh Phangan",
+      "caption": "Wellness services — residents + visitors, all year."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — Koh Phangan guides & listings",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Koh Phangan places — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — island travel & transport",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Immigration Bureau of Thailand",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    }
   ]
- },
- "faq": [
-  {
-   "q": "What is the safest island investment for a foreigner?",
-   "a": "There is no risk-free option; the steadiest proven theme is long-stay rental property near services on the west coast, legally structured and locally managed. Verify titles and price management before buying views."
-  },
-  {
-   "q": "Can I run a business on Koh Phangan as a foreigner?",
-   "a": "Yes with proper company structure, work permits and accounting — the same legal architecture as any Thai business. Budget for compliance from day one; nominee improvisation is not a structure."
-  },
-  {
-   "q": "How seasonal are island returns?",
-   "a": "Strongly. Dry-season weeks and Full Moon peaks carry the year; the rainy months test cash reserves. Model annual occupancy honestly and keep liquidity for the trough."
-  },
-  {
-   "q": "How does BroService help investors?",
-   "a": "Ground operations: property inspections, rental management support, contractor vetting, payment structuring and local introductions. Legal structuring always goes to independent lawyers and the Land Office."
-  }
- ],
- "related": [
-  {
-   "href": "../real-estate/",
-   "label": "Real estate structures & titles"
-  },
-  {
-   "href": "../housing-rental/",
-   "label": "Renting: the tenant's side"
-  },
-  {
-   "href": "../services/",
-   "label": "Island services & management"
-  }
- ],
- "images": [
-  {
-   "src": "../../assets/images/srithanu-loc.webp",
-   "alt": "Srithanu property area Koh Phangan",
-   "caption": "West-coast property — where year-round rental demand actually lives."
-  }
- ],
- "stats": [
-  {
-   "v": "Operators win",
-   "k": "Proven themes: long-stay rentals, hospitality, wellness, structured land"
-  },
-  {
-   "v": "Presence matters",
-   "k": "Management quality decides yield — remote absentee models underperform"
-  },
-  {
-   "v": "Paperwork first",
-   "k": "Titles, licences, work permits before money moves"
-  },
-  {
-   "v": "Seasonal peaks",
-   "k": "Hospitality margins peak high season; monsoon gaps are real"
-  }
- ],
- "steps": [
-  {
-   "t": "Pick operator theme",
-   "d": "Rentals / hospitality / wellness services — resident demand year-round for services."
-  },
-  {
-   "t": "Verify structure",
-   "d": "Title, access, zoning, licensing — counsel before deposits (nominees are criminal)."
-  },
-  {
-   "t": "Staff + permits",
-   "d": "Work permits and retention planned; seasonal staffing modelled honestly."
-  },
-  {
-   "t": "Manage on-island",
-   "d": "Local management rhythm turns occupancy into yield."
-  }
- ],
- "checklist": [
-  "Title/access/zoning verified",
-  "Licences + permits mapped",
-  "Management plan on-island",
-  "Seasonal cash-flow modelled",
-  "Legal counsel engaged early"
- ],
- "hero_image": {
-  "src": "../../assets/images/srithanu-loc.webp",
-  "jpg": "../../assets/images/srithanu-loc.jpg",
-  "alt": "West-coast rental villas above Srithanu, Koh Phangan",
-  "caption": "Long-stay rental stock — management quality decides the yield."
- },
- "gallery": [
-  {
-   "src": "../../assets/images/thong-sala-loc.webp",
-   "jpg": "../../assets/images/thong-sala-loc.jpg",
-   "alt": "Hospitality businesses in Thong Sala, Koh Phangan",
-   "caption": "Town hospitality — seasonal peaks, year-round logistics."
-  },
-  {
-   "src": "../../assets/images/chaloklum-loc.webp",
-   "jpg": "../../assets/images/chaloklum-loc.jpg",
-   "alt": "North-coast family rentals, Chaloklum, Koh Phangan",
-   "caption": "Family-rental villages — resident demand beyond party weeks."
-  },
-  {
-   "src": "../../assets/images/baan-tai-loc.webp",
-   "jpg": "../../assets/images/baan-tai-loc.jpg",
-   "alt": "Ban Tai wellness businesses, Koh Phangan",
-   "caption": "Wellness services — residents + visitors, all year."
-  }
- ]
 }

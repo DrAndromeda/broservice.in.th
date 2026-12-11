@@ -172,9 +172,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/visas-04.webp",
       "alt": "עיירת Thong Sala בקו פננגן ליד הגירה",
-      "caption": "Thong Sala — הגירת האי ובנקים מתקבצים ליד המזח הראשי."
+      "caption": "Thong Sala — הגירת האי ובנקים מתקבצים ליד המזח הראשי.",
+      "jpg": "../../../assets/images/topic-photos/webp/visas-04.webp"
     }
   ],
   "stats": [
@@ -262,29 +263,56 @@
     "תזכורות בカレンダー: תקופת תוקף, הרחבת תקופת תוקף, דוחות ל-90 ימים"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/visas.webp?v=20261211uniq1",
+    "jpg": "../../../assets/images/info-cards/visas.jpg?v=20261211uniq1",
     "alt": "העיר טונג סאלה בקובה פנגאן — משרד ההגירה והספינה להגעה",
     "caption": "טונג סאלה — הגירה בקובה פנגאן (13/47 Moo 2; קראו 077-377-947 לפני שתרוצו לנסוע)."
   },
   "gallery": [
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/visas-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/visas-01.webp",
       "alt": "שاطע האד רין והספינה בקובה פנגאן",
       "caption": "האד רין — שاطئ מרכזי ומדרון ספינות מהירות."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/visas-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/visas-02.webp",
       "alt": "הכפר והכפר חלוקלום על החוף הצפוני של ק哦 פנגאן",
       "caption": "חלוקלום — בסיס שקט לחוף הצפוני."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/visas-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/visas-03.webp",
       "alt": "דרך החוף בנטאי על ק哦 פנגאן",
       "caption": "בנטאי — חוף להצטברות בין טונג סאלה וסרייתנו."
+    }
+  ],
+  "sources": [
+    {
+      "title": "לשכת ההגירה — כללי ויזה והארכות",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    },
+    {
+      "title": "פורטל e-Visa לתאילנד",
+      "url": "https://www.thaievisa.go.th",
+      "publisher": "Thailand e-Visa (Ministry of Foreign Affairs)"
+    },
+    {
+      "title": "משרד החוץ — מידע על ויזות",
+      "url": "https://www.mfa.go.th",
+      "publisher": "Ministry of Foreign Affairs, Thailand"
+    },
+    {
+      "title": "Phanganist — מדריכי ויזה לקו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "12Go Asia — נסיעות בתאילנד",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
     }
   ]
 }

@@ -148,9 +148,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/currency-exchange-04.webp",
       "alt": "Улица Тонгсалы на Ко Пангане",
-      "caption": "Тонгсала — банки и обменные пункты сгруппированы вокруг пирса и главного перекрёстка."
+      "caption": "Тонгсала — банки и обменные пункты сгруппированы вокруг пирса и главного перекрёстка.",
+      "jpg": "../../../assets/images/topic-photos/webp/currency-exchange-04.webp"
     }
   ],
   "stats": [
@@ -197,29 +198,51 @@
     "Wise → банк Тайланда для зарплаты/крупных переводов"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/currency-exchange.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/currency-exchange.jpg?v=20261211hub",
     "alt": "Улица Тонг Сала с банками и точками обмена, остров Ко Пханган",
     "caption": "Ряд банков Тонг Сала — киоски, отделения и банкоматы в одном прогулке"
   },
   "gallery": [
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/currency-exchange-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/currency-exchange-01.webp",
       "alt": "Пешеходная улица Хад Рин, остров Ко Пханган",
       "caption": "Хаад Рин — павильоны и банкоматы рядом с дорогой к причалу."
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/currency-exchange-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/currency-exchange-02.webp",
       "alt": "Сритану, центр деревни, остров Ко Пханган",
       "caption": "Сритану — меньше павильонов; планируйте наличные до заката."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/currency-exchange-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/currency-exchange-03.webp",
       "alt": "Чалоклум, деревня, северный берег Ко Пханган",
       "caption": "Чалоклум — минимаркеты и банкоматы в деревне покрывают основные нужды."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Банк Таиланда — официальные курсы",
+      "url": "https://www.bot.or.th",
+      "publisher": "Bank of Thailand"
+    },
+    {
+      "title": "XE — конвертер валют",
+      "url": "https://www.xe.com",
+      "publisher": "XE Currency"
+    },
+    {
+      "title": "Wise — международные переводы",
+      "url": "https://www.wise.com",
+      "publisher": "Wise"
+    },
+    {
+      "title": "Phanganist — деньги и практика на Ко Пангане",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
     }
   ]
 }

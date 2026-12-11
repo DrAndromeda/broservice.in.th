@@ -147,9 +147,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/blog-extra.webp",
       "alt": "חיי אי ב-Srithanu, קו פננגן",
-      "caption": "Srithanu — היכן שרוב דיווחי השדה של הבלוג מתרחשים."
+      "caption": "Srithanu — היכן שרוב דיווחי השדה של הבלוג מתרחשים.",
+      "jpg": "../../../assets/images/topic-photos/webp/blog-extra.webp"
     }
   ],
   "stats": [
@@ -195,29 +196,51 @@
     "исправление נשלח דרך טלגרם אם ישן"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../../assets/images/info-cards/blog.webp?v=20261211uniq1",
+    "jpg": "../../../assets/images/info-cards/blog.jpg?v=20261211uniq1",
     "alt": "נקודה כתיבה הערות שדה ב-Srithanu, Koh Phangan",
     "caption": "הערות שדה מה побrze cafe — מצבים נעים מהר מדריכים."
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/blog-extra2.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/blog-extra2.webp",
       "alt": "נמל Thong Sala בזיהום מזג אוויר, Koh Phangan",
       "caption": "הערות נמל — אוניות, מצב ים ועיגולים מחירים."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/blog-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/blog-02.webp",
       "alt": "ספינות בוקר בחלוקלום, ק哦 פנגאן",
       "caption": "הערות של הכפר — בוקר ל漁ל ומחירי שוק."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/blog-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/blog-03.webp",
       "alt": "האד רין בתקופת שבוע הירח המלא, ק哦 פנגאן",
       "caption": "הערות שבוע פ티 — צפיפות, דמי נסיעה ו очередות ספינות."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

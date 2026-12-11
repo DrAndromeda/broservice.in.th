@@ -142,14 +142,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/car-rental-04.webp",
       "alt": "אזור הצומת הראשי בתונג סאלה, קו פנגאן",
-      "caption": "תונג סאלה היא נקודת האיסוף של רוב חברות השכרת הרכבים – יש לאשר מראש את פרטי החניה והמסירה."
+      "caption": "תונג סאלה היא נקודת האיסוף של רוב חברות השכרת הרכבים – יש לאשר מראש את פרטי החניה והמסירה.",
+      "jpg": "../../../assets/images/topic-photos/webp/car-rental-04.webp"
     },
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/car-rental-05.webp",
       "alt": "כביש שקט ליד סריתאנו בקופנגן",
-      "caption": "הדרכים בחוף המערבי לכיוון סרית'אנו מתגמלות רכבים עם מרווח גחון סביר וצמיגים חדשים."
+      "caption": "הדרכים בחוף המערבי לכיוון סרית'אנו מתגמלות רכבים עם מרווח גחון סביר וצמיגים חדשים.",
+      "jpg": "../../../assets/images/topic-photos/webp/car-rental-05.webp"
     }
   ],
   "last_checked": "2026-12-09",
@@ -197,29 +199,56 @@
     "ירח מלא: שכר נהג מוקדם"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/car-rental.webp?v=20261211uniq1",
+    "jpg": "../../../assets/images/info-cards/car-rental.jpg?v=20261211uniq1",
     "alt": "רכבים חונים במדף טונג סאלה, קהה פנגאן",
     "caption": "חניה במדף טונג סאלה — רכבים קצרים מתאימים ביותר בתקופות الذروה."
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/car-rental-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/car-rental-01.webp",
       "alt": "כפר סריטנהו על החוף�� של קהה פנגאן",
       "caption": "סריטנהו — בתים ברגל ההר מומלצים לרכב SUV."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/car-rental-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/car-rental-02.webp",
       "alt": "דרך ביצות צלקלום, побrzeże צפון קה פנגאן",
       "caption": "צלקלום — מסלולי אספקה побrzeże צפון ברכב פיקאפ."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/car-rental-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/car-rental-03.webp",
       "alt": "דרך האד רין עלเกาะ קה פנגאן",
       "caption": "האד רין — שכר נהג עדיף לנסיעה בלילה הירח המלא."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    },
+    {
+      "title": "מחלקת תחבורה יבשתית — רישיונות ושכירות",
+      "url": "https://www.dlt.go.th",
+      "publisher": "Department of Land Transport, Thailand"
     }
   ]
 }

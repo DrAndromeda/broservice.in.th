@@ -146,9 +146,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/calendar-04.webp",
       "alt": "חוף Haad Rin לפני מסיבת ירח מלא",
-      "caption": "Haad Rin Nok — חוף מסיבת הירח המלא."
+      "caption": "Haad Rin Nok — חוף מסיבת הירח המלא.",
+      "jpg": "../../../assets/images/topic-photos/webp/calendar-04.webp"
     }
   ],
   "stats": [
@@ -195,8 +196,8 @@
     "כרטיסים גמישים בחודשים קשים"
   ],
   "hero_image": {
-    "src": "../../assets/images/haad-rin-loc.webp",
-    "jpg": "../../assets/images/haad-rin-loc.jpg",
+    "src": "../../../assets/images/info-cards/calendar.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/calendar.jpg?v=20261211hub",
     "alt": "לילה ירח מלא מעל האד רין, קה פנגאן",
     "caption": "לוח ירח – שבועות ירח מלא מוסיפים כל חודש איי"
   },
@@ -208,16 +209,38 @@
       "caption": "ריתם חודשי — חוגים, תרגולים ושבועות שקטים."
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/calendar-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/calendar-02.webp",
       "alt": "שבוע של בריאות בתקופת יבשה, סריטנוא, קוה פנגאן",
       "caption": "פברואר–אפריל — ים שקט, מעגל תרגול מלא."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/calendar-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/calendar-03.webp",
       "alt": "הרים בתקופת הגשם הירוקים, באן טאי, קוה פנגאן",
       "caption": "יוני–נובמבר — נחלים זורמים; מחירים מתקדמים."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

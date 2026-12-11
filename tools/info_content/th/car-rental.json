@@ -142,14 +142,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/car-rental-04.webp",
       "alt": "พื้นที่แยกหลักในท้องศาลา เกาะพะงัน",
-      "caption": "ท้องศาลาเป็นจุดรับรถเช่าส่วนใหญ่ — ยืนยันรายละเอียดการจอดและการส่งมอบล่วงหน้า"
+      "caption": "ท้องศาลาเป็นจุดรับรถเช่าส่วนใหญ่ — ยืนยันรายละเอียดการจอดและการส่งมอบล่วงหน้า",
+      "jpg": "../../../assets/images/topic-photos/webp/car-rental-04.webp"
     },
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/car-rental-05.webp",
       "alt": "ถนนเงียบ ๆ ใกล้ศรีธนู เกาะพะงัน",
-      "caption": "ทางเลนชายฝั่งตะวันตกไปศรีธนูให้รางวัลความสูงใต้ท้องรถที่ดีและยางใหม่"
+      "caption": "ทางเลนชายฝั่งตะวันตกไปศรีธนูให้รางวัลความสูงใต้ท้องรถที่ดีและยางใหม่",
+      "jpg": "../../../assets/images/topic-photos/webp/car-rental-05.webp"
     }
   ],
   "last_checked": "2026-12-09",
@@ -197,29 +199,56 @@
     "วันพระจันทร์เต็มดวง: จ้างคนขับต้องจองล่วงหน้า"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/car-rental.webp?v=20261211uniq1",
+    "jpg": "../../../assets/images/info-cards/car-rental.jpg?v=20261211uniq1",
     "alt": "รถยนต์จอดไว้ที่ท่าเรือท้องศาลา เกาะพงัน",
     "caption": "การจอดรถที่ท่าเรือท้องศาลา — รถยนต์ขนาดกะทัดรัดเหมาะที่สุดในช่วงสัปดาห์ที่มีผู้คนพลุกพล่าน"
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/car-rental-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/car-rental-01.webp",
       "alt": "หมู่บ้านสฤทธิ์นุ อยู่บริเวณฝั่งตะวันตกของเกาะพงัน",
       "caption": "สรีธนู — บ้านบนเนินเขาเหมาะสำหรับรถเอสยูวี"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/car-rental-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/car-rental-02.webp",
       "alt": "ถนนอ่าวชัลอกลุ่ม ชายฝั่งเหนือเกาะพงัน",
       "caption": "ชัลอกลุ่ม — การขนส่งสินค้าชายฝั่งเหนือด้วยรถกระบะ"
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/car-rental-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/car-rental-03.webp",
       "alt": "ถนนหาดรินบนเกาะพงัน",
       "caption": "หาดริน — การจ้างคนขับดีกว่าการจอดรถในคืนเต็มดวง"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — คู่มือและรายชื่อเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "สถานที่บนเกาะพะงัน — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — การเดินทางบนเกาะ",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "สำนักงานตรวจคนเข้าเมือง",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    },
+    {
+      "title": "กรมการขนส่งทางบก — ใบขับขี่และกฎเช่ารถ",
+      "url": "https://www.dlt.go.th",
+      "publisher": "Department of Land Transport, Thailand"
     }
   ]
 }

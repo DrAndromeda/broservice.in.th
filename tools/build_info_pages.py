@@ -61,7 +61,8 @@ UI = {
                weekly_t="Weekly party schedule", venues_t="Party venues", festivals_t="Major parties & festivals", east_t="East Coast weekends: Haad Yuan & Haad Wai Nam", access_t="Getting there",
                maps_l="Map", official_l="Official page", entry_l="Entry", music_l="Music", area_l="Area", days_l="Days", time_l="Time", day_l="Day", venue_l="Venue",
                today_l="Today", empty_day="No regular party listed", reviews_l="What visitors say", next_l="Tomorrow",
-               weekly_glance="Weekly schedule at a glance", venues_glance="All places at a glance", month_scheme="Party month scheme") ,
+               weekly_glance="Weekly schedule at a glance", venues_glance="All places at a glance", month_scheme="Party month scheme",
+               sources_t="Sources", sources_intro="Checked against these sources — confirm details with the operator before you rely on them.") ,
     "ru": dict(hub="Инфо-хаб", stats_t="Главные цифры", price_t="Цены и сборы (проверено)", steps_t="Как это работает", check_t="Чек-лист", at_glance="Кратко", prices_note="Ориентировочные цифры, проверены в декабре 2026 — уточняйте актуальную цену перед оплатой.", hero_caption="", direct="Краткий ответ", faq="Частые вопросы", table="Сравнение", related="Связанные руководства", toc="На этой странице",
                regular="Регулярно", occasional="Иногда", seasonal="Сезонно", unconfirmed="Не подтверждено",
                verified_active="Подтверждено: работает", event_confirmed="Событие подтверждено", schedule_unconfirmed="Расписание не подтверждено", needs_verification="Требуется проверка",
@@ -70,7 +71,8 @@ UI = {
                weekly_t="Расписание вечеринок по дням недели", venues_t="Площадки и заведения", festivals_t="Крупные вечеринки и фестивали", east_t="Выходные на восточном побережье: Haad Yuan и Haad Wai Nam", access_t="Как добраться",
                maps_l="Карта", official_l="Официальная страница", entry_l="Вход", music_l="Музыка", area_l="Район", days_l="Дни", time_l="Время", day_l="День", venue_l="Место",
                today_l="Сегодня", empty_day="Регулярных вечеринок не заявлено", reviews_l="Что говорят гости", next_l="Завтра",
-               weekly_glance="Недельное расписание — одним взглядом", venues_glance="Все места одним списком", month_scheme="Схема месяца вечеринок"),
+               weekly_glance="Недельное расписание — одним взглядом", venues_glance="Все места одним списком", month_scheme="Схема месяца вечеринок",
+               sources_t="Источники", sources_intro="Информация сверена с этими источниками — перед тем как на неё полагаться, уточняйте детали у оператора."),
     "th": dict(hub="ศูนย์ข้อมูล", stats_t="ตัวเลขสำคัญ", price_t="ราคาและค่าธรรมเนียม (ตรวจสอบแล้ว)", steps_t="ขั้นตอนการทำ", check_t="รายการเตรียมตัว", at_glance="สรุปโดยย่อ", prices_note="ตัวเลขโดยประมาณ ตรวจสอบเมื่อเดือนธันวาคม 2026 — โปรดยืนยันราคาปัจจุบันก่อนชำระเงิน", hero_caption="", direct="คำตอบโดยย่อ", faq="คำถามที่พบบ่อย", table="การเปรียบเทียบ", related="คู่มือที่เกี่ยวข้อง", toc="ในหน้านี้",
                regular="เป็นประจำ", occasional="เป็นครั้งคราว", seasonal="ตามฤดูกาล", unconfirmed="ยังไม่ยืนยัน",
                verified_active="ยืนยันว่าเปิดอยู่", event_confirmed="ยืนยันอีเวนต์แล้ว", schedule_unconfirmed="ยังไม่ยืนยันตาราง", needs_verification="ต้องตรวจสอบ",
@@ -79,7 +81,8 @@ UI = {
                weekly_t="ตารางปาร์ตี้รายสัปดาห์", venues_t="สถานที่จัดปาร์ตี้", festivals_t="ปาร์ตี้และเทศกาลใหญ่", east_t="สุดสัปดาห์ชายฝั่งตะวันออก: Haad Yuan และ Haad Wai Nam", access_t="การเดินทาง",
                maps_l="แผนที่", official_l="เพจทางการ", entry_l="ค่าเข้า", music_l="ดนตรี", area_l="พื้นที่", days_l="วัน", time_l="เวลา", day_l="วัน", venue_l="สถานที่",
                today_l="วันนี้", empty_day="ไม่มีปาร์ตี้ประจำที่ประกาศไว้", reviews_l="ผู้มาเยือนพูดว่าอย่างไร", next_l="พรุ่งนี้",
-               weekly_glance="ตารางรายสัปดาห์โดยสรุป", venues_glance="สถานที่ทั้งหมดโดยสรุป", month_scheme="แผนภาพเดือนปาร์ตี้"),
+               weekly_glance="ตารางรายสัปดาห์โดยสรุป", venues_glance="สถานที่ทั้งหมดโดยสรุป", month_scheme="แผนภาพเดือนปาร์ตี้",
+               sources_t="แหล่งที่มา", sources_intro="ข้อมูลตรวจสอบกับแหล่งเหล่านี้ — โปรดยืนยันรายละเอียดกับผู้ให้บริการก่อนนำไปใช้."),
     "he": dict(hub="מרכז מידע", stats_t="מספרי מפתח", price_t="מחירים ועמלות (נבדק)", steps_t="איך זה עובד", check_t="רשימת בדיקה", at_glance="בקצרה", prices_note="מספרי הכוונה שנבדקו בדצמבר 2026 — אשרו את המחיר הנוכחי לפני התשלום.", hero_caption="", direct="תשובה קצרה", faq="שאלות נפוצות", table="השוואה", related="מדריכים קשורים", toc="בעמוד זה",
                regular="קבוע", occasional="מזדמן", seasonal="עונתי", unconfirmed="לא אושר",
                verified_active="אומת כפעיל", event_confirmed="האירוע אושר", schedule_unconfirmed="הלוח לא אושר", needs_verification="דורש אימות",
@@ -87,7 +90,8 @@ UI = {
                not_confirmed="הלוח לא אושר — בדקו את ההכרזות הרשמיות של המקום.", last_checked="נבדק לאחרונה",
                weekly_t="לוח מסיבות שבועי", venues_t="מקומות למסיבות", festivals_t="מסיבות ופסטיבלים מרכזיים", east_t="סופי שבוע בחוף המזרחי: Haad Yuan ו-Haad Wai Nam", access_t="איך מגיעים",
                maps_l="מפה", official_l="הדף הרשמי", entry_l="כניסה", music_l="מוזיקה", area_l="אזור", days_l="ימים", time_l="שעה", day_l="יום", venue_l="מקום",
-               today_l="היום", empty_day="לא רשומה מסיבה קבועה", reviews_l="מה אומרים המבקרים", next_l="מחר"),
+               today_l="היום", empty_day="לא רשומה מסיבה קבועה", reviews_l="מה אומרים המבקרים", next_l="מחר",
+               sources_t="מקורות", sources_intro="המידע נבדק מול מקורות אלה — אשרו פרטים מול המפעיל לפני שאתם מסתמכים עליהם."),
 }
 # Map internal evidence statuses onto the fact-check taxonomy for display.
 STATUS_ALIAS = {
@@ -414,6 +418,10 @@ def _pic_srcs(im):
     if src.endswith(".webp") and jpg and jpg != src:
         return src, jpg
     if src.endswith(".webp"):
+        # topic-photos webp has no jpg twin on disk: serve the same webp as fallback
+        # instead of a nonexistent .jpg (Kim 2026-12-11 unique photos).
+        if "topic-photos/webp/" in src:
+            return src, src
         return src, src[: -len(".webp")] + ".jpg"
     return src, jpg or src
 
@@ -857,6 +865,21 @@ def render_article(data, lang, rel):
         for item in faq:
             out.append(f'<details class="faq-details"><summary><span class="faq-q-text">{esc(item["q"])}</span></summary><div class="faq-answer"><p>{esc(item["a"])}</p></div></details>')
         out.append("</section>")
+    # Sources block (Kim 2026-12-11 #29962/#30096): every info article cites 4-5 checked sources.
+    _sources = data.get("sources") or []
+    if _sources:
+        out.append('<section class="iv2-sources">')
+        out.append(f'<h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">{esc(ui.get("sources_t", "Sources"))}</h2>')
+        if ui.get("sources_intro"):
+            out.append(f'<p class="text-slate-600 text-sm mb-3">{esc(ui["sources_intro"])}</p>')
+        out.append('<ul class="list-disc pl-5 space-y-1 text-sm">')
+        for s in _sources:
+            _u = s.get("url", "")
+            _t = s.get("title", _u)
+            _p = s.get("publisher", "")
+            _lab = _t + (f" — {esc(_p)}" if _p else "")
+            out.append(f'<li><a href="{esc(_u)}" target="_blank" rel="noopener nofollow">{_lab}</a></li>')
+        out.append("</ul></section>")
     # CTA
     cta_t, cta_b, cta_btn, cta_wa = CTA[lang]
     out.append(INFO_V2_CSS)
@@ -889,6 +912,9 @@ def faq_jsonld(faq):
 def article_jsonld(data, rel, lang):
     canon = DOMAIN + url_path(rel)
     obj = {"@context": "https://schema.org", "@type": "Article", "headline": data["h1"], "description": data.get("description", ""), "inLanguage": lang, "mainEntityOfPage": {"@type": "WebPage", "@id": canon}, "author": {"@type": "Organization", "name": "BroService", "url": DOMAIN + "/"}}
+    _cites = [{"@type": "WebPage", "name": s.get("title", ""), "url": s.get("url", "")} for s in (data.get("sources") or []) if s.get("url")]
+    if _cites:
+        obj["citation"] = _cites
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + "</script>\n"
 
 

@@ -170,9 +170,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/sports-games-04.webp",
       "alt": "אימון ורווחה ב-Srithanu בקו פננגן",
-      "caption": "Srithanu — מכונים, שאלות ובתי ספר לצלילה חופשית חולקים את החוף הרגוע."
+      "caption": "Srithanu — מכונים, שאלות ובתי ספר לצלילה חופשית חולקים את החוף הרגוע.",
+      "jpg": "../../../assets/images/topic-photos/webp/sports-games-04.webp"
     }
   ],
   "stats": [
@@ -219,29 +220,51 @@
     "תאריכי ריטREAT + תנאים לתרומה מאשורים"
   ],
   "hero_image": {
-    "src": "../../assets/images/srithanu-loc.webp",
-    "jpg": "../../assets/images/srithanu-loc.jpg",
+    "src": "../../../assets/images/info-cards/sports-games.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/sports-games.jpg?v=20261211hub",
     "alt": "שדה אימון פתוח על ים Srithanu, Koh Phangan",
     "caption": "החוף ל אימון Srithanu — בסיסי Muay Thai, freedive ו יוגה."
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sports-games-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sports-games-01.webp",
       "alt": "גימס וstadiumים קטנים בטונג סאלה, Koh Phangan",
       "caption": "טונג סאלה — מועדונים, קראוספילט וstadions לערב קרב."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sports-games-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sports-games-02.webp",
       "alt": "שדה רackets ל볼יאלי על החוף, האד רין, קה פנגאן",
       "caption": "האד רין — משחקים על החוף בתקופת הפארטי."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sports-games-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sports-games-03.webp",
       "alt": "מסלולים ל훈련 לאורך החוף בנטאי, קה פנגאן",
       "caption": "בנטאי — גם כאן מתקיימים לילות קרב; בדקו את התוכנית."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

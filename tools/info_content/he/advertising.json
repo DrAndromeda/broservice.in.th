@@ -157,9 +157,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/advertising-extra.webp",
       "alt": "רחוב ב-Thong Sala, קו פננגן",
-      "caption": "Thong Sala סביב הרציף והצומת הראשי נושא את תנועת הרגליים הכבדה ביותר לעסקים מקומיים."
+      "caption": "Thong Sala סביב הרציף והצומת הראשי נושא את תנועת הרגליים הכבדה ביותר לעסקים מקומיים.",
+      "jpg": "../../../assets/images/topic-photos/webp/advertising-extra.webp"
     },
     {
       "src": "../../../assets/images/haad-rin-loc.webp",
@@ -211,8 +212,8 @@
     "כרטיסים מוסדרים שבועית (שיא)"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/advertising.webp?v=20261211uniq1",
+    "jpg": "../../../assets/images/info-cards/advertising.jpg?v=20261211uniq1",
     "alt": "עסקים בشارúa הולכת של טונג סאלה, קה פנגאן",
     "caption": "שדרה הולכת שבת — איפה עסקים מהאי נמצאים פנים מול פנים."
   },
@@ -234,6 +235,28 @@
       "jpg": "../../assets/images/chaloklum-loc.jpg",
       "alt": "קה קלאוקלום, קה פנגאן",
       "caption": "עסקים ב마ושב — אמון של שכנים מנצח פרסומות."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

@@ -148,9 +148,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/currency-exchange-04.webp",
       "alt": "ถนนท้องศาลา เกาะพะงัน",
-      "caption": "ท้องศาลา — ธนาคารและบูธแลกเปลี่ยนรวมกลุ่มรอบท่าเรือและแยกหลัก"
+      "caption": "ท้องศาลา — ธนาคารและบูธแลกเปลี่ยนรวมกลุ่มรอบท่าเรือและแยกหลัก",
+      "jpg": "../../../assets/images/topic-photos/webp/currency-exchange-04.webp"
     }
   ],
   "stats": [
@@ -197,29 +198,51 @@
     "Wise → ธนาคารไทยสำหรับเงินเดือนหรือการโอนเงินจำนวนมาก"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/currency-exchange.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/currency-exchange.jpg?v=20261211hub",
     "alt": "ถนนท้องศาลาที่มีธนาคารและโต๊ะแลกเปลี่ยนเงิน เกาะพงัน",
     "caption": "ถนนธนาคารท้องศาลา — โต๊ะแลกเปลี่ยนเงิน สาขาธนาคาร และเครื่อง ATM อยู่ในเส้นทางเดียวกัน"
   },
   "gallery": [
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/currency-exchange-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/currency-exchange-01.webp",
       "alt": "ถนนคนเดินหาดริน เกาะพงัน",
       "caption": "หาดริน — ร้านค้าและเครื่องเอทีเอ็มใกล้ถนนท่าเรือ"
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/currency-exchange-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/currency-exchange-02.webp",
       "alt": "ศรีธนู ศูนย์กลางหมู่บ้าน เกาะพะงัน",
       "caption": "ศรีธนู — มีร้านค้าน้อยลง; วางแผนใช้เงินสดก่อนตกดิน"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/currency-exchange-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/currency-exchange-03.webp",
       "alt": "ชโลคลุ่ม หมู่บ้าน ชายฝั่งเหนือเกาะพะงัน",
       "caption": "ชโลคลุ่ม — ร้านสะดวกซื้อและเครื่องเอทีเอ็มในหมู่บ้านสามารถจัดการสิ่งจำเป็นได้"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ธนาคารแห่งประเทศไทย — อัตราแลกเปลี่ยนอ้างอิง",
+      "url": "https://www.bot.or.th",
+      "publisher": "Bank of Thailand"
+    },
+    {
+      "title": "XE — ตัวแปลงสกุลเงิน",
+      "url": "https://www.xe.com",
+      "publisher": "XE Currency"
+    },
+    {
+      "title": "Wise — โอนเงินระหว่างประเทศ",
+      "url": "https://www.wise.com",
+      "publisher": "Wise"
+    },
+    {
+      "title": "Phanganist — เงินและข้อมูลปฏิบัติเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
     }
   ]
 }

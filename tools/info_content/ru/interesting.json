@@ -137,9 +137,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/chaloklum-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/interesting-04.webp",
       "alt": "Рыбацкая деревня Чалоклум Ко Панган",
-      "caption": "Чалоклум — рыбацкая деревня, до сих пор живущая по рассветным лодкам."
+      "caption": "Чалоклум — рыбацкая деревня, до сих пор живущая по рассветным лодкам.",
+      "jpg": "../../../assets/images/topic-photos/webp/interesting-04.webp"
     }
   ],
   "stats": [
@@ -186,29 +187,51 @@
     "Правила вежливости при медленной езде на внутренних дорогах"
   ],
   "hero_image": {
-    "src": "../../assets/images/chaloklum-loc.webp",
-    "jpg": "../../assets/images/chaloklum-loc.jpg",
+    "src": "../../../assets/images/info-cards/interesting.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/interesting.jpg?v=20261211hub",
     "alt": "Пристань для рыбалки Чалоклум на рассвете, КоФанган",
     "caption": "Рассвет в Чалоклуме — лодки для рыбалки доставляют улов дня."
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/interesting-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/interesting-01.webp",
       "alt": "Внутренняя дорога в джунглях, КоФанган",
       "caption": "Внутренние дороги — экономика кокосовых орехов и резины под кроной деревьев."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/interesting-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/interesting-02.webp",
       "alt": "Бухта Тонг Садет, восточное побережье, остров Ко Пханган",
       "caption": "Тонг Садет — страна водопадов восточного побережья."
     },
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/interesting-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/interesting-03.webp",
       "alt": "Дорога на холмах Бан Тай, остров Ко Пханган",
       "caption": "Дороги, соединяющие бухты, по хребту острова."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — гиды и каталоги Ко Пангана",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Места на Ко Пангане — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — транспорт на острове",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Иммиграционная служба Таиланда",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

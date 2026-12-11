@@ -1,223 +1,246 @@
 {
- "title": "Koh Phangan Event Calendar — BroService",
- "description": "Koh Phangan event calendar: Full Moon Party dates logic, jungle parties, yoga and festival weeks, quiet seasons — how island events actually run through the year.",
- "h1": "Koh Phangan Event Calendar",
- "direct_answer": [
-  "Koh Phangan's calendar beats to the lunar month. The Full Moon Party at Haad Rin anchors it; jungle parties, half-moon gatherings and waterfall events fill the weeks around; and the island's quiet seasons — mid-rainy months and the weeks before Songkran — belong to residents and deep-work travellers.",
-  "Exact party dates follow the lunar calendar published by organisers each season; plan transport home before you plan the night out."
- ],
- "sections": [
-  {
-   "h2": "The Full Moon cycle",
-   "paras": [
-    "The Full Moon Party happens on the night of the full moon at Haad Rin Nok, drawing thousands to the sunrise beach for fire shows, DJ stages along the sand and a floating crowd till dawn. Dates shift with the lunar calendar, so confirm the official date close to your trip — organisers occasionally move the party a day for weekends or weather.",
-    "Full Moon week transforms the island: ferries run fuller, Haad Rin accommodation prices multiply, songthaews run all night, and the rest of the island braces for both the revenue and the rubbish. Book boats and beds a month ahead in high season; expect island-wide energy for three days either side."
-   ],
-   "h3s": [
-    {
-     "h3": "Getting there and back",
-     "paras": [
-      "Boat taxis and songthaews run to Haad Rin until late; return services thin out after 2 a.m. Decide your way home before the first drink — a pre-arranged driver or the last scheduled boats beat negotiating at 4 a.m. Keep cash for the ride; cards are optimistic at party hour."
-     ]
-    }
-   ]
-  },
-  {
-   "h2": "Jungle parties and the in-between nights",
-   "paras": [
-    "Between full moons, the island runs on its 'in-between' events: jungle parties near Ban Tai, half-moon gatherings, waterfall parties, ecstatic dances and sunrise yoga sessions that start while the clubs are still going. Venues rotate, line-ups announce on social channels days ahead, and word of mouth still outruns any calendar — including this one.",
-    "These events are smaller, friendlier and cheaper than the Full Moon, and they are where residents actually dance. Expect the same island logistics: cash for entry and drinks, transport arranged in advance, and shoes that forgive jungle floors."
-   ]
-  },
-  {
-   "h2": "Wellness weeks, trainings and quiet seasons",
-   "paras": [
-    "Srithanu's café-and-shala circuit runs a continuous season of yoga teacher trainings, breathwork immersions, detox programmes and ice-bath mornings, peaking with the dry-season migration (roughly December to April). Signing up is easy; the island skill is pacing — every week offers something transformative, and doing all of it transforms mainly your energy budget.",
-    "The quiet seasons — late rainy months and the shoulder weeks around Thai holidays — are when residents reclaim the island: empty beaches, local-priced cafés, maintenance done, boats painted. Travellers who can visit then get the island at resident pace and resident prices."
-   ]
-  },
-  {
-   "h2": "Thai festivals and island holidays",
-   "paras": [
-    "Songkran (mid-April) turns the island's roads into a benign water fight — ride covered, phones bagged, good humour mandatory. Loy Krathong (the floating lantern festival, usually November) lights the beaches with krathongs and candle-lit flotillas; the island's temples and piers host the gentle version of the celebration.",
-    "Buddhist holy days (Wan Phra and the major Uposatha observances) bring quieter nights: alcohol sales pause, venues lower the volume, and temples fill at dawn. Scheduling around them is easy once you know the pattern — ask any local shopkeeper, they all track the lunar month too."
-   ],
-   "h3s": [
-    {
-     "h3": "Sporting and community fixtures",
-     "paras": [
-      "Muay Thai fight nights, beach volleyball tournaments, fishing competitions at Chaloklum and school sports days dot the year. Village events are postings on noticeboards and in Telegram chats rather than flyers — another reason to join the island's chat groups on arrival."
-     ]
-    }
-   ]
-  },
-  {
-   "h2": "Markets, ceremonies and the weekly island rhythm",
-   "paras": [
-    "Beyond the lunar headline events, the island keeps a weekly rhythm that visitors rarely see listed anywhere. Thong Sala's Saturday walking-street market fills the pier road with food stalls and buskers; village markets peak at dawn; Chaloklum's fishing boats set the northern hours. Joining the weekly rhythm is the fastest way to feel like a temporary local rather than a passing audience.",
-    "Ceremonies thread through the year without advertising: house blessings after a move, temple fairs at village wats, ordination processions that close a lane with music, school graduations in the morning sun. You will know them by the sound. Stand aside respectfully, enjoy the colour, and buy the coconut ice cream that is certainly being sold nearby."
-   ],
-   "h3s": [
-    {
-     "h3": "Festival weeks strategy",
-     "paras": [],
-     "bullets": []
-    }
-   ]
-  },
-  {
-   "h2": "On the water: seasons for boats, diving and fishing",
-   "paras": [
-    "The calendar has a second, maritime layer. Diving and snorkelling peak in the calm months — roughly February to September — when visibility toward Sail Rock and the Tao/Adang reefs is best and crossings are kind. Whale-shark season follows the plankton blooms of late dry season; every boat captain knows the rumours before the sightings posts do.",
-    "Fishing life at Chaloklum keeps its own calendar: squid season draws the lamps offshore at night, mackerel runs fill the market in pulses, and the village festival calendar marks boat blessings and shrine days. Visitors join best by buying the catch at the pier and eating it an hour later — an island event with no schedule at all.",
-    "November to January flips the maritime page: monsoon swells cancel east-coast trips, ferries thin their timetables, and the island watches the weather like farmers. Build buffer days into any monsoon-edge itinerary; the island rewards travellers who treat the sea as a colleague with veto power."
-   ],
-   "h3s": []
-  },
-  {
-   "h2": "Planning your dates around the calendar",
-   "paras": [
-    "Party travellers target the full-moon window and book Haad Rin early. Divers target the calm months (roughly February to September). Families target school holidays and the dry season. Remote workers often settle for the long quiet middle, when rent softens and the island breathes.",
-    "Whatever your dates, build one buffer day into ferry plans — especially November to January, when weather cancels crossings and a missed connection becomes an island extension. BroService helps time arrivals, bookings and party-night transport so the calendar works for you instead of against you."
-   ]
-  }
- ],
- "table": {
-  "caption": "Koh Phangan year at a glance",
-  "head": [
-   "Period",
-   "Island mood",
-   "Good for"
+  "title": "Koh Phangan Event Calendar — BroService",
+  "description": "Koh Phangan event calendar: Full Moon Party dates logic, jungle parties, yoga and festival weeks, quiet seasons — how island events actually run through the year.",
+  "h1": "Koh Phangan Event Calendar",
+  "direct_answer": [
+    "Koh Phangan's calendar beats to the lunar month. The Full Moon Party at Haad Rin anchors it; jungle parties, half-moon gatherings and waterfall events fill the weeks around; and the island's quiet seasons — mid-rainy months and the weeks before Songkran — belong to residents and deep-work travellers.",
+    "Exact party dates follow the lunar calendar published by organisers each season; plan transport home before you plan the night out."
   ],
-  "rows": [
-   [
-    "Full Moon weeks (monthly)",
-    "Peak energy, crowded Haad Rin",
-    "Party travellers; book early"
-   ],
-   [
-    "Dry season (approx. Feb–Apr)",
-    "Calm sea, full wellness circuit",
-    "Diving, trainings, beach weeks"
-   ],
-   [
-    "Rainy season (approx. Jun–Nov)",
-    "Green island, quieter prices",
-    "Residents' pace, deep work, waterfalls"
-   ],
-   [
-    "Monsoon edge (Nov–Jan)",
-    "Rough seas, ferry disruption risk",
-    "Flexible travellers with buffer days"
-   ]
+  "sections": [
+    {
+      "h2": "The Full Moon cycle",
+      "paras": [
+        "The Full Moon Party happens on the night of the full moon at Haad Rin Nok, drawing thousands to the sunrise beach for fire shows, DJ stages along the sand and a floating crowd till dawn. Dates shift with the lunar calendar, so confirm the official date close to your trip — organisers occasionally move the party a day for weekends or weather.",
+        "Full Moon week transforms the island: ferries run fuller, Haad Rin accommodation prices multiply, songthaews run all night, and the rest of the island braces for both the revenue and the rubbish. Book boats and beds a month ahead in high season; expect island-wide energy for three days either side."
+      ],
+      "h3s": [
+        {
+          "h3": "Getting there and back",
+          "paras": [
+            "Boat taxis and songthaews run to Haad Rin until late; return services thin out after 2 a.m. Decide your way home before the first drink — a pre-arranged driver or the last scheduled boats beat negotiating at 4 a.m. Keep cash for the ride; cards are optimistic at party hour."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Jungle parties and the in-between nights",
+      "paras": [
+        "Between full moons, the island runs on its 'in-between' events: jungle parties near Ban Tai, half-moon gatherings, waterfall parties, ecstatic dances and sunrise yoga sessions that start while the clubs are still going. Venues rotate, line-ups announce on social channels days ahead, and word of mouth still outruns any calendar — including this one.",
+        "These events are smaller, friendlier and cheaper than the Full Moon, and they are where residents actually dance. Expect the same island logistics: cash for entry and drinks, transport arranged in advance, and shoes that forgive jungle floors."
+      ]
+    },
+    {
+      "h2": "Wellness weeks, trainings and quiet seasons",
+      "paras": [
+        "Srithanu's café-and-shala circuit runs a continuous season of yoga teacher trainings, breathwork immersions, detox programmes and ice-bath mornings, peaking with the dry-season migration (roughly December to April). Signing up is easy; the island skill is pacing — every week offers something transformative, and doing all of it transforms mainly your energy budget.",
+        "The quiet seasons — late rainy months and the shoulder weeks around Thai holidays — are when residents reclaim the island: empty beaches, local-priced cafés, maintenance done, boats painted. Travellers who can visit then get the island at resident pace and resident prices."
+      ]
+    },
+    {
+      "h2": "Thai festivals and island holidays",
+      "paras": [
+        "Songkran (mid-April) turns the island's roads into a benign water fight — ride covered, phones bagged, good humour mandatory. Loy Krathong (the floating lantern festival, usually November) lights the beaches with krathongs and candle-lit flotillas; the island's temples and piers host the gentle version of the celebration.",
+        "Buddhist holy days (Wan Phra and the major Uposatha observances) bring quieter nights: alcohol sales pause, venues lower the volume, and temples fill at dawn. Scheduling around them is easy once you know the pattern — ask any local shopkeeper, they all track the lunar month too."
+      ],
+      "h3s": [
+        {
+          "h3": "Sporting and community fixtures",
+          "paras": [
+            "Muay Thai fight nights, beach volleyball tournaments, fishing competitions at Chaloklum and school sports days dot the year. Village events are postings on noticeboards and in Telegram chats rather than flyers — another reason to join the island's chat groups on arrival."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Markets, ceremonies and the weekly island rhythm",
+      "paras": [
+        "Beyond the lunar headline events, the island keeps a weekly rhythm that visitors rarely see listed anywhere. Thong Sala's Saturday walking-street market fills the pier road with food stalls and buskers; village markets peak at dawn; Chaloklum's fishing boats set the northern hours. Joining the weekly rhythm is the fastest way to feel like a temporary local rather than a passing audience.",
+        "Ceremonies thread through the year without advertising: house blessings after a move, temple fairs at village wats, ordination processions that close a lane with music, school graduations in the morning sun. You will know them by the sound. Stand aside respectfully, enjoy the colour, and buy the coconut ice cream that is certainly being sold nearby."
+      ],
+      "h3s": [
+        {
+          "h3": "Festival weeks strategy",
+          "paras": [],
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "h2": "On the water: seasons for boats, diving and fishing",
+      "paras": [
+        "The calendar has a second, maritime layer. Diving and snorkelling peak in the calm months — roughly February to September — when visibility toward Sail Rock and the Tao/Adang reefs is best and crossings are kind. Whale-shark season follows the plankton blooms of late dry season; every boat captain knows the rumours before the sightings posts do.",
+        "Fishing life at Chaloklum keeps its own calendar: squid season draws the lamps offshore at night, mackerel runs fill the market in pulses, and the village festival calendar marks boat blessings and shrine days. Visitors join best by buying the catch at the pier and eating it an hour later — an island event with no schedule at all.",
+        "November to January flips the maritime page: monsoon swells cancel east-coast trips, ferries thin their timetables, and the island watches the weather like farmers. Build buffer days into any monsoon-edge itinerary; the island rewards travellers who treat the sea as a colleague with veto power."
+      ],
+      "h3s": []
+    },
+    {
+      "h2": "Planning your dates around the calendar",
+      "paras": [
+        "Party travellers target the full-moon window and book Haad Rin early. Divers target the calm months (roughly February to September). Families target school holidays and the dry season. Remote workers often settle for the long quiet middle, when rent softens and the island breathes.",
+        "Whatever your dates, build one buffer day into ferry plans — especially November to January, when weather cancels crossings and a missed connection becomes an island extension. BroService helps time arrivals, bookings and party-night transport so the calendar works for you instead of against you."
+      ]
+    }
+  ],
+  "table": {
+    "caption": "Koh Phangan year at a glance",
+    "head": [
+      "Period",
+      "Island mood",
+      "Good for"
+    ],
+    "rows": [
+      [
+        "Full Moon weeks (monthly)",
+        "Peak energy, crowded Haad Rin",
+        "Party travellers; book early"
+      ],
+      [
+        "Dry season (approx. Feb–Apr)",
+        "Calm sea, full wellness circuit",
+        "Diving, trainings, beach weeks"
+      ],
+      [
+        "Rainy season (approx. Jun–Nov)",
+        "Green island, quieter prices",
+        "Residents' pace, deep work, waterfalls"
+      ],
+      [
+        "Monsoon edge (Nov–Jan)",
+        "Rough seas, ferry disruption risk",
+        "Flexible travellers with buffer days"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "When is the next Full Moon Party?",
+      "a": "It falls on the full-moon night each lunar month at Haad Rin; organisers publish exact dates seasonally and sometimes shift by a day. Confirm close to your trip and book boats and beds early in high season."
+    },
+    {
+      "q": "Is the island busy outside Full Moon week?",
+      "a": "Much calmer. The in-between weeks run on jungle parties, wellness events and resident life — easier transport, easier prices, and beaches to yourself outside Haad Rin."
+    },
+    {
+      "q": "Which months are quietest?",
+      "a": "The middle of the rainy season (roughly August to October) and short shoulder windows before major holidays. Expect softened prices, green scenery and fewer visitors."
+    },
+    {
+      "q": "How do I get home after a party?",
+      "a": "Pre-arrange a driver or use the scheduled night boats and songthaews; services thin after 2 a.m. Carry cash, agree the fare before boarding, and know your accommodation's location pin."
+    }
+  ],
+  "related": [
+    {
+      "href": "../parties/",
+      "label": "Parties & nightlife guide"
+    },
+    {
+      "href": "../party-schedule/",
+      "label": "Party schedule details"
+    },
+    {
+      "href": "../ferries/",
+      "label": "Ferries for event travel"
+    }
+  ],
+  "images": [
+    {
+      "src": "../../assets/images/topic-photos/webp/calendar-04.webp",
+      "alt": "Haad Rin beach before Full Moon Party",
+      "caption": "Haad Rin Nok — the Full Moon Party beach.",
+      "jpg": "../../assets/images/topic-photos/webp/calendar-04.webp"
+    }
+  ],
+  "stats": [
+    {
+      "v": "Lunar month",
+      "k": "Full Moon weeks peak monthly; quiet weeks sit either side of the cycle"
+    },
+    {
+      "v": "Feb–Apr",
+      "k": "Dry season — calm sea, full wellness circuit; diving + trainings shine"
+    },
+    {
+      "v": "Jun–Nov",
+      "k": "Rainy season — green island, quieter prices, residents' pace, waterfalls"
+    },
+    {
+      "v": "Nov–Jan edge",
+      "k": "Monsoon edge — rough seas, ferry disruption risk; buffer days essential"
+    }
+  ],
+  "steps": [
+    {
+      "t": "Anchor on the moon",
+      "d": "Full Moon week = peak energy + crowds; book early or dodge deliberately."
+    },
+    {
+      "t": "Pick your season job",
+      "d": "Dry Feb–Apr for sea/training; Jun–Nov for deep work + lower prices."
+    },
+    {
+      "t": "Respect the monsoon edge",
+      "d": "Nov–Jan: flexible tickets, buffer nights before flights."
+    },
+    {
+      "t": "Sync bookings",
+      "d": "Beds, boats and rentals move together in peak weeks — confirm all three."
+    }
+  ],
+  "checklist": [
+    "Full Moon dates checked",
+    "Season job chosen (sea/work/quiet)",
+    "Buffer day before flights (Nov–Jan)",
+    "Beds+boats+rental synced",
+    "Flexible tickets in rough months"
+  ],
+  "hero_image": {
+    "src": "../../assets/images/info-cards/calendar.webp?v=20261211hub",
+    "jpg": "../../assets/images/info-cards/calendar.jpg?v=20261211hub",
+    "alt": "Full Moon night over Haad Rin, Koh Phangan",
+    "caption": "The lunar calendar — Full Moon weeks anchor every island month."
+  },
+  "gallery": [
+    {
+      "src": "../../assets/images/calendar-loc.webp",
+      "jpg": "../../assets/images/calendar-loc.jpg",
+      "alt": "Island calendar events board, Koh Phangan",
+      "caption": "Monthly rhythm — parties, trainings and quiet weeks."
+    },
+    {
+      "src": "../../assets/images/topic-photos/webp/calendar-02.webp",
+      "jpg": "../../assets/images/topic-photos/webp/calendar-02.webp",
+      "alt": "Dry-season wellness week, Srithanu, Koh Phangan",
+      "caption": "Feb–Apr — calm seas, full training circuit."
+    },
+    {
+      "src": "../../assets/images/topic-photos/webp/calendar-03.webp",
+      "jpg": "../../assets/images/topic-photos/webp/calendar-03.webp",
+      "alt": "Green rainy-season hills, Ban Tai, Koh Phangan",
+      "caption": "Jun–Nov — waterfalls run; prices soften."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — Koh Phangan guides & listings",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Koh Phangan places — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — island travel & transport",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Immigration Bureau of Thailand",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    }
   ]
- },
- "faq": [
-  {
-   "q": "When is the next Full Moon Party?",
-   "a": "It falls on the full-moon night each lunar month at Haad Rin; organisers publish exact dates seasonally and sometimes shift by a day. Confirm close to your trip and book boats and beds early in high season."
-  },
-  {
-   "q": "Is the island busy outside Full Moon week?",
-   "a": "Much calmer. The in-between weeks run on jungle parties, wellness events and resident life — easier transport, easier prices, and beaches to yourself outside Haad Rin."
-  },
-  {
-   "q": "Which months are quietest?",
-   "a": "The middle of the rainy season (roughly August to October) and short shoulder windows before major holidays. Expect softened prices, green scenery and fewer visitors."
-  },
-  {
-   "q": "How do I get home after a party?",
-   "a": "Pre-arrange a driver or use the scheduled night boats and songthaews; services thin after 2 a.m. Carry cash, agree the fare before boarding, and know your accommodation's location pin."
-  }
- ],
- "related": [
-  {
-   "href": "../parties/",
-   "label": "Parties & nightlife guide"
-  },
-  {
-   "href": "../party-schedule/",
-   "label": "Party schedule details"
-  },
-  {
-   "href": "../ferries/",
-   "label": "Ferries for event travel"
-  }
- ],
- "images": [
-  {
-   "src": "../../assets/images/haad-rin-loc.webp",
-   "alt": "Haad Rin beach before Full Moon Party",
-   "caption": "Haad Rin Nok — the Full Moon Party beach."
-  }
- ],
- "stats": [
-  {
-   "v": "Lunar month",
-   "k": "Full Moon weeks peak monthly; quiet weeks sit either side of the cycle"
-  },
-  {
-   "v": "Feb–Apr",
-   "k": "Dry season — calm sea, full wellness circuit; diving + trainings shine"
-  },
-  {
-   "v": "Jun–Nov",
-   "k": "Rainy season — green island, quieter prices, residents' pace, waterfalls"
-  },
-  {
-   "v": "Nov–Jan edge",
-   "k": "Monsoon edge — rough seas, ferry disruption risk; buffer days essential"
-  }
- ],
- "steps": [
-  {
-   "t": "Anchor on the moon",
-   "d": "Full Moon week = peak energy + crowds; book early or dodge deliberately."
-  },
-  {
-   "t": "Pick your season job",
-   "d": "Dry Feb–Apr for sea/training; Jun–Nov for deep work + lower prices."
-  },
-  {
-   "t": "Respect the monsoon edge",
-   "d": "Nov–Jan: flexible tickets, buffer nights before flights."
-  },
-  {
-   "t": "Sync bookings",
-   "d": "Beds, boats and rentals move together in peak weeks — confirm all three."
-  }
- ],
- "checklist": [
-  "Full Moon dates checked",
-  "Season job chosen (sea/work/quiet)",
-  "Buffer day before flights (Nov–Jan)",
-  "Beds+boats+rental synced",
-  "Flexible tickets in rough months"
- ],
- "hero_image": {
-  "src": "../../assets/images/haad-rin-loc.webp",
-  "jpg": "../../assets/images/haad-rin-loc.jpg",
-  "alt": "Full Moon night over Haad Rin, Koh Phangan",
-  "caption": "The lunar calendar — Full Moon weeks anchor every island month."
- },
- "gallery": [
-  {
-   "src": "../../assets/images/calendar-loc.webp",
-   "jpg": "../../assets/images/calendar-loc.jpg",
-   "alt": "Island calendar events board, Koh Phangan",
-   "caption": "Monthly rhythm — parties, trainings and quiet weeks."
-  },
-  {
-   "src": "../../assets/images/srithanu-loc.webp",
-   "jpg": "../../assets/images/srithanu-loc.jpg",
-   "alt": "Dry-season wellness week, Srithanu, Koh Phangan",
-   "caption": "Feb–Apr — calm seas, full training circuit."
-  },
-  {
-   "src": "../../assets/images/baan-tai-loc.webp",
-   "jpg": "../../assets/images/baan-tai-loc.jpg",
-   "alt": "Green rainy-season hills, Ban Tai, Koh Phangan",
-   "caption": "Jun–Nov — waterfalls run; prices soften."
-  }
- ]
 }

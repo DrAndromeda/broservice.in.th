@@ -142,14 +142,16 @@
   ],
   "images": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
+      "src": "../../assets/images/topic-photos/webp/car-rental-04.webp",
       "alt": "Main junction area in Thong Sala, Koh Phangan",
-      "caption": "Thong Sala is the pickup point for most car rentals — confirm parking and handover details in advance."
+      "caption": "Thong Sala is the pickup point for most car rentals — confirm parking and handover details in advance.",
+      "jpg": "../../assets/images/topic-photos/webp/car-rental-04.webp"
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
+      "src": "../../assets/images/topic-photos/webp/car-rental-05.webp",
       "alt": "Quiet road near Srithanu on Koh Phangan",
-      "caption": "West-coast lanes toward Srithanu reward decent ground clearance and fresh tyres."
+      "caption": "West-coast lanes toward Srithanu reward decent ground clearance and fresh tyres.",
+      "jpg": "../../assets/images/topic-photos/webp/car-rental-05.webp"
     }
   ],
   "last_checked": "2026-12-09",
@@ -197,29 +199,56 @@
     "Full Moon: driver hire booked early"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../assets/images/info-cards/car-rental.webp?v=20261211uniq1",
+    "jpg": "../../assets/images/info-cards/car-rental.jpg?v=20261211uniq1",
     "alt": "Cars parked by Thong Sala pier, Koh Phangan",
     "caption": "Thong Sala pier parking — compact cars fit best in peak weeks."
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../assets/images/topic-photos/webp/car-rental-01.webp",
+      "jpg": "../../assets/images/topic-photos/webp/car-rental-01.webp",
       "alt": "Srithanu village on Koh Phangan west coast",
       "caption": "Srithanu — hillside houses favour SUV clearance."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../assets/images/topic-photos/webp/car-rental-02.webp",
+      "jpg": "../../assets/images/topic-photos/webp/car-rental-02.webp",
       "alt": "Chaloklum bay road, north coast Koh Phangan",
       "caption": "Chaloklum — north-coast supply runs by pickup."
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../assets/images/topic-photos/webp/car-rental-03.webp",
+      "jpg": "../../assets/images/topic-photos/webp/car-rental-03.webp",
       "alt": "Haad Rin road on Koh Phangan",
       "caption": "Haad Rin — driver hire beats parking on Full Moon nights."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — Koh Phangan guides & listings",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Koh Phangan places — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — island travel & transport",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Immigration Bureau of Thailand",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    },
+    {
+      "title": "Department of Land Transport — licence & rental rules",
+      "url": "https://www.dlt.go.th",
+      "publisher": "Department of Land Transport, Thailand"
     }
   ]
 }

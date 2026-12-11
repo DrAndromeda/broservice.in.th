@@ -162,14 +162,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/important-04.webp",
       "alt": "צומת Thong Sala הראשי בקו פננגן",
-      "caption": "Thong Sala — בית חולים, הגירה ושירותים במרכז מעשי אחד."
+      "caption": "Thong Sala — בית חולים, הגירה ושירותים במרכז מעשי אחד.",
+      "jpg": "../../../assets/images/topic-photos/webp/important-04.webp"
     },
     {
-      "src": "../../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/important-05.webp",
       "alt": "חוף Haad Rin ביום בקו פננגן",
-      "caption": "Haad Rin רגוע ביום — לילות ירח מלא דורשים זהירות נוספת."
+      "caption": "Haad Rin רגוע ביום — לילות ירח מלא דורשים זהירות נוספת.",
+      "jpg": "../../../assets/images/topic-photos/webp/important-05.webp"
     }
   ],
   "stats": [
@@ -216,29 +218,51 @@
     "עותקיםออפים של מסמכים חשובים לא מקושרים לאינטרנט"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/important.webp?v=20261211uniq1",
+    "jpg": "../../../assets/images/info-cards/important.jpg?v=20261211uniq1",
     "alt": "אזור שירותים חירום בטונג סאלה, ק哦 פangan",
     "caption": "טונג סאלה — בית חולים, משטרה וخدمות נמל בישוב אחד"
   },
   "gallery": [
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/important-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/important-01.webp",
       "alt": "נמל והאזור של קליניקה בהאד רין, ק哦 פangan",
       "caption": "בהאד רין — קליניקה פעילה 24 שעות מכסה לילות ירח מלא"
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/important-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/important-02.webp",
       "alt": "כביש קליניקה הכפר סרייתנו, ק哦 פנגאן",
       "caption": "מקרים חל重症 מועברים לسامוי/יבשת — אישור מוקדם."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/important-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/important-03.webp",
       "alt": "כביש הכפר צ'לוקלום, ק哦 פנגאן",
       "caption": "הכפרים לחוף הצפוני — תדעו את קליניקתכם הקרובה לפני שאתם הולכים."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — מדריכים ורישומי קו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "מקומות בקו פנגן — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — תחבורה באי",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "לשכת ההגירה של תאילנד",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

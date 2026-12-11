@@ -149,14 +149,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/beaches-04.webp",
       "alt": "ชายหาดหาดริน เกาะพะงัน",
-      "caption": "หาดริน — ชายหาดปาร์ตี้ของเกาะทางตะวันออกเฉียงใต้"
+      "caption": "หาดริน — ชายหาดปาร์ตี้ของเกาะทางตะวันออกเฉียงใต้",
+      "jpg": "../../../assets/images/topic-photos/webp/beaches-04.webp"
     },
     {
-      "src": "../../../assets/images/chaloklum-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/beaches-extra.webp",
       "alt": "อ่าวโฉลกหลำ เกาะพะงันตอนเหนือ",
-      "caption": "โฉลกหลำทางเหนือ — น้ำตื้นนิ่งและจังหวะหมู่บ้านประมง"
+      "caption": "โฉลกหลำทางเหนือ — น้ำตื้นนิ่งและจังหวะหมู่บ้านประมง",
+      "jpg": "../../../assets/images/topic-photos/webp/beaches-extra.webp"
     }
   ],
   "stats": [
@@ -203,21 +205,21 @@
     "ครีมกันแดดที่ปลอดภัยต่อปะการัง (พื้นที่แนวปะการัง)"
   ],
   "hero_image": {
-    "src": "../../assets/images/haad-rin-loc.webp",
-    "jpg": "../../assets/images/haad-rin-loc.jpg",
+    "src": "../../../assets/images/info-cards/beaches.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/beaches.jpg?v=20261211hub",
     "alt": "หาดริน หาด เกาะพงัน",
     "caption": "หาดริน — หาดที่มีชีวิตชีวา; หาดสงบอยู่ทางเหนือโดยเรือ"
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/beaches-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/beaches-01.webp",
       "alt": "หาดเซน พระอาทิตย์ตก, สรีธนู, เกาะพงัน",
       "caption": "หาดเซน — วงกลมจังหวะดนตรีวันศุกร์; ว่ายน้ำในช่วงน้ำขึ้นสูง/กลาง"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/beaches-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/beaches-02.webp",
       "alt": "บริเวณน้ำตื้นหาดมาลิบู ชัลอกลูม เกาะพงัน",
       "caption": "ชัลอกลูม/มาลิบู — น้ำตื้นสงบเหมาะสำหรับเด็ก"
     },
@@ -226,6 +228,28 @@
       "jpg": "../../assets/images/baan-tai-loc.jpg",
       "alt": "หาดบ้านตาย ตอนตกดิน เกาะพงัน",
       "caption": "บ้านตาย — เดินเล่นชมพระอาทิตย์ตกที่ชายฝั่งใต้"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — คู่มือและรายชื่อเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "สถานที่บนเกาะพะงัน — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — การเดินทางบนเกาะ",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "สำนักงานตรวจคนเข้าเมือง",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

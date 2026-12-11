@@ -161,14 +161,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/phone-repair.webp",
+      "src": "../../../assets/images/topic-photos/webp/sim-extra.webp",
       "alt": "Путешественник настраивает SIM-карту телефона на Koh Phangan",
-      "caption": "Регистрируйте SIM по паспорту и держите банковские коды на активной линии."
+      "caption": "Регистрируйте SIM по паспорту и держите банковские коды на активной линии.",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-extra.webp"
     },
     {
-      "src": "../../../assets/images/srithanu-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/sim-cards-05.webp",
       "alt": "Западная деревня на Koh Phangan с мобильным покрытием",
-      "caption": "Тестируйте сигнал в вашем реальном доме — покрытие различается от деревни к деревне."
+      "caption": "Тестируйте сигнал в вашем реальном доме — покрытие различается от деревни к деревне.",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-cards-05.webp"
     }
   ],
   "stats": [
@@ -215,29 +217,51 @@
     "Резервные карты с офлайн-картами загружены"
   ],
   "hero_image": {
-    "src": "../../assets/images/phone-repair.webp",
-    "jpg": "../../assets/images/phone-repair.jpg",
+    "src": "../../../assets/images/info-cards/sim-cards.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/sim-cards.jpg?v=20261211hub",
     "alt": "Контрольный стол в магазине телефонов в Тонг Сала, КоФанган",
     "caption": "Магазины бренда Тонг Сала — активация с использованием паспорта и сканирования лица занимает минуты."
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sim-cards-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-cards-01.webp",
       "alt": "Село Сритьану с волоконно-оптическим интернетом, КоФанган",
       "caption": "Сритхану — волоконно-оптические кабели и покрытие 5G охватывают побережье кафе."
     },
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sim-cards-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-cards-02.webp",
       "alt": "Тонг Сала, остров Ко Пханган",
       "caption": "Тонг Сала — магазины операторов вокруг пристани."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/sim-cards-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/sim-cards-03.webp",
       "alt": "Чалоклум, деревня, северный берег Ко Пханган",
       "caption": "Чалоклум — покрытие «героя» варьируется на территории; проверьте сигнал у дома."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AIS — официальный сайт и туристическая SIM",
+      "url": "https://www.ais.th",
+      "publisher": "AIS"
+    },
+    {
+      "title": "True — официальный сайт",
+      "url": "https://www.true.th",
+      "publisher": "True"
+    },
+    {
+      "title": "dtac — официальный сайт",
+      "url": "https://www.dtac.co.th",
+      "publisher": "dtac"
+    },
+    {
+      "title": "Phanganist — практические гиды по Ко Пангану",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
     }
   ]
 }

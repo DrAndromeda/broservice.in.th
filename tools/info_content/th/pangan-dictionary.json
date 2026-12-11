@@ -134,9 +134,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/pangan-dictionary-04.webp",
       "alt": "พื้นที่ป้ายชายหาดหาดริ้น",
-      "caption": "Haad = ชายหาด: Haad Rin แปลตรงตัว 'ชายหาดริน'"
+      "caption": "Haad = ชายหาด: Haad Rin แปลตรงตัว 'ชายหาดริน'",
+      "jpg": "../../../assets/images/topic-photos/webp/pangan-dictionary-04.webp"
     }
   ],
   "stats": [
@@ -183,29 +184,51 @@
     "Sabaai dee มีอยู่ในชุดเครื่องมือ"
   ],
   "hero_image": {
-    "src": "../../assets/images/haad-rin-loc.webp",
-    "jpg": "../../assets/images/haad-rin-loc.jpg",
+    "src": "../../../assets/images/info-cards/pangan-dictionary.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/pangan-dictionary.jpg?v=20261211hub",
     "alt": "ป้ายบอกทางที่หาดริน คูหาพันธุ์",
     "caption": "หาดริน — ‘Haad’ หมายถึงหาด; ชื่อนี้คือทิศทาง"
   },
   "gallery": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
-      "jpg": "../../assets/images/thong-sala-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/pangan-dictionary-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/pangan-dictionary-01.webp",
       "alt": "ตลาดถนนคนเดินท้องศาลา คูหาพันธุ์",
       "caption": "ตลาดท้องศาลา — ตลาดเช้าที่ถนนคนเดินท้องศาลา"
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/pangan-dictionary-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/pangan-dictionary-02.webp",
       "alt": "ป้ายหมู่บ้านสฤทธิ์นุ เกาะพะงัน",
       "caption": "ชื่อหมู่บ้านซ้ำกัน — อย่าลืมเพิ่มจุดสำคัญหรือหมุดบอกทาง"
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/pangan-dictionary-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/pangan-dictionary-03.webp",
       "alt": "ป้ายหมู่บ้านประมงชาโลคลุ่ม เกาะพะงัน",
       "caption": "ชาโลคลุ่ม — ชื่อที่อยู่ริมฝั่งเหนือที่ควรพูดช้าๆ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — คู่มือและรายชื่อเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "สถานที่บนเกาะพะงัน — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — การเดินทางบนเกาะ",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "สำนักงานตรวจคนเข้าเมือง",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

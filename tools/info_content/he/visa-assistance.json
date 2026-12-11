@@ -161,14 +161,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-04.webp",
       "alt": "אזור מזח Thong Sala בקו פננגן",
-      "caption": "Thong Sala — תכננו ביקורי הגירה ובנק סביב בוקרי יום חול."
+      "caption": "Thong Sala — תכננו ביקורי הגירה ובנק סביב בוקרי יום חול.",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-04.webp"
     },
     {
-      "src": "../../../assets/images/phone-repair.webp",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-05.webp",
       "alt": "מטייל מארגן מסמכים ועותקי דרכון",
-      "caption": "צלמו כל חותמת וקבלה — עותקים דיגיטליים חוסכים טיולים כושלים."
+      "caption": "צלמו כל חותמת וקבלה — עותקים דיגיטליים חוסכים טיולים כושלים.",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-05.webp"
     }
   ],
   "stats": [
@@ -215,29 +217,51 @@
     "קבלות צילום + הכנסה ליום הבא ביומן"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/visa-assistance.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/visa-assistance.jpg?v=20261211hub",
     "alt": "טונג סאלה, עיר קרובת לקה פנגאן, חילוץ",
     "caption": "טונג סאלה — חילוץ ב-13/47 Moo 2 (לקרוא קודם 077-377-947)"
   },
   "gallery": [
     {
-      "src": "../../assets/images/phone-repair.webp",
-      "jpg": "../../assets/images/phone-repair.jpg",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-01.webp",
       "alt": "מוקד לתקן טלפון ולחמם תמונות, קה פנגאן",
       "caption": "חנויות הדפסה בטונג סאלה — עותקים מהירים על ידי הגירה."
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-02.webp",
       "alt": "כפר סריטנוא, קוה פנגאן",
       "caption": "סריטנוא — עותקים של מסמכים לפני נסיעת הגירה."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/visa-assistance-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/visa-assistance-03.webp",
       "alt": "הכפר צלקלום, побrzeże צפוני של קה פנגאן",
       "caption": "צ'לוקלום — תכנן חצי יום להזמנות של הגירה."
+    }
+  ],
+  "sources": [
+    {
+      "title": "לשכת ההגירה — כללי ויזה והארכות",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
+    },
+    {
+      "title": "פורטל e-Visa לתאילנד",
+      "url": "https://www.thaievisa.go.th",
+      "publisher": "Thailand e-Visa (Ministry of Foreign Affairs)"
+    },
+    {
+      "title": "משרד החוץ — מידע על ויזות",
+      "url": "https://www.mfa.go.th",
+      "publisher": "Ministry of Foreign Affairs, Thailand"
+    },
+    {
+      "title": "Phanganist — מדריכי ויזה לקו פנגן",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
     }
   ]
 }

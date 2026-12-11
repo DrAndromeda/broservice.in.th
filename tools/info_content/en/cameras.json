@@ -184,14 +184,16 @@
   ],
   "images": [
     {
-      "src": "../../assets/images/thong-sala-loc.webp",
+      "src": "../../assets/images/topic-photos/webp/cameras-04.webp",
       "alt": "Thong Sala pier and waterfront on Koh Phangan",
-      "caption": "Thong Sala — the west-coast pier view most residents check first for sky and sea state."
+      "caption": "Thong Sala — the west-coast pier view most residents check first for sky and sea state.",
+      "jpg": "../../assets/images/topic-photos/webp/cameras-04.webp"
     },
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
+      "src": "../../assets/images/topic-photos/webp/cameras-05.webp",
       "alt": "Haad Rin beach on the east coast of Koh Phangan",
-      "caption": "Haad Rin — the east-coast camera for sunrise, surf and monsoon weather."
+      "caption": "Haad Rin — the east-coast camera for sunrise, surf and monsoon weather.",
+      "jpg": "../../assets/images/topic-photos/webp/cameras-05.webp"
     }
   ],
   "stats": [
@@ -238,29 +240,51 @@
     "Morning-of recheck before boat days"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../assets/images/info-cards/cameras.webp?v=20261211hub",
+    "jpg": "../../assets/images/info-cards/cameras.jpg?v=20261211hub",
     "alt": "Thong Sala pier live view point, Koh Phangan",
     "caption": "Thong Sala pier cam — sky, sea state and ferry movement at a glance."
   },
   "gallery": [
     {
-      "src": "../../assets/images/haad-rin-loc.webp",
-      "jpg": "../../assets/images/haad-rin-loc.jpg",
+      "src": "../../assets/images/topic-photos/webp/cameras-01.webp",
+      "jpg": "../../assets/images/topic-photos/webp/cameras-01.webp",
       "alt": "Haad Rin beach live view point, Koh Phangan",
       "caption": "Haad Rin cam — sunrise, surf and party-night beach state."
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../assets/images/topic-photos/webp/cameras-02.webp",
+      "jpg": "../../assets/images/topic-photos/webp/cameras-02.webp",
       "alt": "Srithanu beach live view point, Koh Phangan",
       "caption": "Srithanu cam — quiet west-coast swimming and sunsets."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../assets/images/topic-photos/webp/cameras-03.webp",
+      "jpg": "../../assets/images/topic-photos/webp/cameras-03.webp",
       "alt": "Chaloklum bay live view point, Koh Phangan",
       "caption": "Chaloklum cam — sheltered bay and north pier boats."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — Koh Phangan guides & listings",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Koh Phangan places — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — island travel & transport",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Immigration Bureau of Thailand",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

@@ -130,9 +130,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/parties-04.webp",
       "alt": "Пляж Хаадрин Ко Панган площадка вечеринки",
-      "caption": "Хаадрин Нок — дом Full Moon Party."
+      "caption": "Хаадрин Нок — дом Full Moon Party.",
+      "jpg": "../../../assets/images/topic-photos/webp/parties-04.webp"
     }
   ],
   "stats": [
@@ -179,29 +180,51 @@
     "Альтернатива на тихую неделю выбрана, если толпы вас беспокоят"
   ],
   "hero_image": {
-    "src": "../../assets/images/haad-rin-loc.webp",
-    "jpg": "../../assets/images/haad-rin-loc.jpg",
+    "src": "../../../assets/images/info-cards/parties.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/parties.jpg?v=20261211hub",
     "alt": "Ночь пляжной вечеринки на Хаад Рин, остров Ко Пханган",
     "caption": "Хаад Рин Нок — точка привязки ежемесячной вечеринки полнолуния; ночи в джунглях заполняют промежутки."
   },
   "gallery": [
     {
-      "src": "../../assets/images/baan-tai-loc.webp",
-      "jpg": "../../assets/images/baan-tai-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/parties-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/parties-01.webp",
       "alt": "Вход на вечеринку в джунглях Бан Тай, остров Ко Пханган",
       "caption": "Хиллы Бан Тай — вечеринки в джунглях между полнолуниями."
     },
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/parties-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/parties-02.webp",
       "alt": "Западное побережье, клуб на берегу, закат, Кхо-Пханган",
       "caption": "Клубы Сритану–Тонг Сала — сеансы заката, акустические сеты."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/parties-03.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/parties-03.webp",
       "alt": "Бар деревни вечером, Чалоклум, Кхо-Пханган",
       "caption": "Бары деревни — живые комнаты для караоке местных жителей."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — гиды и каталоги Ко Пангана",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Места на Ко Пангане — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — транспорт на острове",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Иммиграционная служба Таиланда",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

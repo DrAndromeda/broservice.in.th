@@ -149,14 +149,16 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/haad-rin-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/beaches-04.webp",
       "alt": "Пляж Хаадрин Ко Панган",
-      "caption": "Хаадрин — тусовочный пляж острова на юго-востоке."
+      "caption": "Хаадрин — тусовочный пляж острова на юго-востоке.",
+      "jpg": "../../../assets/images/topic-photos/webp/beaches-04.webp"
     },
     {
-      "src": "../../../assets/images/chaloklum-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/beaches-extra.webp",
       "alt": "Бухта Чалоклум север Ко Пангана",
-      "caption": "Чалоклум на севере — спокойные мелководья и рыбацкий ритм деревни."
+      "caption": "Чалоклум на севере — спокойные мелководья и рыбацкий ритм деревни.",
+      "jpg": "../../../assets/images/topic-photos/webp/beaches-extra.webp"
     }
   ],
   "stats": [
@@ -203,21 +205,21 @@
     "Солнцезащитный крем, безопасный для кораллов (районы рифов)"
   ],
   "hero_image": {
-    "src": "../../assets/images/haad-rin-loc.webp",
-    "jpg": "../../assets/images/haad-rin-loc.jpg",
+    "src": "../../../assets/images/info-cards/beaches.webp?v=20261211hub",
+    "jpg": "../../../assets/images/info-cards/beaches.jpg?v=20261211hub",
     "alt": "Пляж Хад Рин, остров КоПханган",
     "caption": "Хад Рин — пляж с вечеринками; тихие бухты находятся на севере, доступ к ним на лодке."
   },
   "gallery": [
     {
-      "src": "../../assets/images/srithanu-loc.webp",
-      "jpg": "../../assets/images/srithanu-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/beaches-01.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/beaches-01.webp",
       "alt": "Пляж Зен при закате, Сритану, остров КоПханган",
       "caption": "Зен Бич — пятница, барабанная круг; плавание при среднем/высоком приливе."
     },
     {
-      "src": "../../assets/images/chaloklum-loc.webp",
-      "jpg": "../../assets/images/chaloklum-loc.jpg",
+      "src": "../../../assets/images/topic-photos/webp/beaches-02.webp",
+      "jpg": "../../../assets/images/topic-photos/webp/beaches-02.webp",
       "alt": "Малibu Бич, мелководье, Чалоклум, Ко Пханган",
       "caption": "Чалоклум/Малibu — спокойное мелководье для детей."
     },
@@ -226,6 +228,28 @@
       "jpg": "../../assets/images/baan-tai-loc.jpg",
       "alt": "Бан Тай бич, закат, Ко Пханган",
       "caption": "Бан Тай — долгие прогулки на закате на южном побережье."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — гиды и каталоги Ко Пангана",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "Места на Ко Пангане — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — транспорт на острове",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "Иммиграционная служба Таиланда",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }

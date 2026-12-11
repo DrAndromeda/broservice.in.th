@@ -157,9 +157,10 @@
   ],
   "images": [
     {
-      "src": "../../../assets/images/thong-sala-loc.webp",
+      "src": "../../../assets/images/topic-photos/webp/advertising-extra.webp",
       "alt": "ถนนในทองศาลา เกาะพะงัน",
-      "caption": "ทองศาลารอบท่าเทียบเรือและแยกหลักมีผู้คนสัญจรมากที่สุดสำหรับธุรกิจท้องถิ่น"
+      "caption": "ทองศาลารอบท่าเทียบเรือและแยกหลักมีผู้คนสัญจรมากที่สุดสำหรับธุรกิจท้องถิ่น",
+      "jpg": "../../../assets/images/topic-photos/webp/advertising-extra.webp"
     },
     {
       "src": "../../../assets/images/haad-rin-loc.webp",
@@ -211,8 +212,8 @@
     "บัตรจัดสินค้าใหม่ทุกสัปดาห์ (ช่วงพีค)"
   ],
   "hero_image": {
-    "src": "../../assets/images/thong-sala-loc.webp",
-    "jpg": "../../assets/images/thong-sala-loc.jpg",
+    "src": "../../../assets/images/info-cards/advertising.webp?v=20261211uniq1",
+    "jpg": "../../../assets/images/info-cards/advertising.jpg?v=20261211uniq1",
     "alt": "ร้านค้าถนนคนเดินท้องศาลา เกาะพงัน",
     "caption": "ถนนคนเดินวันเสาร์ — ที่ร้านค้าบนเกาะสามารถพบปะกันโดยตรง"
   },
@@ -234,6 +235,28 @@
       "jpg": "../../assets/images/chaloklum-loc.jpg",
       "alt": "ร้านค้าในหมู่บ้าน Chaloklum, เกาะพงัน",
       "caption": "ร้านค้าในหมู่บ้าน — ความไว้วางใจจากเพื่อนบ้านดีกว่าการโฆษณา"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phanganist — คู่มือและรายชื่อเกาะพะงัน",
+      "url": "https://phanganist.com",
+      "publisher": "Phanganist"
+    },
+    {
+      "title": "สถานที่บนเกาะพะงัน — Google Maps",
+      "url": "https://www.google.com/maps/search/Koh+Phangan",
+      "publisher": "Google Maps"
+    },
+    {
+      "title": "12Go Asia — การเดินทางบนเกาะ",
+      "url": "https://12go.asia/en",
+      "publisher": "12Go Asia"
+    },
+    {
+      "title": "สำนักงานตรวจคนเข้าเมือง",
+      "url": "https://www.immigration.go.th",
+      "publisher": "Immigration Bureau of Thailand"
     }
   ]
 }
