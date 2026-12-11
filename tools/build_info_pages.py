@@ -1170,6 +1170,14 @@ def rebuild(rel, data):
         doc = doc.replace('<script src="https://cdn.tailwindcss.com/"></script>', '<script src="https://cdn.tailwindcss.com/"></script>\n' + _tw_cfg, 1)
     if not doc.rstrip().endswith("</html>"):
         doc = doc.rstrip() + "\n</html>\n"
+    # Info Hub slug ("info"): the 40-card grid + bottom + filter JS live in
+    # tools/infohub_block.html and are injected here so regeneration never
+    # wipes them (wiped twice: audit-r2 generator, then e44b122 rebuild).
+    if slug_of(rel) == "info" and 'id="infohub-grid"' not in doc:
+        _block_file = ROOT / "tools" / "infohub_block.html"
+        if _block_file.exists():
+            _block = _block_file.read_text(encoding="utf-8")
+            doc = doc.replace("</main>", _block + "\n</main>", 1)
     return doc
 
 
