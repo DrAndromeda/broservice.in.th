@@ -2,11 +2,11 @@
 
 /* 1. Mobile Responsive Tables with data-label */
 @media (max-width: 768px) {
-  .cw-table-wrap table, table.price-table, .content-area table {
+  .cw-table-wrap table, table.price-table, .content-area table, table {
     width: 100%;
     border-collapse: collapse;
   }
-  .cw-table-wrap table tr, table.price-table tr, .content-area table tr {
+  .cw-table-wrap table tr, table.price-table tr, .content-area table tr, table tr {
     display: block;
     margin-bottom: 16px;
     background: var(--bg-card, #ffffff);
@@ -15,10 +15,10 @@
     box-shadow: 0 2px 8px rgba(0,0,0,0.04);
     padding: 8px 12px;
   }
-  .cw-table-wrap table th, table.price-table th, .content-area table th {
+  .cw-table-wrap table th, table.price-table th, .content-area table th, table th {
     display: none;
   }
-  .cw-table-wrap table td, table.price-table td, .content-area table td {
+  .cw-table-wrap table td, table.price-table td, .content-area table td, table td {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -26,7 +26,7 @@
     text-align: right;
     border-bottom: 1px solid var(--border-subtle, #f1f5f9);
   }
-  .cw-table-wrap table td:last-child, table.price-table td:last-child, .content-area table td:last-child {
+  .cw-table-wrap table td:last-child, table.price-table td:last-child, .content-area table td:last-child, table td:last-child {
     border-bottom: none;
   }
   .cw-table-wrap table td::before, table.price-table td::before, .content-area table td::before,
