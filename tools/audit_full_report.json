@@ -52,34 +52,97 @@
  ],
  "element_issue_pages": 4,
  "broken_img_refs": [],
- "unique_referenced_images": 286,
+ "unique_referenced_images": 330,
  "duplicate_content_groups": {
   "bfe4f5ff3fe14e899b9b152511a8d769": [
    "assets/images/flower-delivery-tropical.jpg",
    "assets/images/tropical-flowers-kp.jpg"
   ],
-  "015852811b11f51070a6dd91a09c6a62": [
-   "assets/images/info-cards/blog.webp",
-   "assets/images/topic-photos/webp/blog-03.webp"
+  "747631d30a412fd59ba0bb6a4943a4f9": [
+   "assets/images/info-cards/blog.jpg",
+   "assets/images/topic-photos/blog-03.jpg"
   ],
-  "a87296edbbc7350f1920403230b8d624": [
-   "assets/images/info-cards/cameras.webp",
-   "assets/images/topic-photos/webp/cameras-01.webp"
+  "50172733b03880a8ae43084af6c94bbb": [
+   "assets/images/info-cards/cameras.jpg",
+   "assets/images/topic-photos/cameras-01.jpg"
   ],
-  "30ce530b8d96af074b73401cacadf181": [
-   "assets/images/info-cards/studio-rental.webp",
-   "assets/images/topic-photos/webp/studio-rental-01.webp"
+  "ab16477fb9a4938c94c802aff3874c4d": [
+   "assets/images/info-cards/studio-rental.jpg",
+   "assets/images/topic-photos/studio-rental-01.jpg"
   ],
-  "977fef08c6b72ca46835e2baf450e69b": [
-   "assets/images/info-cards/telegram-chats.webp",
-   "assets/images/topic-photos/webp/telegram-chats-01.webp"
+  "e93ca6e128ea0ffd1068881ffc948229": [
+   "assets/images/info-cards/telegram-chats.jpg",
+   "assets/images/topic-photos/telegram-chats-01.jpg"
   ],
-  "15e4465a8ced47af0776b2161de3c014": [
-   "assets/images/info-cards/useful.webp",
-   "assets/images/topic-photos/webp/useful-01.webp"
+  "7467e93dd084afbd166d0eedabf163f3": [
+   "assets/images/info-cards/useful.jpg",
+   "assets/images/topic-photos/useful-01.jpg"
   ]
  },
  "lowres_lt800w": [
+  {
+   "w": 794,
+   "h": 1024,
+   "fmt": "JPEG",
+   "bytes": 189520,
+   "md5": "ba15528c409d71135f8ab328e9c8d135",
+   "path": "assets/images/topic-photos/donation-03.jpg",
+   "pages": 4
+  },
+  {
+   "w": 683,
+   "h": 1024,
+   "fmt": "JPEG",
+   "bytes": 73559,
+   "md5": "56041eecf5ea9e13f400b3a61e657749",
+   "path": "assets/images/topic-photos/massage-spa-02.jpg",
+   "pages": 4
+  },
+  {
+   "w": 640,
+   "h": 427,
+   "fmt": "JPEG",
+   "bytes": 317706,
+   "md5": "ba5f5f49f746dfa234dd640353c322a3",
+   "path": "assets/images/topic-photos/places-04.jpg",
+   "pages": 4
+  },
+  {
+   "w": 714,
+   "h": 636,
+   "fmt": "JPEG",
+   "bytes": 47069,
+   "md5": "dbd6be847e0b0f01ab69350185d4fc79",
+   "path": "assets/images/topic-photos/sports-games-01.jpg",
+   "pages": 4
+  },
+  {
+   "w": 641,
+   "h": 1023,
+   "fmt": "JPEG",
+   "bytes": 224904,
+   "md5": "dac855f79e92ababfbb19fb2517e67c9",
+   "path": "assets/images/topic-photos/sports-games-02.jpg",
+   "pages": 4
+  },
+  {
+   "w": 683,
+   "h": 1023,
+   "fmt": "JPEG",
+   "bytes": 172323,
+   "md5": "96e6034986f8cdbf309250882c73e006",
+   "path": "assets/images/topic-photos/visas-02.jpg",
+   "pages": 4
+  },
+  {
+   "w": 768,
+   "h": 1024,
+   "fmt": "JPEG",
+   "bytes": 950952,
+   "md5": "feaf9b4c87402b9f4c9d977b393a0403",
+   "path": "assets/images/topic-photos/water-activities-01.jpg",
+   "pages": 4
+  },
   {
    "w": 600,
    "h": 400,
@@ -117,7 +180,7 @@
    "bytes": 64338,
    "md5": "f966878109e13603ffdca164128f3bf7",
    "path": "assets/images/srithanu-loc.jpg",
-   "pages": 44
+   "pages": 40
   },
   {
    "w": 800,
@@ -126,7 +189,7 @@
    "bytes": 94538,
    "md5": "1b5a60369415e432f8df3c66f3b82f19",
    "path": "assets/images/chaloklum-loc.jpg",
-   "pages": 36
+   "pages": 32
   },
   {
    "w": 800,
@@ -144,7 +207,7 @@
    "bytes": 124361,
    "md5": "584ec3321eea816d234fc35f2097aaaa",
    "path": "assets/images/haad-rin-loc.jpg",
-   "pages": 28
+   "pages": 24
   },
   {
    "w": 800,
@@ -153,7 +216,7 @@
    "bytes": 55352,
    "md5": "96c56bce3f91119d18c164fdb0b717ff",
    "path": "assets/images/handyman.jpg",
-   "pages": 25
+   "pages": 21
   },
   {
    "w": 800,
@@ -162,43 +225,7 @@
    "bytes": 145023,
    "md5": "e90192077d93edb97c9965bc5f00507c",
    "path": "assets/images/baan-tai-loc.jpg",
-   "pages": 24
-  },
-  {
-   "w": 800,
-   "h": 533,
-   "fmt": "JPEG",
-   "bytes": 13183,
-   "md5": "3da95d52c32b07670af88e6f2fd4f63e",
-   "path": "assets/images/parties-loc.jpg",
    "pages": 20
-  },
-  {
-   "w": 800,
-   "h": 533,
-   "fmt": "JPEG",
-   "bytes": 195913,
-   "md5": "c1a55fac538c00f954bad06ef173314c",
-   "path": "assets/images/ac-service.jpg",
-   "pages": 17
-  },
-  {
-   "w": 800,
-   "h": 533,
-   "fmt": "JPEG",
-   "bytes": 114055,
-   "md5": "33622f67d93bf59cd5b8aed8a7dc28b1",
-   "path": "assets/images/bike-service.jpg",
-   "pages": 17
-  },
-  {
-   "w": 800,
-   "h": 533,
-   "fmt": "JPEG",
-   "bytes": 84241,
-   "md5": "2979f78784ae2881177d86c8f790d668",
-   "path": "assets/images/cleaning.jpg",
-   "pages": 17
   },
   {
    "w": 800,
@@ -235,6 +262,42 @@
    "md5": "9c41ae9f6554c067503123a9b05e6dd5",
    "path": "assets/images/gallery/kp-sunset.jpg",
    "pages": 16
+  },
+  {
+   "w": 800,
+   "h": 533,
+   "fmt": "JPEG",
+   "bytes": 13183,
+   "md5": "3da95d52c32b07670af88e6f2fd4f63e",
+   "path": "assets/images/parties-loc.jpg",
+   "pages": 16
+  },
+  {
+   "w": 1024,
+   "h": 689,
+   "fmt": "JPEG",
+   "bytes": 359587,
+   "md5": "6bd559cdc6d9d779aba697c03c673831",
+   "path": "assets/images/topic-photos/beaches-01.jpg",
+   "pages": 16
+  },
+  {
+   "w": 800,
+   "h": 533,
+   "fmt": "JPEG",
+   "bytes": 195913,
+   "md5": "c1a55fac538c00f954bad06ef173314c",
+   "path": "assets/images/ac-service.jpg",
+   "pages": 13
+  },
+  {
+   "w": 800,
+   "h": 533,
+   "fmt": "JPEG",
+   "bytes": 114055,
+   "md5": "33622f67d93bf59cd5b8aed8a7dc28b1",
+   "path": "assets/images/bike-service.jpg",
+   "pages": 13
   }
  ],
  "page_info_sample": [
@@ -243,7 +306,7 @@
    "title_len": 33,
    "h1": 1,
    "meta_len": 161,
-   "words_approx": 1562,
+   "words_approx": 1572,
    "imgs": 4
   },
   {
@@ -251,7 +314,7 @@
    "title_len": 62,
    "h1": 1,
    "meta_len": 105,
-   "words_approx": 3529,
+   "words_approx": 3539,
    "imgs": 4
   },
   {
@@ -259,7 +322,7 @@
    "title_len": 67,
    "h1": 1,
    "meta_len": 120,
-   "words_approx": 3580,
+   "words_approx": 3590,
    "imgs": 7
   },
   {
@@ -267,7 +330,7 @@
    "title_len": 51,
    "h1": 1,
    "meta_len": 107,
-   "words_approx": 3730,
+   "words_approx": 3740,
    "imgs": 5
   },
   {
@@ -275,7 +338,7 @@
    "title_len": 62,
    "h1": 1,
    "meta_len": 122,
-   "words_approx": 3799,
+   "words_approx": 3809,
    "imgs": 6
   }
  ]
