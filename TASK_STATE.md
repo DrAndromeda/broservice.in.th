@@ -196,3 +196,11 @@ Kim: "Нет инфографика картинки галерея это им�
 - Live multi-viewport (coordinator, Playwright direct — QA child failed twice with empty result): home at 2560x1080, 1920x1080, 1440x900, 1280x800, 1024x768, 768x1024, 390x844 — overflowPx=0 at all widths, brokenImgs=0, faqDetails=6 on home; AC service page 1024/390 — overflow 0, broken 0, faqDetails=4; party-schedule 1024 — overflow 0, faqDetails=4, first FAQ opens. Console: 0 errors (1 warning). Browser closed after check.
 - Local commit 99a3c7e on main. Push NOT done in this pass.
 - Open follow-ups (honest): thin-page content expansion to 800+/1500+ words NOT done in this pass (esp. TH core, TH /info/); push to GitHub; screenshots from Playwright MCP landed outside workspace (geometry verified via DOM; visual eyeball by Kim recommended).
+
+## Info Hub redesign + card photos — CANON, LIVE 2026-12-11 (coordinator)
+- **LIVE DESIGN = tools/build_info_hub.py output** (hero + live search + category filters + 40-card grid + bottom block + FAQ), all 4 langs (EN/RU/TH/HE). Deployed 2026-12-11 (commit a876c14), server backup `_backup_hub_redesign_20261211-154935/`.
+- **DO NOT run tools/build_info_pages.py on slug `info`** — it overwrites the redesign with the old text-sections page. The infohub_block.html injection in build_info_pages.py is only a legacy safety net.
+- **Card photos MUST keep a version query** (`?v=20261211hub` currently). Bare `/assets/images/info-cards/*.webp` URLs are poisoned in Cloudflare's year-long cache by Polish (2-4KB "poster" versions, e.g. emergency 2154B/799 colors vs origin 98942B/78806 colors). Never remove the version param; bump it whenever images change.
+- Photo files on origin are intact (md5 local == server); 4 files are genuinely small illustrations (cameras 2802B, studio-rental 2522B, telegram-chats 3068B, useful 3576B) — live == origin byte-for-byte, not a Polish artifact.
+- CF panel TODO for Kim (token in Obsidian Cloudflare.md is INVALID via API — verify 401): Speed → Optimization → Polish OFF or Lossless, then Purge Cache by URL for `/assets/images/info-cards/*.webp`. Until then, versioned URLs are the workaround.
+- Verified live: 40/40 cards, search/filter functional, multi-viewport 2560/1920/1440/1280/1024/768/390 overflow 0, broken imgs 0; photo fix commit 6cc1275 pushed.
