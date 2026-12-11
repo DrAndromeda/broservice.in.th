@@ -1173,9 +1173,11 @@ def rebuild(rel, data):
     # Info Hub slug ("info"): the 40-card grid + bottom + filter JS live in
     # tools/infohub_block.html and are injected here so regeneration never
     # wipes them (wiped twice: audit-r2 generator, then e44b122 rebuild).
-    # NOTE: do NOT use tools/build_info_hub.py for the live hub — it builds a
-    # different hero-hub design (~1990 words, no s1-s7 sections). Live design =
-    # this builder + infohub_block.html injection.
+    # NOTE: since 2026-12-11 the LIVE hub is the REDESIGN built by
+    # tools/build_info_hub.py (hero + search + filters + 40 cards, all 4 langs).
+    # Do NOT run this builder on slug "info" — it overwrites the redesign with
+    # the old text-sections version. The infohub_block.html injection below is
+    # now only a safety net for the legacy design.
     if slug_of(rel) == "info" and 'id="infohub-grid"' not in doc:
         _block_file = ROOT / "tools" / "infohub_block.html"
         if _block_file.exists():
