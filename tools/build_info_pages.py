@@ -428,7 +428,7 @@ def _pic_srcs(im):
 
 def render_picture(im, css_class="", loading="lazy", eager=False):
     webp, jpg = _pic_srcs(im)
-    q = f"?v={PS_VISUAL_VERSION}" if re.match(r"^(\.\./)+assets/", webp) else ""
+    q = f"?v={PS_VISUAL_VERSION}" if re.match(r"^(\.\./)+assets/", webp) and "?" not in webp and "?" not in jpg else ""
     alt = esc(im.get("alt", ""))
     cls = f' class="{esc(css_class)}"' if css_class else ""
     fetch = ' fetchpriority="high"' if eager else ""
