@@ -42,7 +42,7 @@ for f in sorted(glob.glob("**/*.html", recursive=True)):
         if j.get("@type") == "FAQPage":
             js += [(norm(x["name"]), norm(x["acceptedAnswer"]["text"])) for x in j["mainEntity"]]
     if js:
-        vis = [(norm(q), norm(a)) for q, a in re.findall(r'<summary>(.*?)</summary><div class="faq-answer"><p>(.*?)</p></div>', t, re.S)]
+        vis = [(norm(q), norm(a)) for q, a in re.findall(r'<details class="faq-details"><summary>(.*?)</summary><div class="faq-answer"><p>(.*?)</p></div>', t, re.S)]
         if not vis:
             seg = t[t.find("Frequently Asked"):t.find("Order Now on WhatsApp")]
             vis = [(norm(q), norm(a)) for q, a in re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", seg, re.S)]
