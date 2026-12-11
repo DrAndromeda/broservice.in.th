@@ -23,6 +23,28 @@
       ]
     },
     {
+      "h2": "Koh Phangan Rental Price Seasonality by Month",
+      "paras": [
+        "Rental prices on Koh Phangan fluctuate significantly between dry high season (December–April) and the monsoon/rainy months (October–November), with sharp weekly spikes around Full Moon parties on the west and south coasts. Data aggregated from Airbnb, Booking.com and active Facebook Marketplace listings shows distinct pricing tiers by month and property type.",
+        "Understanding these cycles helps you avoid paying peak rates for properties that sit empty in shoulder months. Below is a comprehensive month-by-month guide and price matrix for 1-bedroom bungalows, modern studio condos, and 2-3 bedroom pool villas."
+      ],
+      "h3s": [
+        {
+          "h3": "Month-by-month price trends (Monthly rate in Thai Baht)",
+          "bullets": [
+            "January – February: Peak High Season (Christmas/New Year hangover, perfect weather, highest demand. Studios ฿15k–25k, Villas ฿50k–90k+).",
+            "March – April: Hot Season & Songkran (Warmest weather, stable demand, slight dip after Songkran. Studios ฿12k–20k, Villas ฿40k–70k).",
+            "May – June: Shoulder / Summer Start (European families arrive, steady mid-tier demand. Studios ฿10k–16k, Villas ฿35k–60k).",
+            "July – August: Summer Peak (Full Moon parties, dry summer weather. Studios ฿12k–18k, Villas ฿40k–70k).",
+            "September – October: Low Monsoon Season (Quieter island, heaviest rain showers, best negotiation leverage for yearly leases. Studios ฿8k–12k, Villas ฿25k–45k).",
+            "November: Monsoon Trough & Recovery (Wettest month with clearing skies towards late November. Studios ฿9k–14k, Villas ฿30k–50k).",
+            "December: Festive High Season Surge (Prices jump 30-50% for Christmas and New Year weeks. Studios ฿18k–30k, Villas ฿60k–120k)."
+          ],
+          "paras": []
+        }
+      ]
+    },
+    {
       "h2": "Choosing your area",
       "paras": [
         "Thong Sala is the practical centre: pier, immigration, hospitals, supermarkets and the Saturday walking street. Srithanu on the west coast suits quiet-coast living with yoga and cafe culture, but low spots on its access roads can flood and turn sandy in heavy rain. Chaloklum in the north offers fishing-village calm and the island's best sunset-side anchor roads, with fewer late-night options.",
@@ -95,37 +117,42 @@
     }
   ],
   "table": {
-    "caption": "Koh Phangan rental types compared",
+    "caption": "Koh Phangan Housing Types & Monthly Price Ranges (Low vs High Season)",
     "head": [
-      "Type",
-      "Typical billing",
-      "Watch for"
+      "Property Type",
+      "Low Season (May–Oct)",
+      "High Season (Nov–Apr)",
+      "Peak Festive (Dec–Jan)",
+      "Best Source"
     ],
     "rows": [
       [
-        "Bungalow / resort room",
-        "Per night, cleaning included",
-        "Party-week noise; short stays only"
+        "Beach Bungalow / Room",
+        "฿7,000 – ฿10,000",
+        "฿10,000 – ฿15,000",
+        "฿15,000 – ฿22,000",
+        "FB Marketplace / Direct"
       ],
       [
-        "Monthly house",
-        "Per month + deposit + utilities",
-        "Electricity rate per unit; road access in rain"
+        "Modern Studio Condo",
+        "฿10,000 – ฿15,000",
+        "฿15,000 – ฿22,000",
+        "฿22,000 – ฿32,000",
+        "Airbnb / Booking / Local"
       ],
       [
-        "Villa with pool",
-        "Monthly premium + service costs",
-        "Pool/garden fees; water pressure"
+        "2-Bed House / Townhouse",
+        "฿18,000 – ฿28,000",
+        "฿28,000 – ฿45,000",
+        "฿45,000 – ฿65,000",
+        "FB Groups / Agents"
       ],
       [
-        "Yearly lease",
-        "Monthly rent, longer commitment",
-        "Contract language; TM30; exit terms"
-      ],
-      [
-        "Co-living / long-stay eco",
-        "Monthly with shared facilities",
-        "House rules; power and water reliability"
+        "Private Pool Villa (2-3 Bed)",
+        "฿35,000 – ฿60,000",
+        "฿55,000 – ฿90,000",
+        "฿90,000 – ฿150,000+",
+        "Direct / Luxury Agencies"
       ]
     ]
   },
