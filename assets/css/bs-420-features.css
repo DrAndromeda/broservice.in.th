@@ -29,7 +29,8 @@
   .cw-table-wrap table td:last-child, table.price-table td:last-child, .content-area table td:last-child {
     border-bottom: none;
   }
-  .cw-table-wrap table td::before, table.price-table td::before, .content-area table td::before {
+  .cw-table-wrap table td::before, table.price-table td::before, .content-area table td::before,
+table td::before {
     content: attr(data-label);
     font-weight: 600;
     color: var(--text-muted, #64748b);
@@ -85,7 +86,7 @@ details.faq-details[open] summary::after {
   background: var(--brand-primary, #0f5f96);
   color: #ffffff;
 }
-details.faq-details .faq-content {
+details.faq-details .faq-content, details.faq-details .faq-answer {
   padding: 0 20px 20px 20px;
   color: var(--text-muted, #475569);
   line-height: 1.6;
