@@ -1123,7 +1123,17 @@ def rebuild(rel, data):
     head_old = re.search(r"<head>(.*?)</head>", src, re.S | re.I).group(1)
     style_match = re.search(r"<style>.*?</style>", head_old, re.S | re.I)
     style_block = style_match.group(0) if style_match else ""
-    css_links = "".join(re.findall(r'<link[^>]+rel="stylesheet"[^>]*>', head_old))
+    # append any further <style> blocks verbatim (hero/drawer styles etc.)
+    _extra_styles = [m.group(0) for m in re.finditer(r"<style[^>]*>.*?</style>", head_old, re.S | re.I)]
+    if len(_extra_styles) > 1:
+        style_block = style_block + "\n" + "\n".join(_extra_styles[1:])
+    # HEAD pages carry several <style> blocks AND a concatenated CSS
+    # <link> chain; a regex that stops at the first ">" truncates the
+    # chain and drops styles/scripts when re-saved. Preserve verbatim.
+    _css_raw = "".join(re.findall(r'<link[^>]+rel="stylesheet"[^>]*?/>|<link[^>]+rel="stylesheet"[^>]*>', head_old))
+    css_links = "".join(re.findall(r'<link[^>]+rel="stylesheet"[^>]*>', _css_raw)) if _css_raw else ""
+    # styles: keep ALL <style> blocks in document order (was: first only)
+    _all_styles = re.findall(r"<style[^>]*>.*?</style>", head_old, re.S | re.I)
     icon_link = "".join(re.findall(r'<link[^>]+rel="icon"[^>]*>', head_old))
     # Assets in the old <head> are relative to a different depth; re-anchor them.
     _depth = len([x for x in str(Path(rel).parent).split("/") if x and x != "."])

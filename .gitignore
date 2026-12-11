@@ -1,3 +1,4 @@
 __pycache__/
 *.pyc
 .htaccess.server-copy
+site_updated.tar.gz
