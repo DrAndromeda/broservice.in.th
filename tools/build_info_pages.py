@@ -656,6 +656,8 @@ article h3{font-weight:700!important}
 .iv2-related li{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px}
 .iv2-related a{color:#b45309;font-weight:700;text-decoration:none}
 .iv2-related a:hover{text-decoration:underline}
+main#content a, article a{color:#b45309}
+main#content a:hover, article a:hover{color:#9a3412}
 .toc{background:linear-gradient(135deg,#fff7ed,#ffffff);border:1px solid #fed7aa;border-inline-start:5px solid #e88800;border-radius:14px;padding:16px 18px 14px;margin:14px 0 20px;box-shadow:0 2px 10px rgba(154,52,18,.08)}
 .toc h2{font-size:1.08rem!important;font-weight:900;color:#9a3412;margin:0 0 10px;letter-spacing:.01em}
 .toc ul{list-style:none;counter-reset:tocn;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
@@ -788,7 +790,7 @@ def render_article(data, lang, rel):
     ui = UI[lang]
     out = ['<div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">']
     if slug_of(rel) != "info":
-        out.append('<div class="mb-6"><a href="../" class="text-xs font-bold text-emerald-600 hover:underline">← ' + esc(ui["hub"]) + "</a></div>")
+        out.append('<div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← ' + esc(ui["hub"]) + "</a></div>")
     out.append('<article class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-12 mb-10">')
     _pill = {'en':'Koh Phangan Verified Service','ru':'Проверено на Ко Пангане','th':'บริการยืนยันแล้วที่เกาะพะงัน','he':'שירות מאומת בקו פנגן'}.get(lang,'Koh Phangan Verified Service')
     out.append(f'<div class="hero-pill"><span class="pulse-dot"></span> {esc(_pill)}</div>')
