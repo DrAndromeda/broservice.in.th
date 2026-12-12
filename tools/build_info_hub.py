@@ -279,7 +279,7 @@ def render_hub(lang):
         d = datasets[slug]
         ci = SLUG_CAT[slug]
         cat_name = ui["cat_names"][ci]
-        img = f"{asset_prefix}assets/images/info-cards/{slug}.webp"
+        img = f"{asset_prefix}assets/images/info-cards/{slug}.webp?v=20261212hub"
         desc = (d.get("description") or "").strip()
         if len(desc) > 170:
             desc = desc[:167].rsplit(" ", 1)[0] + "…"
