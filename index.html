@@ -168,7 +168,7 @@ h1 { font-size: 170%; }
 
 <script src="https://cdn.tailwindcss.com"></script>
 <script>tailwind.config = { corePlugins: { preflight: false } };</script>
-<link rel="stylesheet" href="assets/css/common-mobfix.css?v=20261213menu">
+<link rel="stylesheet" href="assets/css/common-mobfix.css?v=20261213home3">
 <link rel="stylesheet" href="assets/css/bs-agency4.css?v=20261213float">
     <link rel="stylesheet" href="assets/css/bs-420-features.css?v=20261213grad">
 <link rel="stylesheet" href="assets/css/bs-container-fix.css">
@@ -706,5 +706,18 @@ h1 { font-size: 170%; }
 })();
 </script>
 <script src="assets/js/bs-agency2.js" defer></script>
+
+<script>
+(function(){try{
+  var wrap=document.querySelectorAll('.service-card');
+  if(wrap.length<=3) return;
+  var pool=[].slice.call(wrap);
+  for(var i=pool.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var tmp=pool[i];pool[i]=pool[j];pool[j]=tmp;}
+  var keep=pool.slice(0,3);
+  pool.forEach(function(c){ if(keep.indexOf(c)===-1) c.style.display='none'; });
+  var parent=pool[0].parentNode;
+  keep.forEach(function(c){ parent.appendChild(c); });
+}catch(e){}})();
+</script>
 </body>
 </html>

@@ -255,3 +255,10 @@ header nav a:hover, .menu a:hover, nav ul a:hover{background:#e88800;color:#fff 
 header nav a:active, .menu a:active, nav ul a:active{background:#c2410c;color:#fff !important}
 .lang-switch a, .drawer-lang a{background:transparent !important;border:0 !important;color:#0f5f96 !important;font-weight:800;padding:4px 6px}
 .lang-switch a:hover, .drawer-lang a:hover{color:#38bdf8 !important}
+
+/* Home desktop menu one line (Kim 2026-12-13): never wrap on desktop */
+@media (min-width:1024px){
+  header nav{white-space:nowrap}
+  header nav ul{flex-wrap:nowrap !important;white-space:nowrap}
+  header nav a{white-space:nowrap}
+}
