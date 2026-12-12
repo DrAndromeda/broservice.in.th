@@ -238,3 +238,13 @@ body .container.container { max-width: 960px; }
 /* RU home blocks carry max-w-[1100px] but sit in the 960px content column now:
    never wider than the wrapper (prevents 64px overhang at <=1440px). */
 .bs-blocks-wrap .my-10, .bs-blocks-wrap .my-12 { max-width: 100%; }
+
+/* CTA buttons (View Service / Подробнее): light brand #e88800 at rest, darker on hover/active (Kim 2026-12-13) */
+a.button, button.button, .cta-btn {
+  background: #e88800 !important;
+  color: #fff !important;
+  transition: background .18s ease, transform .12s ease;
+}
+a.button:hover, button.button:hover, .cta-btn:hover { background: #c2410c !important; }
+a.button:active, button.button:active, .cta-btn:active { background: #9a3412 !important; transform: translateY(1px); }
+a.button:focus-visible, button.button:focus-visible, .cta-btn:focus-visible { outline: 2px solid #9a3412; outline-offset: 2px; }
