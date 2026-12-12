@@ -677,6 +677,9 @@ article h3{font-weight:700!important}
  .toc-col .toc li a{width:100%;box-sizing:border-box}
 }
 @media(max-width:1023px){.toc-col{display:contents}.toc-col .toc{margin:14px 0 20px}}
+.bs-related-full{max-width:1280px;margin:6px auto 34px;padding:0 15px;box-sizing:border-box}
+.bs-related-full .iv2-related{margin:0}
+@media(min-width:1024px){.bs-related-full{grid-column:1 / -1}}
 </style>"""
 
 
@@ -929,18 +932,20 @@ def render_article(data, lang, rel):
     out.append(f'<a class="iv2-btn iv2-btn-wa" href="https://wa.me/+66808705704" target="_blank" rel="noopener">{esc(cta_wa)}</a>')
     out.append("</div></div>")
     related = data.get("related", [])
+    _related_out = []
     if related:
-        out.append(f'<div class="iv2-related"><h2 style="font-size:1.15rem" class="text-lg font-bold text-slate-900 mt-8 mb-3">{esc(ui["related"])}</h2><ul>')
+        _related_out.append(f'<div class="iv2-related"><h2 style="font-size:1.15rem;font-weight:900;color:#0f172a;margin:0 0 12px">{esc(ui["related"])}</h2><ul>')
         for r in related:
-            out.append(f'<li><a href="{esc(r["href"])}">{esc(r["label"])}</a></li>')
-        out.append("</ul></div>")
+            _related_out.append(f'<li><a href="{esc(r["href"])}">{esc(r["label"])}</a></li>')
+        _related_out.append("</ul></div>")
     out.append("</article></div>")
     _body = "\n".join(out)
     if _toc_out:
         _toc_html = "\n".join(_toc_out)
         # _body ends with </article></div> (wrap closed). Template closes maincol, then aside sibling, then layout.
-        return f'<div class="bs-layout"><div class="bs-maincol">{_body}</div><aside class="toc-col">{_toc_html}</aside></div>'
-    return _body
+        _rel_html = ("\n".join(_related_out) if _related_out else "")
+        return f'<div class="bs-layout"><div class="bs-maincol">{_body}</div><aside class="toc-col">{_toc_html}</aside></div>' + (f'<div class="bs-related-full">{_rel_html}</div>' if _rel_html else "")
+    return _body + ("\n".join(_related_out) if _related_out else "")
 
 
 def faq_jsonld(faq):
