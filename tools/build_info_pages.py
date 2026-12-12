@@ -1151,6 +1151,17 @@ def rebuild(rel, data):
     css_links = re.sub(r"href=([\"\'])(.*?)\1", _fix_asset, css_links)
     icon_link = re.sub(r"href=([\"\'])(.*?)\1", _fix_asset, icon_link)
     generic_css = css_links or f'<link rel="stylesheet" href="{_pad}assets/css/common.css">'
+    if "bs-advanced.css" not in generic_css:
+        _chain = (
+            f'<link rel="stylesheet" href="{_pad}assets/css/common-mobfix.css">'
+            f'<link rel="stylesheet" href="{_pad}assets/css/bs-agency4.css">'
+            f'<link rel="stylesheet" href="{_pad}assets/css/bs-420-features.css?v=20261211f2">'
+            f'<link rel="stylesheet" href="{_pad}assets/css/bs-container-fix.css">'
+            f'<link rel="stylesheet" href="{_pad}assets/css/bs-mainbg.css">'
+            f'<link rel="stylesheet" href="{_pad}assets/css/bs-typography-polish.css">'
+            f'<link rel="stylesheet" href="{_pad}bs-advanced.css?v=20261212b">'
+        )
+        generic_css = _chain
     hub_path = "/ru/info/" if lang == "ru" else "/th/info/" if lang == "th" else "/he/info/" if lang == "he" else "/info/"
     _og_src = ""
     if data.get("hero_image"):

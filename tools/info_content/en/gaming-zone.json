@@ -1,0 +1,131 @@
+{
+  "title": "Gaming Zone & Esports Bars on Koh Phangan 2027 — BroService",
+  "description": "Gaming zones, esports bars and LAN-friendly cafés on Koh Phangan: consoles, PC rigs, big screens, tournaments and rainy-day group fun.",
+  "h1": "Gaming Zone & Esports Bars on Koh Phangan",
+  "direct_answer": [
+    "Koh Phangan gaming happens in small LAN cafés, console lounges and sports-bar screen rooms rather than big arcades. The reliable pattern is a bookable station or screen, by-the-hour pricing, and a kitchen/bar next door — which makes gaming zones perfect rainy-day, group-night and tournament-watch plans.",
+    "Book stations ahead on Full Moon weeks, bring your own account details for PC play, and confirm whether controllers, headsets and food-to-station are included before the group settles in."
+  ],
+  "sections": [
+    {
+      "h2": "What a Koh Phangan gaming zone actually is",
+      "paras": [
+        "Expect a focused room rather than a theme park: rows of PC stations or console setups, a big screen for group matches, and seating built for hours rather than minutes. Some venues lean esports-bar — screens, drinks, commentary volume — while others are quiet LAN cafés where crews rent adjacent stations for ranked sessions. The island does not currently support a large walk-in arcade model, so the bookable-room format is the product.",
+        "That format suits the island's social rhythm. Rainy afternoons, wind-closed beach days and group evenings all push people indoors, and a gaming room with food service solves the whole night in one booking. For solo play, a single station for two hours is usually enough; for a group, adjacent stations and one big-screen booking beat shouting across a café."
+      ]
+    },
+    {
+      "h2": "Consoles, PCs and what to bring",
+      "paras": [
+        "Console lounges typically provide controllers and a curated game library, while PC stations expect you to log into your own accounts. Bring your own headset if voice chat matters, your login details memorized rather than photographed, and ID if the venue asks for a deposit on a controller or a locker. Two-factor codes sent to a SIM you left in a scooter basket are the island's most common ruined evening.",
+        "Ask what the hourly rate includes before the first game: controller count, food and drink minimums, headset rental, and whether the big screen is bookable separately. Extra controllers and peak-hour surcharges are normal; surprises are optional if you ask first."
+      ]
+    },
+    {
+      "h2": "Tournaments, watch parties and group nights",
+      "paras": [
+        "Esports bars run big-match watch parties with the sound up and the kitchen open, which is the easiest group plan on a rainy night. For player tournaments, island scenes are small and friendly: expect bracket formats, modest prize pools in cash or credit, and sign-up sheets that fill by word of mouth rather than advertising. Ask a week ahead in peak season.",
+        "If you are organizing a birthday, retreat evening or raining-out backup plan for a group, confirm seat count, food-to-station rules and a hard end time. Island venues close when they close; a booking that assumes a 2 a.m. finish needs to be agreed, not assumed."
+      ]
+    },
+    {
+      "h2": "Rainy-day and wind-day planning",
+      "paras": [
+        "Gaming zones earn their keep when the island gives you a horizontal-rain day or a rough-sea week. Conserve the plan: book a late-afternoon block, eat early, and keep transport simple — the same storm that closed the beach also floods the low scooter roads. Choose venues near your hotel on storm days, or ask for a group transfer both ways.",
+        "For families, ask about age rules and quieter hours. Many island venues are bar-licensed in the evening; earlier blocks are calmer and better for younger players. A gaming-zone afternoon also pairs well with a café lunch nearby and a sunset viewpoint after the weather breaks."
+      ]
+    },
+    {
+      "h2": "When to ask BroService",
+      "paras": [
+        "BroService can book stations or a screen room for a group, confirm tournament and watch-party dates, and arrange dry-season or storm-day transport so nobody ends up pushing a scooter through flooded Thong Sala. Tell us group size, games you actually play, and whether food-to-station matters, and we will match the venue instead of guessing."
+      ]
+    }
+  ],
+  "table": {
+    "caption": "Gaming formats on Koh Phangan compared",
+    "head": ["Format", "Best for", "Before you book"],
+    "rows": [
+      ["PC LAN stations", "Ranked sessions, crews side by side", "Bring account logins and headset"],
+      ["Console lounge", "Casual groups, party games", "Confirm controller count included"],
+      ["Esports bar / big screen", "Watch parties, match nights", "Ask sound, seat count and kitchen hours"],
+      ["Tournament night", "Competitive visitors and locals", "Sign up ahead; peak weeks fill fast"],
+      ["Rainy-day group block", "Families and retreat groups", "Agree end time and transport both ways"]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is there a walk-in arcade on Koh Phangan?",
+      "a": "The island's gaming offer is mainly bookable LAN stations, console lounges and esports-bar screen rooms rather than a large walk-in arcade. Book stations ahead in peak season, especially during Full Moon weeks."
+    },
+    {
+      "q": "What should I bring to a PC gaming zone?",
+      "a": "Your own account logins, memorized two-factor backup, and a headset if voice chat matters. Venues provide stations and peripherals for rental, but they cannot log you into your accounts. Test login before the group session starts."
+    },
+    {
+      "q": "How much does gaming cost per hour?",
+      "a": "Orientation prices checked in December 2026: PC stations commonly run about 100–200 THB per hour; console lounge and big-screen bookings are usually quoted per room or per group. Confirm controller count, food minimums and peak surcharges before booking."
+    },
+    {
+      "q": "Can a gaming zone work as a rainy-day group plan?",
+      "a": "Yes — it is one of the best. Book a late-afternoon block, confirm food-to-station and a hard end time, and arrange transport both ways if roads are flooded. Earlier blocks suit families better than late bar hours."
+    },
+    {
+      "q": "Are there esports tournaments on the island?",
+      "a": "Small friendly tournaments and watch parties run seasonally, usually announced by word of mouth in venues. Ask a week ahead in peak season about brackets, sign-up and prize format; do not assume a large professional event."
+    }
+  ],
+  "related": [
+    {"href": "../parties/", "label": "Island parties and event weeks"},
+    {"href": "../cafes/", "label": "Cafés for laptops, board games and rainy days"},
+    {"href": "../places/", "label": "Things to do when the weather closes in"}
+  ],
+  "images": [
+    {"src": "../../assets/images/info-cards/gaming-zone.webp", "alt": "Gaming zone on Koh Phangan"}
+  ],
+  "last_checked": "2026-12-12",
+  "stats": [
+    {"v": "100-200 THB/hr", "k": "PC station orientation range (Dec 2026)"},
+    {"v": "Book ahead", "k": "Full Moon weeks fill stations and screen rooms"},
+    {"v": "Rainy-day hero", "k": "Best indoor group plan when beaches close"},
+    {"v": "Own logins", "k": "Bring account access for PC play"}
+  ],
+  "prices": {
+    "caption": "Gaming zones — orientation prices (checked Dec 2026)",
+    "head": ["Format", "Orientation price", "Confirm first"],
+    "rows": [
+      ["PC station", "100-200 THB per hour", "Headset, deposit, food rules"],
+      ["Console lounge", "By room/group quote", "Controller count included"],
+      ["Big-screen booking", "By group quote", "Seat count, sound, kitchen hours"],
+      ["Tournament entry", "Varies by event", "Bracket, prize format, sign-up deadline"]
+    ]
+  },
+  "steps": [
+    {"t": "Book stations ahead", "d": "Peak and Full Moon weeks fill small rooms fast."},
+    {"t": "Bring logins + headset", "d": "Memorize 2FA backup; test login before group play."},
+    {"t": "Confirm what's included", "d": "Controllers, food minimums, end time — in writing."},
+    {"t": "Plan wet-weather transport", "d": "Same storm closes beaches and floods scooter roads."}
+  ],
+  "checklist": [
+    "Account logins and 2FA backup ready",
+    "Headset if voice chat matters",
+    "Controller count confirmed for console groups",
+    "Food-to-station and end time agreed",
+    "Transport both ways on storm days"
+  ],
+  "hero_image": {
+    "src": "../../assets/images/info-cards/gaming-zone.webp?v=20261212stub",
+    "jpg": "../../assets/images/info-cards/gaming-zone.jpg?v=20261212stub",
+    "alt": "Gaming zone and esports screens on Koh Phangan",
+    "caption": "Bookable stations and screen rooms are the island's gaming format — perfect for rainy days."
+  },
+  "gallery": [
+    {"src": "../../assets/images/topic-photos/webp/parties-01.webp", "jpg": "../../assets/images/topic-photos/webp/parties-01.webp", "alt": "Evening crowd on Koh Phangan", "caption": "Gaming nights pair naturally with island evening plans."},
+    {"src": "../../assets/images/topic-photos/webp/cafes-01.webp", "jpg": "../../assets/images/topic-photos/webp/cafes-01.webp", "alt": "Café seating for group downtime", "caption": "Cafés suit pre-game food and post-match debriefs."},
+    {"src": "../../assets/images/topic-photos/webp/places-01.webp", "jpg": "../../assets/images/topic-photos/webp/places-01.webp", "alt": "Island viewpoint after rain clears", "caption": "End a storm-day gaming block with a sunset viewpoint run."}
+  ],
+  "sources": [
+    {"title": "Phanganist — Koh Phangan guides & listings", "url": "https://phanganist.com", "publisher": "Phanganist"},
+    {"title": "Tourism Authority of Thailand — Koh Phangan", "url": "https://www.tourismthailand.org", "publisher": "TAT"}
+  ]
+}
