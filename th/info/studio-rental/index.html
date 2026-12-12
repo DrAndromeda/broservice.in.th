@@ -280,6 +280,15 @@ article h3{font-weight:700!important}
 .iv2-related li{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px}
 .iv2-related a{color:#b45309;font-weight:700;text-decoration:none}
 .iv2-related a:hover{text-decoration:underline}
+.toc{background:linear-gradient(135deg,#fff7ed,#ffffff);border:1px solid #fed7aa;border-inline-start:5px solid #e88800;border-radius:14px;padding:16px 18px 14px;margin:14px 0 20px;box-shadow:0 2px 10px rgba(154,52,18,.08)}
+.toc h2{font-size:1.08rem!important;font-weight:900;color:#9a3412;margin:0 0 10px;letter-spacing:.01em}
+.toc ul{list-style:none;counter-reset:tocn;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
+.toc li{counter-increment:tocn}
+.toc li a{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid #fed7aa;color:#7c2d12;font-weight:700;font-size:.86rem;text-decoration:none;padding:6px 12px 6px 8px;border-radius:999px;transition:all .15s;line-height:1.3}
+.toc li a:before{content:counter(tocn);display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:999px;background:#e88800;color:#fff;font-size:.72rem;font-weight:900;padding:0 5px}
+.toc li a:hover{background:#ffedd5;border-color:#fdba74;color:#9a3412;transform:translateY(-1px)}
+.toc li a:focus-visible{outline:2px solid #e88800;outline-offset:2px}
+@media(max-width:640px){.toc ul{flex-direction:column;gap:6px}.toc li a{width:100%}}
 </style>
 <figure class="iv2-hero"><picture><source srcset="../../../assets/images/info-cards/studio-rental.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="../../../assets/images/info-cards/studio-rental.jpg?v=20261211hub" alt="สถานที่ฝึกโยคะกลางแจ้งใกล้ชายหาดสรีธนู เกาะพะงัน" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">สถานที่ฝึกโยคะกลางแจ้งสรีธนู — ให้เช่ารายชั่วโมง/รายเซสชันตั้งแต่เช้าตรู่จนถึงค่ำ</figcaption></figure>
 <div class="bg-emerald-50 border-l-4 border-emerald-600 p-6 rounded-2xl mb-8 shadow-sm">
@@ -287,7 +296,18 @@ article h3{font-weight:700!important}
 <p class="text-emerald-800 text-base leading-relaxed mb-2">สตูดิโอกรอบพะงันให้บริการเศรษฐกิจสร้างสรรค์และ wellness ของเกาะ: ศาลาโยคะ, ห้องเต้นและเคลื่อนไหว, พื้นที่เวิร์กช็อป, ฉากถ่ายภาพ และห้องซ้อมกระจายจากศรีธนูถึงท้องศาลา ส่วนใหญ่เช่าเป็นรายชั่วโมงหรือต่อเซสชัน; การจัดรายเดือนมีสำหรับผู้ปฏิบัติประจำ</p>
 <p class="text-emerald-800 text-base leading-relaxed mb-2">จองพื้นที่ด้วยการเยี่ยมชมมัน: แสงเกาะ, สภาพพื้น และเสียงฤดูฝนตัดสินมากกว่าภาพถ่าย</p>
 </div>
-<nav class="toc" aria-label="ในหน้านี้"><h2 style="font-size:1.1rem">ในหน้านี้</h2><ul class="list-disc pl-5 space-y-1">
+<style>
+.toc{background:linear-gradient(135deg,#fff7ed,#ffffff);border:1px solid #fed7aa;border-inline-start:5px solid #e88800;border-radius:14px;padding:16px 18px 14px;margin:14px 0 20px;box-shadow:0 2px 10px rgba(154,52,18,.08)}
+.toc h2{font-size:1.08rem!important;font-weight:900;color:#9a3412;margin:0 0 10px;letter-spacing:.01em}
+.toc ul{list-style:none;counter-reset:tocn;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
+.toc li{counter-increment:tocn}
+.toc li a{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid #fed7aa;color:#7c2d12;font-weight:700;font-size:.86rem;text-decoration:none;padding:6px 12px 6px 8px;border-radius:999px;transition:all .15s;line-height:1.3}
+.toc li a:before{content:counter(tocn);display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:999px;background:#e88800;color:#fff;font-size:.72rem;font-weight:900;padding:0 5px}
+.toc li a:hover{background:#ffedd5;border-color:#fdba74;color:#9a3412;transform:translateY(-1px)}
+.toc li a:focus-visible{outline:2px solid #e88800;outline-offset:2px}
+@media(max-width:640px){.toc ul{flex-direction:column;gap:6px}.toc li a{width:100%}}
+</style>
+<nav class="toc" aria-label="ในหน้านี้"><h2>ในหน้านี้</h2><ul>
 <li><a href="#iv2-stats">ตัวเลขสำคัญ</a></li>
 <li><a href="#iv2-steps">ขั้นตอนการทำ</a></li>
 <li><a href="#s1">ศาลาโยคะและสตูดิโอเคลื่อนไหว</a></li>
@@ -301,17 +321,6 @@ article h3{font-weight:700!important}
 <li><a href="#s9">หาจองด้วยความช่วยเหลือ</a></li>
 <li><a href="#iv2-checklist">รายการเตรียมตัว</a></li>
 </ul>
-<ol class="list-decimal pl-5 space-y-1 mt-3">
-<li><a href="#s1">ศาลาโยคะและสตูดิโอเคลื่อนไหว</a></li>
-<li><a href="#s2">พื้นที่เวิร์กช็อป, ซ้อม และงาน</a></li>
-<li><a href="#s3">สิ่งที่ต้องเช็คก่อนจอง</a></li>
-<li><a href="#s4">ราคาและบรรทัดฐานการจอง</a></li>
-<li><a href="#s5">โลจิสติกส์ retreat รอบห้อง: ครึ่งเกาะของงาน</a></li>
-<li><a href="#s6">การเก็บ, เครื่องดนตรี และเซ็ตอัพผู้ปฏิบัติประจำ</a></li>
-<li><a href="#s7">ดาดฟ้ากลางแจ้ง, ดาดฟ้าบนตึก และการถ่ายแสงดี</a></li>
-<li><a href="#s8">มารยาทจอง: เพื่อนบ้าน, เสียง และน้ำใจเกาะ</a></li>
-<li><a href="#s9">หาจองด้วยความช่วยเหลือ</a></li>
-</ol>
 </nav>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
@@ -471,6 +480,15 @@ article h3{font-weight:700!important}
 .iv2-related li{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px}
 .iv2-related a{color:#b45309;font-weight:700;text-decoration:none}
 .iv2-related a:hover{text-decoration:underline}
+.toc{background:linear-gradient(135deg,#fff7ed,#ffffff);border:1px solid #fed7aa;border-inline-start:5px solid #e88800;border-radius:14px;padding:16px 18px 14px;margin:14px 0 20px;box-shadow:0 2px 10px rgba(154,52,18,.08)}
+.toc h2{font-size:1.08rem!important;font-weight:900;color:#9a3412;margin:0 0 10px;letter-spacing:.01em}
+.toc ul{list-style:none;counter-reset:tocn;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
+.toc li{counter-increment:tocn}
+.toc li a{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid #fed7aa;color:#7c2d12;font-weight:700;font-size:.86rem;text-decoration:none;padding:6px 12px 6px 8px;border-radius:999px;transition:all .15s;line-height:1.3}
+.toc li a:before{content:counter(tocn);display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:999px;background:#e88800;color:#fff;font-size:.72rem;font-weight:900;padding:0 5px}
+.toc li a:hover{background:#ffedd5;border-color:#fdba74;color:#9a3412;transform:translateY(-1px)}
+.toc li a:focus-visible{outline:2px solid #e88800;outline-offset:2px}
+@media(max-width:640px){.toc ul{flex-direction:column;gap:6px}.toc li a{width:100%}}
 </style>
 <div class="iv2-cta">
 <h2>ต้องการความช่วยเหลือเรื่องนี้ไหม?</h2>

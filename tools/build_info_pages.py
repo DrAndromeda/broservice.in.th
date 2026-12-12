@@ -656,6 +656,28 @@ article h3{font-weight:700!important}
 .iv2-related li{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px}
 .iv2-related a{color:#b45309;font-weight:700;text-decoration:none}
 .iv2-related a:hover{text-decoration:underline}
+.toc{background:linear-gradient(135deg,#fff7ed,#ffffff);border:1px solid #fed7aa;border-inline-start:5px solid #e88800;border-radius:14px;padding:16px 18px 14px;margin:14px 0 20px;box-shadow:0 2px 10px rgba(154,52,18,.08)}
+.toc h2{font-size:1.08rem!important;font-weight:900;color:#9a3412;margin:0 0 10px;letter-spacing:.01em}
+.toc ul{list-style:none;counter-reset:tocn;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
+.toc li{counter-increment:tocn}
+.toc li a{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid #fed7aa;color:#7c2d12;font-weight:700;font-size:.86rem;text-decoration:none;padding:6px 12px 6px 8px;border-radius:999px;transition:all .15s;line-height:1.3}
+.toc li a:before{content:counter(tocn);display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:999px;background:#e88800;color:#fff;font-size:.72rem;font-weight:900;padding:0 5px}
+.toc li a:hover{background:#ffedd5;border-color:#fdba74;color:#9a3412;transform:translateY(-1px)}
+.toc li a:focus-visible{outline:2px solid #e88800;outline-offset:2px}
+@media(max-width:640px){.toc ul{flex-direction:column;gap:6px}.toc li a{width:100%}}
+</style>"""
+
+
+TOC_CSS = """<style>
+.toc{background:linear-gradient(135deg,#fff7ed,#ffffff);border:1px solid #fed7aa;border-inline-start:5px solid #e88800;border-radius:14px;padding:16px 18px 14px;margin:14px 0 20px;box-shadow:0 2px 10px rgba(154,52,18,.08)}
+.toc h2{font-size:1.08rem!important;font-weight:900;color:#9a3412;margin:0 0 10px;letter-spacing:.01em}
+.toc ul{list-style:none;counter-reset:tocn;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
+.toc li{counter-increment:tocn}
+.toc li a{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid #fed7aa;color:#7c2d12;font-weight:700;font-size:.86rem;text-decoration:none;padding:6px 12px 6px 8px;border-radius:999px;transition:all .15s;line-height:1.3}
+.toc li a:before{content:counter(tocn);display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:999px;background:#e88800;color:#fff;font-size:.72rem;font-weight:900;padding:0 5px}
+.toc li a:hover{background:#ffedd5;border-color:#fdba74;color:#9a3412;transform:translateY(-1px)}
+.toc li a:focus-visible{outline:2px solid #e88800;outline-offset:2px}
+@media(max-width:640px){.toc ul{flex-direction:column;gap:6px}.toc li a{width:100%}}
 </style>"""
 
 
@@ -749,7 +771,8 @@ def render_article(data, lang, rel):
         out.append(INFO_V2_CSS)
     # TOC
     if data.get("sections") or data.get("weekly_schedule") or data.get("venues") or data.get("festivals") or data.get("east_coast") or _iv2_on:
-        out.append(f'<nav class="toc" aria-label="{esc(ui["toc"])}"><h2 style="font-size:1.1rem">{esc(ui["toc"])}</h2><ul class="list-disc pl-5 space-y-1">')
+        out.append(TOC_CSS)
+        out.append(f'<nav class="toc" aria-label="{esc(ui["toc"])}"><h2>{esc(ui["toc"])}</h2><ul>')
         if data.get("weekly_schedule"):
             out.append(f'<li><a href="#ps-weekly">{esc(ui["weekly_t"])}</a></li>')
         if data.get("venues"):
@@ -770,11 +793,6 @@ def render_article(data, lang, rel):
         if _iv2_on and data.get("checklist"):
             out.append(f'<li><a href="#iv2-checklist">{esc(ui.get("check_t", "Checklist"))}</a></li>')
         out.append("</ul>")
-        if data.get("sections"):
-            out.append(f'<ol class="list-decimal pl-5 space-y-1 mt-3">')
-            for i, s2 in enumerate(data.get("sections", []), 1):
-                out.append(f'<li><a href="#s{i}">{esc(s2["h2"])}</a></li>')
-            out.append("</ol>")
         out.append("</nav>")
     # party-schedule visual gallery: schematic month map right after TOC, before the weekly grid
     if _is_ps:
