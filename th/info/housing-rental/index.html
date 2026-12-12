@@ -350,120 +350,101 @@ article h3{font-weight:700!important}
 </figure>
 </section>
 <section id="s2"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">การเลือกพื้นที่ของคุณ</h2>
-<div class="my-10 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-2xl border border-slate-700 relative overflow-hidden">
-<div class="absolute -right-20 -top-20 w-60 h-60 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
-
-<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
-  <div>
-    <h3 class="text-2xl font-black flex items-center gap-3"><span class="p-2.5 bg-orange-500/20 text-[#e88800] rounded-2xl">📊</span> กราฟราคาเช่าเชิงโต้ตอบบนเกาะพะงัน</h3>
-    <p class="text-slate-300 text-sm mt-1">ราคาค่าเช่ารายเดือนในบาท (THB) ตามฤดูกาล คลิกแท็บเพื่อสลับประเภทที่พัก</p>
-  </div>
-  
-  <!-- Tabs -->
-  <div class="flex bg-slate-800 p-1.5 rounded-2xl border border-slate-700 gap-1 text-xs font-semibold">
-    <button onclick="switchChart('studio')" id="btn-studio" class="px-4 py-2 rounded-xl transition bg-amber-500 text-slate-900 shadow-md">สตูดิโอคอนโด</button>
-    <button onclick="switchChart('villa')" id="btn-villa" class="px-4 py-2 rounded-xl transition text-slate-300 hover:text-white">วิลล่าสระว่ายน้ำ</button>
-    <button onclick="switchChart('bungalow')" id="btn-bungalow" class="px-4 py-2 rounded-xl transition text-slate-300 hover:text-white">บังกะโลริมชายหาด</button>
-  </div>
+<style>
+.bs-chart-wrap{background:linear-gradient(135deg,#0f172a,#1e293b);color:#fff;border:1px solid #334155;border-radius:24px;padding:26px;margin:28px 0;box-shadow:0 20px 45px rgba(15,23,42,.25);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+.bs-chart-head{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;justify-content:space-between;margin-bottom:18px}
+.bs-chart-title{font-size:22px;font-weight:900;line-height:1.25;margin:0}
+.bs-chart-sub{color:#cbd5e1;font-size:14px;margin:6px 0 0;max-width:640px}
+.bs-chart-icon{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:12px;background:rgba(249,115,22,.18);margin-right:10px;vertical-align:-9px}
+.bs-tabs{display:flex;gap:6px;background:#1e293b;border:1px solid #334155;border-radius:16px;padding:6px}
+.bs-tab{border:0;background:transparent;color:#cbd5e1;font-weight:700;font-size:13px;padding:9px 14px;border-radius:11px;cursor:pointer;transition:all .25s}
+.bs-tab:hover{color:#fff}
+.bs-tab.active{background:#f59e0b;color:#0f172a;box-shadow:0 6px 16px rgba(245,158,11,.35)}
+.bs-chart-card{background:rgba(30,41,59,.92);border:1px solid #334155;border-radius:18px;padding:18px 18px 14px;margin-bottom:18px}
+.bs-chart-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.bs-chart-name{color:#fbbf24;font-weight:800;font-size:14px}
+.bs-chart-badge{background:#334155;color:#e2e8f0;font-size:12px;font-weight:700;padding:5px 10px;border-radius:8px}
+.bs-bars{position:relative;display:flex;align-items:flex-end;gap:8px;height:230px;border-bottom:2px solid #475569;border-left:2px solid #475569;padding:0 6px}
+.bs-bar-col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;position:relative;min-width:0}
+.bs-bar-val{font-size:10px;font-weight:800;color:#fcd34d;margin-bottom:5px;white-space:nowrap}
+.bs-bar{width:100%;max-width:44px;border-radius:8px 8px 0 0;background:linear-gradient(180deg,#fbbf24,#f97316 55%,#ea580c);box-shadow:0 8px 18px rgba(249,115,22,.25);transform:scaleY(0);transform-origin:bottom;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.bs-chart-wrap.inview .bs-bar{transform:scaleY(1)}
+.bs-bar-col:hover .bs-bar{background:linear-gradient(180deg,#fde68a,#fb923c 55%,#f97316)}
+.bs-bar-tip{position:absolute;bottom:100%;left:50%;transform:translateX(-50%) translateY(4px);background:#020617;border:1px solid #475569;color:#fbbf24;font-size:11px;font-weight:800;padding:4px 8px;border-radius:8px;opacity:0;pointer-events:none;transition:all .2s;white-space:nowrap;z-index:5}
+.bs-bar-col:hover .bs-bar-tip{opacity:1;transform:translateX(-50%) translateY(0)}
+.bs-months{display:grid;grid-template-columns:repeat(12,1fr);text-align:center;font-size:11px;color:#94a3b8;padding-top:8px;font-weight:600}
+.bs-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;text-align:center}
+.bs-stat{background:rgba(30,41,59,.85);border:1px solid #334155;border-radius:16px;padding:14px}
+.bs-stat-label{font-size:11px;color:#94a3b8;font-weight:700;letter-spacing:.02em;text-transform:uppercase}
+.bs-stat-val{font-size:14px;font-weight:800;margin-top:5px}
+.bs-stat-blue .bs-stat-val{color:#60a5fa}.bs-stat-red .bs-stat-val{color:#f87171}.bs-stat-amber .bs-stat-val{color:#fbbf24}.bs-stat-green .bs-stat-val{color:#34d399}
+@keyframes bsBarPulse{0%,100%{box-shadow:0 8px 18px rgba(249,115,22,.25)}50%{box-shadow:0 8px 24px rgba(249,115,22,.5)}}
+.bs-chart-wrap.inview .bs-bar.peak{animation:bsBarPulse 2.2s ease-in-out infinite}
+@media(max-width:760px){.bs-bars{height:190px;gap:4px}.bs-bar-val{font-size:8px}.bs-stats{grid-template-columns:repeat(2,1fr)}.bs-tabs{width:100%}.bs-tab{flex:1}.bs-chart-title{font-size:18px}.bs-months{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.bs-bar{transition:none;transform:scaleY(1)}.bs-chart-wrap.inview .bs-bar.peak{animation:none}}
+</style>
+<div class="bs-chart-wrap" role="region" aria-label="กราฟราคาค่าเช่าแบบอินเทอร์แอ็กทีฟ เกาะพะงัน">
+<div class="bs-chart-head">
+<div><h3 class="bs-chart-title"><span class="bs-chart-icon">📊</span>กราฟราคาค่าเช่าแบบอินเทอร์แอ็กทีฟ เกาะพะงัน</h3><p class="bs-chart-sub">ค่าเช่ารายเดือนเป็นบาทไทย (THB) ตามฤดูกาล คลิกประเภทที่พักเพื่อสลับกราฟ</p></div>
+<div class="bs-tabs" role="tablist">
+<button type="button" class="bs-tab active" data-type="studio" role="tab" aria-selected="true">สตูดิโอคอนโด</button>
+<button type="button" class="bs-tab" data-type="villa" role="tab" aria-selected="false">วิลล่าสระว่ายน้ำ</button>
+<button type="button" class="bs-tab" data-type="bungalow" role="tab" aria-selected="false">บังกะโลริมทะเล</button>
+</div></div>
+<div class="bs-chart-card">
+<div class="bs-chart-meta"><span class="bs-chart-name" id="bs-chart-name">ค่าเฉลี่ยรายเดือน (THB) — สตูดิโอคอนโด</span><span class="bs-chart-badge">โมเดลตลาด 2027</span></div>
+<div class="bs-bars" id="bs-bars"></div>
+<div class="bs-months"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
 </div>
-
-<!-- SVG Chart Canvas -->
-<div class="bg-slate-800/90 p-4 md:p-6 rounded-2xl border border-slate-700 mb-6">
-  <div class="flex justify-between items-center mb-4 text-xs text-slate-400">
-    <span id="chart-subtitle" class="font-semibold text-amber-400">Monthly Average (THB) — สตูดิโอคอนโด (1-Bed)</span>
-    <span class="bg-slate-700 px-2.5 py-1 rounded-lg text-slate-300">2027 Market Model</span>
-  </div>
-
-  <div class="relative w-full flex items-end justify-between gap-1 md:gap-3 px-2 border-b border-l border-slate-700" style="height:256px" id="chart-bars">
-    <!-- Bars injected via JS -->
-  </div>
-  
-  <!-- X-Axis Months -->
-  <div class="grid grid-cols-12 text-center text-[10px] md:text-xs text-slate-400 pt-2 font-medium">
-    <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
-  </div>
-</div>
-
-<div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
-  <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700"><div class="text-xs text-slate-400">เดือนราคาต่ำสุด</div><div class="font-bold text-blue-400 text-sm mt-1" id="stat-low">กันยายน (฿10k)</div></div>
-  <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700"><div class="text-xs text-slate-400">เดือนพีคสูงสุด</div><div class="font-bold text-red-400 text-sm mt-1" id="stat-peak">ธันวาคม (฿28k)</div></div>
-  <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700"><div class="text-xs text-slate-400">ค่าเฉลี่ยไฮซีซัน</div><div class="font-bold text-amber-400 text-sm mt-1" id="stat-high">฿22,000 / mo</div></div>
-  <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700"><div class="text-xs text-slate-400">ความผันผวนรายปี</div><div class="font-bold text-emerald-400 text-sm mt-1" id="stat-vol">~65% Spread</div></div>
+<div class="bs-stats">
+<div class="bs-stat bs-stat-blue"><div class="bs-stat-label">เดือนราคาต่ำสุด</div><div class="bs-stat-val" id="bs-stat-low">September (฿10k)</div></div>
+<div class="bs-stat bs-stat-red"><div class="bs-stat-label">เดือนพีคสูงสุด</div><div class="bs-stat-val" id="bs-stat-peak">December (฿28k)</div></div>
+<div class="bs-stat bs-stat-amber"><div class="bs-stat-label">ค่าเฉลี่ยฤดูท่องเที่ยว</div><div class="bs-stat-val" id="bs-stat-high">฿22,000 / mo</div></div>
+<div class="bs-stat bs-stat-green"><div class="bs-stat-label">ช่วงผันผวนรายปี</div><div class="bs-stat-val" id="bs-stat-vol">~65% Spread</div></div>
 </div>
 
 <script>
-const chartData = {
-  studio: {
-    name: "สตูดิโอคอนโด (1-Bed)",
-    prices: [25000, 24000, 19000, 18000, 15000, 14000, 16000, 17000, 10000, 11000, 13000, 28000],
-    max: 30000,
-    low: "กันยายน (฿10k)",
-    peak: "ธันวาคม (฿28k)",
-    high: "฿22,000 / mo",
-    vol: "~65% Spread"
-  },
-  villa: {
-    name: "Private วิลล่าสระว่ายน้ำ (2-3 Bed)",
-    prices: [85000, 80000, 68000, 65000, 50000, 48000, 55000, 58000, 35000, 38000, 45000, 120000],
-    max: 130000,
-    low: "กันยายน (฿35k)",
-    peak: "ธันวาคม (฿120k+)",
-    high: "฿75,000 / mo",
-    vol: "~70% Spread"
-  },
-  bungalow: {
-    name: "บังกะโลริมชายหาด / Room",
-    prices: [15000, 14000, 11000, 10000, 8000, 7500, 9000, 9500, 7000, 7500, 9000, 18000],
-    max: 20000,
-    low: "กันยายน (฿7k)",
-    peak: "ธันวาคม (฿18k)",
-    high: "฿12,500 / mo",
-    vol: "~60% Spread"
+(function(){
+  var DATA={
+    studio:{name:'สตูดิโอคอนโด',prices:[25000,24000,19000,18000,15000,14000,16000,17000,10000,11000,13000,28000],max:30000,low:'September (\u0e3f10k)',peak:'December (\u0e3f28k)',high:'\u0e3f22,000 / mo',vol:'~65% Spread'},
+    villa:{name:'วิลล่าสระว่ายน้ำ',prices:[85000,80000,68000,65000,50000,48000,55000,58000,35000,38000,45000,120000],max:130000,low:'September (\u0e3f35k)',peak:'December (\u0e3f120k+)',high:'\u0e3f75,000 / mo',vol:'~70% Spread'},
+    bungalow:{name:'บังกะโลริมทะเล',prices:[15000,14000,11000,10000,8000,7500,9000,9500,7000,7500,9000,18000],max:20000,low:'September (\u0e3f7k)',peak:'December (\u0e3f18k)',high:'\u0e3f12,500 / mo',vol:'~60% Spread'}
+  };
+  var SUB='ค่าเฉลี่ยรายเดือน (THB) \— ';
+  function fmt(v){return '\u0e3f'+v.toLocaleString('en-US');}
+  function render(type){
+    var d=DATA[type]; if(!d) return;
+    document.querySelectorAll('.bs-tab').forEach(function(b){b.classList.toggle('active',b.dataset.type===type); b.setAttribute('aria-selected',b.dataset.type===type?'true':'false');});
+    var nm=document.getElementById('bs-chart-name'); if(nm) nm.textContent=SUB+d.name;
+    var ids={low:'bs-stat-low',peak:'bs-stat-peak',high:'bs-stat-high',vol:'bs-stat-vol'};
+    for(var k in ids){var el=document.getElementById(ids[k]); if(el) el.textContent=d[k];}
+    var c=document.getElementById('bs-bars'); if(!c) return;
+    c.innerHTML='';
+    var maxIdx=0; d.prices.forEach(function(v,i){if(v>d.prices[maxIdx])maxIdx=i;});
+    d.prices.forEach(function(val,idx){
+      var pct=Math.round((val/d.max)*100);
+      var col=document.createElement('div'); col.className='bs-bar-col';
+      var tip=document.createElement('div'); tip.className='bs-bar-tip'; tip.textContent=fmt(val);
+      var lab=document.createElement('div'); lab.className='bs-bar-val'; lab.textContent=(val>=1000?Math.round(val/1000)+'k':val);
+      var bar=document.createElement('div'); bar.className='bs-bar'+(idx===maxIdx?' peak':''); bar.style.height=Math.max(6,Math.round(196*pct/100))+'px';
+      col.appendChild(tip); col.appendChild(lab); col.appendChild(bar); c.appendChild(col);
+    });
+    var wrap=document.querySelector('.bs-chart-wrap'); if(wrap){wrap.classList.remove('inview'); void wrap.offsetWidth; wrap.classList.add('inview');}
   }
-};
-
-function switchChart(type) {
-  ['studio', 'villa', 'bungalow'].forEach(t => {
-    const btn = document.getElementById('btn-' + t);
-    if(t === type) {
-      btn.className = "px-4 py-2 rounded-xl transition bg-amber-500 text-slate-900 shadow-md font-bold";
-    } else {
-      btn.className = "px-4 py-2 rounded-xl transition text-slate-300 hover:text-white";
-    }
-  });
-
-  const data = chartData[type];
-  document.getElementById('chart-subtitle').innerText = "Monthly Average (THB) — " + data.name;
-  document.getElementById('stat-low').innerText = data.low;
-  document.getElementById('stat-peak').innerText = data.peak;
-  document.getElementById('stat-high').innerText = data.high;
-  document.getElementById('stat-vol').innerText = data.vol;
-
-  const container = document.getElementById('chart-bars');
-  container.innerHTML = '';
-  
-  data.prices.forEach((val, idx) => {
-    const pct = Math.round((val / data.max) * 100);
-    const col = document.createElement('div');
-    col.className = "flex-1 flex flex-col items-center h-full justify-end group relative";
-    
-    const tip = document.createElement('div');
-    tip.className = "absolute left-1/2 -translate-x-1/2 mb-1 bg-slate-900 border border-slate-700 text-amber-400 text-[10px] font-bold px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition pointer-events-none shadow-xl z-20 whitespace-nowrap"; tip.style.bottom = "100%";
-    tip.innerText = "฿" + val.toLocaleString();
-    const lab=document.createElement('div'); lab.className="text-[9px] md:text-[10px] font-bold text-amber-300 mb-1 whitespace-nowrap"; lab.innerText=(val>=1000?Math.round(val/1000)+"k":val);
-    
-    const bar = document.createElement('div');
-    bar.className = "w-full rounded-t-lg transition-all duration-500 bg-gradient-to-t from-orange-600 via-amber-500 to-amber-400 group-hover:from-orange-500 group-hover:to-amber-300 shadow-lg";
-    bar.style.height = Math.max(6, Math.round(200 * pct / 100)) + "px";
-    
-    col.appendChild(tip);
-    col.appendChild(lab); col.appendChild(bar);
-    container.appendChild(col);
-  });
-}
-
-window.addEventListener('DOMContentLoaded', () => { switchChart('studio'); });
+  window.bsSwitchChart=render;
+  function init(){
+    document.querySelectorAll('.bs-tab').forEach(function(b){b.addEventListener('click',function(){render(b.dataset.type);});});
+    var wrap=document.querySelector('.bs-chart-wrap');
+    if(wrap && 'IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){wrap.classList.add('inview'); io.disconnect();}});},{threshold:.15});
+      io.observe(wrap);
+    } else if(wrap){ wrap.classList.add('inview'); }
+    render('studio');
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();
 </script>
+
 </div>
 <p class="text-slate-700 leading-relaxed mb-4">ท้องศาลา (Thong Sala) เป็นศูนย์กลางเชิงปฏิบัติ: ท่าเรือ, สำนักงานตรวจคนเข้าเมือง, โรงพยาบาล, ซูเปอร์มาร์เก็ต และถนนคนเดินวันเสาร์ ศรีธนูบนฝั่งตะวันตกเหมาะกับการใช้ชีวิตชายฝั่งเงียบพร้อมวัฒนธรรมโยคะและคาเฟ่ แต่ถนนของมันท่วมในฝนหนัก โฉลกลำทางเหนือเสนอบรรยากาศหมู่บ้านประมงที่สงบและถนนสมอแดดตกที่ดีที่สุดของเกาะ โดยมีตัวเลือกยามดึกน้อยกว่า</p>
 <p class="text-slate-700 leading-relaxed mb-4">หาดริ้น (Haad Rin) เป็นฐานปาร์ตี้ — คึกคักในช่วงสัปดาห์ Full Moon, เสียงดังและแออัดในช่วงนั้น และเงียบกว่าในช่วงระหว่างกิจกรรม ฝั่งตะวันออกรอบธงนายพัน (Thong Nai Pan) เหมาะกับความเป็นส่วนตัวแบบรีสอร์ทพร้อมเวลาเดินทางที่ยาวกว่า ไปเยือนพื้นที่ผู้สมัครของคุณตอนกลางคืนและในฝนก่อนลงนาม: เสียง, ถนนทางเข้า, แสงสว่าง และสัญญาณมือถือแตกต่างกันอย่างมากระหว่างอ่าวเพื่อนบ้าน</p>
