@@ -1166,7 +1166,7 @@ def rebuild(rel, data):
             f'<link rel="stylesheet" href="{_pad}assets/css/bs-container-fix.css">'
             f'<link rel="stylesheet" href="{_pad}assets/css/bs-mainbg.css">'
             f'<link rel="stylesheet" href="{_pad}assets/css/bs-typography-polish.css">'
-            f'<link rel="stylesheet" href="{_pad}bs-advanced.css?v=20261212b">'
+            f'<link rel="stylesheet" href="{_pad}bs-advanced.css?v=20261212c">'
         )
         generic_css = _chain
     hub_path = "/ru/info/" if lang == "ru" else "/th/info/" if lang == "th" else "/he/info/" if lang == "he" else "/info/"
