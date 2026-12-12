@@ -768,7 +768,9 @@ def render_article(data, lang, rel):
     if slug_of(rel) != "info":
         out.append('<div class="mb-6"><a href="../" class="text-xs font-bold text-emerald-600 hover:underline">← ' + esc(ui["hub"]) + "</a></div>")
     out.append('<article class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-12 mb-10">')
-    out.append(f'<h1 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight mb-4">{esc(data["h1"])}</h1>')
+    _pill = {'en':'Koh Phangan Verified Service','ru':'Проверено на Ко Пангане','th':'บริการยืนยันแล้วที่เกาะพะงัน','he':'שירות מאומת בקו פנגן'}.get(lang,'Koh Phangan Verified Service')
+    out.append(f'<div class="hero-pill"><span class="pulse-dot"></span> {esc(_pill)}</div>')
+    out.append(f'<h1 class="gradient-h1" style="font-size:2rem;font-weight:900;letter-spacing:-.02em;line-height:1.15;margin:0 0 14px">{esc(data["h1"])}</h1>')
     _is_ps = slug_of(rel) == "party-schedule"
     if _is_ps:
         out.extend(render_ps_hero(data))
@@ -776,10 +778,10 @@ def render_article(data, lang, rel):
         _him = data["hero_image"]
         out.append(INFO_V2_CSS)
         out.append(_iv2(_him.get("src", ""), _him.get("jpg", ""), _him.get("alt", ""), _him.get("caption"), eager=True))
-    out.append('<div class="bg-emerald-50 border-l-4 border-emerald-600 p-6 rounded-2xl mb-8 shadow-sm">')
-    out.append(f'<h2 style="font-size:1.15rem" class="text-lg font-bold text-emerald-900 mb-2">⚡ {esc(ui["direct"])}</h2>')
+    out.append('<div class="direct-answer-box">')
+    out.append(f'<h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ {esc(ui["direct"])}</h2>')
     for para in data.get("direct_answer", []):
-        out.append(f'<p class="text-emerald-800 text-base leading-relaxed mb-2">{esc(para)}</p>')
+        out.append(f'<p style="margin:0 0 8px">{esc(para)}</p>')
     out.append("</div>")
     _iv2_on = (not _is_ps) and any(data.get(k) for k in ("stats", "steps", "checklist", "prices", "gallery"))
     if _iv2_on and not data.get("hero_image"):
