@@ -679,7 +679,8 @@ article h3{font-weight:700!important}
 @media(max-width:1023px){.toc-col{display:contents}.toc-col .toc{margin:14px 0 20px}}
 .bs-related-full{max-width:1280px;margin:6px auto 34px;padding:0 15px;box-sizing:border-box}
 .bs-related-full .iv2-related{margin:0}
-@media(min-width:1024px){.bs-related-full{grid-column:1 / -1}}
+.bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
+@media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
 </style>"""
 
 
@@ -902,12 +903,13 @@ def render_article(data, lang, rel):
             out.append("<tr>" + "".join(f'<td style="padding:9px 10px;border-top:1px solid #f1f5f9">{esc(c)}</td>' for c in row) + "</tr>")
         out.append("</tbody></table></div>")
     faq = data.get("faq", [])
+    _faq_out = []
     if faq:
-        out.append('<section class="faq-section">')
-        out.append(f'<h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">{esc(ui["faq"])}</h2>')
+        _faq_out.append('<section class="faq-section">')
+        _faq_out.append(f'<h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">{esc(ui["faq"])}</h2>')
         for item in faq:
-            out.append(f'<details class="faq-details"><summary><span class="faq-q-text">{esc(item["q"])}</span></summary><div class="faq-answer"><p>{esc(item["a"])}</p></div></details>')
-        out.append("</section>")
+            _faq_out.append(f'<details class="faq-details"><summary><span class="faq-q-text">{esc(item["q"])}</span></summary><div class="faq-answer"><p>{esc(item["a"])}</p></div></details>')
+        _faq_out.append("</section>")
     # Sources block (Kim 2026-12-11 #29962/#30096): every info article cites 4-5 checked sources.
     _sources = data.get("sources") or []
     if _sources:
@@ -946,8 +948,12 @@ def render_article(data, lang, rel):
         _toc_html = "\n".join(_toc_out)
         # _body ends with </article></div> (wrap closed). Template closes maincol, then aside sibling, then layout.
         _rel_html = ("\n".join(_related_out) if _related_out else "")
-        return f'<div class="bs-layout"><div class="bs-maincol">{_body}</div><aside class="toc-col">{_toc_html}</aside></div>' + (f'<div class="bs-related-full">{_rel_html}</div>' if _rel_html else "")
-    return _body + ("\n".join(_related_out) if _related_out else "")
+        _faq_html = ("\n".join(_faq_out) if _faq_out else "")
+        _full = ""
+        if _faq_html: _full += f'<div class="bs-faq-full">{_faq_html}</div>'
+        if _rel_html: _full += f'<div class="bs-related-full">{_rel_html}</div>'
+        return f'<div class="bs-layout"><div class="bs-maincol">{_body}</div><aside class="toc-col">{_toc_html}</aside>{_full}</div>'
+    return _body + ("\n".join(_faq_out) if _faq_out else "") + ("\n".join(_related_out) if _related_out else "")
 
 
 def faq_jsonld(faq):
