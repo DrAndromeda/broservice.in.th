@@ -665,6 +665,18 @@ article h3{font-weight:700!important}
 .toc li a:hover{background:#ffedd5;border-color:#fdba74;color:#9a3412;transform:translateY(-1px)}
 .toc li a:focus-visible{outline:2px solid #e88800;outline-offset:2px}
 @media(max-width:640px){.toc ul{flex-direction:column;gap:6px}.toc li a{width:100%}}
+/* Right-column TOC layout (like 4-20 aside.toc-d): desktop >=1024px two columns */
+.bs-layout{display:block}
+@media(min-width:1024px){
+ .bs-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:28px;align-items:start;max-width:1280px;margin:0 auto}
+ .bs-layout>.bs-maincol{min-width:0}.bs-layout>.bs-maincol>article{min-width:0}
+ .toc-col{position:sticky;top:96px;align-self:start;height:fit-content;max-height:calc(100vh - 120px);overflow-y:auto}
+ .toc-col .toc{margin:0}
+ .bs-layout>.bs-maincol{grid-column:1}.bs-layout>.toc-col{grid-column:2;width:280px;justify-self:start}
+ .toc-col .toc ul{flex-direction:column;flex-wrap:nowrap;gap:6px}
+ .toc-col .toc li a{width:100%;box-sizing:border-box}
+}
+@media(max-width:1023px){.toc-col{display:contents}.toc-col .toc{margin:14px 0 20px}}
 </style>"""
 
 
@@ -769,31 +781,32 @@ def render_article(data, lang, rel):
     _iv2_on = (not _is_ps) and any(data.get(k) for k in ("stats", "steps", "checklist", "prices", "gallery"))
     if _iv2_on and not data.get("hero_image"):
         out.append(INFO_V2_CSS)
-    # TOC
+    # TOC (rendered into right column on desktop via _toc_html; see layout wrapper at end)
+    _toc_out = []
     if data.get("sections") or data.get("weekly_schedule") or data.get("venues") or data.get("festivals") or data.get("east_coast") or _iv2_on:
-        out.append(TOC_CSS)
-        out.append(f'<nav class="toc" aria-label="{esc(ui["toc"])}"><h2>{esc(ui["toc"])}</h2><ul>')
+        _toc_out.append(TOC_CSS)
+        _toc_out.append(f'<nav class="toc" aria-label="{esc(ui["toc"])}"><h2>{esc(ui["toc"])}</h2><ul>')
         if data.get("weekly_schedule"):
-            out.append(f'<li><a href="#ps-weekly">{esc(ui["weekly_t"])}</a></li>')
+            _toc_out.append(f'<li><a href="#ps-weekly">{esc(ui["weekly_t"])}</a></li>')
         if data.get("venues"):
-            out.append(f'<li><a href="#ps-venues">{esc(ui["venues_t"])}</a></li>')
+            _toc_out.append(f'<li><a href="#ps-venues">{esc(ui["venues_t"])}</a></li>')
         if data.get("festivals"):
-            out.append(f'<li><a href="#ps-festivals">{esc(ui["festivals_t"])}</a></li>')
+            _toc_out.append(f'<li><a href="#ps-festivals">{esc(ui["festivals_t"])}</a></li>')
         if data.get("east_coast"):
-            out.append(f'<li><a href="#ps-east">{esc(ui["east_t"])}</a></li>')
+            _toc_out.append(f'<li><a href="#ps-east">{esc(ui["east_t"])}</a></li>')
         if _iv2_on:
             if data.get("stats"):
-                out.append(f'<li><a href="#iv2-stats">{esc(ui.get("stats_t", "Key figures"))}</a></li>')
+                _toc_out.append(f'<li><a href="#iv2-stats">{esc(ui.get("stats_t", "Key figures"))}</a></li>')
             if data.get("prices"):
-                out.append(f'<li><a href="#iv2-prices">{esc(ui.get("price_t", "Prices & fees"))}</a></li>')
+                _toc_out.append(f'<li><a href="#iv2-prices">{esc(ui.get("price_t", "Prices & fees"))}</a></li>')
             if data.get("steps"):
-                out.append(f'<li><a href="#iv2-steps">{esc(ui.get("steps_t", "How it works"))}</a></li>')
+                _toc_out.append(f'<li><a href="#iv2-steps">{esc(ui.get("steps_t", "How it works"))}</a></li>')
         for i, s in enumerate(data.get("sections", []), 1):
-            out.append(f'<li><a href="#s{i}">{esc(s["h2"])}</a></li>')
+            _toc_out.append(f'<li><a href="#s{i}">{esc(s["h2"])}</a></li>')
         if _iv2_on and data.get("checklist"):
-            out.append(f'<li><a href="#iv2-checklist">{esc(ui.get("check_t", "Checklist"))}</a></li>')
-        out.append("</ul>")
-        out.append("</nav>")
+            _toc_out.append(f'<li><a href="#iv2-checklist">{esc(ui.get("check_t", "Checklist"))}</a></li>')
+        _toc_out.append("</ul>")
+        _toc_out.append("</nav>")
     # party-schedule visual gallery: schematic month map right after TOC, before the weekly grid
     if _is_ps:
         out.append(PS_V2_CSS)
@@ -922,7 +935,12 @@ def render_article(data, lang, rel):
             out.append(f'<li><a href="{esc(r["href"])}">{esc(r["label"])}</a></li>')
         out.append("</ul></div>")
     out.append("</article></div>")
-    return "\n".join(out)
+    _body = "\n".join(out)
+    if _toc_out:
+        _toc_html = "\n".join(_toc_out)
+        # _body ends with </article></div> (wrap closed). Template closes maincol, then aside sibling, then layout.
+        return f'<div class="bs-layout"><div class="bs-maincol">{_body}</div><aside class="toc-col">{_toc_html}</aside></div>'
+    return _body
 
 
 def faq_jsonld(faq):

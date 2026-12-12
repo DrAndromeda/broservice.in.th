@@ -233,7 +233,7 @@ h1 { font-size: 170%; }
 </div>
 <div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="./">EN</a> <a href="../../ru/">RU</a> <a href="../../th/">TH</a> <a href="../../he/">HE</a></div></header>
 <main id="content">
-<div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
+<div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
 <div class="mb-6"><a href="../" class="text-xs font-bold text-emerald-600 hover:underline">← Info Hub</a></div>
 <article class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-12 mb-10">
 <h1 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight mb-4">Koh Phangan Party Schedule 2027</h1>
@@ -246,32 +246,6 @@ h1 { font-size: 170%; }
 <p class="text-emerald-800 text-base leading-relaxed mb-2">Koh Phangan’s confirmed weekly party rhythm is smaller and more specific than old copied guides suggest. Monday brings Retro Mountain jungle clubbing in the Ban Tai hills; Tuesday can bring Tree Secret (Sound Garden) club nights in Thong Sala; Jam Bar runs Thursday and Sunday open-mic nights; Friday brings Soi Krung Thai market, Guy’s Bar at Haad Thian (seasonal — typically closed in November, reopening in December), the Zen Beach sunset drum circle and Rasta Home; Saturday pairs Thong Sala Walking Street with Eden Garden at Haad Yuan; Sunday adds the Bambu Huts day-to-night session, Merkaba’s Beach Bums at Ban Tai, Chill Up karaoke at Ban Tai and Chaloklum’s Sunday market. Pantip Night Market runs every evening in Thong Sala.</p>
 <p class="text-emerald-800 text-base leading-relaxed mb-2">Monthly anchors should be checked on organiser pages before travel: the official Full Moon site listed 24 December 2026 and a 31 December New Year’s Eve event, Half Moon published 18–19 December 2026, Waterfall Festival listed selected December dates, Jungle Experience listed 23 and 30 December 2026, and Utopia’s New Year’s Eve rave is listed for 31 December 2026. Entries whose recurring schedule is not currently confirmed are marked as unconfirmed rather than presented as fixed fixtures.</p>
 </div>
-<style>
-.toc{background:linear-gradient(135deg,#fff7ed,#ffffff);border:1px solid #fed7aa;border-inline-start:5px solid #e88800;border-radius:14px;padding:16px 18px 14px;margin:14px 0 20px;box-shadow:0 2px 10px rgba(154,52,18,.08)}
-.toc h2{font-size:1.08rem!important;font-weight:900;color:#9a3412;margin:0 0 10px;letter-spacing:.01em}
-.toc ul{list-style:none;counter-reset:tocn;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
-.toc li{counter-increment:tocn}
-.toc li a{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid #fed7aa;color:#7c2d12;font-weight:700;font-size:.86rem;text-decoration:none;padding:6px 12px 6px 8px;border-radius:999px;transition:all .15s;line-height:1.3}
-.toc li a:before{content:counter(tocn);display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:999px;background:#e88800;color:#fff;font-size:.72rem;font-weight:900;padding:0 5px}
-.toc li a:hover{background:#ffedd5;border-color:#fdba74;color:#9a3412;transform:translateY(-1px)}
-.toc li a:focus-visible{outline:2px solid #e88800;outline-offset:2px}
-@media(max-width:640px){.toc ul{flex-direction:column;gap:6px}.toc li a{width:100%}}
-</style>
-<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul>
-<li><a href="#ps-weekly">Weekly party schedule</a></li>
-<li><a href="#ps-venues">Party venues</a></li>
-<li><a href="#ps-festivals">Major parties &amp; festivals</a></li>
-<li><a href="#ps-east">East Coast weekends: Haad Yuan &amp; Haad Wai Nam</a></li>
-<li><a href="#s1">How the party month is built</a></li>
-<li><a href="#s2">The venues and nights to know</a></li>
-<li><a href="#s3">Booking around the parties (or avoiding them)</a></li>
-<li><a href="#s4">Transport on party nights</a></li>
-<li><a href="#s5">Boat parties, beach clubs and the daytime scene</a></li>
-<li><a href="#s6">Festival weeks and themed nights through the year</a></li>
-<li><a href="#s7">The morning after and the island&#x27;s reset</a></li>
-<li><a href="#s8">How to use this checked schedule safely</a></li>
-</ul>
-</nav>
 <style>
 .psv-week-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
 .psv-chip{font-size:.82rem;font-weight:800;padding:7px 12px;border-radius:999px;background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0;text-decoration:none}
@@ -722,6 +696,18 @@ article h3{font-weight:700!important}
 .toc li a:hover{background:#ffedd5;border-color:#fdba74;color:#9a3412;transform:translateY(-1px)}
 .toc li a:focus-visible{outline:2px solid #e88800;outline-offset:2px}
 @media(max-width:640px){.toc ul{flex-direction:column;gap:6px}.toc li a{width:100%}}
+/* Right-column TOC layout (like 4-20 aside.toc-d): desktop >=1024px two columns */
+.bs-layout{display:block}
+@media(min-width:1024px){
+ .bs-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:28px;align-items:start;max-width:1280px;margin:0 auto}
+ .bs-layout>.bs-maincol{min-width:0}.bs-layout>.bs-maincol>article{min-width:0}
+ .toc-col{position:sticky;top:96px;align-self:start;height:fit-content;max-height:calc(100vh - 120px);overflow-y:auto}
+ .toc-col .toc{margin:0}
+ .bs-layout>.bs-maincol{grid-column:1}.bs-layout>.toc-col{grid-column:2;width:280px;justify-self:start}
+ .toc-col .toc ul{flex-direction:column;flex-wrap:nowrap;gap:6px}
+ .toc-col .toc li a{width:100%;box-sizing:border-box}
+}
+@media(max-width:1023px){.toc-col{display:contents}.toc-col .toc{margin:14px 0 20px}}
 </style>
 <div class="iv2-cta">
 <h2>Need help with this?</h2>
@@ -735,7 +721,32 @@ article h3{font-weight:700!important}
 <li><a href="../calendar/">Full event calendar</a></li>
 <li><a href="../ferries/">Boats &amp; party-night crossings</a></li>
 </ul></div>
-</article></div>
+</article></div></div><aside class="toc-col"><style>
+.toc{background:linear-gradient(135deg,#fff7ed,#ffffff);border:1px solid #fed7aa;border-inline-start:5px solid #e88800;border-radius:14px;padding:16px 18px 14px;margin:14px 0 20px;box-shadow:0 2px 10px rgba(154,52,18,.08)}
+.toc h2{font-size:1.08rem!important;font-weight:900;color:#9a3412;margin:0 0 10px;letter-spacing:.01em}
+.toc ul{list-style:none;counter-reset:tocn;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
+.toc li{counter-increment:tocn}
+.toc li a{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid #fed7aa;color:#7c2d12;font-weight:700;font-size:.86rem;text-decoration:none;padding:6px 12px 6px 8px;border-radius:999px;transition:all .15s;line-height:1.3}
+.toc li a:before{content:counter(tocn);display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:999px;background:#e88800;color:#fff;font-size:.72rem;font-weight:900;padding:0 5px}
+.toc li a:hover{background:#ffedd5;border-color:#fdba74;color:#9a3412;transform:translateY(-1px)}
+.toc li a:focus-visible{outline:2px solid #e88800;outline-offset:2px}
+@media(max-width:640px){.toc ul{flex-direction:column;gap:6px}.toc li a{width:100%}}
+</style>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul>
+<li><a href="#ps-weekly">Weekly party schedule</a></li>
+<li><a href="#ps-venues">Party venues</a></li>
+<li><a href="#ps-festivals">Major parties &amp; festivals</a></li>
+<li><a href="#ps-east">East Coast weekends: Haad Yuan &amp; Haad Wai Nam</a></li>
+<li><a href="#s1">How the party month is built</a></li>
+<li><a href="#s2">The venues and nights to know</a></li>
+<li><a href="#s3">Booking around the parties (or avoiding them)</a></li>
+<li><a href="#s4">Transport on party nights</a></li>
+<li><a href="#s5">Boat parties, beach clubs and the daytime scene</a></li>
+<li><a href="#s6">Festival weeks and themed nights through the year</a></li>
+<li><a href="#s7">The morning after and the island&#x27;s reset</a></li>
+<li><a href="#s8">How to use this checked schedule safely</a></li>
+</ul>
+</nav></aside></div>
 </main>
 <footer>
 <div class="wrap">
