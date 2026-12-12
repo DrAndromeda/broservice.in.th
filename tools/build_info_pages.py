@@ -964,6 +964,46 @@ def normalize_relative_links(html_text, rel):
 
     html_text = re.sub(r"(<header\b.*?</header>)", lambda m: fix_block(m.group(1)), html_text, flags=re.S | re.I)
     html_text = re.sub(r"(<footer\b.*?</body>)", lambda m: fix_block(m.group(1)), html_text, flags=re.S | re.I)
+    # Re-anchor asset URLs in freshly rendered article content by page depth.
+    # Localized JSON assets are often written with EN depth (../../assets) but localized
+    # pages live one level deeper (ru/info/<slug>/), so ../../assets resolves to /<lang>/assets (404).
+    def _fix_asset_url(m):
+        attr, quote, url = m.group(1), m.group(2), m.group(3)
+        if url.startswith(("http", "//", "data:", "/")):
+            return m.group(0)
+        clean = url
+        while clean.startswith("../"):
+            clean = clean[3:]
+        if clean.startswith("./"):
+            clean = clean[2:]
+        if not clean.startswith("assets/"):
+            return m.group(0)
+        return f"{attr}={quote}{pad}{clean}{quote}"
+    html_text = re.sub(r"(src|srcset)=([\"'])([^\"']+)\2", lambda m: _fix_asset_url(m) if m.group(1) == "src" else m.group(0), html_text)
+    # srcset may contain multiple URLs; normalize asset entries in srcset too.
+    def _fix_srcset(m):
+        quote, val = m.group(1), m.group(2)
+        parts = []
+        for part in val.split(","):
+            item = part.strip()
+            if not item:
+                continue
+            bits = item.split()
+            u = bits[0]
+            if u.startswith(("http", "//", "data:", "/")):
+                parts.append(item); continue
+            clean = u
+            while clean.startswith("../"):
+                clean = clean[3:]
+            if clean.startswith("./"):
+                clean = clean[2:]
+            if clean.startswith("assets/"):
+                bits[0] = pad + clean
+                parts.append(" ".join(bits))
+            else:
+                parts.append(item)
+        return f"srcset={quote}{', '.join(parts)}{quote}"
+    html_text = re.sub(r"srcset=([\"'])([^\"']+)\1", _fix_srcset, html_text)
     return html_text
 
 
