@@ -1,5 +1,24 @@
 /* BroService Advanced Enhancements: Floating CTA, Instant Search, Service Calculators */
 
+/* 0. Brand heading hierarchy for Info articles (fix for dark-on-dark headings) */
+main#content, article, .iv2-hero, .ps-hero { color-scheme: light; }
+main#content h1, article h1, .iv2-hero-title {
+  color: #0f172a !important;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+}
+main#content h2, article h2 {
+  color: #9a4a00 !important;
+  border-bottom: 3px solid #ff8a1e;
+  padding-bottom: 8px;
+  line-height: 1.25;
+}
+main#content h3, article h3 {
+  color: #c2410c !important;
+  line-height: 1.3;
+}
+main#content p, article p, main#content li, article li { color: #26313f; }
+
 /* 1. Floating Action Bar & Badge */
 .bs-floating-cta {
   position: fixed;
