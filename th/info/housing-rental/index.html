@@ -350,6 +350,120 @@ article h3{font-weight:700!important}
 </figure>
 </section>
 <section id="s2"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">การเลือกพื้นที่ของคุณ</h2>
+<div class="my-10 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-2xl border border-slate-700 relative overflow-hidden">
+<div class="absolute -right-20 -top-20 w-60 h-60 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+  <div>
+    <h3 class="text-2xl font-black flex items-center gap-3"><span class="p-2.5 bg-orange-500/20 text-[#e88800] rounded-2xl">📊</span> กราฟราคาเช่าเชิงโต้ตอบบนเกาะพะงัน</h3>
+    <p class="text-slate-300 text-sm mt-1">ราคาค่าเช่ารายเดือนในบาท (THB) ตามฤดูกาล คลิกแท็บเพื่อสลับประเภทที่พัก</p>
+  </div>
+  
+  <!-- Tabs -->
+  <div class="flex bg-slate-800 p-1.5 rounded-2xl border border-slate-700 gap-1 text-xs font-semibold">
+    <button onclick="switchChart('studio')" id="btn-studio" class="px-4 py-2 rounded-xl transition bg-amber-500 text-slate-900 shadow-md">สตูดิโอคอนโด</button>
+    <button onclick="switchChart('villa')" id="btn-villa" class="px-4 py-2 rounded-xl transition text-slate-300 hover:text-white">วิลล่าสระว่ายน้ำ</button>
+    <button onclick="switchChart('bungalow')" id="btn-bungalow" class="px-4 py-2 rounded-xl transition text-slate-300 hover:text-white">บังกะโลริมชายหาด</button>
+  </div>
+</div>
+
+<!-- SVG Chart Canvas -->
+<div class="bg-slate-800/90 p-4 md:p-6 rounded-2xl border border-slate-700 mb-6">
+  <div class="flex justify-between items-center mb-4 text-xs text-slate-400">
+    <span id="chart-subtitle" class="font-semibold text-amber-400">Monthly Average (THB) — สตูดิโอคอนโด (1-Bed)</span>
+    <span class="bg-slate-700 px-2.5 py-1 rounded-lg text-slate-300">2027 Market Model</span>
+  </div>
+
+  <div class="relative w-full flex items-end justify-between gap-1 md:gap-3 px-2 border-b border-l border-slate-700" style="height:256px" id="chart-bars">
+    <!-- Bars injected via JS -->
+  </div>
+  
+  <!-- X-Axis Months -->
+  <div class="grid grid-cols-12 text-center text-[10px] md:text-xs text-slate-400 pt-2 font-medium">
+    <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
+  </div>
+</div>
+
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+  <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700"><div class="text-xs text-slate-400">เดือนราคาต่ำสุด</div><div class="font-bold text-blue-400 text-sm mt-1" id="stat-low">กันยายน (฿10k)</div></div>
+  <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700"><div class="text-xs text-slate-400">เดือนพีคสูงสุด</div><div class="font-bold text-red-400 text-sm mt-1" id="stat-peak">ธันวาคม (฿28k)</div></div>
+  <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700"><div class="text-xs text-slate-400">ค่าเฉลี่ยไฮซีซัน</div><div class="font-bold text-amber-400 text-sm mt-1" id="stat-high">฿22,000 / mo</div></div>
+  <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700"><div class="text-xs text-slate-400">ความผันผวนรายปี</div><div class="font-bold text-emerald-400 text-sm mt-1" id="stat-vol">~65% Spread</div></div>
+</div>
+
+<script>
+const chartData = {
+  studio: {
+    name: "สตูดิโอคอนโด (1-Bed)",
+    prices: [25000, 24000, 19000, 18000, 15000, 14000, 16000, 17000, 10000, 11000, 13000, 28000],
+    max: 30000,
+    low: "กันยายน (฿10k)",
+    peak: "ธันวาคม (฿28k)",
+    high: "฿22,000 / mo",
+    vol: "~65% Spread"
+  },
+  villa: {
+    name: "Private วิลล่าสระว่ายน้ำ (2-3 Bed)",
+    prices: [85000, 80000, 68000, 65000, 50000, 48000, 55000, 58000, 35000, 38000, 45000, 120000],
+    max: 130000,
+    low: "กันยายน (฿35k)",
+    peak: "ธันวาคม (฿120k+)",
+    high: "฿75,000 / mo",
+    vol: "~70% Spread"
+  },
+  bungalow: {
+    name: "บังกะโลริมชายหาด / Room",
+    prices: [15000, 14000, 11000, 10000, 8000, 7500, 9000, 9500, 7000, 7500, 9000, 18000],
+    max: 20000,
+    low: "กันยายน (฿7k)",
+    peak: "ธันวาคม (฿18k)",
+    high: "฿12,500 / mo",
+    vol: "~60% Spread"
+  }
+};
+
+function switchChart(type) {
+  ['studio', 'villa', 'bungalow'].forEach(t => {
+    const btn = document.getElementById('btn-' + t);
+    if(t === type) {
+      btn.className = "px-4 py-2 rounded-xl transition bg-amber-500 text-slate-900 shadow-md font-bold";
+    } else {
+      btn.className = "px-4 py-2 rounded-xl transition text-slate-300 hover:text-white";
+    }
+  });
+
+  const data = chartData[type];
+  document.getElementById('chart-subtitle').innerText = "Monthly Average (THB) — " + data.name;
+  document.getElementById('stat-low').innerText = data.low;
+  document.getElementById('stat-peak').innerText = data.peak;
+  document.getElementById('stat-high').innerText = data.high;
+  document.getElementById('stat-vol').innerText = data.vol;
+
+  const container = document.getElementById('chart-bars');
+  container.innerHTML = '';
+  
+  data.prices.forEach((val, idx) => {
+    const pct = Math.round((val / data.max) * 100);
+    const col = document.createElement('div');
+    col.className = "flex-1 flex flex-col items-center h-full justify-end group relative";
+    
+    const tip = document.createElement('div');
+    tip.className = "absolute left-1/2 -translate-x-1/2 mb-1 bg-slate-900 border border-slate-700 text-amber-400 text-[10px] font-bold px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition pointer-events-none shadow-xl z-20 whitespace-nowrap"; tip.style.bottom = "100%";
+    tip.innerText = "฿" + val.toLocaleString();
+    
+    const bar = document.createElement('div');
+    bar.className = "w-full rounded-t-lg transition-all duration-500 bg-gradient-to-t from-orange-600 via-amber-500 to-amber-400 group-hover:from-orange-500 group-hover:to-amber-300 shadow-lg";
+    bar.style.height = Math.max(6, Math.round(200 * pct / 100)) + "px";
+    
+    col.appendChild(tip);
+    col.appendChild(bar);
+    container.appendChild(col);
+  });
+}
+
+window.addEventListener('DOMContentLoaded', () => { switchChart('studio'); });
+</script>
+</div>
 <p class="text-slate-700 leading-relaxed mb-4">ท้องศาลา (Thong Sala) เป็นศูนย์กลางเชิงปฏิบัติ: ท่าเรือ, สำนักงานตรวจคนเข้าเมือง, โรงพยาบาล, ซูเปอร์มาร์เก็ต และถนนคนเดินวันเสาร์ ศรีธนูบนฝั่งตะวันตกเหมาะกับการใช้ชีวิตชายฝั่งเงียบพร้อมวัฒนธรรมโยคะและคาเฟ่ แต่ถนนของมันท่วมในฝนหนัก โฉลกลำทางเหนือเสนอบรรยากาศหมู่บ้านประมงที่สงบและถนนสมอแดดตกที่ดีที่สุดของเกาะ โดยมีตัวเลือกยามดึกน้อยกว่า</p>
 <p class="text-slate-700 leading-relaxed mb-4">หาดริ้น (Haad Rin) เป็นฐานปาร์ตี้ — คึกคักในช่วงสัปดาห์ Full Moon, เสียงดังและแออัดในช่วงนั้น และเงียบกว่าในช่วงระหว่างกิจกรรม ฝั่งตะวันออกรอบธงนายพัน (Thong Nai Pan) เหมาะกับความเป็นส่วนตัวแบบรีสอร์ทพร้อมเวลาเดินทางที่ยาวกว่า ไปเยือนพื้นที่ผู้สมัครของคุณตอนกลางคืนและในฝนก่อนลงนาม: เสียง, ถนนทางเข้า, แสงสว่าง และสัญญาณมือถือแตกต่างกันอย่างมากระหว่างอ่าวเพื่อนบ้าน</p>
 <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">เช็คลิสต์การดูบ้าน</h3>

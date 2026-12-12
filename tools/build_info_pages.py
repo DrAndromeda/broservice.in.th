@@ -822,8 +822,15 @@ def render_article(data, lang, rel):
     images = data.get("images", [])
     for i, s in enumerate(data.get("sections", []), 1):
         out.append(f'<section id="s{i}"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">{esc(s["h2"])}</h2>')
+        _html_blocks = s.get("html_blocks") or []
         for para in s.get("paras", []):
-            out.append(f'<p class="text-slate-700 leading-relaxed mb-4">{esc(para)}</p>')
+            # Trusted first-party HTML blocks in JSON render raw; normal paras stay escaped.
+            if isinstance(para, str) and para.lstrip().startswith("<") and ("chart-bars" in para or "switchChart" in para):
+                out.append(para)
+            else:
+                out.append(f'<p class="text-slate-700 leading-relaxed mb-4">{esc(para)}</p>')
+        for _hb in _html_blocks:
+            out.append(_hb)
         for sub in s.get("h3s", []):
             out.append(f'<h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">{esc(sub["h3"])}</h3>')
             for para in sub.get("paras", []):

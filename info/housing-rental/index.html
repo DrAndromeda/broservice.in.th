@@ -352,110 +352,110 @@ article h3{font-weight:700!important}
 </figure>
 </section>
 <section id="s2"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">Koh Phangan Rental Price Seasonality by Month</h2>
-<p class="text-slate-700 leading-relaxed mb-4">&lt;div class=&quot;my-10 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-2xl border border-slate-700 relative overflow-hidden&quot;&gt;
-&lt;div class=&quot;absolute -right-20 -top-20 w-60 h-60 bg-amber-500/10 rounded-full blur-3xl pointer-events-none&quot;&gt;&lt;/div&gt;
+<div class="my-10 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-2xl border border-slate-700 relative overflow-hidden">
+<div class="absolute -right-20 -top-20 w-60 h-60 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
-&lt;div class=&quot;flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6&quot;&gt;
-  &lt;div&gt;
-    &lt;h3 class=&quot;text-2xl font-black flex items-center gap-3&quot;&gt;&lt;span class=&quot;p-2.5 bg-orange-500/20 text-[#e88800] rounded-2xl&quot;&gt;📊&lt;/span&gt; Interactive Koh Phangan Rental Price Chart&lt;/h3&gt;
-    &lt;p class=&quot;text-slate-300 text-sm mt-1&quot;&gt;Monthly rental rates in Thai Baht (THB) across seasons. Click tabs to switch property types.&lt;/p&gt;
-  &lt;/div&gt;
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+  <div>
+    <h3 class="text-2xl font-black flex items-center gap-3"><span class="p-2.5 bg-orange-500/20 text-[#e88800] rounded-2xl">📊</span> Interactive Koh Phangan Rental Price Chart</h3>
+    <p class="text-slate-300 text-sm mt-1">Monthly rental rates in Thai Baht (THB) across seasons. Click tabs to switch property types.</p>
+  </div>
   
-  &lt;!-- Tabs --&gt;
-  &lt;div class=&quot;flex bg-slate-800 p-1.5 rounded-2xl border border-slate-700 gap-1 text-xs font-semibold&quot;&gt;
-    &lt;button onclick=&quot;switchChart(&#x27;studio&#x27;)&quot; id=&quot;btn-studio&quot; class=&quot;px-4 py-2 rounded-xl transition bg-amber-500 text-slate-900 shadow-md&quot;&gt;Studio Condo&lt;/button&gt;
-    &lt;button onclick=&quot;switchChart(&#x27;villa&#x27;)&quot; id=&quot;btn-villa&quot; class=&quot;px-4 py-2 rounded-xl transition text-slate-300 hover:text-white&quot;&gt;Pool Villa&lt;/button&gt;
-    &lt;button onclick=&quot;switchChart(&#x27;bungalow&#x27;)&quot; id=&quot;btn-bungalow&quot; class=&quot;px-4 py-2 rounded-xl transition text-slate-300 hover:text-white&quot;&gt;Beach Bungalow&lt;/button&gt;
-  &lt;/div&gt;
-&lt;/div&gt;
+  <!-- Tabs -->
+  <div class="flex bg-slate-800 p-1.5 rounded-2xl border border-slate-700 gap-1 text-xs font-semibold">
+    <button onclick="switchChart('studio')" id="btn-studio" class="px-4 py-2 rounded-xl transition bg-amber-500 text-slate-900 shadow-md">Studio Condo</button>
+    <button onclick="switchChart('villa')" id="btn-villa" class="px-4 py-2 rounded-xl transition text-slate-300 hover:text-white">Pool Villa</button>
+    <button onclick="switchChart('bungalow')" id="btn-bungalow" class="px-4 py-2 rounded-xl transition text-slate-300 hover:text-white">Beach Bungalow</button>
+  </div>
+</div>
 
-&lt;!-- SVG Chart Canvas --&gt;
-&lt;div class=&quot;bg-slate-800/90 p-4 md:p-6 rounded-2xl border border-slate-700 mb-6&quot;&gt;
-  &lt;div class=&quot;flex justify-between items-center mb-4 text-xs text-slate-400&quot;&gt;
-    &lt;span id=&quot;chart-subtitle&quot; class=&quot;font-semibold text-amber-400&quot;&gt;Monthly Average (THB) — Studio Condo (1-Bed)&lt;/span&gt;
-    &lt;span class=&quot;bg-slate-700 px-2.5 py-1 rounded-lg text-slate-300&quot;&gt;2027 Market Model&lt;/span&gt;
-  &lt;/div&gt;
+<!-- SVG Chart Canvas -->
+<div class="bg-slate-800/90 p-4 md:p-6 rounded-2xl border border-slate-700 mb-6">
+  <div class="flex justify-between items-center mb-4 text-xs text-slate-400">
+    <span id="chart-subtitle" class="font-semibold text-amber-400">Monthly Average (THB) — Studio Condo (1-Bed)</span>
+    <span class="bg-slate-700 px-2.5 py-1 rounded-lg text-slate-300">2027 Market Model</span>
+  </div>
 
-  &lt;div class=&quot;relative h-64 w-full flex items-end justify-between gap-1 md:gap-3 pt-8 pb-6 px-2 border-b border-l border-slate-700&quot; id=&quot;chart-bars&quot;&gt;
-    &lt;!-- Bars injected via JS --&gt;
-  &lt;/div&gt;
+  <div class="relative w-full flex items-end justify-between gap-1 md:gap-3 px-2 border-b border-l border-slate-700" style="height:256px" id="chart-bars">
+    <!-- Bars injected via JS -->
+  </div>
   
-  &lt;!-- X-Axis Months --&gt;
-  &lt;div class=&quot;grid grid-cols-12 text-center text-[10px] md:text-xs text-slate-400 pt-2 font-medium&quot;&gt;
-    &lt;span&gt;Jan&lt;/span&gt;&lt;span&gt;Feb&lt;/span&gt;&lt;span&gt;Mar&lt;/span&gt;&lt;span&gt;Apr&lt;/span&gt;&lt;span&gt;May&lt;/span&gt;&lt;span&gt;Jun&lt;/span&gt;&lt;span&gt;Jul&lt;/span&gt;&lt;span&gt;Aug&lt;/span&gt;&lt;span&gt;Sep&lt;/span&gt;&lt;span&gt;Oct&lt;/span&gt;&lt;span&gt;Nov&lt;/span&gt;&lt;span&gt;Dec&lt;/span&gt;
-  &lt;/div&gt;
-&lt;/div&gt;
+  <!-- X-Axis Months -->
+  <div class="grid grid-cols-12 text-center text-[10px] md:text-xs text-slate-400 pt-2 font-medium">
+    <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
+  </div>
+</div>
 
-&lt;div class=&quot;grid grid-cols-2 md:grid-cols-4 gap-4 text-center&quot;&gt;
-  &lt;div class=&quot;bg-slate-800/80 p-4 rounded-2xl border border-slate-700&quot;&gt;&lt;div class=&quot;text-xs text-slate-400&quot;&gt;Lowest Price Month&lt;/div&gt;&lt;div class=&quot;font-bold text-blue-400 text-sm mt-1&quot; id=&quot;stat-low&quot;&gt;September (฿10k)&lt;/div&gt;&lt;/div&gt;
-  &lt;div class=&quot;bg-slate-800/80 p-4 rounded-2xl border border-slate-700&quot;&gt;&lt;div class=&quot;text-xs text-slate-400&quot;&gt;Peak Surge Month&lt;/div&gt;&lt;div class=&quot;font-bold text-red-400 text-sm mt-1&quot; id=&quot;stat-peak&quot;&gt;December (฿28k)&lt;/div&gt;&lt;/div&gt;
-  &lt;div class=&quot;bg-slate-800/80 p-4 rounded-2xl border border-slate-700&quot;&gt;&lt;div class=&quot;text-xs text-slate-400&quot;&gt;High Season Average&lt;/div&gt;&lt;div class=&quot;font-bold text-amber-400 text-sm mt-1&quot; id=&quot;stat-high&quot;&gt;฿22,000 / mo&lt;/div&gt;&lt;/div&gt;
-  &lt;div class=&quot;bg-slate-800/80 p-4 rounded-2xl border border-slate-700&quot;&gt;&lt;div class=&quot;text-xs text-slate-400&quot;&gt;Annual Volatility&lt;/div&gt;&lt;div class=&quot;font-bold text-emerald-400 text-sm mt-1&quot; id=&quot;stat-vol&quot;&gt;~65% Spread&lt;/div&gt;&lt;/div&gt;
-&lt;/div&gt;
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+  <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700"><div class="text-xs text-slate-400">Lowest Price Month</div><div class="font-bold text-blue-400 text-sm mt-1" id="stat-low">September (฿10k)</div></div>
+  <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700"><div class="text-xs text-slate-400">Peak Surge Month</div><div class="font-bold text-red-400 text-sm mt-1" id="stat-peak">December (฿28k)</div></div>
+  <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700"><div class="text-xs text-slate-400">High Season Average</div><div class="font-bold text-amber-400 text-sm mt-1" id="stat-high">฿22,000 / mo</div></div>
+  <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700"><div class="text-xs text-slate-400">Annual Volatility</div><div class="font-bold text-emerald-400 text-sm mt-1" id="stat-vol">~65% Spread</div></div>
+</div>
 
-&lt;script&gt;
+<script>
 const chartData = {
   studio: {
-    name: &quot;Studio Condo (1-Bed)&quot;,
+    name: "Studio Condo (1-Bed)",
     prices: [25000, 24000, 19000, 18000, 15000, 14000, 16000, 17000, 10000, 11000, 13000, 28000],
     max: 30000,
-    low: &quot;September (฿10k)&quot;,
-    peak: &quot;December (฿28k)&quot;,
-    high: &quot;฿22,000 / mo&quot;,
-    vol: &quot;~65% Spread&quot;
+    low: "September (฿10k)",
+    peak: "December (฿28k)",
+    high: "฿22,000 / mo",
+    vol: "~65% Spread"
   },
   villa: {
-    name: &quot;Private Pool Villa (2-3 Bed)&quot;,
+    name: "Private Pool Villa (2-3 Bed)",
     prices: [85000, 80000, 68000, 65000, 50000, 48000, 55000, 58000, 35000, 38000, 45000, 120000],
     max: 130000,
-    low: &quot;September (฿35k)&quot;,
-    peak: &quot;December (฿120k+)&quot;,
-    high: &quot;฿75,000 / mo&quot;,
-    vol: &quot;~70% Spread&quot;
+    low: "September (฿35k)",
+    peak: "December (฿120k+)",
+    high: "฿75,000 / mo",
+    vol: "~70% Spread"
   },
   bungalow: {
-    name: &quot;Beach Bungalow / Room&quot;,
+    name: "Beach Bungalow / Room",
     prices: [15000, 14000, 11000, 10000, 8000, 7500, 9000, 9500, 7000, 7500, 9000, 18000],
     max: 20000,
-    low: &quot;September (฿7k)&quot;,
-    peak: &quot;December (฿18k)&quot;,
-    high: &quot;฿12,500 / mo&quot;,
-    vol: &quot;~60% Spread&quot;
+    low: "September (฿7k)",
+    peak: "December (฿18k)",
+    high: "฿12,500 / mo",
+    vol: "~60% Spread"
   }
 };
 
 function switchChart(type) {
-  [&#x27;studio&#x27;, &#x27;villa&#x27;, &#x27;bungalow&#x27;].forEach(t =&gt; {
-    const btn = document.getElementById(&#x27;btn-&#x27; + t);
+  ['studio', 'villa', 'bungalow'].forEach(t => {
+    const btn = document.getElementById('btn-' + t);
     if(t === type) {
-      btn.className = &quot;px-4 py-2 rounded-xl transition bg-amber-500 text-slate-900 shadow-md font-bold&quot;;
+      btn.className = "px-4 py-2 rounded-xl transition bg-amber-500 text-slate-900 shadow-md font-bold";
     } else {
-      btn.className = &quot;px-4 py-2 rounded-xl transition text-slate-300 hover:text-white&quot;;
+      btn.className = "px-4 py-2 rounded-xl transition text-slate-300 hover:text-white";
     }
   });
 
   const data = chartData[type];
-  document.getElementById(&#x27;chart-subtitle&#x27;).innerText = &quot;Monthly Average (THB) — &quot; + data.name;
-  document.getElementById(&#x27;stat-low&#x27;).innerText = data.low;
-  document.getElementById(&#x27;stat-peak&#x27;).innerText = data.peak;
-  document.getElementById(&#x27;stat-high&#x27;).innerText = data.high;
-  document.getElementById(&#x27;stat-vol&#x27;).innerText = data.vol;
+  document.getElementById('chart-subtitle').innerText = "Monthly Average (THB) — " + data.name;
+  document.getElementById('stat-low').innerText = data.low;
+  document.getElementById('stat-peak').innerText = data.peak;
+  document.getElementById('stat-high').innerText = data.high;
+  document.getElementById('stat-vol').innerText = data.vol;
 
-  const container = document.getElementById(&#x27;chart-bars&#x27;);
-  container.innerHTML = &#x27;&#x27;;
+  const container = document.getElementById('chart-bars');
+  container.innerHTML = '';
   
-  data.prices.forEach((val, idx) =&gt; {
+  data.prices.forEach((val, idx) => {
     const pct = Math.round((val / data.max) * 100);
-    const col = document.createElement(&#x27;div&#x27;);
-    col.className = &quot;flex-1 flex flex-col items-center h-full justify-end group relative&quot;;
+    const col = document.createElement('div');
+    col.className = "flex-1 flex flex-col items-center h-full justify-end group relative";
     
-    const tip = document.createElement(&#x27;div&#x27;);
-    tip.className = &quot;absolute -top-10 bg-slate-900 border border-slate-700 text-amber-400 text-[10px] font-bold px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition pointer-events-none shadow-xl z-20 whitespace-nowrap&quot;;
-    tip.innerText = &quot;฿&quot; + val.toLocaleString();
+    const tip = document.createElement('div');
+    tip.className = "absolute left-1/2 -translate-x-1/2 mb-1 bg-slate-900 border border-slate-700 text-amber-400 text-[10px] font-bold px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition pointer-events-none shadow-xl z-20 whitespace-nowrap"; tip.style.bottom = "100%";
+    tip.innerText = "฿" + val.toLocaleString();
     
-    const bar = document.createElement(&#x27;div&#x27;);
-    bar.className = &quot;w-full rounded-t-lg transition-all duration-500 bg-gradient-to-t from-orange-600 via-amber-500 to-amber-400 group-hover:from-orange-500 group-hover:to-amber-300 shadow-lg&quot;;
-    bar.style.height = pct + &quot;%&quot;;
+    const bar = document.createElement('div');
+    bar.className = "w-full rounded-t-lg transition-all duration-500 bg-gradient-to-t from-orange-600 via-amber-500 to-amber-400 group-hover:from-orange-500 group-hover:to-amber-300 shadow-lg";
+    bar.style.height = Math.max(6, Math.round(200 * pct / 100)) + "px";
     
     col.appendChild(tip);
     col.appendChild(bar);
@@ -463,9 +463,9 @@ function switchChart(type) {
   });
 }
 
-window.addEventListener(&#x27;DOMContentLoaded&#x27;, () =&gt; { switchChart(&#x27;studio&#x27;); });
-&lt;/script&gt;
-&lt;/div&gt;</p>
+window.addEventListener('DOMContentLoaded', () => { switchChart('studio'); });
+</script>
+</div>
 <p class="text-slate-700 leading-relaxed mb-4">Rental prices on Koh Phangan fluctuate significantly between dry high season (December–April) and the monsoon/rainy months (October–November), with sharp weekly spikes around Full Moon parties on the west and south coasts. Data aggregated from Airbnb, Booking.com and active Facebook Marketplace listings shows distinct pricing tiers by month and property type.</p>
 <p class="text-slate-700 leading-relaxed mb-4">Understanding these cycles helps you avoid paying peak rates for properties that sit empty in shoulder months. Below is a comprehensive month-by-month guide and price matrix for 1-bedroom bungalows, modern studio condos, and 2-3 bedroom pool villas.</p>
 <p class="text-slate-700 leading-relaxed mb-4">&lt;div class=&quot;my-8 p-6 bg-slate-900 text-white rounded-3xl shadow-xl&quot;&gt;
