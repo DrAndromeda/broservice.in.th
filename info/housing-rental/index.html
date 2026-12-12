@@ -452,13 +452,14 @@ function switchChart(type) {
     const tip = document.createElement('div');
     tip.className = "absolute left-1/2 -translate-x-1/2 mb-1 bg-slate-900 border border-slate-700 text-amber-400 text-[10px] font-bold px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition pointer-events-none shadow-xl z-20 whitespace-nowrap"; tip.style.bottom = "100%";
     tip.innerText = "฿" + val.toLocaleString();
+    const lab=document.createElement('div'); lab.className="text-[9px] md:text-[10px] font-bold text-amber-300 mb-1 whitespace-nowrap"; lab.innerText=(val>=1000?Math.round(val/1000)+"k":val);
     
     const bar = document.createElement('div');
     bar.className = "w-full rounded-t-lg transition-all duration-500 bg-gradient-to-t from-orange-600 via-amber-500 to-amber-400 group-hover:from-orange-500 group-hover:to-amber-300 shadow-lg";
     bar.style.height = Math.max(6, Math.round(200 * pct / 100)) + "px";
     
     col.appendChild(tip);
-    col.appendChild(bar);
+    col.appendChild(lab); col.appendChild(bar);
     container.appendChild(col);
   });
 }
@@ -468,39 +469,19 @@ window.addEventListener('DOMContentLoaded', () => { switchChart('studio'); });
 </div>
 <p class="text-slate-700 leading-relaxed mb-4">Rental prices on Koh Phangan fluctuate significantly between dry high season (December–April) and the monsoon/rainy months (October–November), with sharp weekly spikes around Full Moon parties on the west and south coasts. Data aggregated from Airbnb, Booking.com and active Facebook Marketplace listings shows distinct pricing tiers by month and property type.</p>
 <p class="text-slate-700 leading-relaxed mb-4">Understanding these cycles helps you avoid paying peak rates for properties that sit empty in shoulder months. Below is a comprehensive month-by-month guide and price matrix for 1-bedroom bungalows, modern studio condos, and 2-3 bedroom pool villas.</p>
-<p class="text-slate-700 leading-relaxed mb-4">&lt;div class=&quot;my-8 p-6 bg-slate-900 text-white rounded-3xl shadow-xl&quot;&gt;
-&lt;h3 class=&quot;text-xl font-bold mb-4 flex items-center gap-2&quot;&gt;&lt;span class=&quot;text-[#e88800]&quot;&gt;📊&lt;/span&gt; Koh Phangan Rental Price Index by Month (Villa &amp; Condo Trend)&lt;/h3&gt;
-&lt;div class=&quot;space-y-3&quot;&gt;
-  &lt;div&gt;
-    &lt;div class=&quot;flex justify-between text-sm mb-1&quot;&gt;&lt;span&gt;Jan – Feb (Peak High Season)&lt;/span&gt;&lt;span class=&quot;font-bold text-amber-400&quot;&gt;100% (Peak)&lt;/span&gt;&lt;/div&gt;
-    &lt;div class=&quot;w-full bg-slate-800 h-4 rounded-full overflow-hidden&quot;&gt;&lt;div class=&quot;bg-gradient-to-r from-amber-500 to-orange-500 h-full rounded-full&quot; style=&quot;width: 100%&quot;&gt;&lt;/div&gt;&lt;/div&gt;
-  &lt;/div&gt;
-  &lt;div&gt;
-    &lt;div class=&quot;flex justify-between text-sm mb-1&quot;&gt;&lt;span&gt;Mar – Apr (Hot Season / Songkran)&lt;/span&gt;&lt;span class=&quot;font-bold text-amber-300&quot;&gt;80%&lt;/span&gt;&lt;/div&gt;
-    &lt;div class=&quot;w-full bg-slate-800 h-4 rounded-full overflow-hidden&quot;&gt;&lt;div class=&quot;bg-gradient-to-r from-amber-500 to-orange-500 h-full rounded-full&quot; style=&quot;width: 80%&quot;&gt;&lt;/div&gt;&lt;/div&gt;
-  &lt;/div&gt;
-  &lt;div&gt;
-    &lt;div class=&quot;flex justify-between text-sm mb-1&quot;&gt;&lt;span&gt;May – Jun (Shoulder / Summer Start)&lt;/span&gt;&lt;span class=&quot;font-bold text-emerald-400&quot;&gt;65%&lt;/span&gt;&lt;/div&gt;
-    &lt;div class=&quot;w-full bg-slate-800 h-4 rounded-full overflow-hidden&quot;&gt;&lt;div class=&quot;bg-gradient-to-r from-emerald-500 to-teal-500 h-full rounded-full&quot; style=&quot;width: 65%&quot;&gt;&lt;/div&gt;&lt;/div&gt;
-  &lt;/div&gt;
-  &lt;div&gt;
-    &lt;div class=&quot;flex justify-between text-sm mb-1&quot;&gt;&lt;span&gt;Jul – Aug (Summer Peak &amp; Full Moon)&lt;/span&gt;&lt;span class=&quot;font-bold text-amber-400&quot;&gt;75%&lt;/span&gt;&lt;/div&gt;
-    &lt;div class=&quot;w-full bg-slate-800 h-4 rounded-full overflow-hidden&quot;&gt;&lt;div class=&quot;bg-gradient-to-r from-amber-500 to-orange-500 h-full rounded-full&quot; style=&quot;width: 75%&quot;&gt;&lt;/div&gt;&lt;/div&gt;
-  &lt;/div&gt;
-  &lt;div&gt;
-    &lt;div class=&quot;flex justify-between text-sm mb-1&quot;&gt;&lt;span&gt;Sep – Oct (Low Monsoon / Best Deals)&lt;/span&gt;&lt;span class=&quot;font-bold text-blue-400&quot;&gt;50% (Lowest)&lt;/span&gt;&lt;/div&gt;
-    &lt;div class=&quot;w-full bg-slate-800 h-4 rounded-full overflow-hidden&quot;&gt;&lt;div class=&quot;bg-gradient-to-r from-blue-500 to-cyan-500 h-full rounded-full&quot; style=&quot;width: 50%&quot;&gt;&lt;/div&gt;&lt;/div&gt;
-  &lt;/div&gt;
-  &lt;div&gt;
-    &lt;div class=&quot;flex justify-between text-sm mb-1&quot;&gt;&lt;span&gt;November (Monsoon Trough)&lt;/span&gt;&lt;span class=&quot;font-bold text-blue-300&quot;&gt;55%&lt;/span&gt;&lt;/div&gt;
-    &lt;div class=&quot;w-full bg-slate-800 h-4 rounded-full overflow-hidden&quot;&gt;&lt;div class=&quot;bg-gradient-to-r from-blue-500 to-cyan-500 h-full rounded-full&quot; style=&quot;width: 55%&quot;&gt;&lt;/div&gt;&lt;/div&gt;
-  &lt;/div&gt;
-  &lt;div&gt;
-    &lt;div class=&quot;flex justify-between text-sm mb-1&quot;&gt;&lt;span&gt;December (Festive New Year Surge)&lt;/span&gt;&lt;span class=&quot;font-bold text-red-400&quot;&gt;110% (Maximum)&lt;/span&gt;&lt;/div&gt;
-    &lt;div class=&quot;w-full bg-slate-800 h-4 rounded-full overflow-hidden&quot;&gt;&lt;div class=&quot;bg-gradient-to-r from-red-500 to-orange-600 h-full rounded-full&quot; style=&quot;width: 100%&quot;&gt;&lt;/div&gt;&lt;/div&gt;
-  &lt;/div&gt;
-&lt;/div&gt;
-&lt;p class=&quot;text-xs text-slate-400 mt-4&quot;&gt;* Index based on aggregated Airbnb, Booking.com &amp; Facebook Marketplace monthly rates for 2-bed villas &amp; studio condos.&lt;/p&gt;
+<p class="text-slate-700 leading-relaxed mb-4">&lt;div class=&quot;my-8 p-5 bg-white border border-orange-100 rounded-2xl shadow-sm overflow-x-auto&quot;&gt;
+&lt;h3 class=&quot;text-lg font-black text-slate-900 mb-1&quot;&gt;📊 Monthly price matrix (THB/month)&lt;/h3&gt;
+&lt;p class=&quot;text-sm text-slate-600 mb-4&quot;&gt;Same market model as the chart above — use it to compare a specific month without hovering.&lt;/p&gt;
+&lt;table style=&quot;width:100%;border-collapse:collapse;font-size:14px&quot;&gt;&lt;thead&gt;&lt;tr style=&quot;background:#e88800;color:#fff&quot;&gt;&lt;th style=&quot;padding:8px;text-align:left&quot;&gt;Month&lt;/th&gt;&lt;th style=&quot;padding:8px;text-align:right&quot;&gt;Studio&lt;/th&gt;&lt;th style=&quot;padding:8px;text-align:right&quot;&gt;Pool villa&lt;/th&gt;&lt;th style=&quot;padding:8px;text-align:right&quot;&gt;Bungalow&lt;/th&gt;&lt;th style=&quot;padding:8px;text-align:left&quot;&gt;Season&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td style=&quot;padding:6px 8px&quot;&gt;Jan&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;25,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;85,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;15,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px&quot;&gt;High&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;padding:6px 8px&quot;&gt;Feb–Mar&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;24,000–19,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;80,000–68,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;14,000–11,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px&quot;&gt;High → shoulder&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;padding:6px 8px&quot;&gt;Apr–Jun&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;18,000→14,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;65,000→48,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;10,000→9,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px&quot;&gt;Shoulder / low&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;padding:6px 8px&quot;&gt;Jul–Aug&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;16,000–17,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;55,000–58,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;9,500–10,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px&quot;&gt;Summer peak&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;padding:6px 8px&quot;&gt;Sep&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;10,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;35,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;7,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px&quot;&gt;Lowest&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;padding:6px 8px&quot;&gt;Oct–Nov&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;11,000–13,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;38,000–45,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;7,500–9,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px&quot;&gt;Monsoon trough&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;padding:6px 8px&quot;&gt;Dec&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;28,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;120,000+&lt;/td&gt;&lt;td style=&quot;padding:6px 8px;text-align:right&quot;&gt;18,000&lt;/td&gt;&lt;td style=&quot;padding:6px 8px&quot;&gt;Festive peak&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p style=&quot;font-size:12px;color:#64748b;margin-top:10px&quot;&gt;Orientation model checked Dec 2026 — confirm the exact unit rate before signing.&lt;/p&gt;
 &lt;/div&gt;</p>
 <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">Month-by-month price trends (Monthly rate in Thai Baht)</h3>
 <ul class="list-disc pl-5 space-y-2 mb-4">

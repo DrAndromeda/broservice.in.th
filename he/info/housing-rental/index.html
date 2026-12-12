@@ -450,13 +450,14 @@ function switchChart(type) {
     const tip = document.createElement('div');
     tip.className = "absolute left-1/2 -translate-x-1/2 mb-1 bg-slate-900 border border-slate-700 text-amber-400 text-[10px] font-bold px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition pointer-events-none shadow-xl z-20 whitespace-nowrap"; tip.style.bottom = "100%";
     tip.innerText = "฿" + val.toLocaleString();
+    const lab=document.createElement('div'); lab.className="text-[9px] md:text-[10px] font-bold text-amber-300 mb-1 whitespace-nowrap"; lab.innerText=(val>=1000?Math.round(val/1000)+"k":val);
     
     const bar = document.createElement('div');
     bar.className = "w-full rounded-t-lg transition-all duration-500 bg-gradient-to-t from-orange-600 via-amber-500 to-amber-400 group-hover:from-orange-500 group-hover:to-amber-300 shadow-lg";
     bar.style.height = Math.max(6, Math.round(200 * pct / 100)) + "px";
     
     col.appendChild(tip);
-    col.appendChild(bar);
+    col.appendChild(lab); col.appendChild(bar);
     container.appendChild(col);
   });
 }
