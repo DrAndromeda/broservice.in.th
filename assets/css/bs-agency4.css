@@ -63,7 +63,7 @@ header.site-header.is-scrolled { box-shadow: 0 6px 24px -8px rgba(31, 25, 25, .3
 /* ===== 4. Reading progress + back-to-top (4-20 base scripts, BS-adapted) ===== */
 #bs-progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 400; transform-origin: 0 50%; transform: scaleX(0);
   background: linear-gradient(90deg, #e88800, #f5a623); pointer-events: none; }
-#bs-totop { position: fixed; right: 16px; bottom: 84px; z-index: 390; width: 48px; height: 48px; border-radius: 50%; border: 0; cursor: pointer;
+#bs-totop { position: fixed; right: 20px; bottom: 152px; z-index: 390; width: 48px; height: 48px; border-radius: 50%; border: 0; cursor: pointer;
   background: #1f1919; color: #fff; display: flex; align-items: center; justify-content: center;
   box-shadow: 0 8px 24px rgba(0,0,0,.35); opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .25s, transform .25s, visibility .25s; }
 #bs-totop.is-on { opacity: 1; visibility: visible; transform: none; }

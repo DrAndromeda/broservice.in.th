@@ -56,6 +56,13 @@ main#content .iv2-cap, main#content figcaption { color: #475569 !important; font
   background: #e66000;
   color: #fff;
 }
+.bs-cta-btn.telegram {
+  background: #229ed9;
+  box-shadow: 0 4px 16px rgba(34,158,217,0.4);
+}
+.bs-cta-btn.telegram:hover {
+  background: #1b86c4;
+}
 .bs-cta-btn.whatsapp {
   background: #25d366;
   box-shadow: 0 4px 16px rgba(37,211,102,0.4);
