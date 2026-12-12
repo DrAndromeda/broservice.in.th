@@ -825,7 +825,7 @@ def render_article(data, lang, rel):
         _html_blocks = s.get("html_blocks") or []
         for para in s.get("paras", []):
             # Trusted first-party HTML blocks in JSON render raw; normal paras stay escaped.
-            if isinstance(para, str) and para.lstrip().startswith("<") and ("chart-bars" in para or "switchChart" in para):
+            if isinstance(para, str) and para.lstrip().startswith("<") and ("chart-bars" in para or "switchChart" in para or "Monthly price matrix" in para):
                 out.append(para)
             else:
                 out.append(f'<p class="text-slate-700 leading-relaxed mb-4">{esc(para)}</p>')
