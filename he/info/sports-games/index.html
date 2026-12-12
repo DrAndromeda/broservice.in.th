@@ -147,7 +147,7 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="../../../assets/css/common-mobfix.css?v=20261213btn"><link rel="stylesheet" href="../../../assets/css/bs-agency4.css?v=20261213float"><link rel="stylesheet" href="../../../assets/css/bs-420-features.css?v=20261213grad"><link rel="stylesheet" href="../../../assets/css/bs-container-fix.css"><link rel="stylesheet" href="../../../assets/css/bs-mainbg.css"><link rel="stylesheet" href="../../../assets/css/bs-typography-polish.css"><link rel="stylesheet" href="../../../bs-advanced.css?v=20261213float">
+<link rel="stylesheet" href="../../../assets/css/common-mobfix.css?v=20261213btn"><link rel="stylesheet" href="../../../assets/css/bs-agency4.css?v=20261213float"><link rel="stylesheet" href="../../../assets/css/bs-420-features.css?v=20261213grad"><link rel="stylesheet" href="../../../assets/css/bs-container-fix.css"><link rel="stylesheet" href="../../../assets/css/bs-mainbg.css"><link rel="stylesheet" href="../../../assets/css/bs-typography-polish.css"><link rel="stylesheet" href="../../../bs-advanced.css?v=20261213toc2">
 <link rel="canonical" href="https://broservice.in.th/he/info/sports-games/">
 <meta property="og:title" content="ספורט, מכוני כושר ומחנות מואי תאי בקו פננגן — BroService">
 <meta property="og:description" content="אימונים בקו פננגן: מחנות מואי תאי, מכוני כושר, קרוספיט, צלילה חופשית, יוגה וספורט חוף — היכן תושבים מתאמנים וכיצד מבקרים מצטרפים לעונה.">
@@ -289,13 +289,15 @@ article h3{font-weight:700!important}
 .toc li a:before{content:counter(tocn);display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:999px;background:#e88800;color:#fff;font-size:.72rem;font-weight:900;padding:0 5px}
 .toc li a:hover{background:#ffedd5;border-color:#fdba74;color:#9a3412;transform:translateY(-1px)}
 .toc li a:focus-visible{outline:2px solid #e88800;outline-offset:2px}
+.toc li a.is-active{background:#e88800 !important;color:#fff !important;border-color:#c2410c !important}
+.toc li a.is-active:before{background:#fff;color:#c2410c}
 @media(max-width:640px){.toc ul{flex-direction:column;gap:6px}.toc li a{width:100%}}
 /* Right-column TOC layout (like 4-20 aside.toc-d): desktop >=1024px two columns */
 .bs-layout{display:block}
 @media(min-width:1024px){
  .bs-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:28px;align-items:start;max-width:1280px;margin:0 auto}
  .bs-layout>.bs-maincol{min-width:0}.bs-layout>.bs-maincol>article{min-width:0}
- .toc-col{position:sticky;top:96px;align-self:start;height:fit-content;max-height:calc(100vh - 120px);overflow-y:auto}
+ .toc-col{position:sticky;top:120px;align-self:start;height:fit-content;max-height:calc(100vh - 144px);overflow-y:auto;margin-top:150px}
  .toc-col .toc{margin:0}
  .bs-layout>.bs-maincol{grid-column:1}.bs-layout>.toc-col{grid-column:2;width:280px;justify-self:start}
  .toc-col .toc ul{flex-direction:column;flex-wrap:nowrap;gap:6px}
@@ -477,13 +479,15 @@ article h3{font-weight:700!important}
 .toc li a:before{content:counter(tocn);display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:999px;background:#e88800;color:#fff;font-size:.72rem;font-weight:900;padding:0 5px}
 .toc li a:hover{background:#ffedd5;border-color:#fdba74;color:#9a3412;transform:translateY(-1px)}
 .toc li a:focus-visible{outline:2px solid #e88800;outline-offset:2px}
+.toc li a.is-active{background:#e88800 !important;color:#fff !important;border-color:#c2410c !important}
+.toc li a.is-active:before{background:#fff;color:#c2410c}
 @media(max-width:640px){.toc ul{flex-direction:column;gap:6px}.toc li a{width:100%}}
 /* Right-column TOC layout (like 4-20 aside.toc-d): desktop >=1024px two columns */
 .bs-layout{display:block}
 @media(min-width:1024px){
  .bs-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:28px;align-items:start;max-width:1280px;margin:0 auto}
  .bs-layout>.bs-maincol{min-width:0}.bs-layout>.bs-maincol>article{min-width:0}
- .toc-col{position:sticky;top:96px;align-self:start;height:fit-content;max-height:calc(100vh - 120px);overflow-y:auto}
+ .toc-col{position:sticky;top:120px;align-self:start;height:fit-content;max-height:calc(100vh - 144px);overflow-y:auto;margin-top:150px}
  .toc-col .toc{margin:0}
  .bs-layout>.bs-maincol{grid-column:1}.bs-layout>.toc-col{grid-column:2;width:280px;justify-self:start}
  .toc-col .toc ul{flex-direction:column;flex-wrap:nowrap;gap:6px}
@@ -526,7 +530,8 @@ article h3{font-weight:700!important}
 <li><a href="#s8">ספורט חוף ומשחקי אי</a></li>
 <li><a href="#iv2-checklist">רשימת בדיקה</a></li>
 </ul>
-</nav></aside><div class="bs-faq-full"><section class="faq-section">
+</nav>
+<script>(function(){var links=[].slice.call(document.querySelectorAll('nav.toc a[href^="#"]'));if(!links.length)return;var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});var secs=Object.keys(map).map(function(id){return document.getElementById(id);}).filter(Boolean);function setActive(id){links.forEach(function(a){a.classList.remove('is-active');a.removeAttribute('aria-current');});var a=map[id];if(a){a.classList.add('is-active');a.setAttribute('aria-current','true');}}if(!('IntersectionObserver' in window)){window.addEventListener('scroll',function(){var y=scrollY+160,cur=null;secs.forEach(function(s){if(s.getBoundingClientRect().top+scrollY<=y)cur=s.id;});if(cur)setActive(cur);},{passive:true});return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setActive(e.target.id);});},{rootMargin:'-120px 0px -55% 0px',threshold:0});secs.forEach(function(s){io.observe(s);});})();</script></aside><div class="bs-faq-full"><section class="faq-section">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">שאלות נפוצות</h2>
 <details class="faq-details"><summary><span class="faq-q-text">האם מתחילים יכולים להתאמן במואי תאי בקו פננגן?</span></summary><div class="faq-answer"><p>כן — מחנות מתאימים מושבים לרמה ולבריאות שלכם. צפו לעבודת כריות, שקיות והתניה; ספרו למאמנים על פציעות וכוויות שמש, והתיימאו בעוצמה בחום טרופי.</p></div></details>
 <details class="faq-details"><summary><span class="faq-q-text">האם יש מכוני כושר ראויים באי?</span></summary><div class="faq-answer"><p>כן — מכוני משקולות וקופסאות בסגנון קרוספיט ב-Thong Sala וב-Srithanu, ממכוני ברזל בסיסיים ועד מרכזים ממוזגים. חברויות חודשיות הן הבחירה החסכונית לשהיות ארוכות יותר.</p></div></details>

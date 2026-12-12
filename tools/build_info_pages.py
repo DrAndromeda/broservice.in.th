@@ -664,13 +664,15 @@ article h3{font-weight:700!important}
 .toc li a:before{content:counter(tocn);display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:999px;background:#e88800;color:#fff;font-size:.72rem;font-weight:900;padding:0 5px}
 .toc li a:hover{background:#ffedd5;border-color:#fdba74;color:#9a3412;transform:translateY(-1px)}
 .toc li a:focus-visible{outline:2px solid #e88800;outline-offset:2px}
+.toc li a.is-active{background:#e88800 !important;color:#fff !important;border-color:#c2410c !important}
+.toc li a.is-active:before{background:#fff;color:#c2410c}
 @media(max-width:640px){.toc ul{flex-direction:column;gap:6px}.toc li a{width:100%}}
 /* Right-column TOC layout (like 4-20 aside.toc-d): desktop >=1024px two columns */
 .bs-layout{display:block}
 @media(min-width:1024px){
  .bs-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:28px;align-items:start;max-width:1280px;margin:0 auto}
  .bs-layout>.bs-maincol{min-width:0}.bs-layout>.bs-maincol>article{min-width:0}
- .toc-col{position:sticky;top:96px;align-self:start;height:fit-content;max-height:calc(100vh - 120px);overflow-y:auto}
+ .toc-col{position:sticky;top:120px;align-self:start;height:fit-content;max-height:calc(100vh - 144px);overflow-y:auto;margin-top:150px}
  .toc-col .toc{margin:0}
  .bs-layout>.bs-maincol{grid-column:1}.bs-layout>.toc-col{grid-column:2;width:280px;justify-self:start}
  .toc-col .toc ul{flex-direction:column;flex-wrap:nowrap;gap:6px}
@@ -813,6 +815,7 @@ def render_article(data, lang, rel):
             _toc_out.append(f'<li><a href="#iv2-checklist">{esc(ui.get("check_t", "Checklist"))}</a></li>')
         _toc_out.append("</ul>")
         _toc_out.append("</nav>")
+        _toc_out.append("""<script>(function(){var links=[].slice.call(document.querySelectorAll('nav.toc a[href^="#"]'));if(!links.length)return;var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});var secs=Object.keys(map).map(function(id){return document.getElementById(id);}).filter(Boolean);function setActive(id){links.forEach(function(a){a.classList.remove('is-active');a.removeAttribute('aria-current');});var a=map[id];if(a){a.classList.add('is-active');a.setAttribute('aria-current','true');}}if(!('IntersectionObserver' in window)){window.addEventListener('scroll',function(){var y=scrollY+160,cur=null;secs.forEach(function(s){if(s.getBoundingClientRect().top+scrollY<=y)cur=s.id;});if(cur)setActive(cur);},{passive:true});return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setActive(e.target.id);});},{rootMargin:'-120px 0px -55% 0px',threshold:0});secs.forEach(function(s){io.observe(s);});})();</script>""")
     # party-schedule visual gallery: schematic month map right after TOC, before the weekly grid
     if _is_ps:
         out.append(PS_V2_CSS)
