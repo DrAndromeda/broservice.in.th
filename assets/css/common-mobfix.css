@@ -253,8 +253,8 @@ a.button:focus-visible, button.button:focus-visible, .cta-btn:focus-visible { ou
 header nav a, .menu a, nav ul a{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;background:rgba(232,136,0,.10);border:1px solid rgba(232,136,0,.28);color:#7c2d12 !important;font-weight:700;text-decoration:none;line-height:1.2;transition:background .18s,color .18s,border-color .18s}
 header nav a:hover, .menu a:hover, nav ul a:hover{background:#e88800;color:#fff !important;border-color:#c2410c}
 header nav a:active, .menu a:active, nav ul a:active{background:#c2410c;color:#fff !important}
-.lang-switch a, .drawer-lang a{background:transparent !important;border:0 !important;color:#0f5f96 !important;font-weight:800;padding:4px 6px}
-.lang-switch a:hover, .drawer-lang a:hover{color:#38bdf8 !important}
+.lang-switch a, .drawer-lang a{background:transparent !important;border:0 !important;color:#b45309 !important;font-weight:800;padding:4px 6px}
+.lang-switch a:hover, .drawer-lang a:hover{color:#9a3412 !important}
 
 /* Home desktop menu one line (Kim 2026-12-13): never wrap on desktop */
 @media (min-width:1024px){
@@ -270,3 +270,7 @@ header nav a:active, .menu a:active, nav ul a:active{background:#c2410c;color:#f
   header nav a{padding:6px 8px !important;font-size:12.5px !important;white-space:nowrap}
   ul.menu li{margin:2px 0 !important;padding:3px 2px !important}
 }
+/* Brand color everywhere (Kim 2026-12-13): no blue UI accents left */
+header a{color:#7c2d12}
+.lang-switch a.active{color:#9a3412 !important;text-decoration:underline}
+.pulse-dot{background:#e88800 !important;box-shadow:0 0 0 0 rgba(232,136,0,.4) !important}

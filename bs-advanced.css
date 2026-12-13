@@ -202,5 +202,5 @@ header nav a, .menu a, nav ul a{
 header nav a:hover, .menu a:hover, nav ul a:hover{background:#e88800;color:#fff !important;border-color:#c2410c}
 header nav a:active, .menu a:active, nav ul a:active{background:#c2410c;color:#fff !important}
 /* Language switcher letters: blue letters, no pill (UA direction) */
-.lang-switch a, .drawer-lang a{background:transparent !important;border:0 !important;color:#0f5f96 !important;font-weight:800;padding:4px 6px}
-.lang-switch a:hover, .drawer-lang a:hover{color:#38bdf8 !important}
+.lang-switch a, .drawer-lang a{background:transparent !important;border:0 !important;color:#b45309 !important;font-weight:800;padding:4px 6px}
+.lang-switch a:hover, .drawer-lang a:hover{color:#9a3412 !important}
