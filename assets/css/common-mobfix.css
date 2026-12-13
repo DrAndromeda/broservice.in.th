@@ -430,3 +430,6 @@ header .tooltips svg{display:block}
 header .tooltips a{display:inline-flex !important;align-items:center !important;justify-content:center !important;padding:0 !important;line-height:0 !important}
 /* Social icons uniform box: kill per-link min-height outliers */
 header .tooltips a{width:40px !important;height:40px !important;min-height:40px !important;max-height:40px !important;flex:0 0 40px}
+/* Yellow reading-progress strip must be visible from the very top (Kim 2026-12-14):
+   4px tall, minimum start segment so it never looks "gone" at scrollY=0. */
+#bs-progress{height:4px !important;min-width:14px}
