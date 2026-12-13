@@ -334,3 +334,15 @@ main#content table tr:last-child td{border-bottom:none}
   .mobile-drawer .drawer-contacts, #mobileDrawer .drawer-contacts{display:flex;gap:10px;padding:8px 16px 20px}
   .mobile-drawer .drawer-contacts a, #mobileDrawer .drawer-contacts a{flex:1;text-align:center;padding:12px 8px;border-radius:12px;min-height:44px;display:flex;align-items:center;justify-content:center}
 }
+/* Mobile header + bottom bar composition (Kim 2026-12-13 screenshots):
+   no dead space under slogan, social icons readable on dark header,
+   ONE bottom CTA panel everywhere on phones. */
+@media (max-width:768px){
+  header .slogan{font-size:16px;line-height:1.35;margin:6px 0 2px}
+  header .tooltips{height:auto;min-height:44px;margin-top:2px}
+  header .tooltips a{width:44px;height:44px;color:#f5e9d5}
+  header{color:#f5efe6}
+  .sticky-cta-bar, .bs-floating-cta{height:56px !important;min-height:56px !important;bottom:0 !important}
+  .sticky-cta-bar a, .bs-floating-cta a{min-height:48px}
+  body{padding-bottom:64px}
+}
