@@ -283,3 +283,54 @@ header a{color:#7c2d12}
   header nav a{padding-left:10px !important;padding-right:10px !important}
   ul.menu li{margin-left:0 !important;margin-right:0 !important;padding-left:2px !important;padding-right:2px !important}
 }
+/* Housing seasonality table on phones (Kim 2026-12-13 screenshot): cells must
+   share the screen width and wrap, never stretch beyond the viewport. */
+@media (max-width:640px){
+  main#content table, article table{width:100% !important;max-width:100% !important;table-layout:fixed !important}
+  .wrap, .cw-table-wrap, .table-wrap{max-width:100% !important;overflow-x:hidden !important}
+  main#content table th, main#content table td, article table th, article table td{overflow-wrap:anywhere;word-break:break-word}
+}
+/* Keep real table cells on phones: generic stacked-cell rules must not turn
+   housing table body cells into full-width blocks. */
+@media (max-width:640px){
+  main#content table:not(.bs-cards) td, main#content table:not(.bs-cards) th, article table:not(.bs-cards) td, article table:not(.bs-cards) th{display:table-cell !important}
+}
+/* ===== BroService block design system (TZ Kim 2026-12-13) =====
+   One layer for cards/sections/tables: tokens, surfaces, type rhythm.
+   Loaded on all pages after legacy sheets -> wins equal-specificity ties. */
+:root{
+  --bs-r-sm:10px; --bs-r-md:14px; --bs-r-lg:18px;
+  --bs-pad-card:18px; --bs-pad-sec:22px;
+  --bs-line:#e8e2d9; --bs-line-strong:#d9cdb8;
+  --bs-surface:#ffffff; --bs-surface-warm:#fff9f2;
+  --bs-shadow:0 1px 2px rgba(120,72,0,.06),0 8px 24px rgba(120,72,0,.06);
+}
+main#content section, article section{background:var(--bs-surface-warm);border:1px solid var(--bs-line);border-radius:var(--bs-r-lg);padding:var(--bs-pad-sec);margin:1.4rem 0;box-shadow:var(--bs-shadow)}
+.direct-answer-box{background:linear-gradient(135deg,rgba(232,136,0,.07),rgba(154,52,18,.05));border:1px solid rgba(232,136,0,.30);border-left:4px solid #e88800;border-radius:var(--bs-r-md);padding:16px 18px}
+details.faq-details{background:var(--bs-surface);border:1px solid var(--bs-line);border-radius:var(--bs-r-md);box-shadow:var(--bs-shadow)}
+details.faq-details summary{padding:15px 18px}
+main#content table{border-collapse:separate;border-spacing:0;width:100%}
+main#content table th{background:#fdf3e7;color:#7c2d12;font-weight:700}
+main#content table th, main#content table td{border-bottom:1px solid var(--bs-line);padding:10px 12px;vertical-align:top}
+main#content table tr:last-child td{border-bottom:none}
+/* Tablet/phone: never break table anatomy; unlabelled tables wrap inside screen */
+@media (max-width:768px){
+  main#content table:not(.bs-cards) td, main#content table:not(.bs-cards) th{display:table-cell !important}
+  main#content section, article section{padding:16px;border-radius:var(--bs-r-md)}
+  table:not(.bs-cards){width:100%;max-width:100%;table-layout:fixed}
+  table:not(.bs-cards) th, table:not(.bs-cards) td{overflow-wrap:anywhere;word-break:break-word}
+  /* Labelled card-rows: first cell = card title, rest = label/value pairs */
+  table.bs-cards tbody tr td:first-child{font-weight:700;font-size:1.02em}
+  table.bs-cards tbody tr td:first-child::before{content:none}
+}
+/* Mobile drawer fits one screen (Kim 2026-12-13 screenshot): 10 items in two
+   columns, languages + contacts visible without scrolling inside the drawer. */
+@media (max-width:768px){
+  .mobile-drawer, #mobileDrawer{overflow-y:auto;-webkit-overflow-scrolling:touch;height:100dvh}
+  .mobile-drawer ul, #mobileDrawer ul{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;padding:10px 16px 8px}
+  .mobile-drawer ul li, #mobileDrawer ul li{padding:0;border-bottom:none}
+  .mobile-drawer ul li a, #mobileDrawer ul li a{padding:11px 10px;min-height:44px;display:flex;align-items:center;font-size:15px;border-radius:12px;background:rgba(255,255,255,.06)}
+  .mobile-drawer .drawer-lang, #mobileDrawer .drawer-lang{padding:10px 18px 4px}
+  .mobile-drawer .drawer-contacts, #mobileDrawer .drawer-contacts{display:flex;gap:10px;padding:8px 16px 20px}
+  .mobile-drawer .drawer-contacts a, #mobileDrawer .drawer-contacts a{flex:1;text-align:center;padding:12px 8px;border-radius:12px;min-height:44px;display:flex;align-items:center;justify-content:center}
+}

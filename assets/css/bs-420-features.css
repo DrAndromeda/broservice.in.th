@@ -2,41 +2,21 @@
 
 /* 1. Mobile Responsive Tables with data-label */
 @media (max-width: 768px) {
-  .cw-table-wrap table, table.price-table, .content-area table, table {
-    width: 100%;
-    border-collapse: collapse;
-  }
-  .cw-table-wrap table tr, table.price-table tr, .content-area table tr, table tr {
-    display: block;
-    margin-bottom: 16px;
-    background: var(--bg-card, #ffffff);
-    border: 1px solid var(--border-color, #e2e8f0);
-    border-radius: 12px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-    padding: 8px 12px;
-  }
-  .cw-table-wrap table th, table.price-table th, .content-area table th, table th {
-    display: none;
-  }
-  .cw-table-wrap table td, table.price-table td, .content-area table td, table td {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 8px 6px;
-    text-align: right;
-    border-bottom: 1px solid var(--border-subtle, #f1f5f9);
-  }
-  .cw-table-wrap table td:last-child, table.price-table td:last-child, .content-area table td:last-child, table td:last-child {
-    border-bottom: none;
-  }
-  .cw-table-wrap table td::before, table.price-table td::before, .content-area table td::before,
-table td::before {
-    content: attr(data-label);
-    font-weight: 600;
-    color: var(--text-muted, #64748b);
-    text-align: left;
-    margin-right: 12px;
-  }
+  /* TZ Kim 2026-12-13: rows become labelled cards ONLY when every cell carries
+     data-label. Tables without labels stay real tables (no lost column names). */
+  table.bs-cards{width:100%;border-collapse:collapse}
+  table.bs-cards tr{display:block;margin:0 0 14px;background:var(--bg-card,#ffffff);border:1px solid var(--border-color,#e2e8f0);border-radius:14px;box-shadow:0 2px 8px rgba(0,0,0,.04);padding:10px 14px}
+  table.bs-cards thead{display:none}
+  table.bs-cards td{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:7px 2px;text-align:right;border-bottom:1px solid var(--border-subtle,#f1f5f9)}
+  table.bs-cards td:last-child{border-bottom:none}
+  table.bs-cards td::before{content:attr(data-label);font-weight:700;color:#9c5400;text-align:left;flex:0 0 auto}
+  /* Unlabelled tables: real table, fits width, text wraps */
+  table:not(.bs-cards){width:100%;max-width:100%;table-layout:fixed;border-collapse:collapse}
+  table:not(.bs-cards) th, table:not(.bs-cards) td{display:table-cell;overflow-wrap:anywhere;word-break:break-word}
+
+  /* TZ: first column is the card title (month/property) — no label before it */
+  table.bs-cards tbody tr td:first-child{font-weight:700;font-size:1.05em}
+  table.bs-cards tbody tr td:first-child::before{content:none}
 }
 
 /* 2. FAQ Accordion 4-20 Style */
