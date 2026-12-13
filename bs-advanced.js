@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', function() {
   // 1. Floating CTA injection
-  if (!document.querySelector('.bs-floating-cta')) {
+  if (false && !document.querySelector('.bs-floating-cta')) { /* DISABLED Kim 2026-12-14 duplicate wrong-contact bar */
     const cta = document.createElement('div');
     cta.className = 'bs-floating-cta';
     cta.innerHTML = `

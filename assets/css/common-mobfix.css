@@ -447,3 +447,8 @@ header .tooltips a{width:40px !important;height:40px !important;min-height:40px 
   footer .footer-grid{gap:12px 14px !important}
   footer .footer-col ul li a, footer .footer-col p a{line-height:1.45}
 }
+
+/* Kill legacy duplicate floating bar (Kim 2026-12-14): bs-advanced.js injected
+   .bs-floating-cta with wrong contacts (BroService_bot / 66990000000). Canonical
+   mobile bar is .sticky-cta-bar only. */
+.bs-floating-cta{display:none !important}

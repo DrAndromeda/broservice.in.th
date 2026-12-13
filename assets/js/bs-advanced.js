@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', function() {
-  // 1. Floating CTA injection
-  if (!document.querySelector('.bs-floating-cta')) {
+  // 1. Floating CTA injection — DISABLED (Kim 2026-12-14 screenshot: duplicate bar with WRONG contacts t.me/BroService_bot / wa.me/66990000000 covered content on mobile; canonical bar is .sticky-cta-bar with @BroService_kpg_bot / +66808705704)
+  if (false && !document.querySelector('.bs-floating-cta')) {
     const cta = document.createElement('div');
     cta.className = 'bs-floating-cta';
     cta.innerHTML = `
