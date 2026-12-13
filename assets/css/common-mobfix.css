@@ -262,3 +262,12 @@ header nav a:active, .menu a:active, nav ul a:active{background:#c2410c;color:#f
   header nav ul{flex-wrap:nowrap !important;white-space:nowrap}
   header nav a{white-space:nowrap}
 }
+
+/* Narrow desktop menu fit (Kim 2026-12-13): 960px row must fit >=1024 */
+@media (max-width:1279px){
+  header nav ul{flex-wrap:wrap !important;justify-content:center !important}
+  header nav a{padding:7px 10px !important;font-size:13px !important}
+}
+@media (min-width:1024px) and (max-width:1279px){
+  header nav{white-space:normal !important}
+}
