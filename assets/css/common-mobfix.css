@@ -482,3 +482,22 @@ header:has(.header-inner) ul.menu{background:linear-gradient(180deg,#e57c00,#c47
 @media (max-width:768px){
   header:has(.header-inner) .menu-toggle{display:flex !important;align-items:center !important;justify-content:center !important;width:44px !important;height:44px !important;margin:0 auto 8px !important}
 }
+
+/* Menu band edges (Kim 2026-12-14 "ты видиш проблему в меню?"): on .header-inner
+   pages the orange gradient sits on parent <nav> (wide) while ul.menu is narrower,
+   so pills overflow the gradient edges and the band touches the logo row.
+   Put the gradient + radius on the ul itself, transparent nav, clear gap below logo. */
+header:has(.header-inner) nav{background:transparent !important}
+header:has(.header-inner) ul.menu{margin-top:10px !important}
+
+/* Menu band width (Kim 2026-12-14): ul.menu max-width 1180 centred, but its flex
+   content (10 pills, ~1072px) overflowed the 930px box on service pages.
+   Fit-content width so the orange band hugs the pills on every header type. */
+header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box}
+
+/* Menu band narrow desktop (Kim 2026-12-14): at ~1025-1200px the 10 pills are
+   wider than the viewport-capped band; shrink pill padding/font there. */
+@media (min-width:769px) and (max-width:1240px){
+  header ul.menu li{padding-left:4px !important;padding-right:4px !important}
+  header ul.menu li a{font-size:13px !important}
+}
