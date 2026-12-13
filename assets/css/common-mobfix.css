@@ -452,3 +452,33 @@ header .tooltips a{width:40px !important;height:40px !important;min-height:40px 
    .bs-floating-cta with wrong contacts (BroService_bot / 66990000000). Canonical
    mobile bar is .sticky-cta-bar only. */
 .bs-floating-cta{display:none !important}
+
+/* Service-page header canon (Kim 2026-12-14 handyman screenshot): pages with the
+   new .header-inner/.logo markup were squeezed into the old dark strip (148px,
+   logo overlapping, menu toggle floating). Give them the canonical header:
+   logo row with phone+socials right, then ONE orange pill menu row below.
+   Scoped to .header-inner pages only; old .linkblock pages untouched. */
+header:has(.header-inner){position:static !important;padding:0 !important}
+header:has(.header-inner) .header-inner{display:flex !important;align-items:center !important;justify-content:space-between !important;gap:16px !important;max-width:1180px !important;margin:0 auto !important;padding:14px 12px 10px !important;min-height:64px !important;box-sizing:border-box}
+header:has(.header-inner) .logo{font-size:34px !important;line-height:1.1 !important;flex:0 0 auto !important}
+header:has(.header-inner) .header-right{display:flex !important;align-items:center !important;gap:14px !important;margin-left:auto !important}
+header:has(.header-inner) .header-phone{font-size:16px !important;font-weight:700 !important}
+header:has(.header-inner) .social-icons{display:flex !important;gap:6px !important;align-items:center !important}
+header:has(.header-inner) .social-icons a{width:40px !important;height:40px !important;display:inline-flex !important;align-items:center !important;justify-content:center !important}
+header:has(.header-inner) .menu-toggle{display:none !important}
+header:has(.header-inner) ul.menu{background:linear-gradient(180deg,#e57c00,#c47000) !important;border-radius:10px !important;max-width:1180px !important;margin:0 auto 12px !important;padding:10px 8px !important}
+@media (max-width:1024px){
+  header:has(.header-inner) .logo{font-size:28px !important}
+  header:has(.header-inner) .header-phone{font-size:14px !important}
+}
+@media (max-width:768px){
+  header:has(.header-inner) .header-inner{flex-direction:column !important;gap:6px !important;padding:10px 8px 6px !important}
+  header:has(.header-inner) .header-right{margin-left:0 !important;justify-content:center !important}
+  header:has(.header-inner) .logo{font-size:30px !important}
+}
+
+/* Service-page mobile nav (Kim 2026-12-14 handyman): canon rule hid .menu-toggle
+   everywhere; on <=768px the toggle must show and open the existing drawer. */
+@media (max-width:768px){
+  header:has(.header-inner) .menu-toggle{display:flex !important;align-items:center !important;justify-content:center !important;width:44px !important;height:44px !important;margin:0 auto 8px !important}
+}
