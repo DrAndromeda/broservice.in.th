@@ -29,6 +29,7 @@
 
   function sync() {
     var open = isOpen();
+    document.body.classList.toggle('drawer-open', open);
     toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     if (open) {
       var first = (closeBtn || (drawer && drawer.querySelector('a, button')));

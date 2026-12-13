@@ -360,3 +360,21 @@ main#content h2.iv2-h2, main#content h2.text-xl{background:#fdf3e7;border:1px so
   main#content table.glossary tbody tr td:first-child{font-size:1.05em;font-weight:700}
   main#content table.glossary tbody tr td:first-child::before{content:none}
 }
+/* Drawer polish (Kim 2026-12-13 screenshot): equal-height cards even with
+   two-line RU labels, ONE language row (inside drawer), no header langs
+   peeking behind the open drawer. */
+@media (max-width:768px){
+  .mobile-drawer ul, #mobileDrawer ul{align-items:stretch}
+  .mobile-drawer ul li a, #mobileDrawer ul li a{height:100%;min-height:56px;align-items:center;justify-content:flex-start;line-height:1.25}
+  body:has(.mobile-drawer.open) header .lang-switch, body:has(#mobileDrawer.open) header .lang-switch{display:none}
+  .mobile-drawer .drawer-contacts a, #mobileDrawer .drawer-contacts a{min-height:48px}
+}
+/* Drawer open-state variants: hide header langs whenever drawer is visible on screen */
+@media (max-width:768px){
+  .mobile-drawer{--drawer-open:0}
+  header .lang-switch{transition:opacity .2s}
+}
+/* One language row when drawer is open (both template variants) */
+@media (max-width:768px){
+  body.drawer-open header .lang-switch{display:none}
+}
