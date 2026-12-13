@@ -426,3 +426,7 @@ main#content .bs-price-facts td b, main#content .bs-border-run td b, main#conten
 header .tooltips{align-items:center}
 header .tooltips a{display:inline-flex;align-items:center;justify-content:center;line-height:0}
 header .tooltips svg{display:block}
+/* Social icons one baseline round 2: telegram link had template padding */
+header .tooltips a{display:inline-flex !important;align-items:center !important;justify-content:center !important;padding:0 !important;line-height:0 !important}
+/* Social icons uniform box: kill per-link min-height outliers */
+header .tooltips a{width:40px !important;height:40px !important;min-height:40px !important;max-height:40px !important;flex:0 0 40px}
