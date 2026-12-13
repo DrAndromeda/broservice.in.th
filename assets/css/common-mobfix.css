@@ -422,3 +422,7 @@ main#content h2.iv2-h2, main#content h2.text-xl{background:#fdf3e7;border:1px so
    article body get brand weight+colour via <strong class="kf"> / .kf */
 .kf, main#content strong.kf{color:#9a3412;font-weight:800}
 main#content .bs-price-facts td b, main#content .bs-border-run td b, main#content .bs-ac-prices td b, main#content .bs-clean-prices td b, main#content .bs-bike-prices td b, main#content .bs-money-facts td b, main#content .bs-taxi-facts td b{color:#9a3412}
+/* Social icons one baseline (Kim 2026-12-14): one icon sat 3px high */
+header .tooltips{align-items:center}
+header .tooltips a{display:inline-flex;align-items:center;justify-content:center;line-height:0}
+header .tooltips svg{display:block}
