@@ -46,7 +46,8 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:fo
 }
 
 /* ===== 3. Sticky glass header (4-20 hdr pattern) ===== */
-header.site-header, header .header-content { position: sticky; top: 0; z-index: 200; }
+@media (min-width:769px){ header.site-header, header .header-content { position: sticky; top: 0; z-index: 200; } }
+@media (max-width:768px){ header.site-header, header .header-content { position: static; } }
 header.site-header {
   background: rgba(237, 238, 240, .82);
   -webkit-backdrop-filter: blur(12px) saturate(1.4); backdrop-filter: blur(12px) saturate(1.4);

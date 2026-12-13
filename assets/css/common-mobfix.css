@@ -346,3 +346,8 @@ main#content table tr:last-child td{border-bottom:none}
   .sticky-cta-bar a, .bs-floating-cta a{min-height:48px}
   body{padding-bottom:64px}
 }
+/* Mobile header must not hang during scroll (Kim 2026-12-13): no sticky header on phones */
+@media (max-width:768px){
+  header.site-header, header .header-content{position:static !important}
+  header{position:static}
+}
