@@ -351,3 +351,12 @@ main#content table tr:last-child td{border-bottom:none}
   header.site-header, header .header-content{position:static !important}
   header{position:static}
 }
+/* Dictionary/glossary pages polish (Kim 2026-12-13 screenshots): section
+   headings get brand surface, glossary tables become labelled cards on phones. */
+main#content h2.iv2-h2, main#content h2.text-xl{background:#fdf3e7;border:1px solid var(--bs-line,#e8e2d9);border-radius:var(--bs-r-md,14px);padding:12px 16px;color:#7c2d12}
+@media (max-width:768px){
+  main#content table.glossary td{display:flex;justify-content:space-between;align-items:baseline;gap:14px;text-align:right}
+  main#content table.glossary td::before{content:attr(data-label);font-weight:700;color:#9c5400;text-align:left;flex:0 0 auto}
+  main#content table.glossary tbody tr td:first-child{font-size:1.05em;font-weight:700}
+  main#content table.glossary tbody tr td:first-child::before{content:none}
+}
