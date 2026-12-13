@@ -418,3 +418,7 @@ main#content h2.iv2-h2, main#content h2.text-xl{background:#fdf3e7;border:1px so
   header .linkblock{margin:0}
   header .linkblock a{line-height:1.1}
 }
+/* Key facts emphasis (Kim 2026-12-14): prices, deadlines and hard rules in
+   article body get brand weight+colour via <strong class="kf"> / .kf */
+.kf, main#content strong.kf{color:#9a3412;font-weight:800}
+main#content .bs-price-facts td b, main#content .bs-border-run td b, main#content .bs-ac-prices td b, main#content .bs-clean-prices td b, main#content .bs-bike-prices td b, main#content .bs-money-facts td b, main#content .bs-taxi-facts td b{color:#9a3412}
