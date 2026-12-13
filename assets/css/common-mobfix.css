@@ -378,3 +378,43 @@ main#content h2.iv2-h2, main#content h2.text-xl{background:#fdf3e7;border:1px so
 @media (max-width:768px){
   body.drawer-open header .lang-switch{display:none}
 }
+/* Compact mobile header (Kim 2026-12-14 Info Hub screenshot): header was 336px
+   = 40% of phone viewport. Tighten logo/slogan/socials, kill empty padding. */
+@media (max-width:768px){
+  header .main, header .wrap{padding-top:6px;padding-bottom:6px}
+  header .linkblock{height:auto}
+  header .linkblock a{font-size:23px;line-height:1.15}
+  header .slogan{font-size:14px;line-height:1.3;margin:2px 0 0}
+  header .slogan br{display:none}
+  header .slogan a{display:inline-block;margin-top:2px;font-size:15px}
+  header .tooltips{margin-top:4px;min-height:40px}
+  header .tooltips a{width:40px;height:40px}
+}
+/* Compact header round 2: slogan was still 3 lines (br + telegram link on own
+   line) and linkblock kept desktop margins. Flatten to logo + one-line slogan
+   + telegram inline + socials. */
+@media (max-width:768px){
+  header .linkblock{margin:4px 0 0}
+  header .slogan{padding:2px 0;margin:0}
+  header .slogan br{display:none}
+  header .tooltips{margin-bottom:0}
+  header .main{padding-bottom:2px}
+}
+/* Compact header round 3: smaller logo type, slogan+telegram on one line flow */
+@media (max-width:768px){
+  header .linkblock a{font-size:21px}
+  header .slogan{font-size:13.5px;line-height:1.3}
+  header .slogan a{font-size:13.5px;margin-top:0}
+  header .tooltips a{width:38px;height:38px}
+}
+/* Compact header round 4: telegram link inside slogan was a 44px block row */
+@media (max-width:768px){
+  header .slogan a{display:inline !important;height:auto;min-height:0}
+  header .linkblock{margin-top:2px}
+}
+/* Compact header round 5: kill remaining template paddings inside header */
+@media (max-width:768px){
+  header .main, header .wrap{padding-top:2px !important;padding-bottom:2px !important}
+  header .linkblock{margin:0}
+  header .linkblock a{line-height:1.1}
+}
