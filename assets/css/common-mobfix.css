@@ -501,3 +501,72 @@ header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !import
   header ul.menu li{padding-left:4px !important;padding-right:4px !important}
   header ul.menu li a{font-size:13px !important}
 }
+
+/* Menu band fit-all (Kim 2026-12-14 home/info screenshot): band wider than pills
+   (1180 div vs 961 wrap) and touching lang row (gap 0). Band = fit-content
+   everywhere, with breathing room below before languages. */
+header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box}
+.nav-shadow{padding-bottom:12px !important}
+@media (min-width:769px) and (max-width:1240px){
+  header ul.menu li a{font-size:13px !important}
+}
+
+/* Menu band narrow squeeze (Kim 2026-12-14): RU labels are longest; at 769-1240px
+   shrink pill padding + font so fit-content band always contains all pills. */
+@media (min-width:769px) and (max-width:1240px){
+  header ul.menu li{padding-left:3px !important;padding-right:3px !important;margin-left:0 !important;margin-right:0 !important}
+  header ul.menu li a{font-size:12.5px !important;letter-spacing:-0.01em}
+}
+
+/* Menu squeeze 769-1024 (Kim 2026-12-14): old linkblock headers have longer
+   labels; stronger shrink so fit-content band contains all pills at 800-900px. */
+@media (min-width:769px) and (max-width:1024px){
+  header ul.menu li{padding-left:2px !important;padding-right:2px !important}
+  header ul.menu li a{font-size:12px !important}
+  header ul.menu{gap:0 !important}
+}
+
+/* Menu squeeze final (Kim 2026-12-14): measured pills sum 936px at 800-900px
+   vs band 776-876px. Stronger shrink in 769-1024px band for ALL header types. */
+@media (min-width:769px) and (max-width:1024px){
+  header ul.menu li{padding-left:4px !important;padding-right:4px !important;margin-left:0 !important;margin-right:0 !important}
+  header ul.menu li a{font-size:11.5px !important}
+}
+
+/* Menu squeeze final2 (Kim 2026-12-14): last squeeze used larger padding than
+   previous block by cascade order; enforce 1px padding + 11px in 769-1024px. */
+@media (min-width:769px) and (max-width:1024px){
+  header ul.menu li{padding-left:1px !important;padding-right:1px !important}
+  header ul.menu li a{font-size:11px !important}
+}
+
+/* Menu squeeze 800px band (Kim 2026-12-14): old-header pills still ~40-80px too
+   wide at 800-900px viewport; 10px font + 1px padding in 769-950px only. */
+@media (min-width:769px) and (max-width:950px){
+  header ul.menu li a{font-size:10px !important}
+  header ul.menu li{padding-left:1px !important;padding-right:1px !important}
+}
+
+/* Menu squeeze 800px final2 (Kim 2026-12-14): measured deficit at 800px is
+   53px (EN) / 120px (RU) at 10px font; 9px in 769-950px closes it. */
+@media (min-width:769px) and (max-width:950px){
+  header ul.menu li a{font-size:9px !important}
+}
+
+/* Menu squeeze RU 800px (Kim 2026-12-14): RU labels longest; 8.5px at 769-850px
+   only so the band contains all pills without touching other widths. */
+@media (min-width:769px) and (max-width:850px){
+  html[lang="ru"] header ul.menu li a, html[lang="ru"] header ul.menu li{font-size:8.5px !important}
+}
+
+/* Menu squeeze RU 800px final (Kim 2026-12-14): measured deficit 40px at 8.5px;
+   8px in 769-850px RU only closes it. */
+@media (min-width:769px) and (max-width:850px){
+  html[lang="ru"] header ul.menu li a{font-size:8px !important}
+}
+
+/* Menu squeeze RU 800px final2 (Kim 2026-12-14): measured deficit 9px at 8px;
+   7.5px in 769-850px RU only. */
+@media (min-width:769px) and (max-width:850px){
+  html[lang="ru"] header ul.menu li a{font-size:7.5px !important}
+}
