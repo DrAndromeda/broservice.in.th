@@ -433,3 +433,17 @@ header .tooltips a{width:40px !important;height:40px !important;min-height:40px 
 /* Yellow reading-progress strip must be visible from the very top (Kim 2026-12-14):
    4px tall, minimum start segment so it never looks "gone" at scrollY=0. */
 #bs-progress{height:4px !important;min-width:14px}
+
+/* Mobile footer compact (Kim 2026-12-14 screenshot): were 1-column ~1600-1750px tall
+   and the sticky WhatsApp/Telegram bar visually covered the last footer line.
+   2 columns on phones/tablets-portrait; first col (brand) and projects span full;
+   bottom padding guarantees the last line clears the sticky bar. */
+@media (max-width:1024px){
+  footer .footer-grid{grid-template-columns:1fr 1fr !important;gap:14px 20px !important;padding:0 12px !important}
+  footer .footer-col:first-child, footer .footer-projects{grid-column:1 / -1 !important}
+  footer{padding-bottom:76px !important}
+}
+@media (max-width:480px){
+  footer .footer-grid{gap:12px 14px !important}
+  footer .footer-col ul li a, footer .footer-col p a{line-height:1.45}
+}
