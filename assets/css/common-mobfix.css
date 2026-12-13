@@ -262,12 +262,11 @@ header nav a:active, .menu a:active, nav ul a:active{background:#c2410c;color:#f
   header nav ul{flex-wrap:nowrap !important;white-space:nowrap}
   header nav a{white-space:nowrap}
 }
-
-/* Narrow desktop menu fit (Kim 2026-12-13): 960px row must fit >=1024 */
-@media (max-width:1279px){
-  header nav ul{flex-wrap:wrap !important;justify-content:center !important}
-  header nav a{padding:7px 10px !important;font-size:13px !important}
-}
-@media (min-width:1024px) and (max-width:1279px){
-  header nav{white-space:normal !important}
+/* One-line desktop menu at every desktop width (Kim 2026-12-13 rework):
+   compact pills so 10 items fit 1024px in a single row, never clipped/wrapped. */
+@media (min-width:769px) and (max-width:1279px){
+  header nav{white-space:nowrap}
+  header nav ul{flex-wrap:nowrap !important;white-space:nowrap;gap:2px}
+  header nav a{padding:6px 8px !important;font-size:12.5px !important;white-space:nowrap}
+  ul.menu li{margin:2px 0 !important;padding:3px 2px !important}
 }

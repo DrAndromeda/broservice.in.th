@@ -120,9 +120,11 @@ details.faq-details .faq-content, details.faq-details .faq-answer {
   100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
 }
 .gradient-h1 {
-  background: linear-gradient(135deg, #0f5f96 0%, #2563eb 50%, #0d9488 100%);
+  background: linear-gradient(135deg, #e88800 0%, #e8710a 55%, #9a3412 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
+  color: #9c5400; /* fallback where clip unsupported: brand accent-text */
 }
 .direct-answer-box {
   background: linear-gradient(135deg, rgba(15, 95, 150, 0.04) 0%, rgba(13, 148, 136, 0.04) 100%);
