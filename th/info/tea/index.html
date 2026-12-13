@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>ซื้อชาที่เกาะพะงัน — ชาใบชง สมุนไพร และชาไทย — BroService</title>
+<meta name="description" content="ซื้อชาที่เกาะพะงันที่ไหน: ชาใบชงและสมุนไพรแบบชั่งน้ำหนักที่ร้าน refill และร้านเวลเนสศรีธนู ชาไทย ตะไคร้ และอัญชันที่ตลาดและมินิมาร์ท ชากล่องในทองศาลา และวิธีสั่งชาแผ่นดินใหญ่ออนไลน์">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="../../../assets/images/favicon.ico">
+<style> :root {
+--primary: #e88800;
+--primary-dark: #c47000;
+--dark: #1a1414;
+--dark2: #2b2424;
+--darker: #1f1919;
+--bg: #edeef0;
+--text-light: #8f8b8c;
+--white: #fff;
+}
+html, body { width: 100%; height: 100%; padding: 0; margin: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.65; color: #000; min-width: 100%; background: #1a1414; }
+.main { max-width: 960px; margin: auto; }
+.wrap { overflow: hidden; position: relative; max-width: 961px; margin: auto; }
+a { text-decoration: none; cursor: pointer; }
+a:hover { text-decoration: none; }
+.lang-switch { display: flex; justify-content: center; gap: 8px; padding: 2px 0; font-size: 12px; position: relative; z-index: 100; background: none; }
+.lang-switch a { color: #888; text-decoration: none; padding: 5px 12px; }
+.lang-switch a.active { color: #e88800; border: 2px solid #e88800; border-radius: 4px; font-weight: 700; padding: 5px 12px; }
+a.button { background: #e88800; border-bottom: #000 1px solid; color: #fff; font-size: 12px; line-height: 15px; padding: 12px 30px; display: inline-block; border-radius: 6px; }
+a.button:hover { background: #1f1919; }
+a.link { color: #e88800; }
+.color-1 { font-size: 18px; line-height: 24px; color: #e37700; }
+.top-1 { margin-top: 24px; }
+h1 { font-size: 35px; line-height: 45px; color: #1f1919; font-weight: normal; letter-spacing: -2px; }
+h2 { font-size: 28px; line-height: 36px; color: #1f1919; font-weight: normal; }
+h3 { font-size: 22px; line-height: 30px; color: #e88800; font-weight: normal; }
+ul { margin: 0; padding: 0; }
+ul li { list-style-position: inside; margin-left: 25px; padding: 3px 0; }
+header { width: 100%; background: linear-gradient(180deg, #2b2424, #1f1919); margin: 0 auto; z-index: 100; }
+.linkblock { float: left; margin: 16px 0 10px; font-size: 269%; color: #e98400; font-weight: bold; text-shadow: 1px 1px 2px #555; }
+.linkblock a { color: #d3d3d3; }
+.slogan { font-size: 18px; line-height: 22px; color: #d3d3d3; float: left; border-left: #2f2b2b 1px solid; margin: 14px 0 0 12px; padding: 10px 0 8px 16px; }
+.tooltips { float: right; margin: 20px 30px 0 0; display: flex; gap: 6px; align-items: center; }
+.tooltips a { display: inline-block; }
+.tooltips a:hover { opacity: 0.8; }
+.tooltips a svg { width: 28px; height: 28px; border-radius: 50%; }
+.nav-shadow { padding-top: 10px; margin: 12px 0 0; position: relative; z-index: 100; }
+.nav-shadow > div { background: linear-gradient(180deg, #e57c00, #c47000); border-radius: 7px; box-shadow: 0 3px 2px #201a1a; }
+nav { border-radius: 7px; }
+ul.menu { overflow: hidden; text-align: center; padding: 8px 2px; display: flex; flex-wrap: nowrap; justify-content: center; list-style: none; }
+ul.menu li { display: inline-block; line-height: 18px; margin: 2px 1px; padding: 5px 7px; border-radius: 6px; transition: background 0.2s; }
+ul.menu li:hover { background: rgba(0,0,0,0.1); }
+ul.menu li a { font-size: 14px; line-height: 18px; color: #1f1919; font-weight: bold; white-space: nowrap; }
+ul.menu li a:hover { color: #fff; }
+ul.menu li.active a { color: #e88800; font-weight: 700; }
+#content { background: #edeef0; width: 100%; padding: 0; }
+.content-subpages { padding-top: 18px !important; }
+.header-content { width: 100%; background: #edeef0; margin: 0 auto; position: relative; z-index: 99; padding-bottom: 25px; }
+.img-radius { border-radius: 7px; }
+#content > div { width: 76%; margin: 0 auto; }
+img { max-width: 100%; height: auto; border-radius: 7px; aspect-ratio: auto; }
+.justifyfull { text-align: justify; }
+footer > .container { max-width: 960px; margin: 0 auto; }
+footer { background: var(--darker); color: #e88800; text-align: center; padding: 20px 0; }
+footer a { color: #e88800; }
+footer a:hover { text-decoration: underline; }
+.footer-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; text-align: left; margin-bottom: 20px; }
+.footer-col h2 { color: #e88800; margin-bottom: 10px; font-size: 15px; }
+.footer-col p, .footer-col li { color: #ccc; font-size: 13px; line-height: 1.8; list-style: none; }
+.footer-col ul { list-style: none; padding: 0; }
+.footer-col ul li a { color: #ccc; font-size: 13px; }
+.footer-col ul li a:hover { color: #e88800; }
+.footer-social { display: flex; gap: 6px; margin-top: 8px; }
+.footer-social a svg { width: 22px; height: 22px; border-radius: 50%; display: block; }
+.footer-bottom { border-top: 1px solid #333; padding-top: 15px; margin-top: 15px; font-size: 12px; color: #888; }
+/* Center content */
+#content { text-align: center; }
+#content p, #content li, #content .justifyfull { text-align: left; max-width: 700px; margin: 10px auto; }
+#content ul { display: inline-block; text-align: left; max-width: 600px; padding-left: 35px; }
+#content h2 { text-align: center; }
+#content h3 { text-align: center; }
+#content table { margin: 15px auto !important; }
+#content .faq-item { text-align: left; max-width: 700px; margin: 0 auto; }
+.logo a { text-decoration: none; color: inherit; }
+.block-1 { color: #333; width: 32%; margin: 6px 0.5%; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.10); display: inline-block; vertical-align: top; text-align: center; overflow: hidden; transition: transform .18s ease, box-shadow .18s ease; }
+.block-1:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+.block-1 img { width: 100%; height: 170px; object-fit: cover; display:block; }
+.block-1 .border-1 { padding: 16px 16px 20px; }
+.block-1 .color-1 { font-size: 18px; font-weight: 700; color: #1f1919; margin: 0 0 8px; display: block; text-align: center; }
+.block-1 p { font-size: 14px; line-height: 1.5; color: #555; margin: 4px 0 12px; text-align: center; min-height: 42px; }
+.block-1 .button { display: inline-block; background: var(--primary); color: #fff; padding: 9px 22px; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight:700; margin-top: 6px; transition: background .15s; }
+.block-1 .button:hover { background: var(--primary-dark); text-decoration:none; }
+.areas-covered { max-width: 700px; margin: 15px auto; text-align: left; font-size: 14px; line-height: 1.8; color: #555; }
+@media only screen and (max-width: 768px) {
+
+
+
+
+.linkblock { float: none; font-size: 180%; text-align: center; margin: 15px 0 5px; }
+.slogan { float: none; border-left: none; margin: 10px 0; padding: 10px 15px; text-align: center; }
+.tooltips { float: none; margin: 10px 0; display: flex; justify-content: center; gap: 6px; }
+.nav-shadow { margin-top: 8px !important; padding-top: 0 !important; }
+.footer-grid { grid-template-columns: 1fr; padding: 0 10px; }
+#content > div { width: 95%; max-width: 100%; }
+.block-1 { width: 100%; margin: 10px 0; }
+.block-1 img { width: 100%; height: auto; max-height: 200px; object-fit: cover; }
+h1 { font-size: 170%; }
+.lang-switch { font-size: 11px; }
+}
+
+.usp-bar { display:flex; flex-wrap:wrap; justify-content:center; gap:10px 22px; background:#fff; padding:12px 15px; margin:0; border-bottom:3px solid var(--primary); font-size:13px; color:#333; font-weight:600; }
+.usp-bar span { display:flex; align-items:center; gap:6px; white-space:nowrap; }
+.sticky-cta-bar { display:none; }
+@media only screen and (max-width: 768px) {
+    .sticky-cta-bar { display:flex; position:fixed; bottom:0; left:0; right:0; z-index:200; box-shadow:0 -2px 12px rgba(0,0,0,0.18); }
+    .sticky-cta-bar a { flex:1; text-align:center; padding:13px 0; font-size:14px; font-weight:700; text-decoration:none; display:flex; align-items:center; justify-content:center; gap:6px; }
+    .sticky-cta-bar .cta-whatsapp { background:#25D366; color:#fff; }
+    .sticky-cta-bar .cta-telegram { background:#0088cc; color:#fff; }
+    body { padding-bottom: 52px; }
+    .usp-bar { font-size:11px; gap:6px 12px; padding:8px 10px; }
+}
+.related-services { max-width:960px; margin:0 auto; padding:25px 15px; background:var(--bg); }
+.related-services h2 { font-family: Inter, sans-serif; font-size:20px; font-weight:600; color:#1f1919; text-align:center; margin-bottom:14px; }
+.related-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+.related-grid a { display:block; background:#fff; border-radius:8px; padding:16px 10px; text-align:center; box-shadow:0 1px 4px rgba(0,0,0,0.08); color:#1f1919; font-weight:600; font-size:14px; transition:transform .15s; }
+.related-grid a:hover { transform:translateY(-3px); text-decoration:none; box-shadow:0 4px 10px rgba(0,0,0,0.12); }
+.related-grid .emoji { display:block; font-size:26px; margin-bottom:6px; }
+@media only screen and (max-width:768px) { .related-grid { grid-template-columns:1fr 1fr; } }
+
+.menu-toggle { display:none; }
+.mobile-drawer, .drawer-overlay { display:none; }
+@media only screen and (max-width: 768px) {
+    nav { display:none; }
+    .menu-toggle { display:flex; align-items:center; justify-content:center; background:none; border:none; color:#fff; font-size:26px; cursor:pointer; padding:4px 8px; }
+    .drawer-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:299; }
+    .drawer-overlay.open { display:block; }
+    .mobile-drawer { display:block; position:fixed; top:0; right:calc(-100% - 24px); width:78%; max-width:320px; height:100%; background:var(--darker); z-index:300; transition:right .25s ease; box-shadow:-4px 0 18px rgba(0,0,0,0.35); overflow-y:auto; }
+    .mobile-drawer.open { right:0; }
+    .drawer-close { text-align:right; padding:14px 18px 0; }
+    .drawer-close button { background:none; border:none; color:#fff; font-size:30px; cursor:pointer; line-height:1; }
+    .mobile-drawer ul { list-style:none; padding:6px 22px 24px; margin:0; }
+    .mobile-drawer ul li { padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.09); }
+    .mobile-drawer ul li a { color:#fff; font-size:16px; font-weight:600; display:block; }
+    .mobile-drawer ul li.active a { color:var(--primary); }
+    .mobile-drawer .drawer-lang { padding:16px 22px; display:flex; gap:14px; font-size:14px; }
+    .mobile-drawer .drawer-lang a { color:#aaa; font-weight:600; }
+    .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
+}
+</style>
+<link rel="stylesheet" href="../../../assets/css/common-mobfix.css?v=20261214strip"><link rel="stylesheet" href="../../../assets/css/bs-agency4.css?v=20261213nosticky"><link rel="stylesheet" href="../../../assets/css/bs-420-features.css?v=20261214cta"><link rel="stylesheet" href="../../../assets/css/bs-container-fix.css"><link rel="stylesheet" href="../../../assets/css/bs-mainbg.css"><link rel="stylesheet" href="../../../assets/css/bs-typography-polish.css"><link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
+<link rel="canonical" href="https://broservice.in.th/th/info/tea/">
+<meta property="og:title" content="ซื้อชาที่เกาะพะงัน — ชาใบชง สมุนไพร และชาไทย — BroService">
+<meta property="og:description" content="ซื้อชาที่เกาะพะงันที่ไหน: ชาใบชงและสมุนไพรแบบชั่งน้ำหนักที่ร้าน refill และร้านเวลเนสศรีธนู ชาไทย ตะไคร้ และอัญชันที่ตลาดและมินิมาร์ท ชากล่องในทองศาลา และวิธีสั่งชาแผ่นดินใหญ่ออนไลน์">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://broservice.in.th/th/info/tea/">
+<meta property="og:image" content="https://broservice.in.th/assets/images/info-cards/tea.webp?v=20261214tea">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ซื้อชาที่เกาะพะงัน — ชาใบชง สมุนไพร และชาไทย — BroService">
+<meta name="twitter:description" content="ซื้อชาที่เกาะพะงันที่ไหน: ชาใบชงและสมุนไพรแบบชั่งน้ำหนักที่ร้าน refill และร้านเวลเนสศรีธนู ชาไทย ตะไคร้ และอัญชันที่ตลาดและมินิมาร์ท ชากล่องในทองศาลา และวิธีสั่งชาแผ่นดินใหญ่ออนไลน์">
+<meta name="twitter:image" content="https://broservice.in.th/assets/images/info-cards/tea.webp?v=20261214tea">
+<link rel="alternate" hreflang="en" href="https://broservice.in.th/info/tea/">
+<link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/info/tea/">
+<link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/tea/">
+<link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/tea/">
+<link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/tea/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ซื้อชาที่เกาะพะงัน", "description": "ซื้อชาที่เกาะพะงันที่ไหน: ชาใบชงและสมุนไพรแบบชั่งน้ำหนักที่ร้าน refill และร้านเวลเนสศรีธนู ชาไทย ตะไคร้ และอัญชันที่ตลาดและมินิมาร์ท ชากล่องในทองศาลา และวิธีสั่งชาแผ่นดินใหญ่ออนไลน์", "inLanguage": "th", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://broservice.in.th/th/info/tea/"}, "author": {"@type": "Organization", "name": "BroService", "url": "https://broservice.in.th/"}, "citation": [{"@type": "WebPage", "name": "https://unpackedthailand.com/", "url": "https://unpackedthailand.com/"}, {"@type": "WebPage", "name": "https://villaullassakohphangan.com/journal/grocery-shopping-on-koh-phangan-where-to-buy-what/", "url": "https://villaullassakohphangan.com/journal/grocery-shopping-on-koh-phangan-where-to-buy-what/"}, {"@type": "WebPage", "name": "https://phanganist.com", "url": "https://phanganist.com"}, {"@type": "WebPage", "name": "https://www.google.com/maps/search/Koh+Phangan", "url": "https://www.google.com/maps/search/Koh+Phangan"}]}</script> <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ซื้อชาใบชงที่ดีที่สุดบนเกาะพะงันได้ที่ไหน?", "acceptedAnswer": {"@type": "Answer", "text": "ศรีธนูเป็นมุมเฉพาะทางของเกาะ — Unpacked ขายชา สมุนไพร และเครื่องเทศแบบชั่งน้ำหนัก และร้านเวลเนสรอบ ๆ มีชาสมุนไพรผสม สำหรับชาดำและชาเขียวทุกวัน ให้ไป Big C, Makro หรือ Lotus&#x27;s ในทองศาลา ซึ่งมีชากล่องในราคาซูเปอร์มาร์เก็ต"}}, {"@type": "Question", "name": "ซื้อชาไทยอะไรได้บ้างบนเกาะ?", "acceptedAnswer": {"@type": "Answer", "text": "มองหาผงและส่วนผสมชาเย็นที่ตลาดและมินิมาร์ท รวมทั้งตะไคร้ ขิง และอัญชัน — ชาดอกไม้สีน้ำเงินที่เห็นในเครื่องดื่มบนเกาะ ตลาดและชั้นวางมินิมาร์ทเป็นแหล่งที่เร็วที่สุด"}}, {"@type": "Question", "name": "สั่งชาพิเศษมาส่งเกาะพะงันได้ไหม?", "acceptedAnswer": {"@type": "Answer", "text": "ได้ — ร้านชาแผ่นดินใหญ่จัดส่งทั่วประเทศ และพัสดุถึงเกาะภายในไม่กี่วัน สั่งออนไลน์จากแบรนด์ชาไทยที่เชื่อถือได้ และเผื่อเวลาจัดส่งบนเกาะเพิ่มเติมจากหน้าต่างจัดส่งแผ่นดินใหญ่"}}, {"@type": "Question", "name": "ชาบนเกาะแพงกว่าแผ่นดินใหญ่ไหม?", "acceptedAnswer": {"@type": "Answer", "text": "ส่วนผสมชาไทยพื้นฐานและแบรนด์ในซูเปอร์มาร์เก็ตใกล้เคียงราคาแผ่นดินใหญ่ ใบชาเบา ๆ ที่คุณถือกลับมาเองไม่มีปัญหา แต่คำสั่งจำนวนมากจากร้านเฉพาะทางมักคุ้มค่ากว่าถ้าซื้อบนแผ่นดินใหญ่หรือสั่งออนไลน์เมื่อรวมโลจิสติกส์เรือ"}}]}</script>
+</head>
+</head>
+<body>
+<header>
+<div class="main">
+<div class="wrap">
+<div class="linkblock" onclick="location.href='../../../index.html';">
+<a><b style="color:#e0e0e0;">Bro</b><span style="color:#e88800;">Service.in.th</span></a>
+</div>
+<div class="slogan">ทีมท้องถิ่นเดียว จบทุกงานในบ้าน ทำได้ดีและรวดเร็ว<br>
+<a id="tel" href="https://t.me/BroService_kpg_bot" style="color:#e88800;">✈️ @BroService_kpg_bot</a>
+</div>
+<div class="tooltips">
+<a href="https://wa.me/+66808705704" target="_blank" title="WhatsApp">
+<svg viewBox="0 0 32 32" width="32" height="32"><circle cx="16" cy="16" r="15" fill="#25D366"/><path fill="#FFF" d="M22.5 11.5c-3.6-3.6-9.4-3.6-13 0s-3.6 9.4 0 13c1.5 1.5 3.5 2.5 5.7 2.8l1.9.4.4-1.9c.3-1.5 1-2.9 2.1-4 1.4-1.4 3.3-2.3 5.3-2.5 2.1-.2 4.2.3 5.9 1.5 1.1.8 2 1.9 2.6 3.2.6 1.3.8 2.7.6 4.1-.2 1.4-.9 2.7-2 3.7-1.1 1-2.5 1.6-4 1.8-2.2.3-4.5-.1-6.4-1.1-.9-.5-1.7-1.1-2.4-1.8l-4.3 2.2c.9 1.3 2.1 2.4 3.4 3.2 2.6 1.7 5.7 2.4 8.8 1.8 3.1-.6 5.9-2.4 7.9-5 .6-.8 1.1-1.7 1.4-2.7.3-1 .4-2 .2-3-.2-1-.7-1.9-1.4-2.7-1.6-1.8-3.8-3-6.3-3.3-2.7-.3-5.4.4-7.6 2.1-1.1.8-2 1.8-2.7 3-.7 1.2-1.1 2.5-1.2 3.8-.1 1.4.2 2.8.8 4 .5 1.1 1.3 2 2.3 2.8l.1.1-1.9 1c-.9-.9-1.6-1.9-2.1-3.1-1.1-2.5-1.1-5.4 0-7.9s3.1-4.6 5.6-5.7c2.5-1.1 5.4-1.1 7.9 0s4.6 3.1 5.7 5.6c1.1 2.5 1.1 5.4 0 7.9-1.1 2.5-3.1 4.6-5.6 5.7-2.2 1-4.7 1.2-7 .6l-.1-.1c-.4-.1-.8-.3-1.2-.5l-4.3 2.2c.6.4 1.3.7 1.9.9 1.5.5 3 .7 4.6.6 1.9-.1 3.7-.7 5.3-1.7 1.5-1 2.8-2.3 3.7-3.9.9-1.6 1.4-3.3 1.5-5.1.1-1.8-.3-3.6-1.1-5.2-.8-1.6-2-2.9-3.5-3.9-1.5-1-3.3-1.6-5.1-1.7-1.8-.1-3.6.3-5.2 1.1-1.6.8-2.9 2-3.9 3.5-1 1.5-1.6 3.3-1.7 5.1 0 1.2.2 2.5.7 3.6.4.9 1 1.8 1.7 2.5l-2.3 1.2c-1-1.2-1.7-2.6-2.2-4.1-.9-2.7-.9-5.6 0-8.3.9-2.7 2.7-5 5.1-6.6 2.4-1.6 5.2-2.4 8.1-2.3s5.7 1 8 2.8z"/></svg>
+</a>
+<a href="https://t.me/BroService_kpg_bot" target="_blank" title="Telegram">
+<svg viewBox="0 0 32 32" width="32" height="32"><circle cx="16" cy="16" r="15" fill="#26A5E4"/><path fill="#FFF" d="M22.6 10.2l-2.8 13.3c-.2.9-.7 1.1-1.4.7l-3.9-2.9-1.9 1.8c-.2.2-.4.4-.7.4l.3-4 7.2-6.5c.3-.3-.1-.5-.5-.2L12 18.4l-4-1.3c-.9-.3-.9-.9.2-1.3l15.6-6c.8-.3 1.5.2 1.2 1.3z"/></svg>
+</a>
+<a href="https://line.me/ti/p/@broservice" target="_blank" title="LINE">
+<svg viewBox="0 0 32 32" width="32" height="32"><circle cx="16" cy="16" r="15" fill="#00C300"/><path fill="#FFF" d="M23.4 12.5c-.3-1.7-1.7-3-3.4-3.3-2.6-.5-5.3-.5-7.9 0-1.7.3-3.1 1.6-3.4 3.3-.5 2.6-.5 5.3 0 7.9.3 1.7 1.7 3 3.4 3.3 2.6.5 5.3.5 7.9 0 1.7-.3 3.1-1.6 3.4-3.3.5-2.6.5-5.3 0-7.9zm-4.8 5.9l-2.6 2.6c-.2.2-.5.2-.7 0l-2.6-2.6c-.6-.6-1-1.3-1-2.2 0-1.6 1.3-2.9 2.9-2.9 1.6 0 2.9 1.3 2.9 2.9 0 .9-.4 1.7-1 2.2z"/></svg>
+</a>
+<a href="https://facebook.com/broservice.kohphangan" target="_blank" title="Facebook">
+<svg viewBox="0 0 32 32" width="32" height="32"><circle cx="16" cy="16" r="15" fill="#1877F2"/><path fill="#FFF" d="M21.8 11.2h-2.5c-1.4 0-1.7.7-1.7 1.6v2.1h3.3l-.4 3.3h-2.9v8.5h-3.4v-8.5h-2.8v-3.3h2.8v-2.5c0-2.8 1.7-4.3 4.2-4.3 1.2 0 2.2.1 2.5.2v2.9z"/></svg>
+</a>
+<a href="https://instagram.com/broservice_kohphangan" target="_blank" title="Instagram">
+<svg viewBox="0 0 32 32" width="32" height="32"><circle cx="16" cy="16" r="15" fill="#E4405F"/><path fill="#FFF" d="M20.5 11.5h-9c-2.5 0-4.5 2-4.5 4.5v9c0 2.5 2 4.5 4.5 4.5h9c2.5 0 4.5-2 4.5-4.5v-9c0-2.5-2-4.5-4.5-4.5zm-4.5 12c-3.3 0-6-2.7-6-6s2.7-6 6-6 6 2.7 6 6-2.7 6-6 6zm6-10.5c-.8 0-1.5-.7-1.5-1.5s.7-1.5 1.5-1.5 1.5.7 1.5 1.5-.7 1.5-1.5 1.5z"/></svg>
+</a>
+</div>
+</div>
+<div class="nav-shadow">
+<div>
+<button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-close"><button id="drawerClose" aria-label="Close menu">×</button></div>
+        <ul>
+<li class="active"><a href="./" title="🏠 บริการ">🏠 บริการ</a></li>
+<li><a href="../../../info/" title="📖 ข้อมูล">📖 ข้อมูล</a></li>
+<li><a href="../../../water-delivery-koh-phangan/" title="🚰 น้ำดื่ม">🚰 น้ำดื่ม</a></li>
+<li><a href="../../../bike-service-koh-phangan/" title="🛵 มอเตอร์ไซค์">🛵 มอเตอร์ไซค์</a></li>
+<li><a href="../../../cleaning-koh-phangan/" title="🧹 ทำความสะอาด">🧹 ทำความสะอาด</a></li>
+<li><a href="../../../ac-service-koh-phangan/" title="❄️ แอร์">❄️ แอร์</a></li>
+<li><a href="../../../plumber-koh-phangan/" title="🔧 ช่างประปา">🔧 ช่างประปา</a></li>
+<li><a href="../../../electrician-koh-phangan/" title="⚡ ช่างไฟ">⚡ ช่างไฟ</a></li>
+<li><a href="../../../handyman-koh-phangan/" title="🔨 ช่างซ่อมทั่วไป">🔨 ช่างซ่อมทั่วไป</a></li>
+<li><a href="../../../contacts/" title="✉️ ติดต่อ">✉️ ติดต่อ</a></li>
+</ul>
+        <div class="drawer-lang"><a href="./" class="active">EN</a><a href="../../../ru/">RU</a><a href="../../../th/">TH</a><a href="../../../he/">HE</a></div>
+    </div>
+<nav>
+<ul class="menu">
+<li class="active"><a href="./" title="🏠 บริการ">🏠 บริการ</a></li>
+<li><a href="../../../info/" title="📖 ข้อมูล">📖 ข้อมูล</a></li>
+<li><a href="../../../water-delivery-koh-phangan/" title="🚰 น้ำดื่ม">🚰 น้ำดื่ม</a></li>
+<li><a href="../../../bike-service-koh-phangan/" title="🛵 มอเตอร์ไซค์">🛵 มอเตอร์ไซค์</a></li>
+<li><a href="../../../cleaning-koh-phangan/" title="🧹 ทำความสะอาด">🧹 ทำความสะอาด</a></li>
+<li><a href="../../../ac-service-koh-phangan/" title="❄️ แอร์">❄️ แอร์</a></li>
+<li><a href="../../../plumber-koh-phangan/" title="🔧 ช่างประปา">🔧 ช่างประปา</a></li>
+<li><a href="../../../electrician-koh-phangan/" title="⚡ ช่างไฟ">⚡ ช่างไฟ</a></li>
+<li><a href="../../../handyman-koh-phangan/" title="🔨 ช่างซ่อมทั่วไป">🔨 ช่างซ่อมทั่วไป</a></li>
+<li><a href="../../../contacts/" title="✉️ ติดต่อ">✉️ ติดต่อ</a></li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="./">EN</a> <a href="../../../ru/">RU</a> <a href="../../../th/">TH</a> <a href="../../../he/">HE</a></div></header>
+<main id="content">
+<div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
+<div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← ศูนย์ข้อมูล</a></div>
+<article class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-12 mb-10">
+<div class="hero-pill"><span class="pulse-dot"></span> บริการยืนยันแล้วที่เกาะพะงัน</div>
+<h1 class="gradient-h1" style="font-size:2rem;font-weight:900;letter-spacing:-.02em;line-height:1.15;margin:0 0 14px">ซื้อชาที่เกาะพะงัน</h1>
+<style>
+.iv2-hero{margin:0 0 16px}
+.iv2-hero-img{width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;border-radius:14px;display:block}
+.iv2-cap{font-size:.85rem;color:#64748b;margin:.4rem 0 0}
+.iv2-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0 4px}
+.iv2-stat{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:12px 14px;text-align:center}
+.iv2-stat-v{font-size:1.35rem;font-weight:900;color:#9a3412;line-height:1.15}
+.iv2-stat-k{font-size:.8rem;font-weight:700;color:#431407;margin-top:2px;line-height:1.35}
+@media(max-width:820px){.iv2-stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:420px){.iv2-stats{grid-template-columns:1fr}}
+.iv2-steps{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:14px 0 6px}
+.iv2-step{flex:1 1 140px;background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:10px 12px}
+.iv2-step-n{font-size:.78rem;font-weight:900;color:#9a3412}
+.iv2-step-t{font-weight:900;color:#0f172a;font-size:.92rem;margin:2px 0}
+.iv2-step-d{font-size:.82rem;color:#334155;line-height:1.4}
+.iv2-arrow{align-self:center;font-weight:900;color:#c2410c;font-size:1.1rem}
+@media(max-width:700px){.iv2-arrow{transform:rotate(90deg);width:100%;text-align:center}}
+.iv2-check{list-style:none;padding:0;margin:10px 0 4px}
+.iv2-check li{position:relative;padding:.35rem .5rem .35rem 1.9rem;border-bottom:1px solid #f1f5f9;line-height:1.45}
+.iv2-check li:before{content:'☐';position:absolute;inset-inline-start:.4rem;top:.3rem;color:#c2410c;font-weight:900}
+.iv2-note{font-size:.82rem;color:#64748b;font-style:italic;margin:6px 0 0}
+table.iv2-table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+table.iv2-table th{background:#e88800;color:#fff;padding:10px;text-align:left}
+table.iv2-table td{padding:9px 10px;border-top:1px solid #f1f5f9;vertical-align:top}
+.iv2-table-wrap{overflow-x:auto}
+.iv2-h2{font-size:1.25rem;font-weight:800;color:#0f172a;margin:28px 0 10px}
+article h1{font-weight:900!important;letter-spacing:-.02em}
+article h2{font-weight:800!important}
+article h3{font-weight:700!important}
+.iv2-cta{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:1px solid #fed7aa;border-radius:16px;padding:22px 20px;margin:30px 0 8px;text-align:center}
+.iv2-cta h2{font-size:1.25rem;font-weight:800;color:#0f172a;margin:0 0 8px}
+.iv2-cta p{color:#475569;line-height:1.55;margin:0 auto 14px;max-width:640px}
+.iv2-cta-btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.iv2-btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:11px 22px;border-radius:999px;text-decoration:none;transition:background .15s}
+.iv2-btn-tg{background:#e88800;color:#fff;box-shadow:0 2px 8px rgba(232,136,0,.35)}
+.iv2-btn-tg:hover{background:#c47000;color:#fff}
+.iv2-btn-wa{background:#fff;color:#1f2937;border:1px solid #cbd5e1}
+.iv2-btn-wa:hover{background:#f8fafc;color:#1f2937}
+.iv2-related{margin:22px 0 2px}
+.iv2-related ul{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
+.iv2-related li{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px}
+.iv2-related a{color:#b45309;font-weight:700;text-decoration:none}
+.iv2-related a:hover{text-decoration:underline}
+main#content a, article a{color:#b45309}
+main#content a:hover, article a:hover{color:#9a3412}
+.toc{background:linear-gradient(135deg,#fff7ed,#ffffff);border:1px solid #fed7aa;border-inline-start:5px solid #e88800;border-radius:14px;padding:16px 18px 14px;margin:14px 0 20px;box-shadow:0 2px 10px rgba(154,52,18,.08)}
+.toc h2{font-size:1.08rem!important;font-weight:900;color:#9a3412;margin:0 0 10px;letter-spacing:.01em}
+.toc ul{list-style:none;counter-reset:tocn;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
+.toc li{counter-increment:tocn}
+.toc li a{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid #fed7aa;color:#7c2d12;font-weight:700;font-size:.86rem;text-decoration:none;padding:6px 12px 6px 8px;border-radius:999px;transition:all .15s;line-height:1.3}
+.toc li a:before{content:counter(tocn);display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:999px;background:#e88800;color:#fff;font-size:.72rem;font-weight:900;padding:0 5px}
+.toc li a:hover{background:#ffedd5;border-color:#fdba74;color:#9a3412;transform:translateY(-1px)}
+.toc li a:focus-visible{outline:2px solid #e88800;outline-offset:2px}
+.toc li a.is-active{background:#e88800 !important;color:#fff !important;border-color:#c2410c !important}
+.toc li a.is-active:before{background:#fff;color:#c2410c}
+@media(max-width:640px){.toc ul{flex-direction:column;gap:6px}.toc li a{width:100%}}
+/* Right-column TOC layout (like 4-20 aside.toc-d): desktop >=1024px two columns */
+.bs-layout{display:block}
+@media(min-width:1024px){
+ .bs-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:28px;align-items:start;max-width:1280px;margin:0 auto}
+ .bs-layout>.bs-maincol{min-width:0}.bs-layout>.bs-maincol>article{min-width:0}
+ .toc-col{position:sticky;top:120px;align-self:start;height:fit-content;max-height:calc(100vh - 144px);overflow-y:auto;margin-top:150px}
+ .toc-col .toc{margin:0}
+ .bs-layout>.bs-maincol{grid-column:1}.bs-layout>.toc-col{grid-column:2;width:280px;justify-self:start}
+ .toc-col .toc ul{flex-direction:column;flex-wrap:nowrap;gap:6px}
+ .toc-col .toc li a{width:100%;box-sizing:border-box}
+}
+@media(max-width:1023px){.toc-col{display:contents}.toc-col .toc{margin:14px 0 20px}}
+.bs-related-full{max-width:1280px;margin:6px auto 34px;padding:0 15px;box-sizing:border-box}
+.bs-related-full .iv2-related{margin:0}
+.bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
+@media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
+</style>
+<figure class="iv2-hero"><picture><source srcset="../../../assets/images/info-cards/tea.webp?v=20261214tea" type="image/webp"><img class="iv2-hero-img" src="../../../assets/images/info-cards/tea.jpg?v=20261214tea" alt="ถ้วยชาสมุนไพรกับตะไคร้ เกาะพะงัน" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">ชาสมุนไพรบนเกาะพะงัน — ใบชาชั่งน้ำหนักในศรีธนู ส่วนผสมไทยที่ตลาด ชากล่องในทองศาลา</figcaption></figure> <div class="direct-answer-box">
+<h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ คำตอบสั้น ๆ</h2>
+<p style="margin:0 0 8px">ชาบนเกาะพะงันแบ่งเป็นสามชั้น: ชาใบชงและสมุนไพรจริงแบบชั่งน้ำหนักที่ร้าน refill และร้านเวลเนสในศรีธนู ส่วนผสมชาไทย ตะไคร้ และอัญชันที่ตลาดและมินิมาร์ท และชากล่องมาตรฐานที่ซูเปอร์มาร์เก็ตในทองศาลา ชาแผ่นดินใหญ่เฉพาะทางสั่งออนไลน์ง่ายที่สุด</p>
+<p style="margin:0 0 8px">ผู้พักอาศัยระยะยาวซื้อส่วนผสมประจำวันในท้องถิ่น และตุนใบชาพิเศษก่อนเดินทางหรือสั่งจัดส่ง — พื้นที่ชั้นวางชาเฉพาะทางบนเกาะมีจำกัด ตัวเลือกที่ดีที่สุดยังอยู่บนแผ่นดินใหญ่ (ธ.ค. 2026)</p>
+</div> <div class="ps-gallery"> <figure class="ps-gallery-item"> <picture><source srcset="../../../assets/images/topic-photos/webp/tea-01.webp?v=20261214tea" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/tea-01.webp?v=20261214tea" alt="มัทฉะกำลังตีบนเกาะพะงัน" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture> <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">มัทฉะและชาเขียวเฉพาะทาง — ตีสดในคาเฟ่เวลเนสศรีธนู ใบชาขายแบบชั่งน้ำหนักใกล้ ๆ</figcaption> </figure><figure class="ps-gallery-item"> <picture><source srcset="../../../assets/images/topic-photos/webp/tea-02.webp?v=20261214tea" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/tea-02.webp?v=20261214tea" alt="ใบชาอูหลงในกาน้ำชาแก้ว" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture> <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">ชาอูหลงใบชง ชาสมุนไพรผสม และอัญชันแบบชั่งน้ำหนักที่ร้าน refill ศรีธนู</figcaption> </figure><figure class="ps-gallery-item"> <picture><source srcset="../../../assets/images/topic-photos/webp/tea-03.webp?v=20261214tea" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/tea-03.webp?v=20261214tea" alt="ใบชาแห้งพร้อมชง" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture> <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">ส่วนผสมชาไทย ตะไคร้ และชาขิง เป็นของประจำตลาดและมินิมาร์ทบนเกาะ</figcaption> </figure> </div> <section id="iv2-stats">
+<h2 class="iv2-h2">ตัวเลขสำคัญ</h2>
+<div class="iv2-stats">
+<div class="iv2-stat"><div class="iv2-stat-v">แบบชั่งน้ำหนัก</div><div class="iv2-stat-k">ชาใบและสมุนไพรในศรีธนู · ส่วนผสมไทยที่ตลาด · ชากล่องในทองศาลา</div></div>
+<div class="iv2-stat"><div class="iv2-stat-v">จ.–ส.</div><div class="iv2-stat-k">Unpacked ศรีธนูระบุไว้ 10:00–18:00 ปิดวันอาทิตย์ — เช็กก่อนไป</div></div>
+<div class="iv2-stat"><div class="iv2-stat-v">ถามก่อน</div><div class="iv2-stat-k">ร้านเวลเนสและสปาในศรีธนู — สต็อกสมุนไพรเปลี่ยนตามฤดูกาล</div></div>
+<div class="iv2-stat"><div class="iv2-stat-v">นำขวดมาเอง</div><div class="iv2-stat-k">ร้าน refill ลดราคาให้ภาชนะของคุณเอง ซูเปอร์มาร์เก็ตรับบัตร</div></div>
+</div>
+</section> <section id="iv2-steps">
+<h2 class="iv2-h2">ทำงานอย่างไร</h2>
+<div class="iv2-steps">
+<div class="iv2-step"><div class="iv2-step-n">1.</div><div class="iv2-step-t">ชาใบชงแบบชั่งน้ำหนักในศรีธนู</div><div class="iv2-step-d">Unpacked และเคาน์เตอร์เวลเนสขายชาและสมุนไพรเป็นกรัม — เตรียมขวดของคุณเอง</div></div>
+<div class="iv2-arrow" aria-hidden="true">→</div>
+<div class="iv2-step"><div class="iv2-step-n">2.</div><div class="iv2-step-t">ส่วนผสมไทยที่ตลาดและมินิมาร์ท</div><div class="iv2-step-d">ชาเย็น ตะไคร้ ขิง และอัญชัน — เตรียมเงินสดย่อย ถามร้าน</div></div>
+<div class="iv2-arrow" aria-hidden="true">→</div>
+<div class="iv2-step"><div class="iv2-step-n">3.</div><div class="iv2-step-t">ชากล่องในทองศาลา</div><div class="iv2-step-d">Big C, Makro และ Lotus&#x27;s สำหรับแบรนด์คุ้นเคยในราคาซูเปอร์มาร์เก็ต</div></div>
+<div class="iv2-arrow" aria-hidden="true">→</div>
+<div class="iv2-step"><div class="iv2-step-n">4.</div><div class="iv2-step-t">ที่เหลือสั่งออนไลน์</div><div class="iv2-step-d">ร้านชาแผ่นดินใหญ่จัดส่งทั่วประเทศ พัสดุถึงเกาะในไม่กี่วัน</div></div>
+</div>
+</section> <section id="s1"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">ชาใบชงและชาสมุนไพรแบบชั่งน้ำหนัก (ศรีธนู)</h2> <p class="text-slate-700 leading-relaxed mb-4"><strong>ศรีธนู</strong> เป็นมุมสายเวลเนสของเกาะ และเห็นได้จากชั้นวางสินค้า <strong>Unpacked</strong> เป็นร้าน refill แบบปลอดขยะ ขายธัญพืช ถั่ว เมล็ดสมุนไพร เครื่องเทศ กาแฟ และ<strong>ชาแบบชั่งน้ำหนัก</strong> นำขวดหรือภาชนะสะอาดของคุณมาเองมักได้ส่วนลด ข้อมูลที่ระบุไว้คือเปิดจันทร์–เสาร์ 10:00–18:00 (ปิดวันอาทิตย์) และมีสาขาที่สองใกล้ทองศาลา — ควรเช็กเวลาก่อนไป (ข้อมูล ณ ธ.ค. 2026)</p> <p class="text-slate-700 leading-relaxed mb-4">รอบ ๆ ร้านสุขภาพและร้านเวลเนสในศรีธนูมีชาผสมสมุนไพร ชาล้างพิษ และใบชาที่ไม่มีในซูเปอร์มาร์เก็ต: ดอกอัญชัน ตะไคร้ ขิง และชาสมุนไพรผสมที่สปาบนเกาะเสิร์ฟหลังการนวด ลองซื้อ 50–100 กรัมก่อนสำหรับสูตรใหม่ และถามว่าพันธุ์ไหนปลูกในไทยกับพันธุ์ไหนนำเข้า — ใบชาจากภาคเหนือของไทยมักคุ้มค่ากว่าแบรนด์ยุโรป</p> <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">มารยาทร้าน refill</h3> <p class="text-slate-700 leading-relaxed mb-4">ภาชนะของคุณเอง: ชั่งขวดเปล่าที่แคชเชียร์แล้วชั่งชากลับเข้าไป จ่ายด้วยเงินสด โอน หรือบัตร — ร้านเล็ก ๆ แต่ละแห่งต่างกัน (ธ.ค. 2026) อยากได้สูตรไม่มีคาเฟอีนไว้ดื่มก่อนนอนหรือช่วยย่อย ให้บอกสรรพคุณที่ต้องการ พนักงานร้านเวลเนสบ่นเกาะคุ้นกับคำถามแบบนี้และมักชี้สมุนไพรที่ใช่ให้</p></section><section id="s2"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">ชาไทย ตะไคร้ และอัญชันที่ตลาด</h2> <p class="text-slate-700 leading-relaxed mb-4">ถ้าต้องการชาที่คนไทยดื่มทุกวัน ไม่ต้องไปร้านเฉพาะทาง ให้ไปที่<strong>ตลาดสดและมินิมาร์ทในหมู่บ้าน</strong> ผงและส่วนผสมสำเร็จรูป<strong>ชาเย็น</strong> ชาตะไคร้ ชาขิง และ<strong>ชาอัญชัน</strong> — ดอกไม้สีน้ำเงินที่ทำให้เครื่องดื่มเป็นสีคราม — เป็นของตลาดและมินิมาร์ท เตรียมธนบัตรเล็ก ๆ ไว้</p> <p class="text-slate-700 leading-relaxed mb-4">ตามฤดูกาลยังมีตะไคร้สด ขิงสด และดอกอัญชันสดสำหรับชงเองที่บ้าน แบบแห้งเก็บได้นานกว่าในอากาศชื้นของเกาะ: ปิดถุงให้สนิท เก็บห่างจากไอน้ำ รสจะอยู่ได้นานหลายเดือน (ธ.ค. 2026)</p></section><section id="s3"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">ชากล่องและแบรนด์คุ้นเคยในทองศาลา</h2> <p class="text-slate-700 leading-relaxed mb-4">ซูเปอร์มาร์เก็ตใหญ่ — <strong>Big C, Makro และ Lotus&#x27;s</strong> บนถนนบ้านใต้ในทองศาลา — มีสินค้ามาตรฐาน: ชาดำผสมไทย ชาเขียว ชาสมุนไพรแบบซอง และแบรนด์สากลคุ้นเคยในราคาที่ใกล้แผ่นดินใหญ่ Makro เหมาะกับการซื้อจำนวนมากสำหรับคาเฟ่และวิลล่า Lotus&#x27;s สะดวกกว่าสำหรับชาซองแบรนด์ดัง</p> <p class="text-slate-700 leading-relaxed mb-4">สิ่งที่มักไม่มีอย่างสม่ำเสมอคือใบชาเฉพาะทางอย่างอูหลงจากสวนเดียว ผูเอ๋อร์บ่มเก่า หรือมัทฉะเกรดพิธีการ — จะมาเป็นรอบ ๆ ถ้าชาชนิดใดสำคัญกับคุณ ให้สั่งออนไลน์ (ดูหัวข้อถัดไป) แทนการไล่ตามหาตามชั้นวาง</p></section><section id="s4"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">วัฒนธรรมชาในสปา นวด และคาเฟ่</h2> <p class="text-slate-700 leading-relaxed mb-4">บนเกาะพะงัน ชาเป็นส่วนหนึ่งของเศรษฐกิจเวลเนส สปาและซาวน่าบริการชาสมุนไพรฟรีแก่ลูกค้า — มักเป็นตะไคร้หรือสมุนไพรผสม — และหลายแห่งขายสูตรเดียวกันที่เคาน์เตอร์ คาเฟ่ในศรีธนูเสิร์ฟมัทฉะ ลาเต้อัญชัน และชาสมุนไพรสด ถ้าอยากซื้อใบชาแบบเดียวกัน ให้ถามที่มา</p> <p class="text-slate-700 leading-relaxed mb-4">สถานที่อย่าง Herb Heaven แสดงทิศทาง: บาร์ เคาน์เตอร์ชา และชั้นขายของเล็ก ๆ ในที่เดียว มองชาที่สปาเป็นการชิมรส — จดรสที่ชอบ แล้วซื้อสูตรนั้นแบบชั่งน้ำหนักที่ร้านศรีธนู ซึ่งกำไรที่ยุติธรรมกว่า</p></section><section id="s5"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">สั่งชาแผ่นดินใหญ่ออนไลน์</h2> <p class="text-slate-700 leading-relaxed mb-4">วงการชาเฉพาะทางของไทยอยู่บนแผ่นดินใหญ่ — สวนชาเชียงใหม่และเชียงราย ผู้ผสมในกรุงเทพฯ และร้านออนไลน์ที่จัดส่งทั่วประเทศ สั่งออนไลน์จากแบรนด์ไทยที่เชื่อถือได้ พัสดุจะถึงเกาะพะงันภายในไม่กี่วัน (บวกเวลาขนส่งเรือจากแผ่นดินใหญ่ ณ ธ.ค. 2026) ตัวอย่างเช่น ชุดชาธรรมชาติของ Secret of Samui ระบุว่ามี click-and-collect บนเกาะพะงัน — เป็นรูปแบบที่ควรลองถามผู้ขายฝั่งแผ่นดินใหญ่</p> <p class="text-slate-700 leading-relaxed mb-4">บริการจัดส่ง ไปรษณีย์บนเกาะ และการฝากส่งต่อของร้านท้องถิ่นช่วยจัดการส่วนที่เหลือ สำหรับปริมาณระดับคาเฟ่ ให้เทียบคำสั่งซื้อจำนวนมากที่ Makro กับการส่งจากแผ่นดินใหญ่ — ค่าขนส่งมาเกาะคือตัวแปรหลัก</p></section> <section id="iv2-checklist">
+<h2 class="iv2-h2">รายการตรวจสอบ</h2>
+<ul class="iv2-check">
+<li>นำขวดสะอาดมาเองสำหรับชา refill (ได้ส่วนลด)</li>
+<li>ธนบัตรเล็ก ๆ สำหรับตลาดและมินิมาร์ท</li>
+<li>ถามที่มาของชาสปาก่อนซื้อสูตรนั้น</li>
+<li>เช็กเวลา Unpacked จ.–ส. 10:00–18:00</li>
+<li>ใบชาเฉพาะทางสั่งออนไลน์ — เผื่อเวลาเรือ</li>
+</ul>
+</section> <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">เกาะพะงันซื้อชาที่ไหน แยกตามระดับ</h2> <div style="overflow-x:auto"><table class="bs-cards" style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)"> <thead><tr style="background:#e88800;color:#fff"> <th style="padding:10px;text-align:left">ช่องทาง</th> <th style="padding:10px;text-align:left">เหมาะสำหรับเรื่อง</th> <th style="padding:10px;text-align:left">ระวัง</th> </tr></thead><tbody> <tr><td data-label="ช่องทาง" style="padding:9px 10px;border-top:1px solid #f1f5f9">Unpacked (refill) ศรีธนู</td><td data-label="เหมาะสำหรับเรื่อง" style="padding:9px 10px;border-top:1px solid #f1f5f9">ชาใบและสมุนไพรแบบชั่งน้ำหนัก นำภาชนะมาเอง</td><td data-label="ระวัง" style="padding:9px 10px;border-top:1px solid #f1f5f9">ระบุไว้ จ.–ส. 10:00–18:00 ปิด อา. — เช็กก่อน</td></tr><tr><td data-label="ช่องทาง" style="padding:9px 10px;border-top:1px solid #f1f5f9">ร้านเวลเนสและสปาศรีธนู</td><td data-label="เหมาะสำหรับเรื่อง" style="padding:9px 10px;border-top:1px solid #f1f5f9">ชาสมุนไพรผสม ชาล้างพิษ และชาอัญชัน</td><td data-label="ระวัง" style="padding:9px 10px;border-top:1px solid #f1f5f9">ถามปลูกไทยหรือนำเข้า สต็อกเปลี่ยนไปมา</td></tr><tr><td data-label="ช่องทาง" style="padding:9px 10px;border-top:1px solid #f1f5f9">ตลาดสดและมินิมาร์ท</td><td data-label="เหมาะสำหรับเรื่อง" style="padding:9px 10px;border-top:1px solid #f1f5f9">ส่วนผสมชาเย็น ตะไคร้ ชาขิง เตรียมเงินสดย่อย</td><td data-label="ระวัง" style="padding:9px 10px;border-top:1px solid #f1f5f9">แบบซองและส่วนผสม — เช็กน้ำตาลหากเลี่ยงอยู่</td></tr><tr><td data-label="ช่องทาง" style="padding:9px 10px;border-top:1px solid #f1f5f9">Big C / Makro / Lotus&#x27;s ทองศาลา</td><td data-label="เหมาะสำหรับเรื่อง" style="padding:9px 10px;border-top:1px solid #f1f5f9">ชากล่องและแบรนด์ดัง ซื้อปริมาณมากที่ Makro</td><td data-label="ระวัง" style="padding:9px 10px;border-top:1px solid #f1f5f9">ใบชาเฉพาะทางมาเป็นรอบ ๆ</td></tr><tr><td data-label="ช่องทาง" style="padding:9px 10px;border-top:1px solid #f1f5f9">ร้านออนไลน์แผ่นดินใหญ่</td><td data-label="เหมาะสำหรับเรื่อง" style="padding:9px 10px;border-top:1px solid #f1f5f9">อูหลงสวนเดียว ผูเอ๋อร์ มัทฉะเกรดพิธี</td><td data-label="ระวัง" style="padding:9px 10px;border-top:1px solid #f1f5f9">บวกเวลาขนส่งเรือ เทียบค่าขนส่งหากซื้อมาก</td></tr></tbody></table></div> <section class="iv2-sources">
+<h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">แหล่งที่มา</h2>
+<p class="text-slate-600 text-sm mb-3">ตรวจสอบจากแหล่งเหล่านี้ — ยืนยันรายละเอียดกับผู้ขายก่อนนำไปใช้</p>
+<ul class="list-disc pl-5 space-y-1 text-sm"> <li><a href="https://unpackedthailand.com/" target="_blank" rel="noopener nofollow">Unpacked Thailand — ร้าน refill ปลอดขยะ เกาะพะงัน</a></li><li><a href="https://villaullassakohphangan.com/journal/grocery-shopping-on-koh-phangan-where-to-buy-what/" target="_blank" rel="noopener nofollow">Villa Ullassa — ซื้อของชำบนเกาะพะงันได้ที่ไหน</a></li><li><a href="https://phanganist.com" target="_blank" rel="noopener nofollow">Phanganist — ไกด์และรายชื่อเกาะพะงัน</a></li><li><a href="https://www.google.com/maps/search/Koh+Phangan" target="_blank" rel="noopener nofollow">Google Maps — สถานที่บนเกาะพะงัน</a></li> </ul></section> <div class="iv2-cta">
+<h2>ต้องการความช่วยเหลือเรื่องนี้?</h2>
+<p>Message BroService on Telegram — we answer in English/Russian and help with bookings, urgent requests and local advice on Koh Phangan.</p>
+<div class="iv2-cta-btns">
+<a class="iv2-btn iv2-btn-tg" href="https://t.me/BroService_kpg_bot" target="_blank" rel="noopener">✈️ Open Telegram @BroService_kpg_bot</a>
+<a class="iv2-btn iv2-btn-wa" href="https://wa.me/+66808705704" target="_blank" rel="noopener">WhatsApp</a>
+</div></div> <div class="bs-faq-full"><section class="faq-section"> <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">คำถามที่พบบ่อย</h2> <details class="faq-details"><summary><span class="faq-q-text">ซื้อชาใบชงที่ดีที่สุดบนเกาะพะงันได้ที่ไหน?</span></summary><div class="faq-answer"><p>ศรีธนูเป็นมุมเฉพาะทางของเกาะ — Unpacked ขายชา สมุนไพร และเครื่องเทศแบบชั่งน้ำหนัก และร้านเวลเนสรอบ ๆ มีชาสมุนไพรผสม สำหรับชาดำและชาเขียวทุกวัน ให้ไป Big C, Makro หรือ Lotus&amp;#x27;s ในทองศาลา ซึ่งมีชากล่องในราคาซูเปอร์มาร์เก็ต</p></div></details><details class="faq-details"><summary><span class="faq-q-text">ซื้อชาไทยอะไรได้บ้างบนเกาะ?</span></summary><div class="faq-answer"><p>มองหาผงและส่วนผสมชาเย็นที่ตลาดและมินิมาร์ท รวมทั้งตะไคร้ ขิง และอัญชัน — ชาดอกไม้สีน้ำเงินที่เห็นในเครื่องดื่มบนเกาะ ตลาดและชั้นวางมินิมาร์ทเป็นแหล่งที่เร็วที่สุด</p></div></details><details class="faq-details"><summary><span class="faq-q-text">สั่งชาพิเศษมาส่งเกาะพะงันได้ไหม?</span></summary><div class="faq-answer"><p>ได้ — ร้านชาแผ่นดินใหญ่จัดส่งทั่วประเทศ และพัสดุถึงเกาะภายในไม่กี่วัน สั่งออนไลน์จากแบรนด์ชาไทยที่เชื่อถือได้ และเผื่อเวลาจัดส่งบนเกาะเพิ่มเติมจากหน้าต่างจัดส่งแผ่นดินใหญ่</p></div></details><details class="faq-details"><summary><span class="faq-q-text">ชาบนเกาะแพงกว่าแผ่นดินใหญ่ไหม?</span></summary><div class="faq-answer"><p>ส่วนผสมชาไทยพื้นฐานและแบรนด์ในซูเปอร์มาร์เก็ตใกล้เคียงราคาแผ่นดินใหญ่ ใบชาเบา ๆ ที่คุณถือกลับมาเองไม่มีปัญหา แต่คำสั่งจำนวนมากจากร้านเฉพาะทางมักคุ้มค่ากว่าถ้าซื้อบนแผ่นดินใหญ่หรือสั่งออนไลน์เมื่อรวมโลจิสติกส์เรือ</p></div></details></section></div> <div class="bs-related-full"><div class="iv2-related"><h2 style="font-size:1.15rem;font-weight:900;color:#0f172a;margin:0 0 12px">คู่มือที่เกี่ยวข้อง</h2><ul>
+<li><a href="../shops/">Supermarkets, markets &amp; shopping</a></li>
+<li><a href="../useful/">Useful island basics</a></li>
+<li><a href="../cafes/">Cafés &amp; restaurants</a></li>
+<li><a href="../bike-rental/">Scooter rental for shopping trips</a></li>
+</ul></div></div></div>
+</article></div></div><aside class="toc-col"><style>
+.toc{background:rgba(255,255,255,.72);backdrop-filter:blur(6px);border:1px solid rgba(254,215,170,.75);border-inline-start:4px solid rgba(232,136,0,.85);border-radius:12px;padding:10px 12px 9px;margin:12px 0 18px;box-shadow:0 1px 6px rgba(154,52,18,.05)}
+.toc h2{font-size:.82rem!important;font-weight:800;color:#9a3412;margin:0 0 7px;letter-spacing:.02em;text-transform:uppercase;opacity:.85}
+.toc ul{list-style:none;counter-reset:tocn;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:5px}
+.toc li{counter-increment:tocn}
+.toc li a{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.55);border:1px solid rgba(254,215,170,.8);color:#7c2d12;font-weight:600;font-size:.78rem;text-decoration:none;padding:4px 10px 4px 6px;border-radius:999px;transition:all .15s;line-height:1.25}
+.toc li a:before{content:counter(tocn);display:inline-flex;align-items:center;justify-content:center;min-width:17px;height:17px;border-radius:999px;background:rgba(232,136,0,.85);color:#fff;font-size:.66rem;font-weight:800;padding:0 4px}
+.toc li a:hover{background:rgba(255,237,213,.85);border-color:#fdba74;color:#9a3412}
+.toc li a:focus-visible{outline:2px solid #e88800;outline-offset:2px}
+.toc li a.is-active{background:rgba(232,136,0,.92) !important;color:#fff !important;border-color:rgba(194,65,12,.9) !important}
+.toc li a.is-active:before{background:#fff;color:#c2410c}
+@media(max-width:640px){.toc ul{flex-direction:column;gap:5px}.toc li a{width:100%}}
+/* Right-column TOC layout (like 4-20 aside.toc-d): desktop >=1024px two columns */
+.bs-layout{display:block}
+@media(min-width:1024px){
+ .bs-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:28px;align-items:start;max-width:1280px;margin:0 auto}
+ .bs-layout>.bs-maincol{min-width:0}.bs-layout>.bs-maincol>article{min-width:0}
+ .toc-col{position:sticky;top:120px;align-self:start;height:fit-content;max-height:calc(100vh - 144px);overflow-y:auto;margin-top:150px}
+ .toc-col .toc{margin:0}
+ .bs-layout>.toc-col{width:280px}
+ .bs-layout>.bs-maincol{grid-column:1}.bs-layout>.toc-col{grid-column:2;width:280px;justify-self:start}
+ .bs-related-full{grid-column:1 / -1}
+ .bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}
+}
+@media(max-width:1023px){.toc-col{display:contents}.toc-col .toc{margin:12px 0 18px}}
+.bs-related-full{max-width:1280px;margin:6px auto 34px;padding:0 15px;box-sizing:border-box}
+.bs-related-full .iv2-related{margin:0}
+.bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}
+.bs-faq-full .faq-section{max-width:none !important;width:100%}
+</style>
+<nav class="toc" aria-label="On this page"><h2>ในหน้านี้</h2><ul> <li><a href="#iv2-stats">ตัวเลขสำคัญ</a></li> <li><a href="#iv2-steps">ทำงานอย่างไร</a></li> <li><a href="#s1">ชาใบชงและชาสมุนไพรแบบชั่งน้ำหนัก (ศรีธนู)</a></li> <li><a href="#s2">ชาไทย ตะไคร้ และอัญชันที่ตลาด</a></li> <li><a href="#s3">ชากล่องและแบรนด์คุ้นเคยในทองศาลา</a></li> <li><a href="#s4">วัฒนธรรมชาในสปา นวด และคาเฟ่</a></li> <li><a href="#s5">สั่งชาแผ่นดินใหญ่ออนไลน์</a></li> <li><a href="#iv2-checklist">รายการตรวจสอบ</a></li> </ul> </nav>
+<script>(function(){var links=[].slice.call(document.querySelectorAll('nav.toc a[href^="#"]'));if(!links.length)return;var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});var secs=Object.keys(map).map(function(id){return document.getElementById(id);}).filter(Boolean);function setActive(id){links.forEach(function(a){a.classList.remove('is-active');a.removeAttribute('aria-current');});var a=map[id];if(a){a.classList.add('is-active');a.setAttribute('aria-current','true');}}if(!('IntersectionObserver' in window)){window.addEventListener('scroll',function(){var y=scrollY+160,cur=null;secs.forEach(function(s){if(s.getBoundingClientRect().top+scrollY<=y)cur=s.id;});if(cur)setActive(cur);},{passive:true});return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setActive(e.target.id);});},{rootMargin:'-120px 0px -55% 0px',threshold:0});secs.forEach(function(s){io.observe(s);});})();</script></aside><div class="bs-faq-full"><section class="faq-section">
+<h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">คำถามที่พบบ่อย</h2>
+<details class="faq-details"><summary><span class="faq-q-text">ซูเปอร์มาร์เก็ตใหญ่ที่ใกล้ที่สุดอยู่ที่ไหน?</span></summary><div class="faq-answer"><p>Big C, Makro และ Lotus&#x27;s อยู่ในท้องศาลาทั้งหมดบนถนนไปบ้านใต้ สองแถวจากหมู่บ้านอื่นจอดห่างเดินถึง และจัดส่งสำหรับสั่งจำนวนมากได้</p></div></details>
+<details class="faq-details"><summary><span class="faq-q-text">ของชำแพงกว่าบนเกาะพะงันไหม?</span></summary><div class="faq-answer"><p>ผลิตผลท้องถิ่นและอาหารตลาดแข่งขันราคาได้; แบรนด์นำเข้าตะวันตกมีพรีเมียมโลจิสติกส์ ร้านจำนวนมากอย่าง Makro ลดช่องว่างสำหรับปริมาณระดับร้านอาหาร</p></div></details>
+<details class="faq-details"><summary><span class="faq-q-text">ฉันให้ส่งของช้อปปิ้งไปวิลล่าได้ไหม?</span></summary><div class="faq-answer"><p>การส่งของซูเปอร์มาร์เก็ตและการสั่งทางโทรศัพท์ส่งถึงหมู่บ้านหลายแห่ง — สอบถามขั้นต่ำและวันส่งปัจจุบันกับร้าน เพราะแตกต่างกันตามร้านและฤดูกาล (ข้อมูล ณ ธันวาคม 2026) สั่งล่วงหน้าหนึ่งวันสำหรับรายการใหญ่ โดยเฉพาะก่อนสัปดาห์ปาร์ตี้</p></div></details>
+<details class="faq-details"><summary><span class="faq-q-text">ฉันควรซื้ออะไรบนแผ่นดินใหญ่แทน?</span></summary><div class="faq-answer"><p>อุปกรณ์อิเล็กทรอนิกส์เฉพาะทาง, เฟอร์นิเจอร์จำนวนมาก และของนำเข้าเฉพาะมักถูกและสต็อกดีกว่าที่สมุยหรือสุราษฎร์ธานี สำหรับชีวิตเกาะประจำวัน ร้านท้องศาลาครอบคลุมสิ่งจำเป็น</p></div></details>
+</section></div><div class="bs-related-full"><div class="iv2-related"><h2 style="font-size:1.15rem;font-weight:900;color:#0f172a;margin:0 0 12px">คู่มือที่เกี่ยวข้อง</h2><ul>
+<li><a href="../tea/">ซื้อชาที่เกาะพะงัน</a></li>
+<li><a href="../useful/">พื้นฐานเกาะที่มีประโยชน์</a></li>
+<li><a href="../cafes/">คาเฟ่และร้านอาหาร</a></li>
+<li><a href="../bike-rental/">เช่าสกู๊ตเตอร์สำหรับทริปช้อปปิ้ง</a></li>
+</ul></div></div></div>
+</main>
+<footer>
+<div class="wrap">
+<div class="footer-grid">
+<div class="footer-col">
+<h2>BroService.in.th</h2>
+<p>ทีมบริการท้องถิ่นบนเกาะพะงัน</p>
+<div class="footer-social">
+<a href="https://wa.me/+66808705704" target="_blank"><svg viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="16" r="15" fill="#25D366"/><path fill="#FFF" d="M10 16c0 3.3 2.7 6 6 6c1.3 0 2.6-.4 3.7-1.1l2.1 1.1l-.8-2.1c.6-1 .9-2.1.9-3.2c0-3.3-2.7-6-6-6s-6 2.7-6 6zm9.1 3.3l-.5-.3c-1-.5-1.8-.4-2.5.2l-.4.3c-.5.4-.9.8-1.6.8c-.7 0-1.5-.5-2.2-1.2c-1.1-1-1.8-2.4-1.9-3.7c-.1-1.4.6-2.7 1.7-3.5l.4-.3c.7-.5.8-1.3.2-2.2l-.4-.7c-.5-.8-1.3-1.3-2.2-1.3c-1 0-1.8.6-2.3 1.3c-.8 1.1-1.2 2.5-1.2 3.9c0 3 1.6 5.7 4.1 7.2c2 1.2 4.4 1.8 6.8 1.5c1.3-.2 2.5-.7 3.6-1.5c.8-.6 1.5-1.4 2-2.3c.5-.9.6-1.9.3-2.9c-.3-.9-1-1.6-1.9-1.9c-.8-.3-1.6 0-2.3.5z"/></svg></a>
+<a href="https://t.me/BroService_kpg_bot" target="_blank"><svg viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="16" r="15" fill="#26A5E4"/><path fill="#FFF" d="M22.6 10.2l-2.8 13.3c-.2.9-.7 1.1-1.4.7l-3.9-2.9l-1.9 1.8c-.2.2-.4.4-.7.4l.3-4 7.2-6.5c.3-.3-.1-.5-.5-.2L12 18.4l-4-1.3c-.9-.3-.9-.9.2-1.3l15.6-6c.8-.3 1.5.2 1.2 1.3z"/></svg></a>
+<a href="https://line.me/ti/p/@broservice" target="_blank"><svg viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="16" r="15" fill="#00C300"/><path fill="#FFF" d="M23.4 12.5c-.3-1.7-1.7-3-3.4-3.3c-2.6-.5-5.3-.5-7.9 0c-1.7.3-3.1 1.6-3.4 3.3c-.5 2.6-.5 5.3 0 7.9c.3 1.7 1.7 3 3.4 3.3c2.6.5 5.3.5 7.9 0c1.7-.3 3.1-1.6 3.4-3.3c.5-2.6.5-5.3 0-7.9zm-4.8 5.9l-2.6 2.6c-.2.2-.5.2-.7 0l-2.6-2.6c-.6-.6-1-1.3-1-2.2c0-1.6 1.3-2.9 2.9-2.9c1.6 0 2.9 1.3 2.9 2.9c0 .9-.4 1.7-1 2.2z"/></svg></a>
+<a href="https://facebook.com/broservice.kohphangan" target="_blank"><svg viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="16" r="15" fill="#1877F2"/><path fill="#FFF" d="M21.8 11.2h-2.5c-1.4 0-1.7.7-1.7 1.6v2.1h3.3l-.4 3.3h-2.9v8.5h-3.4v-8.5h-2.8v-3.3h2.8v-2.5c0-2.8 1.7-4.3 4.2-4.3c1.2 0 2.2.1 2.5.2v2.9z"/></svg></a>
+<a href="https://instagram.com/broservice_kohphangan" target="_blank"><svg viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="16" r="15" fill="#E4405F"/><path fill="#FFF" d="M20.5 11.5h-9c-2.5 0-4.5 2-4.5 4.5v9c0 2.5 2 4.5 4.5 4.5h9c2.5 0 4.5-2 4.5-4.5v-9c0-2.5-2-4.5-4.5-4.5zm-4.5 12c-3.3 0-6-2.7-6-6s2.7-6 6-6 6 2.7 6 6-2.7 6-6 6zm6-10.5c-.8 0-1.5-.7-1.5-1.5s.7-1.5 1.5-1.5 1.5.7 1.5 1.5-.7 1.5-1.5 1.5z"/></svg></a>
+</div>
+</div>
+<div class="footer-col">
+<h2>บริการ</h2>
+<ul class="footer-links">
+<li><a href="../../../water-delivery-koh-phangan/">🚰 บริการส่งน้ำดื่ม</a></li>
+<li><a href="../../../cleaning-koh-phangan/">🧹 ทำความสะอาด</a></li>
+<li><a href="../../../plumber-koh-phangan/">🔧 ช่างประปา</a></li>
+<li><a href="../../../ac-service-koh-phangan/">❄️ บริการแอร์</a></li>
+<li><a href="../../../bike-service-koh-phangan/">🛵 บริการมอเตอร์ไซค์</a></li>
+<li><a href="../../../flower-delivery-koh-phangan/" style="color:#e88800;font-weight:600;">🌸 บริการส่งดอกไม้</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h2>ติดต่อ</h2>
+<ul class="footer-links">
+<li><a href="https://t.me/BroService_kpg_bot">✈️ @BroService_kpg_bot</a></li>
+<li><a href="mailto:info@broservice.in.th">✉️ <span class="__cf_email__" data-cfemail="ee87808881ae8c9c819d8b9c98878d8bc08780c09a86">[email&#160;protected]</span></a></li>
+<li><a href="https://wa.me/+66808705704">💬 WhatsApp</a></li>
+<li><a href="https://t.me/BroService_kpg_bot">✈️ Telegram</a></li>
+<li><a href="../../../contacts/">ติดต่อ</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h2>ข้อมูล</h2>
+<ul class="footer-links">
+<li><a href="./">🏠 บริการ</a></li>
+<li><a href="../../../contacts/">✉️ ติดต่อ</a></li>
+<li><a href="../../../sitemap.xml" target="_blank">🗺️ แผนผังเว็บไซต์</a></li>
+<li><span style="color: #888;">⚡ เปิดบริการ 8:00–20:00 น.</span></li>
+<li><span style="color: #888;">🌴 เกาะพะงัน ประเทศไทย</span></li>
+</ul>
+</div>
+                <div class="footer-col">
+                    <h2>Areas</h2>
+                    <ul class="footer-links">
+                        <li><a href="../../../thong-sala-koh-phangan/">📍 Thong Sala</a></li>
+                        <li><a href="../../../srithanu-koh-phangan/">📍 Srithanu</a></li>
+                        <li><a href="../../../haad-rin-koh-phangan/">📍 Haad Rin</a></li>
+                        <li><a href="../../../baan-tai-koh-phangan/">📍 Baan Tai</a></li>
+                        <li><a href="../../../chaloklum-koh-phangan/">📍 Chaloklum</a></li>
+                    </ul>
+                </div>
+            </div>
+<div class="footer-bottom">
+<p>© 2027 <a href="./">BroService.in.th</a> · สงวนลิขสิทธิ์</p>
+</div>
+</div>
+</footer><div class="sticky-cta-bar" id="stickyCta">
+    <a href="https://wa.me/+66808705704" class="cta-whatsapp">💬 WhatsApp</a>
+    <a href="https://t.me/BroService_kpg_bot" class="cta-telegram">✈️ Telegram</a>
+</div>
+<script data-cfasync="false" src=""></script><script>
+(function(){
+  var bar = document.getElementById('stickyCta');
+  var ftr = document.querySelector('footer');
+  if (!bar || !ftr) return;
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ bar.style.display = e.isIntersecting ? 'none' : ''; });
+  }, {threshold: 0});
+  obs.observe(ftr);
+})();
+</script>
+
+<script>
+(function(){
+  var btn = document.getElementById('menuToggle');
+  var drawer = document.getElementById('mobileDrawer');
+  var overlay = document.getElementById('drawerOverlay');
+  var closeBtn = document.getElementById('drawerClose');
+  if (!btn || !drawer || !overlay) return;
+  function openDrawer(){ drawer.classList.add('open'); overlay.classList.add('open'); }
+  function closeDrawer(){ drawer.classList.remove('open'); overlay.classList.remove('open'); }
+  btn.addEventListener('click', openDrawer);
+  overlay.addEventListener('click', closeDrawer);
+  if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+  drawer.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeDrawer); });
+})();
+</script>
+<script src="../../../assets/js/bs-agency2.js?v=20261214strip2" defer></script>
+<script src="../../../bs-advanced.js?v=20261212" defer></script>
+<script src="../../../assets/js/bs-checklist.js"></script>
+</body>
+</html>
