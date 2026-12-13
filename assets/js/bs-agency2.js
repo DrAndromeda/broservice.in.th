@@ -31,7 +31,7 @@
     var doc = document.documentElement;
     var total = doc.scrollHeight - window.innerHeight;
     var p = total > 0 ? Math.min(1, Math.max(0, y / total)) : 0;
-    bar.style.transform = 'scaleX(' + p + ')';
+    bar.style.transform = 'scaleX(' + Math.max(p, total > 0 ? 0.035 : 0) + ')';
   }
   window.addEventListener('scroll', function () {
     if (!ticking) { ticking = true; window.requestAnimationFrame(onScroll); }
