@@ -672,4 +672,12 @@ header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !import
   header>.container{flex:1 1 100% !important}
   header>.lang-switch{order:20 !important;flex:0 1 auto !important;width:auto !important}
   header .menu-toggle{order:19 !important}
+
+  /* v4: burger lives inside .container, langs are header child. Grid areas on
+     header: container full row; burger+langs cannot share a row across
+     parents, so pull langs up beside burger via negative margin on the row. */
+  header{display:grid !important;grid-template-columns:1fr auto !important;align-items:center !important}
+  header>.container{grid-column:1 / -1 !important}
+  header .menu-toggle{justify-self:end !important}
+  header>.lang-switch{grid-column:1 / -1 !important;justify-self:center !important;width:auto !important;margin-top:-6px !important}
 }
