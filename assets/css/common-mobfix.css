@@ -570,3 +570,31 @@ header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !import
 @media (min-width:769px) and (max-width:850px){
   html[lang="ru"] header ul.menu li a{font-size:7.5px !important}
 }
+
+/* FAQ full content width (Kim 2026-12-14): .faq-section was capped at
+   --bs-content-width (700px) and centered inside a wider article column.
+   Stretch FAQ to the full content column width everywhere it appears. */
+.bs-faq-full{max-width:none !important;width:100% !important}
+.faq-section{max-width:none !important;width:100% !important;margin-left:0 !important;margin-right:0 !important}
+
+/* FAQ = content width exactly (Kim 2026-12-14): .bs-faq-full is a grid sibling
+   of the article column on desktop; cap it to the article column box so it
+   stretches across the content part and stops at its right edge. */
+@media (min-width:1024px){
+  .bs-layout{display:block !important}
+  .bs-faq-full{max-width:100% !important}
+  .toc-col{position:static !important}
+}
+
+/* FAQ hard cap (Kim 2026-12-14): some pages inline-style .bs-faq-full wider
+   (max-width:1280px grid sibling). Cap to article column: 931px box incl.
+   padding on desktop layout; full width on mobile/tablet stacks. */
+@media (min-width:1024px){
+  .bs-faq-full{max-width:931px !important;width:100% !important;margin-left:auto !important;margin-right:auto !important}
+}
+
+/* FAQ cap fix (Kim 2026-12-14): previous 931px cap still wider than the
+   1024px article column (748px). Cap by viewport: column is fluid <1180. */
+@media (min-width:1024px) and (max-width:1279px){
+  .bs-faq-full{max-width:748px !important}
+}
