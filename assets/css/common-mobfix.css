@@ -634,3 +634,16 @@ header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !import
   header .slogan{float:none !important;border-left:none !important;margin:2px 0 4px !important;padding:0 12px !important;text-align:center !important;width:100% !important;box-sizing:border-box}
   header .tooltips{float:none !important;margin:4px auto 8px !important;justify-content:center !important}
 }
+
+/* Mobile menu band visible (Kim 2026-12-15 screenshot): on <=768px the nav
+   pill strip was display:none everywhere (drawer-only canon), so phones showed
+   no menu strip at all and the burger was easy to miss. Show the strip as a
+   single-row horizontal scroll row under the header; toggle+drawer stay as a
+   working duplicate. Scrolls inside its own box — no page overflow. */
+@media (max-width:768px){
+  header nav, .nav-shadow nav{display:block !important;margin:6px auto 2px !important;max-width:100% !important;overflow-x:auto !important;overflow-y:hidden !important;-webkit-overflow-scrolling:touch !important;scrollbar-width:none !important}
+  header nav::-webkit-scrollbar, .nav-shadow nav::-webkit-scrollbar{display:none !important}
+  header nav ul, .nav-shadow nav ul{display:flex !important;flex-wrap:nowrap !important;width:max-content !important;max-width:none !important;margin:0 auto !important;padding:2px 8px !important;gap:6px !important;list-style:none !important}
+  header nav li, .nav-shadow nav li{flex:0 0 auto !important;margin:0 !important;padding:0 !important}
+  header nav a, .nav-shadow nav a{min-height:40px !important;padding:8px 12px !important;white-space:nowrap !important;font-size:14px !important}
+}
