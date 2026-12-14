@@ -642,3 +642,16 @@ header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !import
 @media (max-width:768px){
   header nav, .nav-shadow nav{display:none !important}
 }
+
+/* Compact mobile header (Kim 2026-12-15 screenshot): header stacked 5 rows
+   (logo, bot link, socials, centered burger alone, languages) = 263px tall,
+   airy and overloaded. Put the burger into the socials row (right end),
+   tighten vertical gaps. Desktop untouched. */
+@media (max-width:768px){
+  header .header-inner{padding:8px 10px 4px !important;gap:2px !important}
+  header .logo{font-size:26px !important}
+  header .header-phone{margin-top:2px !important}
+  header .social-icons{display:flex !important;align-items:center !important;justify-content:center !important;gap:6px !important;margin-top:4px !important}
+  header:has(.header-inner) .menu-toggle{display:flex !important;align-items:center !important;justify-content:center !important;width:44px !important;height:44px !important;margin:0 0 0 6px !important;flex:0 0 auto !important}
+  header .lang-switch{margin-top:2px !important;padding-bottom:8px !important}
+}
