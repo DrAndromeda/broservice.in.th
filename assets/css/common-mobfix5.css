@@ -652,6 +652,10 @@ header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !import
   header .logo{font-size:26px !important}
   header .header-phone{margin-top:2px !important}
   header .social-icons{display:flex !important;align-items:center !important;justify-content:center !important;gap:6px !important;margin-top:4px !important}
-  header:has(.header-inner) .menu-toggle{display:flex !important;align-items:center !important;justify-content:center !important;width:44px !important;height:44px !important;margin:0 0 0 6px !important;flex:0 0 auto !important}
+  header .header-inner{flex-direction:row !important;flex-wrap:wrap !important;justify-content:center !important;align-items:center !important}
+  header .logo{flex:1 0 100% !important;text-align:center !important}
+  header .header-right{flex:1 0 100% !important;display:flex !important;flex-direction:column !important;align-items:center !important}
+  header:has(.header-inner) .menu-toggle{display:flex !important;align-items:center !important;justify-content:center !important;width:44px !important;height:44px !important;margin:2px 0 0 6px !important;flex:0 0 auto !important;order:5 !important}
+  header .social-icons{order:4 !important}
   header .lang-switch{margin-top:2px !important;padding-bottom:8px !important}
 }
