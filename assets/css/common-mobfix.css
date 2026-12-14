@@ -612,3 +612,15 @@ header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !import
 /* Search guides NOT fixed (Kim 2026-12-14): search box must scroll away with
    the page — never sticky/fixed, no overlay. */
 .infohub-search-box,.infohub-search{position:static !important;top:auto !important;z-index:auto !important}
+
+/* Header alignment (Kim 2026-12-14 screenshot): dark band spans full width, but
+   logo row lived in a 961px box starting at x=240 while the orange menu band
+   used a 1180px box starting at x=130 — logo/slogan/socials sat left with a big
+   empty gap at right and items at the band's left edge. One centered 1180
+   column for both rows; logo row items tighten to the edges. */
+@media (min-width:769px){
+  header .wrap{max-width:1180px !important;width:100% !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box}
+  header .linkblock{margin-left:0 !important}
+  header .slogan{margin-left:12px !important}
+  header .tooltips{margin-right:0 !important}
+}
