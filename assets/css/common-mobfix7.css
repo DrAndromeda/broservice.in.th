@@ -667,4 +667,9 @@ header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !import
   header:has(.header-inner) .menu-toggle{order:2 !important;margin:2px 8px 6px 0 !important}
   header .lang-switch{order:3 !important;flex:0 1 auto !important;margin-top:0 !important;padding-bottom:6px !important}
   header nav{order:4 !important;flex:1 1 100% !important}
+  /* lang-switch is a direct child of header, not .container: flex the header itself */
+  header{display:flex !important;flex-wrap:wrap !important;align-items:center !important;justify-content:center !important}
+  header>.container{flex:1 1 100% !important}
+  header>.lang-switch{order:20 !important;flex:0 1 auto !important;width:auto !important}
+  header .menu-toggle{order:19 !important}
 }
