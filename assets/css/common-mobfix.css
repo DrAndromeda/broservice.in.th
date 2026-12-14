@@ -624,3 +624,13 @@ header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !import
   header .slogan{margin-left:12px !important}
   header .tooltips{margin-right:0 !important}
 }
+
+/* Mobile header stack fix (Kim 2026-12-14 "On this page брок сехал"): on phones
+   the logo row (269% float) overlapped the slogan line. Stack cleanly:
+   logo centered, slogan below centered, socials row below that. */
+@media (max-width:768px){
+  header .wrap{display:flex !important;flex-direction:column !important;align-items:center !important}
+  header .linkblock{float:none !important;margin:8px 0 2px !important;font-size:30px !important;text-align:center !important;width:100% !important}
+  header .slogan{float:none !important;border-left:none !important;margin:2px 0 4px !important;padding:0 12px !important;text-align:center !important;width:100% !important;box-sizing:border-box}
+  header .tooltips{float:none !important;margin:4px auto 8px !important;justify-content:center !important}
+}
