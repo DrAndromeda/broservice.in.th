@@ -598,3 +598,13 @@ header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !import
 @media (min-width:1024px) and (max-width:1279px){
   .bs-faq-full{max-width:748px !important}
 }
+
+/* Related guides = content width too (Kim 2026-12-14 "тоже"): was 1280px full-row
+   bleeding into TOC column (1064px @1440 vs article 931px). Cap like FAQ:
+   748px @1024-1279, 931px >=1280, full width below. */
+@media (min-width:1024px){
+  .bs-related-full{max-width:931px !important;width:100% !important;margin-left:auto !important;margin-right:auto !important}
+}
+@media (min-width:1024px) and (max-width:1279px){
+  .bs-related-full{max-width:748px !important}
+}
