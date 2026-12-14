@@ -1,0 +1,683 @@
+/* BroService shared styles: design tokens + accessibility/robustness layer.
+   Loaded after each page's own <style>, so it only adds what pages lack. */
+
+:root {
+  /* Design tokens (documented single source; page styles keep their own --primary etc.) */
+  --bs-color-primary: #e88800;        /* brand orange: backgrounds/accents on dark only */
+  --bs-color-accent-text: #9c5400;    /* accessible orange for text/buttons on light (>=5.7:1 on white) */
+  --bs-color-primary-dark: #c47000;
+  --bs-color-ink: #1f1919;
+  --bs-color-ink-soft: #444;
+  --bs-color-surface: #ffffff;
+  --bs-color-focus: #1a5fd0;
+  --bs-font-body: 'Open Sans', Arial, sans-serif;
+  --bs-font-heading: 'Inter', 'Open Sans', Arial, sans-serif;
+  --bs-space-1: 4px;
+  --bs-space-2: 8px;
+  --bs-space-3: 12px;
+  --bs-space-4: 16px;
+  --bs-space-5: 24px;
+  --bs-space-6: 32px;
+  --bs-radius: 8px;
+  --bs-radius-sm: 6px;
+  --bs-content-width: 700px;
+  --bs-tap-target: 44px;
+  --bs-shadow: 0 2px 8px rgba(0, 0, 0, .12);
+  --bs-bp-sm: 640px;
+  --bs-bp-md: 768px;
+  --bs-bp-lg: 1024px;
+}
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+html { overflow-x: clip; }
+body { overflow-x: clip; }
+@supports not (overflow: clip) { html { overflow-x: hidden; } body { overflow-x: hidden; } }
+img, video, svg { max-width: 100%; }
+picture { display: contents; }
+
+/* Visible keyboard focus everywhere */
+a:focus-visible, button:focus-visible, summary:focus-visible,
+input:focus-visible, select:focus-visible, textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--bs-color-focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Minimum 24x24 px targets on every viewport (WCAG 2.2 SC 2.5.8); touch layouts below raise this to 44 px */
+nav a, .menu a { display: inline-block; padding-block: 5px; min-height: 24px; box-sizing: border-box; }
+.header-phone a, .footer-links a, .breadcrumbs a, .breadcrumb a { display: inline-block; padding-block: 3px; min-height: 24px; box-sizing: border-box; }
+.langs a, .lang-switch a, .drawer-lang a { display: inline-block; padding: 4px 6px; min-height: 24px; box-sizing: border-box; }
+.social-icons a, .footer-social a { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; min-height: 24px; }
+
+/* Sticky contact bar must never cover content */
+@media (max-width: 768px) {
+  body:has(.sticky-cta-bar), body.has-sticky-cta { padding-bottom: 64px; }
+}
+
+/* Tap targets on touch layouts */
+@media (max-width: 768px) {
+  .footer-links a, .footer-col ul li a { display: inline-block; padding: 10px 0; min-height: var(--bs-tap-target); box-sizing: border-box; }
+  .lang-switch a, .drawer-lang a { display: inline-block; padding: 10px 12px; min-height: var(--bs-tap-target); box-sizing: border-box; line-height: 24px; }
+  .mobile-drawer li a, #mobileDrawer li a { display: block; padding: 12px 8px; min-height: var(--bs-tap-target); box-sizing: border-box; }
+  .menu-toggle, .mobile-menu-btn, #menuToggle, #drawerClose { min-width: var(--bs-tap-target); min-height: var(--bs-tap-target); }
+}
+
+/* Tables never force horizontal page scroll */
+@media (max-width: 640px) {
+  #content table, .price-table, .repair-page table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+}
+
+/* RTL: keep numbers, contacts and prices left-to-right inside Hebrew text */
+[dir="rtl"] a[href^="tel:"], [dir="rtl"] a[href^="mailto:"], [dir="rtl"] bdi,
+[dir="rtl"] .price, [dir="rtl"] td.price, [dir="rtl"] .phone { direction: ltr; unicode-bidi: isolate; }
+[dir="rtl"] .faq-details summary::after { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .breadcrumbs, [dir="rtl"] .breadcrumb { text-align: right; }
+
+/* FAQ (details/summary: no JavaScript required, keyboard accessible) */
+.faq-section { max-width: var(--bs-content-width); margin: 0 auto; text-align: left; }
+[dir="rtl"] .faq-section { text-align: right; }
+.faq-section { background: #fff8f1; border: 1px solid #f3e2cf; border-radius: 18px; padding: 22px 18px 14px; margin: 34px 0 8px; box-shadow: 0 2px 10px rgba(28,25,23,.05); }
+.faq-details { background: #fff; border: 1px solid #e7e5e4; border-radius: 14px; margin: 0 0 10px; box-shadow: 0 1px 3px rgba(0,0,0,.05); overflow: hidden; }
+.faq-details summary:hover { background: #fffaf5; }
+.faq-details summary { cursor: pointer; list-style: none; padding: 12px 16px; font-size: 15px; font-weight: 600; color: #333; min-height: var(--bs-tap-target); box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.faq-details summary::-webkit-details-marker { display: none; }
+.faq-details summary::after { content: "+"; font-size: 20px; color: var(--bs-color-accent-text); margin-left: auto; }
+.faq-details[open] summary::after { content: "\2212"; }
+.faq-details .faq-answer { padding: 0 16px 14px; color: #555; font-size: 14px; line-height: 1.6; }
+.faq-details .faq-answer p { margin: 0; text-align: inherit; max-width: none; }
+
+/* Colour contrast (WCAG AA): brand orange #e88800 is only 2.6:1 on white.
+   Inside light content areas the accent is darkened (5.7:1 on white); the dark
+   header/footer keep the original brand orange (6.9:1 on #1a1414). */
+main, .related-services, .faq-section, .breadcrumbs, .breadcrumb {
+  --primary: #9c5400;
+  --primary-dark: #7d4400;
+}
+.sticky-cta-bar .cta-whatsapp, .cta-whatsapp { background: #0b7f43; color: #fff; }
+.sticky-cta-bar .cta-telegram, .cta-telegram { background: #0077b3; color: #fff; }
+
+/* Breadcrumb grey (#888) is only 3.2:1 on the light page background */
+.breadcrumbs, .breadcrumb { color: #595959; }
+
+/* Touch targets: icon-only and text links were 15-29px tall */
+@media (max-width: 768px) {
+  .social-icons a, .footer-social a { display: inline-flex; align-items: center; justify-content: center; min-width: var(--bs-tap-target); min-height: var(--bs-tap-target); }
+  .header-phone a { display: inline-block; padding: 12px 0; min-height: var(--bs-tap-target); box-sizing: border-box; }
+  .breadcrumbs a, .breadcrumb a { display: inline-block; padding: 12px 6px; min-height: var(--bs-tap-target); box-sizing: border-box; }
+  .lang-switch a, .drawer-lang a { min-width: var(--bs-tap-target); text-align: center; }
+}
+/* Logo is a clickable block on several templates; show it is interactive and focusable */
+.logo[role="link"] { cursor: pointer; }
+
+/* Consent banner (only rendered when analytics IDs are configured) */
+#bs-consent { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 10001; background: #1a1414; color: #fff; padding: 14px 16px; border-radius: var(--bs-radius); box-shadow: var(--bs-shadow); display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; max-width: 720px; margin: 0 auto; }
+#bs-consent p { margin: 0; font-size: 14px; line-height: 1.5; flex: 1 1 260px; }
+#bs-consent button { min-height: var(--bs-tap-target); padding: 8px 18px; border-radius: var(--bs-radius-sm); border: 2px solid #fff; background: transparent; color: #fff; font-weight: 700; cursor: pointer; }
+#bs-consent button[data-v="granted"] { background: #fff; color: #1a1414; }
+[hidden] { display: none !important; }
+
+/* Contrast fixes found by the in-browser audit */
+.header-content, .block-1 { --primary: #9c5400; --primary-dark: #7d4400; }   /* cards sit outside <main> on translated homepages */
+.drawer-lang { color: #bbb; }                                               /* "|" separators on the dark drawer */
+.header .logo { color: var(--bs-color-accent-text); }                       /* light header on the EN flower template */
+footer .footer-bottom p { color: #b5b5b5; }
+
+/* Old flower-page template: white-on-orange nav button was 2.64:1 */
+.cta-btn, nav a.cta-btn { background: var(--bs-color-accent-text) !important; color: #fff !important; }
+/* Header menus: exactly one visible menu per viewport (desktop nav vs mobile drawer).
+   Pages with inline/tpl styles already do this; common.css covers pages (e.g. /404/) that link only common.css. */
+@media (max-width: 768px) {
+  header nav, .nav-shadow nav { display: none; }
+}
+
+
+/* Party Schedule extended blocks (.ps-*) — rendered by build_info_pages.py render_weekly/render_cards/render_east */
+/* Weekly grid: 7 columns on desktop, stacked day blocks on mobile */
+.ps-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; margin: 0 0 14px; }
+.ps-day { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 10px; min-width: 0; }
+.ps-day.is-today { border-color: #059669; background: #ecfdf5; box-shadow: 0 0 0 2px rgba(5,150,105,.25); }
+.ps-day-name { font-size: .95rem; font-weight: 800; color: #0f172a; margin: 0 0 8px; }
+.ps-today-badge { color: #047857; font-weight: 700; }
+.ps-day-list { list-style: none; margin: 0; padding: 0; }
+.ps-day-item { margin: 0 0 10px; font-size: .82rem; line-height: 1.45; }
+.ps-venue { font-weight: 700; color: #0f172a; display: block; }
+.ps-time { color: #b45309; font-weight: 700; }
+.ps-format { display: block; color: #475569; }
+.ps-empty { font-size: .82rem; color: #64748b; margin: 0; }
+.ps-chips { display: none; }
+.ps-note { font-size: .85rem; color: #64748b; font-style: italic; margin: 8px 0 0; }
+.ps-cal-note { border-inline-start: 3px solid #e88800; padding-inline-start: 10px; }
+/* Party Schedule visual: hero + schematic gallery (party-schedule only, 2026-12-09) */
+.ps-hero { margin: 0 0 1.25rem; }
+.ps-hero-img { display: block; width: 100%; height: auto; aspect-ratio: 800 / 533; object-fit: cover; border-radius: 12px; }
+.ps-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0 0 1.25rem; align-items: start; }
+.ps-gallery-item { margin: 0; min-width: 0; }
+.ps-gallery-img { display: block; width: 100%; height: auto; aspect-ratio: 800 / 533; object-fit: cover; border-radius: 12px; }
+@media (max-width: 900px) { .ps-gallery { grid-template-columns: 1fr; } }
+/* Status badges */
+.ps-badge { display: inline-block; font-size: .68rem; font-weight: 800; letter-spacing: .02em; padding: 2px 8px; border-radius: 999px; margin-top: 4px; }
+.ps-badge--regular { background: #dcfce7; color: #166534; }
+.ps-badge--occasional { background: #fef3c7; color: #92400e; }
+.ps-badge--seasonal { background: #dbeafe; color: #1e40af; }
+.ps-badge--unconfirmed { background: #f1f5f9; color: #64748b; }
+.ps-map-link { font-size: .75rem; }
+/* Venue/festival cards */
+.ps-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; margin: 0 0 10px; }
+.ps-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+.ps-card-img { width: 100%; height: auto; border-radius: 10px; margin: 0 0 10px; }
+.ps-card-name { font-size: 1.05rem; font-weight: 800; color: #0f172a; margin: 0 0 4px; }
+.ps-card-desc { color: #334155; font-size: .92rem; line-height: 1.55; margin: 8px 0; }
+.ps-meta { list-style: none; margin: 8px 0; padding: 0; font-size: .87rem; color: #334155; }
+.ps-meta li { margin: 0 0 4px; }
+.ps-meta-label { font-weight: 700; color: #0f172a; }
+.ps-card-links { font-size: .87rem; margin: 8px 0 0; }
+.ps-card-links a { color: #047857; font-weight: 700; }
+@media (max-width: 900px) {
+  .ps-days { grid-template-columns: 1fr; }
+  .ps-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+  .ps-chips a { font-size: .8rem; font-weight: 700; padding: 8px 12px; border-radius: 999px; background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+}
+
+/* Fact-check taxonomy badges (verified_active/event_confirmed/… render with these classes) */
+.ps-badge--verified_active { background: #dcfce7; color: #166534; }
+.ps-badge--event_confirmed { background: #fef3c7; color: #92400e; }
+.ps-badge--seasonal { background: #dbeafe; color: #1e40af; }
+.ps-badge--schedule_unconfirmed, .ps-badge--needs_verification, .ps-badge--unconfirmed { background: #f1f5f9; color: #64748b; }
+.ps-badge--renamed { background: #fae8ff; color: #86198f; }
+.ps-badge--temporarily_closed, .ps-badge--permanently_closed { background: #fee2e2; color: #991b1b; }
+
+/* bs-blocks-wrap: gallery/stats/CTA injected before </main> must sit in the content column,
+   not stretch edge-to-edge (2026-12-10, ac-service audit). .container has no padding on
+   home/hub pages, so give the wrapper its own gutters; min-width:0 keeps grids shrinkable. */
+.bs-blocks-wrap { width: 100%; max-width: 960px; margin-inline: auto; padding-inline: 15px; box-sizing: border-box; min-width: 0; }
+.bs-blocks-wrap > * { min-width: 0; }
+.bs-blocks-wrap img { max-width: 100%; height: auto; }
+@media (max-width: 640px) {
+  .bs-blocks-wrap { padding-inline: 10px; }
+  /* keep the CTA button comfortably tappable on small screens */
+  .bs-blocks-wrap .my-12 a { max-width: 100%; box-sizing: border-box; }
+}
+
+/* No-Tailwind fallback for the injected blocks on pages without the Tailwind CDN
+   (info hubs): .grid etc. are dead classes there, so lay out gallery/stats/CTA
+   with plain CSS. On pages WITH Tailwind these rules lose to utilities where it
+   matters (same specificity, utilities generated at runtime come later in cascade
+   order only if later in DOM — Tailwind CDN injects <style> at end of head, before
+   mobfix link? mobfix is loaded after the CDN script, so to avoid fighting utilities
+   we scope strictly to .bs-blocks-wrap and reset display only for .grid children
+   containers that would otherwise collapse to block — Tailwind .grid sets display:grid
+   with equal specificity and later stylesheet order wins; mobfix loads last, so our
+   display:grid matches Tailwind's anyway. Grid template columns differ per breakpoint:
+   use our own media queries mirroring the utility classes used (1 / sm:2 / md:4). */
+/* Tailwind CDN overrides .container (1280px @xl, 1536px @2xl) — blocks at page bottom
+   looked spread edge-to-edge (Kim: plumber/ac-service bottom blocks 2026-12-10).
+   Site design is a 960px column (187 page-local rules say so); pin it back. The double
+   class beats Tailwind's single-class utility regardless of stylesheet order. */
+body .container.container { max-width: 960px; }
+.bs-blocks-wrap .grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+.bs-blocks-wrap .grid > * { min-width: 0; }
+.bs-blocks-wrap .infographic-stats { display: grid; gap: 24px; grid-template-columns: 1fr; margin-top: 40px; margin-bottom: 40px; }
+@media (min-width: 640px) { .bs-blocks-wrap .grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 768px) {
+  .bs-blocks-wrap .grid { grid-template-columns: repeat(4, 1fr); }
+  .bs-blocks-wrap .infographic-stats { grid-template-columns: repeat(3, 1fr); }
+}
+.bs-blocks-wrap .overflow-hidden { overflow: hidden; }
+.bs-blocks-wrap img.h-48, .bs-blocks-wrap img[class*="h-48"] { height: 12rem; object-fit: cover; width: 100%; }
+
+/* RU home blocks carry max-w-[1100px] but sit in the 960px content column now:
+   never wider than the wrapper (prevents 64px overhang at <=1440px). */
+.bs-blocks-wrap .my-10, .bs-blocks-wrap .my-12 { max-width: 100%; }
+
+/* CTA buttons (View Service / Подробнее): light brand #e88800 at rest, darker on hover/active (Kim 2026-12-13) */
+a.button, button.button, .cta-btn {
+  background: #e88800 !important;
+  color: #fff !important;
+  transition: background .18s ease, transform .12s ease;
+}
+a.button:hover, button.button:hover, .cta-btn:hover { background: #c2410c !important; }
+a.button:active, button.button:active, .cta-btn:active { background: #9a3412 !important; transform: translateY(1px); }
+a.button:focus-visible, button.button:focus-visible, .cta-btn:focus-visible { outline: 2px solid #9a3412; outline-offset: 2px; }
+
+/* Unified menu buttons + UA letters (Kim 2026-12-13) */
+header nav a, .menu a, nav ul a{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;background:rgba(232,136,0,.10);border:1px solid rgba(232,136,0,.28);color:#7c2d12 !important;font-weight:700;text-decoration:none;line-height:1.2;transition:background .18s,color .18s,border-color .18s}
+header nav a:hover, .menu a:hover, nav ul a:hover{background:#e88800;color:#fff !important;border-color:#c2410c}
+header nav a:active, .menu a:active, nav ul a:active{background:#c2410c;color:#fff !important}
+.lang-switch a, .drawer-lang a{background:transparent !important;border:0 !important;color:#b45309 !important;font-weight:800;padding:4px 6px}
+.lang-switch a:hover, .drawer-lang a:hover{color:#9a3412 !important}
+
+/* Home desktop menu one line (Kim 2026-12-13): never wrap on desktop */
+@media (min-width:1024px){
+  header nav{white-space:nowrap}
+  header nav ul{flex-wrap:nowrap !important;white-space:nowrap}
+  header nav a{white-space:nowrap}
+}
+/* Desktop menu restored to pre-compact look (Kim 2026-12-13): remove the
+   769-1279px compact sizing; menu row stays one line, and the header zone
+   widens just enough on desktop so all 10 previous-size pills fit inside it. */
+@media (min-width:1024px){
+  header nav{white-space:nowrap}
+  header nav ul{flex-wrap:nowrap !important;white-space:nowrap}
+  header nav a{white-space:nowrap}
+  header .main{max-width:1180px !important}
+}
+/* Brand color everywhere (Kim 2026-12-13): no blue UI accents left */
+header a{color:#7c2d12}
+.lang-switch a.active{color:#9a3412 !important;text-decoration:underline}
+.pulse-dot{background:#e88800 !important;box-shadow:0 0 0 0 rgba(232,136,0,.4) !important}
+/* 1024-1100px only: previous-size row is ~1140px wide, wider than this viewport.
+   Keep the same pills, remove only dead horizontal slack so the row fits the screen. */
+@media (min-width:1024px) and (max-width:1100px){
+  header .main{max-width:100% !important;padding-left:6px !important;padding-right:6px !important;box-sizing:border-box}
+  header nav ul{justify-content:center !important}
+  header nav a{padding-left:10px !important;padding-right:10px !important}
+  ul.menu li{margin-left:0 !important;margin-right:0 !important;padding-left:2px !important;padding-right:2px !important}
+}
+/* Housing seasonality table on phones (Kim 2026-12-13 screenshot): cells must
+   share the screen width and wrap, never stretch beyond the viewport. */
+@media (max-width:640px){
+  main#content table, article table{width:100% !important;max-width:100% !important;table-layout:fixed !important}
+  .wrap, .cw-table-wrap, .table-wrap{max-width:100% !important;overflow-x:hidden !important}
+  main#content table th, main#content table td, article table th, article table td{overflow-wrap:anywhere;word-break:break-word}
+}
+/* Keep real table cells on phones: generic stacked-cell rules must not turn
+   housing table body cells into full-width blocks. */
+@media (max-width:640px){
+  main#content table:not(.bs-cards) td, main#content table:not(.bs-cards) th, article table:not(.bs-cards) td, article table:not(.bs-cards) th{display:table-cell !important}
+}
+/* ===== BroService block design system (TZ Kim 2026-12-13) =====
+   One layer for cards/sections/tables: tokens, surfaces, type rhythm.
+   Loaded on all pages after legacy sheets -> wins equal-specificity ties. */
+:root{
+  --bs-r-sm:10px; --bs-r-md:14px; --bs-r-lg:18px;
+  --bs-pad-card:18px; --bs-pad-sec:22px;
+  --bs-line:#e8e2d9; --bs-line-strong:#d9cdb8;
+  --bs-surface:#ffffff; --bs-surface-warm:#fff9f2;
+  --bs-shadow:0 1px 2px rgba(120,72,0,.06),0 8px 24px rgba(120,72,0,.06);
+}
+main#content section, article section{background:var(--bs-surface-warm);border:1px solid var(--bs-line);border-radius:var(--bs-r-lg);padding:var(--bs-pad-sec);margin:1.4rem 0;box-shadow:var(--bs-shadow)}
+.direct-answer-box{background:linear-gradient(135deg,rgba(232,136,0,.07),rgba(154,52,18,.05));border:1px solid rgba(232,136,0,.30);border-left:4px solid #e88800;border-radius:var(--bs-r-md);padding:16px 18px}
+details.faq-details{background:var(--bs-surface);border:1px solid var(--bs-line);border-radius:var(--bs-r-md);box-shadow:var(--bs-shadow)}
+details.faq-details summary{padding:15px 18px}
+main#content table{border-collapse:separate;border-spacing:0;width:100%}
+main#content table th{background:#fdf3e7;color:#7c2d12;font-weight:700}
+main#content table th, main#content table td{border-bottom:1px solid var(--bs-line);padding:10px 12px;vertical-align:top}
+main#content table tr:last-child td{border-bottom:none}
+/* Tablet/phone: never break table anatomy; unlabelled tables wrap inside screen */
+@media (max-width:768px){
+  main#content table:not(.bs-cards) td, main#content table:not(.bs-cards) th{display:table-cell !important}
+  main#content section, article section{padding:16px;border-radius:var(--bs-r-md)}
+  table:not(.bs-cards){width:100%;max-width:100%;table-layout:fixed}
+  table:not(.bs-cards) th, table:not(.bs-cards) td{overflow-wrap:anywhere;word-break:break-word}
+  /* Labelled card-rows: first cell = card title, rest = label/value pairs */
+  table.bs-cards tbody tr td:first-child{font-weight:700;font-size:1.02em}
+  table.bs-cards tbody tr td:first-child::before{content:none}
+}
+/* Mobile drawer fits one screen (Kim 2026-12-13 screenshot): 10 items in two
+   columns, languages + contacts visible without scrolling inside the drawer. */
+@media (max-width:768px){
+  .mobile-drawer, #mobileDrawer{overflow-y:auto;-webkit-overflow-scrolling:touch;height:100dvh}
+  .mobile-drawer ul, #mobileDrawer ul{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;padding:10px 16px 8px}
+  .mobile-drawer ul li, #mobileDrawer ul li{padding:0;border-bottom:none}
+  .mobile-drawer ul li a, #mobileDrawer ul li a{padding:11px 10px;min-height:44px;display:flex;align-items:center;font-size:15px;border-radius:12px;background:rgba(255,255,255,.06)}
+  .mobile-drawer .drawer-lang, #mobileDrawer .drawer-lang{padding:10px 18px 4px}
+  .mobile-drawer .drawer-contacts, #mobileDrawer .drawer-contacts{display:flex;gap:10px;padding:8px 16px 20px}
+  .mobile-drawer .drawer-contacts a, #mobileDrawer .drawer-contacts a{flex:1;text-align:center;padding:12px 8px;border-radius:12px;min-height:44px;display:flex;align-items:center;justify-content:center}
+}
+/* Mobile header + bottom bar composition (Kim 2026-12-13 screenshots):
+   no dead space under slogan, social icons readable on dark header,
+   ONE bottom CTA panel everywhere on phones. */
+@media (max-width:768px){
+  header .slogan{font-size:16px;line-height:1.35;margin:6px 0 2px}
+  header .tooltips{height:auto;min-height:44px;margin-top:2px}
+  header .tooltips a{width:44px;height:44px;color:#f5e9d5}
+  header{color:#f5efe6}
+  .sticky-cta-bar, .bs-floating-cta{height:56px !important;min-height:56px !important;bottom:0 !important}
+  .sticky-cta-bar a, .bs-floating-cta a{min-height:48px}
+  body{padding-bottom:64px}
+}
+/* Mobile header must not hang during scroll (Kim 2026-12-13): no sticky header on phones */
+@media (max-width:768px){
+  header.site-header, header .header-content{position:static !important}
+  header{position:static}
+}
+/* Dictionary/glossary pages polish (Kim 2026-12-13 screenshots): section
+   headings get brand surface, glossary tables become labelled cards on phones. */
+main#content h2.iv2-h2, main#content h2.text-xl{background:#fdf3e7;border:1px solid var(--bs-line,#e8e2d9);border-radius:var(--bs-r-md,14px);padding:12px 16px;color:#7c2d12}
+@media (max-width:768px){
+  main#content table.glossary td{display:flex;justify-content:space-between;align-items:baseline;gap:14px;text-align:right}
+  main#content table.glossary td::before{content:attr(data-label);font-weight:700;color:#9c5400;text-align:left;flex:0 0 auto}
+  main#content table.glossary tbody tr td:first-child{font-size:1.05em;font-weight:700}
+  main#content table.glossary tbody tr td:first-child::before{content:none}
+}
+/* Drawer polish (Kim 2026-12-13 screenshot): equal-height cards even with
+   two-line RU labels, ONE language row (inside drawer), no header langs
+   peeking behind the open drawer. */
+@media (max-width:768px){
+  .mobile-drawer ul, #mobileDrawer ul{align-items:stretch}
+  .mobile-drawer ul li a, #mobileDrawer ul li a{height:100%;min-height:56px;align-items:center;justify-content:flex-start;line-height:1.25}
+  body:has(.mobile-drawer.open) header .lang-switch, body:has(#mobileDrawer.open) header .lang-switch{display:none}
+  .mobile-drawer .drawer-contacts a, #mobileDrawer .drawer-contacts a{min-height:48px}
+}
+/* Drawer open-state variants: hide header langs whenever drawer is visible on screen */
+@media (max-width:768px){
+  .mobile-drawer{--drawer-open:0}
+  header .lang-switch{transition:opacity .2s}
+}
+/* One language row when drawer is open (both template variants) */
+@media (max-width:768px){
+  body.drawer-open header .lang-switch{display:none}
+}
+/* Compact mobile header (Kim 2026-12-14 Info Hub screenshot): header was 336px
+   = 40% of phone viewport. Tighten logo/slogan/socials, kill empty padding. */
+@media (max-width:768px){
+  header .main, header .wrap{padding-top:6px;padding-bottom:6px}
+  header .linkblock{height:auto}
+  header .linkblock a{font-size:23px;line-height:1.15}
+  header .slogan{font-size:14px;line-height:1.3;margin:2px 0 0}
+  header .slogan br{display:none}
+  header .slogan a{display:inline-block;margin-top:2px;font-size:15px}
+  header .tooltips{margin-top:4px;min-height:40px}
+  header .tooltips a{width:40px;height:40px}
+}
+/* Compact header round 2: slogan was still 3 lines (br + telegram link on own
+   line) and linkblock kept desktop margins. Flatten to logo + one-line slogan
+   + telegram inline + socials. */
+@media (max-width:768px){
+  header .linkblock{margin:4px 0 0}
+  header .slogan{padding:2px 0;margin:0}
+  header .slogan br{display:none}
+  header .tooltips{margin-bottom:0}
+  header .main{padding-bottom:2px}
+}
+/* Compact header round 3: smaller logo type, slogan+telegram on one line flow */
+@media (max-width:768px){
+  header .linkblock a{font-size:21px}
+  header .slogan{font-size:13.5px;line-height:1.3}
+  header .slogan a{font-size:13.5px;margin-top:0}
+  header .tooltips a{width:38px;height:38px}
+}
+/* Compact header round 4: telegram link inside slogan was a 44px block row */
+@media (max-width:768px){
+  header .slogan a{display:inline !important;height:auto;min-height:0}
+  header .linkblock{margin-top:2px}
+}
+/* Compact header round 5: kill remaining template paddings inside header */
+@media (max-width:768px){
+  header .main, header .wrap{padding-top:2px !important;padding-bottom:2px !important}
+  header .linkblock{margin:0}
+  header .linkblock a{line-height:1.1}
+}
+/* Key facts emphasis (Kim 2026-12-14): prices, deadlines and hard rules in
+   article body get brand weight+colour via <strong class="kf"> / .kf */
+.kf, main#content strong.kf{color:#9a3412;font-weight:800}
+main#content .bs-price-facts td b, main#content .bs-border-run td b, main#content .bs-ac-prices td b, main#content .bs-clean-prices td b, main#content .bs-bike-prices td b, main#content .bs-money-facts td b, main#content .bs-taxi-facts td b{color:#9a3412}
+/* Social icons one baseline (Kim 2026-12-14): one icon sat 3px high */
+header .tooltips{align-items:center}
+header .tooltips a{display:inline-flex;align-items:center;justify-content:center;line-height:0}
+header .tooltips svg{display:block}
+/* Social icons one baseline round 2: telegram link had template padding */
+header .tooltips a{display:inline-flex !important;align-items:center !important;justify-content:center !important;padding:0 !important;line-height:0 !important}
+/* Social icons uniform box: kill per-link min-height outliers */
+header .tooltips a{width:40px !important;height:40px !important;min-height:40px !important;max-height:40px !important;flex:0 0 40px}
+/* Yellow reading-progress strip must be visible from the very top (Kim 2026-12-14):
+   4px tall, minimum start segment so it never looks "gone" at scrollY=0. */
+#bs-progress{height:4px !important;min-width:14px}
+
+/* Mobile footer compact (Kim 2026-12-14 screenshot): were 1-column ~1600-1750px tall
+   and the sticky WhatsApp/Telegram bar visually covered the last footer line.
+   2 columns on phones/tablets-portrait; first col (brand) and projects span full;
+   bottom padding guarantees the last line clears the sticky bar. */
+@media (max-width:1024px){
+  footer .footer-grid{grid-template-columns:1fr 1fr !important;gap:14px 20px !important;padding:0 12px !important}
+  footer .footer-col:first-child, footer .footer-projects{grid-column:1 / -1 !important}
+  footer{padding-bottom:76px !important}
+}
+@media (max-width:480px){
+  footer .footer-grid{gap:12px 14px !important}
+  footer .footer-col ul li a, footer .footer-col p a{line-height:1.45}
+}
+
+/* Kill legacy duplicate floating bar (Kim 2026-12-14): bs-advanced.js injected
+   .bs-floating-cta with wrong contacts (BroService_bot / 66990000000). Canonical
+   mobile bar is .sticky-cta-bar only. */
+.bs-floating-cta{display:none !important}
+
+/* Service-page header canon (Kim 2026-12-14 handyman screenshot): pages with the
+   new .header-inner/.logo markup were squeezed into the old dark strip (148px,
+   logo overlapping, menu toggle floating). Give them the canonical header:
+   logo row with phone+socials right, then ONE orange pill menu row below.
+   Scoped to .header-inner pages only; old .linkblock pages untouched. */
+header:has(.header-inner){position:static !important;padding:0 !important}
+header:has(.header-inner) .header-inner{display:flex !important;align-items:center !important;justify-content:space-between !important;gap:16px !important;max-width:1180px !important;margin:0 auto !important;padding:14px 12px 10px !important;min-height:64px !important;box-sizing:border-box}
+header:has(.header-inner) .logo{font-size:34px !important;line-height:1.1 !important;flex:0 0 auto !important}
+header:has(.header-inner) .header-right{display:flex !important;align-items:center !important;gap:14px !important;margin-left:auto !important}
+header:has(.header-inner) .header-phone{font-size:16px !important;font-weight:700 !important}
+header:has(.header-inner) .social-icons{display:flex !important;gap:6px !important;align-items:center !important}
+header:has(.header-inner) .social-icons a{width:40px !important;height:40px !important;display:inline-flex !important;align-items:center !important;justify-content:center !important}
+header:has(.header-inner) .menu-toggle{display:none !important}
+header:has(.header-inner) ul.menu{background:linear-gradient(180deg,#e57c00,#c47000) !important;border-radius:10px !important;max-width:1180px !important;margin:0 auto 12px !important;padding:10px 8px !important}
+@media (max-width:1024px){
+  header:has(.header-inner) .logo{font-size:28px !important}
+  header:has(.header-inner) .header-phone{font-size:14px !important}
+}
+@media (max-width:768px){
+  header:has(.header-inner) .header-inner{flex-direction:column !important;gap:6px !important;padding:10px 8px 6px !important}
+  header:has(.header-inner) .header-right{margin-left:0 !important;justify-content:center !important}
+  header:has(.header-inner) .logo{font-size:30px !important}
+}
+
+/* Service-page mobile nav (Kim 2026-12-14 handyman): canon rule hid .menu-toggle
+   everywhere; on <=768px the toggle must show and open the existing drawer. */
+@media (max-width:768px){
+  header:has(.header-inner) .menu-toggle{display:flex !important;align-items:center !important;justify-content:center !important;width:44px !important;height:44px !important;margin:0 auto 8px !important}
+}
+
+/* Menu band edges (Kim 2026-12-14 "ты видиш проблему в меню?"): on .header-inner
+   pages the orange gradient sits on parent <nav> (wide) while ul.menu is narrower,
+   so pills overflow the gradient edges and the band touches the logo row.
+   Put the gradient + radius on the ul itself, transparent nav, clear gap below logo. */
+header:has(.header-inner) nav{background:transparent !important}
+header:has(.header-inner) ul.menu{margin-top:10px !important}
+
+/* Menu band width (Kim 2026-12-14): ul.menu max-width 1180 centred, but its flex
+   content (10 pills, ~1072px) overflowed the 930px box on service pages.
+   Fit-content width so the orange band hugs the pills on every header type. */
+header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box}
+
+/* Menu band narrow desktop (Kim 2026-12-14): at ~1025-1200px the 10 pills are
+   wider than the viewport-capped band; shrink pill padding/font there. */
+@media (min-width:769px) and (max-width:1240px){
+  header ul.menu li{padding-left:4px !important;padding-right:4px !important}
+  header ul.menu li a{font-size:13px !important}
+}
+
+/* Menu band fit-all (Kim 2026-12-14 home/info screenshot): band wider than pills
+   (1180 div vs 961 wrap) and touching lang row (gap 0). Band = fit-content
+   everywhere, with breathing room below before languages. */
+header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box}
+.nav-shadow{padding-bottom:12px !important}
+@media (min-width:769px) and (max-width:1240px){
+  header ul.menu li a{font-size:13px !important}
+}
+
+/* Menu band narrow squeeze (Kim 2026-12-14): RU labels are longest; at 769-1240px
+   shrink pill padding + font so fit-content band always contains all pills. */
+@media (min-width:769px) and (max-width:1240px){
+  header ul.menu li{padding-left:3px !important;padding-right:3px !important;margin-left:0 !important;margin-right:0 !important}
+  header ul.menu li a{font-size:12.5px !important;letter-spacing:-0.01em}
+}
+
+/* Menu squeeze 769-1024 (Kim 2026-12-14): old linkblock headers have longer
+   labels; stronger shrink so fit-content band contains all pills at 800-900px. */
+@media (min-width:769px) and (max-width:1024px){
+  header ul.menu li{padding-left:2px !important;padding-right:2px !important}
+  header ul.menu li a{font-size:12px !important}
+  header ul.menu{gap:0 !important}
+}
+
+/* Menu squeeze final (Kim 2026-12-14): measured pills sum 936px at 800-900px
+   vs band 776-876px. Stronger shrink in 769-1024px band for ALL header types. */
+@media (min-width:769px) and (max-width:1024px){
+  header ul.menu li{padding-left:4px !important;padding-right:4px !important;margin-left:0 !important;margin-right:0 !important}
+  header ul.menu li a{font-size:11.5px !important}
+}
+
+/* Menu squeeze final2 (Kim 2026-12-14): last squeeze used larger padding than
+   previous block by cascade order; enforce 1px padding + 11px in 769-1024px. */
+@media (min-width:769px) and (max-width:1024px){
+  header ul.menu li{padding-left:1px !important;padding-right:1px !important}
+  header ul.menu li a{font-size:11px !important}
+}
+
+/* Menu squeeze 800px band (Kim 2026-12-14): old-header pills still ~40-80px too
+   wide at 800-900px viewport; 10px font + 1px padding in 769-950px only. */
+@media (min-width:769px) and (max-width:950px){
+  header ul.menu li a{font-size:10px !important}
+  header ul.menu li{padding-left:1px !important;padding-right:1px !important}
+}
+
+/* Menu squeeze 800px final2 (Kim 2026-12-14): measured deficit at 800px is
+   53px (EN) / 120px (RU) at 10px font; 9px in 769-950px closes it. */
+@media (min-width:769px) and (max-width:950px){
+  header ul.menu li a{font-size:9px !important}
+}
+
+/* Menu squeeze RU 800px (Kim 2026-12-14): RU labels longest; 8.5px at 769-850px
+   only so the band contains all pills without touching other widths. */
+@media (min-width:769px) and (max-width:850px){
+  html[lang="ru"] header ul.menu li a, html[lang="ru"] header ul.menu li{font-size:8.5px !important}
+}
+
+/* Menu squeeze RU 800px final (Kim 2026-12-14): measured deficit 40px at 8.5px;
+   8px in 769-850px RU only closes it. */
+@media (min-width:769px) and (max-width:850px){
+  html[lang="ru"] header ul.menu li a{font-size:8px !important}
+}
+
+/* Menu squeeze RU 800px final2 (Kim 2026-12-14): measured deficit 9px at 8px;
+   7.5px in 769-850px RU only. */
+@media (min-width:769px) and (max-width:850px){
+  html[lang="ru"] header ul.menu li a{font-size:7.5px !important}
+}
+
+/* FAQ full content width (Kim 2026-12-14): .faq-section was capped at
+   --bs-content-width (700px) and centered inside a wider article column.
+   Stretch FAQ to the full content column width everywhere it appears. */
+.bs-faq-full{max-width:none !important;width:100% !important}
+.faq-section{max-width:none !important;width:100% !important;margin-left:0 !important;margin-right:0 !important}
+
+/* FAQ = content width exactly (Kim 2026-12-14): .bs-faq-full is a grid sibling
+   of the article column on desktop; cap it to the article column box so it
+   stretches across the content part and stops at its right edge. */
+@media (min-width:1024px){
+  .bs-layout{display:block !important}
+  .bs-faq-full{max-width:100% !important}
+  .toc-col{position:static !important}
+}
+
+/* FAQ hard cap (Kim 2026-12-14): some pages inline-style .bs-faq-full wider
+   (max-width:1280px grid sibling). Cap to article column: 931px box incl.
+   padding on desktop layout; full width on mobile/tablet stacks. */
+@media (min-width:1024px){
+  .bs-faq-full{max-width:931px !important;width:100% !important;margin-left:auto !important;margin-right:auto !important}
+}
+
+/* FAQ cap fix (Kim 2026-12-14): previous 931px cap still wider than the
+   1024px article column (748px). Cap by viewport: column is fluid <1180. */
+@media (min-width:1024px) and (max-width:1279px){
+  .bs-faq-full{max-width:748px !important}
+}
+
+/* Related guides = content width too (Kim 2026-12-14 "тоже"): was 1280px full-row
+   bleeding into TOC column (1064px @1440 vs article 931px). Cap like FAQ:
+   748px @1024-1279, 931px >=1280, full width below. */
+@media (min-width:1024px){
+  .bs-related-full{max-width:931px !important;width:100% !important;margin-left:auto !important;margin-right:auto !important}
+}
+@media (min-width:1024px) and (max-width:1279px){
+  .bs-related-full{max-width:748px !important}
+}
+
+/* Search guides NOT fixed (Kim 2026-12-14): search box must scroll away with
+   the page — never sticky/fixed, no overlay. */
+.infohub-search-box,.infohub-search{position:static !important;top:auto !important;z-index:auto !important}
+
+/* Header alignment (Kim 2026-12-14 screenshot): dark band spans full width, but
+   logo row lived in a 961px box starting at x=240 while the orange menu band
+   used a 1180px box starting at x=130 — logo/slogan/socials sat left with a big
+   empty gap at right and items at the band's left edge. One centered 1180
+   column for both rows; logo row items tighten to the edges. */
+@media (min-width:769px){
+  header .wrap{max-width:1180px !important;width:100% !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box}
+  header .linkblock{margin-left:0 !important}
+  header .slogan{margin-left:12px !important}
+  header .tooltips{margin-right:0 !important}
+}
+
+/* Mobile header stack fix (Kim 2026-12-14 "On this page брок сехал"): on phones
+   the logo row (269% float) overlapped the slogan line. Stack cleanly:
+   logo centered, slogan below centered, socials row below that. */
+@media (max-width:768px){
+  header .wrap{display:flex !important;flex-direction:column !important;align-items:center !important}
+  header .linkblock{float:none !important;margin:8px 0 2px !important;font-size:30px !important;text-align:center !important;width:100% !important}
+  header .slogan{float:none !important;border-left:none !important;margin:2px 0 4px !important;padding:0 12px !important;text-align:center !important;width:100% !important;box-sizing:border-box}
+  header .tooltips{float:none !important;margin:4px auto 8px !important;justify-content:center !important}
+}
+
+/* Mobile: ONE menu only (Kim 2026-12-15 "тут два меню на мобильном, надо
+   оставить только мобильное"): the pill band shown under the header on <=768px
+   duplicated the burger+drawer. Hide the band on phones; burger+drawer is the
+   only mobile menu. Desktop band unchanged (>=769px rules above). */
+@media (max-width:768px){
+  header nav, .nav-shadow nav{display:none !important}
+}
+
+/* Compact mobile header (Kim 2026-12-15 screenshot): header stacked 5 rows
+   (logo, bot link, socials, centered burger alone, languages) = 263px tall,
+   airy and overloaded. Put the burger into the socials row (right end),
+   tighten vertical gaps. Desktop untouched. */
+@media (max-width:768px){
+  header .header-inner{padding:8px 10px 4px !important;gap:2px !important}
+  header .logo{font-size:26px !important}
+  header .header-phone{margin-top:2px !important}
+  header .social-icons{display:flex !important;align-items:center !important;justify-content:center !important;gap:6px !important;margin-top:4px !important}
+  header .header-inner{flex-direction:row !important;flex-wrap:wrap !important;justify-content:center !important;align-items:center !important}
+  header .logo{flex:1 0 100% !important;text-align:center !important}
+  header .header-right{flex:1 0 100% !important;display:flex !important;flex-direction:column !important;align-items:center !important}
+  header:has(.header-inner) .menu-toggle{display:flex !important;align-items:center !important;justify-content:center !important;width:44px !important;height:44px !important;margin:2px 0 0 6px !important;flex:0 0 auto !important;order:5 !important}
+  header .social-icons{order:4 !important}
+  header .lang-switch{margin-top:2px !important;padding-bottom:8px !important}
+
+  /* v2: burger is a direct child of .container (block), after .header-inner.
+     Make .container a wrapping flex row: header-inner full width first line,
+     then burger + lang-switch share the next line. */
+  header .container{display:flex !important;flex-wrap:wrap !important;align-items:center !important;justify-content:center !important}
+  header .header-inner{flex:1 1 100% !important}
+  header:has(.header-inner) .menu-toggle{order:2 !important;margin:2px 8px 6px 0 !important}
+  header .lang-switch{order:3 !important;flex:0 1 auto !important;margin-top:0 !important;padding-bottom:6px !important}
+  header nav{order:4 !important;flex:1 1 100% !important}
+  /* lang-switch is a direct child of header, not .container: flex the header itself */
+  header{display:flex !important;flex-wrap:wrap !important;align-items:center !important;justify-content:center !important}
+  header>.container{flex:1 1 100% !important}
+  header>.lang-switch{order:20 !important;flex:0 1 auto !important;width:auto !important}
+  header .menu-toggle{order:19 !important}
+
+  /* v4: burger lives inside .container, langs are header child. Grid areas on
+     header: container full row; burger+langs cannot share a row across
+     parents, so pull langs up beside burger via negative margin on the row. */
+  header{display:grid !important;grid-template-columns:1fr auto !important;align-items:center !important}
+  header>.container{grid-column:1 / -1 !important}
+  header .menu-toggle{justify-self:end !important}
+  header>.lang-switch{grid-column:1 / -1 !important;justify-self:center !important;width:auto !important;margin-top:-6px !important}
+}
