@@ -658,4 +658,13 @@ header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !import
   header:has(.header-inner) .menu-toggle{display:flex !important;align-items:center !important;justify-content:center !important;width:44px !important;height:44px !important;margin:2px 0 0 6px !important;flex:0 0 auto !important;order:5 !important}
   header .social-icons{order:4 !important}
   header .lang-switch{margin-top:2px !important;padding-bottom:8px !important}
+
+  /* v2: burger is a direct child of .container (block), after .header-inner.
+     Make .container a wrapping flex row: header-inner full width first line,
+     then burger + lang-switch share the next line. */
+  header .container{display:flex !important;flex-wrap:wrap !important;align-items:center !important;justify-content:center !important}
+  header .header-inner{flex:1 1 100% !important}
+  header:has(.header-inner) .menu-toggle{order:2 !important;margin:2px 8px 6px 0 !important}
+  header .lang-switch{order:3 !important;flex:0 1 auto !important;margin-top:0 !important;padding-bottom:6px !important}
+  header nav{order:4 !important;flex:1 1 100% !important}
 }
