@@ -608,3 +608,7 @@ header ul.menu{width:fit-content !important;max-width:calc(100vw - 24px) !import
 @media (min-width:1024px) and (max-width:1279px){
   .bs-related-full{max-width:748px !important}
 }
+
+/* Search guides NOT fixed (Kim 2026-12-14): search box must scroll away with
+   the page — never sticky/fixed, no overlay. */
+.infohub-search-box,.infohub-search{position:static !important;top:auto !important;z-index:auto !important}
