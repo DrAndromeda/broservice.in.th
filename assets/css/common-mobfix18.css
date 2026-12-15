@@ -761,3 +761,30 @@ header:has(.header-inner) .menu-toggle{display:none !important}
      menu pills come from the base page rules as in commit 3ca19fb
      (menufix2). Only the transparent band-kill stays. */
 }
+
+/* DESKTOP BLOCK AUDIT 2026-12-15T15:27 — three width violations measured live
+   at 2560/1920/1440/1280/1024 (token faqcol2 baseline): */
+/* 1) .bs-table-restore is a bare direct child of <main> on 27 district/he
+   pages and stretched edge to edge (0..viewport) while the content column
+   is 960px. Confine it to the same 960px centred box as .container
+   (border-box: max-width 960 includes its existing 15px padding). */
+@media (min-width:769px){
+  main > .bs-table-restore{max-width:960px !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box !important;width:100% !important}
+}
+/* 2) Info pages: .bs-related-full ran 30px wider than the article and
+   15-21px further left on every desktop width (35px at 1024). Pin the
+   wrapper to the article column: same left offset as the article
+   (20px inside the layout) and width capped to the column track. */
+@media (min-width:1001px){
+  .bs-related-full{margin-left:20px !important;max-width:803px !important;box-sizing:border-box !important}
+}
+@media (min-width:1001px) and (max-width:1300px){
+  .bs-related-full{max-width:none !important;width:auto !important}
+}
+/* 3) HE homepage hero cards: <p class="color-1 p2"> carried the legacy
+   generic-main-p rule (old theme: centered 266px block from another
+   template family). Uncap these card paragraphs so they fill their card
+   like the sibling plain <p> (~280px), keep centered text from .color-1. */
+@media (min-width:769px){
+  main p.color-1.p2{max-width:none !important}
+}
