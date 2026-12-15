@@ -91,6 +91,21 @@ nav a, .menu a { display: inline-block; padding-block: 5px; min-height: 24px; bo
    localized homepages put the h2 outside .faq-section entirely. Center
    headings inside FAQ blocks and h2 directly preceding a .faq-section. */
 .faq-section h2,.faq-section h3{text-align:center !important}
+/* FAQ must never be wider than the content column (Kim 2026-12-15
+   "FAQ шире чем контент"). District FAQ blocks are bare direct children
+   of <main> with no container, so they stretched edge to edge; the
+   .faq-section padding (content-box) also pushed sections past the
+   viewport on mobile. Confine district FAQ to the same 960px box as
+   .container/.bs-blocks-wrap, make every FAQ section border-box and
+   cap it to the viewport, and pin the info-page wrapper exactly to
+   the article column (was 972px box / 942px section vs 931px article
+   on wide screens). */
+.bs-district-faq{max-width:960px !important;width:auto !important;margin-left:auto !important;margin-right:auto !important;padding-left:15px !important;padding-right:15px !important;box-sizing:border-box !important}
+.faq-section{box-sizing:border-box !important;max-width:min(100%,var(--bs-content-width)) !important}
+@media (min-width:1024px){
+  .bs-faq-full{max-width:none !important;width:auto !important;margin-left:0 !important;margin-right:0 !important}
+  .bs-faq-full .faq-section{max-width:none !important;width:100% !important}
+}
 .bs-district-faq h2{text-align:center !important}
 h2:has(+ .faq-section),h3:has(+ .faq-section){text-align:center !important}
 .faq-section { background: #fff8f1; border: 1px solid #f3e2cf; border-radius: 18px; padding: 22px 18px 14px; margin: 34px 0 8px; box-shadow: 0 2px 10px rgba(28,25,23,.05); }
