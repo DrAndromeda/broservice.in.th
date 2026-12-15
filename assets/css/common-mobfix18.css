@@ -1148,3 +1148,29 @@ header:has(.header-inner) .menu-toggle{display:none !important}
   header .wrap nav > ul.menu{display:none !important}
   header .wrap nav .menu-toggle{flex:0 0 44px !important;margin:0 4px 0 auto !important}
 }
+
+/* BAND GAP — desktop menu text touched the yellow band edges
+   (Kim 2026-12-15 23:47 screenshot /ru/ 1280px: measured live
+   gapLeft=gapRight=2px; ul padding was 8px 2px and the first/last
+   pills filled the band edge-to-edge). Desktop only (>=769px):
+   give the painted band hosts horizontal breathing room so the
+   first/last point text never sits against the gradient edge.
+   - .nav-shadow family (home/info): band div is the painted host.
+   - header-inner family: nav + ul.menu are painted hosts.
+   Keep pill size/weight and the narrow 769-1100 squeeze rules as-is;
+   this block only adds inset so text cannot touch the edges. */
+@media (min-width:1101px){
+  header .nav-shadow > div{padding-left:14px !important;padding-right:14px !important;box-sizing:border-box !important}
+  header .nav-shadow > div > nav{padding-left:2px !important;padding-right:2px !important;box-sizing:border-box !important}
+  header .nav-shadow > div > nav > ul{padding-left:6px !important;padding-right:6px !important;box-sizing:border-box !important}
+  header:has(.header-inner) nav{padding-left:14px !important;padding-right:14px !important;box-sizing:border-box !important}
+  header:has(.header-inner) ul.menu{padding-left:6px !important;padding-right:6px !important;box-sizing:border-box !important}
+  header .container > nav{padding-left:14px !important;padding-right:14px !important;box-sizing:border-box !important}
+  header .container > nav > ul.menu{padding-left:6px !important;padding-right:6px !important;box-sizing:border-box !important}
+}
+@media (min-width:769px) and (max-width:1100px){
+  header .nav-shadow > div{padding-left:8px !important;padding-right:8px !important;box-sizing:border-box !important}
+  header .nav-shadow > div > nav > ul{padding-left:4px !important;padding-right:4px !important;box-sizing:border-box !important}
+  header:has(.header-inner) nav, header .container > nav{padding-left:8px !important;padding-right:8px !important;box-sizing:border-box !important}
+  header:has(.header-inner) ul.menu, header .container > nav > ul.menu{padding-left:4px !important;padding-right:4px !important;box-sizing:border-box !important}
+}
