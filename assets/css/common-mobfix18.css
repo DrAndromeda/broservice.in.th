@@ -854,3 +854,16 @@ header:has(.header-inner) .menu-toggle{display:none !important}
      wrapper too, or the img rule above has nothing to stretch into. */
   .bs-infographic{max-width:none !important}
 }
+
+/* NO ACTIVE HIGHLIGHT (Kim 2026-12-15 'давай активный пункт меню без
+   выделения'): the mobile drawer (max-width:768px) paints the current
+   item (li.active) as a lighter pill with orange text while neighbours
+   stay dark/white — remove that highlight so the active item looks
+   exactly like every other item. Desktop (>=769px) already flat
+   (verified live: transparent bg, same colour/weight, radius 0) and
+   stays untouched; drawer base look (dark items, all pills) unchanged. */
+@media (max-width:768px){
+  .mobile-drawer ul li.active{background:transparent !important;background-image:none !important}
+  .mobile-drawer ul li a{color:#fff !important}
+  .mobile-drawer ul li.active a{background-color:rgba(255,255,255,.06) !important;background-image:none !important;color:#fff !important}
+}
