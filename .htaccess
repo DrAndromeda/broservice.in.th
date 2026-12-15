@@ -1,6 +1,8 @@
 # BroService.htaccess
 Options +FollowSymLinks
 RewriteEngine On
+# Housing v1/v2 -> canonical (Kim 2026-12-15)
+RewriteRule ^info/housing-rental-v[12]/?$ /info/housing-rental/ [R=301,L]
 
 # === BROservice: canonicalize index.html -> clean URL (303) ===
 # Any URL ending in /index.html (or /index.htm) 303-redirects to the same path

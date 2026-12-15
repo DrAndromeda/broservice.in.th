@@ -650,18 +650,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/gaming-zone/"/>
   </url>
   <url>
-    <loc>https://broservice.in.th/info/housing-rental-v1/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://broservice.in.th/info/housing-rental-v2/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://broservice.in.th/info/housing-rental/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
