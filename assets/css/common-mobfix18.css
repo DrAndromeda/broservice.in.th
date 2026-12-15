@@ -564,6 +564,16 @@ header:has(.header-inner) .menu-toggle{display:none !important}
   .bs-related-full{max-width:748px !important}
 }
 
+/* FAQ/Related back into the article column (Kim 2026-12-15: FAQ block stood
+   crooked on desktop). The 14.12 full-row sibling treatment (931px capped,
+   centered) made them ~190px wider than and shifted right of the article
+   column, bleeding under the TOC column. Return both to grid column 1 so
+   their edges align with the article text exactly. Mobile/tablet unchanged. */
+@media (min-width:1024px){
+  .bs-faq-full,.bs-related-full{grid-column:1 !important;grid-row:auto !important;justify-self:stretch !important;max-width:none !important;width:auto !important;margin-left:0 !important;margin-right:0 !important}
+  .faq-section{box-sizing:border-box !important}
+}
+
 /* Search guides NOT fixed (Kim 2026-12-14): search box must scroll away with
    the page — never sticky/fixed, no overlay. */
 .infohub-search-box,.infohub-search{position:static !important;top:auto !important;z-index:auto !important}
