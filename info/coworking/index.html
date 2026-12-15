@@ -8,7 +8,7 @@
 <meta name="robots" content="index,follow">
 <link rel="icon" href="../../assets/images/favicon.ico">
 
-<link rel="stylesheet" href="../../assets/css/common-mobfix18.css?v=20261215band9"><link rel="stylesheet" href="../../assets/css/bs-agency4.css?v=20261213nosticky"><link rel="stylesheet" href="../../assets/css/bs-420-features.css?v=20261214cta"><link rel="stylesheet" href="../../assets/css/bs-container-fix.css"><link rel="stylesheet" href="../../assets/css/bs-mainbg.css"><link rel="stylesheet" href="../../assets/css/bs-typography-polish.css"><link rel="stylesheet" href="../../bs-advanced.css?v=20261213brand3">
+<link rel="stylesheet" href="../../assets/css/common-mobfix18.css?v=20261215band12"><link rel="stylesheet" href="../../assets/css/bs-agency4.css?v=20261213nosticky"><link rel="stylesheet" href="../../assets/css/bs-420-features.css?v=20261214cta"><link rel="stylesheet" href="../../assets/css/bs-container-fix.css"><link rel="stylesheet" href="../../assets/css/bs-mainbg.css"><link rel="stylesheet" href="../../assets/css/bs-typography-polish.css"><link rel="stylesheet" href="../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/info/coworking/">
 <meta property="og:title" content="Coworking Spaces &amp; Remote Work on Koh Phangan 2027 — BroService">
 <meta property="og:description" content="Coworking spaces, café offices and reliable Wi-Fi on Koh Phangan for remote workers: day passes, monthly desks, power, calls and island balance.">
@@ -51,6 +51,25 @@
 <li class="active"><a href="../../">Info Hub</a></li>
 <li><a href="../../contacts/">Contacts</a></li>
 </ul>
+<button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-close"><button id="drawerClose" aria-label="Close menu">×</button></div>
+        <ul>
+<li class="active"><a href="../../" title="🏠 Services">🏠 Services</a></li>
+<li><a href="../../info/" title="📖 Info">📖 Info</a></li>
+<li><a href="../../water-delivery-koh-phangan/" title="🚰 Water">🚰 Water</a></li>
+<li><a href="../../bike-service-koh-phangan/" title="🛵 Bike">🛵 Bike</a></li>
+<li><a href="../../cleaning-koh-phangan/" title="🧹 Cleaning">🧹 Cleaning</a></li>
+<li><a href="../../ac-service-koh-phangan/" title="❄️ AC">❄️ AC</a></li>
+<li><a href="../../plumber-koh-phangan/" title="🔧 Plumber">🔧 Plumber</a></li>
+<li><a href="../../electrician-koh-phangan/" title="⚡ Electric">⚡ Electric</a></li>
+<li><a href="../../handyman-koh-phangan/" title="🔨 Handyman">🔨 Handyman</a></li>
+<li><a href="../../contacts/" title="✉️ Contacts">✉️ Contacts</a></li>
+</ul>
+        <div class="drawer-lang"><a href="../../" class="active">EN</a><a href="../../ru/">RU</a><a href="../../th/">TH</a><a href="../../he/">HE</a></div>
+    </div>
+
 </nav>
 </div>
 </div>
@@ -382,5 +401,20 @@ main#content a:hover, article a:hover{color:#9a3412}
 </footer>
 <script src="../../bs-advanced.js?v=20261214floatkill5" defer></script>
 <script src="../../assets/js/bs-checklist.js"></script>
+<script>
+(function(){
+  var btn = document.getElementById('menuToggle');
+  var drawer = document.getElementById('mobileDrawer');
+  var overlay = document.getElementById('drawerOverlay');
+  var closeBtn = document.getElementById('drawerClose');
+  if (!btn || !drawer || !overlay) return;
+  function openDrawer(){ drawer.classList.add('open'); overlay.classList.add('open'); }
+  function closeDrawer(){ drawer.classList.remove('open'); overlay.classList.remove('open'); }
+  btn.addEventListener('click', openDrawer);
+  overlay.addEventListener('click', closeDrawer);
+  if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+  drawer.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeDrawer); });
+})();
+</script>
 </body>
 </html>

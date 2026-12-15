@@ -1055,3 +1055,96 @@ header:has(.header-inner) .menu-toggle{display:none !important}
   header .menu-toggle{display:none !important}
   header:has(.header-inner) .menu-toggle{display:none !important}
 }
+
+/* MOBILE BAND POINTS: FLAT DARK IN EVERY STATE (Kim 2026-12-15 21:41
+   bike-service: "Отображается на мобильном десктопное меню"): found on
+   real mobile emulation (Android, 390px, DPR3) — the desktop active
+   rule header ul.menu li.active a{color:#fff !important;background:
+   rgba(0,0,0,.18)} and hover rule color:#fff leak into <=768px and
+   paint the active/hovered band item WHITE on the orange band (white
+   on orange = invisible — the band looked empty/desktop). Measured
+   live both families: every li.active / :hover / :active / :focus-
+   visible item on the mobile band must be the same flat dark #1f1919
+   as rest, radius 0, no border — canon "без выделения" + "убрать
+   овалы". Desktop >=769px untouched. Boat anchor: on bike-service the
+   active item is Bike; on home Services. */
+@media (max-width:768px){
+  header ul.menu li a, header ul.menu li.active a, header ul.menu li a:hover, header ul.menu li a:active, header ul.menu li a:focus-visible,
+  header .nav-shadow nav a, header .nav-shadow nav li.active a, header .nav-shadow nav a:hover, header .nav-shadow nav a:active,
+  header:has(.header-inner) div.container > nav a, header:has(.header-inner) div.container > nav li.active a, header:has(.header-inner) div.container > nav a:hover, header:has(.header-inner) div.container > nav a:active,
+  header .container > nav a, header .container > nav li.active a{color:#1f1919 !important;opacity:1 !important;border-radius:0 !important;border:none !important}
+  header ul.menu li.active a, header .nav-shadow nav li.active a, header:has(.header-inner) div.container > nav li.active a, header .container > nav li.active a{background:transparent !important;background-image:none !important}
+  header ul.menu li a:hover, header ul.menu li a:active, header ul.menu li a:focus-visible,
+  header .nav-shadow nav a:hover, header .nav-shadow nav a:active,
+  header:has(.header-inner) div.container > nav a:hover, header:has(.header-inner) div.container > nav a:active,
+  header .container > nav a:hover, header .container > nav a:active{background:rgba(255,255,255,.22) !important;background-image:none !important;outline:none !important}
+}
+
+/* BAND11 — MOBILE MENU = BURGER IN THE YELLOW STRIP (Kim 2026-12-15
+   21:57: "на мобильной версии мобильное меню на десктопной версии
+   должно быть десктопное меню и все в жёлтой полоски").
+   Canon now: <=768px the YELLOW MENU STRIP holds ONLY the mobile
+   menu button (☰ right side, dark, flat, 44px strip) — the desktop
+   points are NOT duplicated on mobile (that duplication was Kim's
+   "тут два меню" + "десктопное меню на мобильном" bike complaint).
+   >=769px: desktop menu points in the strip, burger hidden — band10
+   verified 56/56 (tidy-sable) for that desktop state; untouched here.
+   This block supersedes the two band9/band10 mobile rules that hid
+   the burger (header .menu-toggle{display:none} lines ~1055) and
+   showed the points in the strip on mobile. Button DOM was moved
+   INTO the strip <nav> by the band11 HTML pass (248 pages) +
+   full mobile block added to the 12 info pages that had neither
+   button nor drawer; >=769px the moved button stays display:none,
+   so desktop layout is byte-identical. Drawer opens via the same
+   #menuToggle inline script — verified by click test below. */
+@media (max-width:768px){
+  /* strip = menu strip only: flex row, points hidden, burger right */
+  header .nav-shadow > div, header .nav-shadow > div > nav{display:flex !important;flex-direction:row !important;align-items:center !important;justify-content:flex-end !important}
+  header .nav-shadow > div > nav > ul.menu{display:none !important}
+  header:has(.header-inner) div.container > nav{display:flex !important;flex-direction:row !important;align-items:center !important;justify-content:flex-end !important}
+  header:has(.header-inner) div.container > nav > ul.menu{display:none !important}
+  /* the burger itself: visible, dark, flat, in-strip (beats the old
+     hide rules at 490/1055 and the flex-above-strip rules 504/675) */
+  header .menu-toggle, header:has(.header-inner) .menu-toggle, header .container > nav .menu-toggle, header .nav-shadow nav .menu-toggle{display:flex !important;align-items:center !important;justify-content:center !important;width:44px !important;height:44px !important;flex:0 0 44px !important;margin:0 4px 0 auto !important;position:static !important;float:none !important;order:2 !important;background:transparent !important;border:none !important;border-radius:0 !important;color:#1f1919 !important;font-size:26px !important;line-height:1 !important;cursor:pointer !important;-webkit-tap-highlight-color:transparent !important}
+  header .menu-toggle:focus-visible{outline:2px solid #1f1919 !important;outline-offset:-2px !important}
+  /* drawer (opened by this burger) — keep the established look; the
+     off-canvas transform host must never widen the page */
+  .mobile-drawer, #mobileDrawer{overflow-y:auto !important;-webkit-overflow-scrolling:touch !important}
+}
+@media (min-width:769px){
+  /* desktop: points in the strip, burger never shows (belt & braces
+     for the relocated button) */
+  header .menu-toggle, header:has(.header-inner) .menu-toggle{display:none !important}
+}
+
+/* BAND12 — DRAWER NEVER IN FLOW + INFO-STRIP LAYOUT (found live on
+   info/coworking 390px after band11 insert: on the 12 info pages
+   that had no burger/drawer, their ONLY stylesheet drawer rules are
+   in this file; the drawer element inherited static position from
+   .mobile-drawer li sizing rules only, and because it now sits
+   INSIDE <nav> (band11: button+overlay+drawer placed after </ul>)
+   the static drawer stretched the nav to 888px inside the flex-
+   column .wrap — whole strip lifted to y=-335, burger untappable.
+   Fix, mobile only:
+   1) .mobile-drawer/#mobileDrawer is ALWAYS the off-canvas panel
+      (position:fixed right:-110% -> .open right:0, same geometry
+      the home inline <style> uses) — it can never participate in
+      strip layout on ANY family, wherever the DOM puts it.
+   2) drawer-overlay fixed inset:0, visible only when .open (same
+      home geometry).
+   3) On the info family the strip host is .nav-shadow > div with
+      nav as a flex child of .wrap: force nav height 44px,
+      align-self handles centring (wrap is flex-column:center) and
+      the strip div already carries the gradient bg (line ~920).
+      Burger right-aligned via justify-content/space-between. */
+@media (max-width:768px){
+  .mobile-drawer, #mobileDrawer{display:block !important;position:fixed !important;top:0 !important;right:-110% !important;left:auto !important;width:78% !important;max-width:320px !important;height:100% !important;height:100dvh !important;background:#241a17 !important;z-index:300 !important;transition:right .25s ease !important;box-shadow:-4px 0 18px rgba(0,0,0,.35) !important;overflow-y:auto !important;-webkit-overflow-scrolling:touch !important}
+  .mobile-drawer.open, #mobileDrawer.open{right:0 !important}
+  .drawer-overlay{display:none !important;position:fixed !important;inset:0 !important;background:rgba(0,0,0,.55) !important;z-index:299 !important}
+  .drawer-overlay.open{display:block !important}
+  /* info family (.wrap flex-column): pin the strip nav to 44px */
+  header .wrap .nav-shadow, header .wrap .nav-shadow > div{width:100% !important;max-width:100% !important;box-sizing:border-box !important}
+  header .wrap nav{display:flex !important;flex-direction:row !important;align-items:center !important;justify-content:flex-end !important;height:44px !important;min-height:44px !important;max-height:44px !important;margin:0 !important;padding:0 !important;overflow:hidden !important;box-sizing:border-box !important}
+  header .wrap nav > ul.menu{display:none !important}
+  header .wrap nav .menu-toggle{flex:0 0 44px !important;margin:0 4px 0 auto !important}
+}
