@@ -964,3 +964,12 @@ header:has(.header-inner) .menu-toggle{display:none !important}
   header:has(.header-inner) .menu-toggle{margin-top:0 !important}
   header .menu-toggle{margin-top:0 !important}
 }
+
+/* MOBILE MENU DEDUP final (Kim 2026-12-15 "меню налезло на соц кнопки"):
+   burger was pulled -50px/-52px into the socials row and overlapped the
+   rightmost icon on <=360px screens; on home-family the whole nav-shadow
+   rode up 50px over the tooltips. Reset keeps burger in its own row. */
+@media (max-width:768px){
+  header:has(.header-inner) .menu-toggle{margin-top:0 !important}
+  header .menu-toggle{margin-top:0 !important}
+}
