@@ -887,19 +887,37 @@ header:has(.header-inner) .menu-toggle{display:none !important}
   main > .content-extension{max-width:960px !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box !important;width:100% !important}
 }
 
-/* MOBILE YELLOW STRIP (Kim 2026-12-15: 'Жёлтую полоску надо вернуть
-   и на мобильном и на десктопном'): desktop band already painted yellow
-   #f5a623->#e88800 above. On mobile the nav is display:none (single-menu
-   rule, burger+drawer), so paint the same yellow gradient as a visible
-   decorative band shell on both header families: home/info
-   .nav-shadow > div and service header .container > nav. The nav list
-   itself stays hidden, so burger+drawer remains the only tappable
-   menu. 44px high (a real strip, not an 8px hairline), rounded 7px,
-   shadow like desktop. Drawer untouched, no active highlight anywhere. */
+/* MOBILE YELLOW STRIP WITH MENU POINTS (Kim 2026-12-15: 'Жёлтую
+   полоску надо вернуть и на мобильном и на десктопном', then
+   clarified: 'Жёлтой полоски должно быть три точки пункта меню, эта
+   полоска выделяет меню' — the menu points sit DIRECTLY on the
+   yellow strip; the strip itself is what highlights the menu):
+   desktop band is the yellow gradient with flat dark points on it.
+   Mobile mirrors that: the same gradient band with the nav points
+   on it as one horizontally scrollable row (979px of points inside
+   a 390px viewport scroll within the band only — page overflow
+   stays 0). Points are flat dark #1f1919 text, radius 0, no ovals,
+   no active highlight (same look in every state, like desktop).
+   Both header families: home/info .nav-shadow (nav beside the
+   burger button) and service header .container > nav. The burger
+   + drawer stay as-is for the full menu; drawer has no active
+   highlight (rule above). */
 @media (max-width:768px){
-  .nav-shadow > div{display:block !important;height:44px !important;min-height:44px !important;margin:6px 10px 2px !important;background-image:linear-gradient(180deg,#f5a623,#e88800) !important;background-color:#f5a623 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
+  .nav-shadow > div{display:flex !important;align-items:center !important;height:44px !important;min-height:44px !important;margin:6px 10px 2px !important;background-image:linear-gradient(180deg,#f5a623,#e88800) !important;background-color:#f5a623 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
+  .nav-shadow nav{display:block !important;flex:1 1 auto !important;min-width:0 !important}
+  .nav-shadow nav ul{display:flex !important;flex-wrap:nowrap !important;overflow-x:auto !important;gap:2px !important;padding:0 6px !important;height:44px !important;align-items:center !important;scrollbar-width:none !important;margin:0 !important;list-style:none !important}
+  .nav-shadow nav ul::-webkit-scrollbar{display:none !important}
+  .nav-shadow nav li{flex:0 0 auto !important;background:transparent !important;background-image:none !important}
+  .nav-shadow nav a{display:inline-flex !important;align-items:center !important;height:34px !important;padding:0 9px !important;color:#1f1919 !important;font-weight:700 !important;font-size:13px !important;white-space:nowrap !important;border-radius:0 !important;background:transparent !important;background-image:none !important;text-decoration:none !important}
+  .nav-shadow nav a:hover,.nav-shadow nav a:active{background:rgba(255,255,255,.22) !important;background-image:none !important;color:#1f1919 !important}
+  .nav-shadow nav li.active a{background:transparent !important;background-image:none !important;color:#1f1919 !important}
   header .container > nav{display:block !important;height:44px !important;min-height:44px !important;flex:1 1 100% !important;order:4 !important;margin:0 0 8px !important;background-image:linear-gradient(180deg,#f5a623,#e88800) !important;background-color:#f5a623 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
-  header .container > nav ul{display:none !important}
+  header .container > nav ul{display:flex !important;flex-wrap:nowrap !important;overflow-x:auto !important;gap:2px !important;padding:0 6px !important;height:44px !important;align-items:center !important;scrollbar-width:none !important;margin:0 !important;list-style:none !important}
+  header .container > nav ul::-webkit-scrollbar{display:none !important}
+  header .container > nav li{flex:0 0 auto !important;background:transparent !important;background-image:none !important}
+  header .container > nav a{display:inline-flex !important;align-items:center !important;height:34px !important;padding:0 9px !important;color:#1f1919 !important;font-weight:700 !important;font-size:13px !important;white-space:nowrap !important;border-radius:0 !important;background:transparent !important;background-image:none !important;text-decoration:none !important}
+  header .container > nav a:hover,header .container > nav a:active{background:rgba(255,255,255,.22) !important;background-image:none !important;color:#1f1919 !important}
+  header .container > nav li.active a{background:transparent !important;background-image:none !important;color:#1f1919 !important}
   header .container{border-bottom:none !important}
 }
 
