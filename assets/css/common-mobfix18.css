@@ -788,3 +788,21 @@ header:has(.header-inner) .menu-toggle{display:none !important}
 @media (min-width:769px){
   main p.color-1.p2{max-width:none !important}
 }
+
+/* PHOTOS = CONTENT WIDTH (Kim 2026-12-15): measured live at
+   2560/1920/1440/1280/1024 — every large standalone photo was hard-capped
+   at 800px (width=800/max-width:800px) while the content column is 930px
+   (.container inner) / 931px (info article). Vision confirmed on district
+   loc photo, water infographic and info hero: centered with empty margins.
+   Stretch only the large standalone photos to their parent column:
+   container direct-child imgs (23 loc/heroes), info .iv2-hero-img and
+   .bs-infographic. Cards/galleries/floats untouched (already fit cards). */
+@media (min-width:769px){
+  main .container > img,
+  .iv2-hero img,
+  .bs-infographic img{width:100% !important;max-width:none !important;height:auto !important}
+  /* The infographic figure itself is capped at 800px by bs-agency4.css
+     (.bs-infographic{max-width:800px;margin:28px auto}) — uncap the
+     wrapper too, or the img rule above has nothing to stretch into. */
+  .bs-infographic{max-width:none !important}
+}
