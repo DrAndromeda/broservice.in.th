@@ -886,4 +886,3 @@ header:has(.header-inner) .menu-toggle{display:none !important}
 @media (min-width:769px){
   main > .content-extension{max-width:960px !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box !important;width:100% !important}
 }
-
