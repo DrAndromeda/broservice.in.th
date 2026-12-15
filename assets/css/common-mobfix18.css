@@ -753,13 +753,28 @@ header:has(.header-inner) .menu-toggle{display:none !important}
   header div:has(> nav){background-image:none !important;background-color:transparent !important}
 }
 
-/* Actual band source: per-page inline <style> paints .nav-shadow > div with
-   the orange gradient (both template families). Override it directly. */
+/* BAND RESTORED (Kim 2026-12-15: 'надо вернуть полоску меню и убрать
+   овалы'): earlier the same rules killed the orange strip and pills sat
+   on the dark header. Per Kim, revert to the stable view (commit 3ca19fb,
+   verified by eye on a local copy): the per-page inline gradient
+   .nav-shadow > div {linear-gradient(180deg,#e57c00,#c47000)} stands,
+   and the menu items are FLAT (no pill background/border/radius) lying
+   directly on the orange band. The kills below are removed; the item
+   shape is pinned here so other sheets cannot reintroduce ovals.
+   NOTE (verified live 2026-12-15): the 14.12-era kill
+   header div:has(> nav){background-image:none !important} ALSO matches
+   the strip div itself (it directly contains <nav>; matches() === true
+   measured live, band computed 'none'), so the strip gradient is
+   re-asserted with !important below. The nav-fill kills stay for other
+   wrapper divs. */
 @media (min-width:769px){
-  .nav-shadow > div{background-image:none !important;background-color:transparent !important;box-shadow:none !important}
-  /* Last stable (Kim 2026-12-15): pillsback experimental block removed;
-     menu pills come from the base page rules as in commit 3ca19fb
-     (menufix2). Only the transparent band-kill stays. */
+  .nav-shadow > div{background-image:linear-gradient(180deg,#e57c00,#c47000) !important;background-color:#e57c00 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
+  header ul.menu li a{background:transparent !important;background-image:none !important;border:0 !important;border-radius:0 !important;box-shadow:none !important}
+  header ul.menu li.active{background:transparent !important;background-image:none !important;border:0 !important}
+  header ul.menu li.active a{background:transparent !important;background-image:none !important;border:0 !important;border-radius:0 !important;color:#e88800 !important}
+  header ul.menu li a:hover{background:transparent !important;background-image:none !important;color:#fff !important}
+  /* Earlier than this sheet, an 14.12 active-pill rule painted the active
+     item; keep it flat like its neighbours. */
 }
 
 /* DESKTOP BLOCK AUDIT 2026-12-15T15:27 — three width violations measured live
