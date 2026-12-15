@@ -730,8 +730,12 @@ header:has(.header-inner) .menu-toggle{display:none !important}
 @media (min-width:769px){
   header ul.menu li.active{background:transparent !important}
   header ul.menu li.active a{background:rgba(232,136,0,.10) !important;border-color:rgba(232,136,0,.28) !important;color:#7c2d12 !important}
-  header ul.menu li.active a:hover{background:#e88800 !important;color:#fff !important}
-  header ul.menu li.active a:active{background:#c2410c !important;color:#fff !important}
+  /* Kim 2026-12-15: desktop hover/:active on the ACTIVE item must look
+     exactly like its neighbours (white 22% wash, dark text). The old
+     orange-solid hover here painted the active item white-on-orange
+     while neighbours stayed flat dark — removed; equality is asserted
+     in the final yellow-band block below. */
+  header ul.menu li.active a:active{background:rgba(255,255,255,.34) !important;background-image:none !important;color:#1f1919 !important}
 }
 
 /* Header-inner pages: the orange gradient band lives on the parent <nav>
@@ -805,7 +809,7 @@ header:has(.header-inner) .menu-toggle{display:none !important}
   header ul.menu li.active a{background:transparent !important;background-image:none !important;border:0 !important;border-radius:0 !important;color:#1f1919 !important}
   header ul.menu li a:hover{background:rgba(255,255,255,.22) !important;background-image:none !important;color:#1f1919 !important}
   header ul.menu li a:active{background:rgba(255,255,255,.34) !important;background-image:none !important;color:#1f1919 !important}
-  header ul.menu li.active a:hover{background:rgba(255,255,255,.22) !important}
+  header ul.menu li.active a:hover{background:rgba(255,255,255,.22) !important;background-image:none !important;color:#1f1919 !important}
   /* Earlier than this sheet, an 14.12 active-pill rule painted the active
      item; keep it flat like its neighbours. */
 }
