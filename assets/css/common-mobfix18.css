@@ -951,3 +951,16 @@ header:has(.header-inner) .menu-toggle{display:none !important}
   header ul.menu li a:active, header ul.menu li.active a:active{background:rgba(255,255,255,.34) !important;background-image:none !important;color:#1f1919 !important}
   header ul.menu li a:focus-visible, header ul.menu li.active a:focus-visible{background:rgba(255,255,255,.30) !important;background-image:none !important;color:#1f1919 !important;outline:2px solid #1f1919 !important;outline-offset:-2px !important}
 }
+
+/* MOBILE MENU DEDUP (Kim 2026-12-15 screenshot: "Тут смесь двух меню"):
+   on <=768px BOTH the horizontal strip (header nav ul.menu, clipped,
+   scrollWidth ~676 > clientWidth 314) and the burger+drawer were visible.
+   Measured live: drawer opens from #menuToggle on all templates
+   (home/service/article/contacts/flower/housing/visa, EN/RU/TH/HE).
+   Hide ONLY the horizontal strip on mobile; burger+drawer stay.
+   Desktop >=769px strip unchanged (orange band, flat items). */
+@media (max-width:768px){
+  header:has(.header-inner) nav, header nav, header .nav-shadow nav, header .container > nav{display:none !important}
+  header:has(.header-inner) .menu-toggle{margin-top:0 !important}
+  header .menu-toggle{margin-top:0 !important}
+}
