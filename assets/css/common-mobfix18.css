@@ -735,4 +735,14 @@ header:has(.header-inner) .menu-toggle{display:none !important}
    the orange gradient (both template families). Override it directly. */
 @media (min-width:769px){
   .nav-shadow > div{background-image:none !important;background-color:transparent !important;box-shadow:none !important}
+  /* Yellow band back, ovals off (Kim 2026-12-15): restore the original
+     180deg #e57c00 -> #c47000 gradient strip on .nav-shadow > div and make
+     the menu links plain white text on it (no pills). Active item gets a
+     darker inset, hover a translucent white inset. Desktop >=769px only. */
+  .nav-shadow > div{background:linear-gradient(180deg,#e57c00,#c47000) !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
+  header ul.menu li a{background:transparent !important;background-image:none !important;border-color:transparent !important;border-radius:3px !important;color:#fff !important}
+  header ul.menu li a:hover{background:rgba(255,255,255,.22) !important;color:#fff !important}
+  header ul.menu li a:active{background:rgba(255,255,255,.34) !important;color:#fff !important}
+  header ul.menu li.active a{background:rgba(255,255,255,.28) !important;color:#fff !important}
+  header ul.menu li.active a:hover{background:rgba(255,255,255,.22) !important}
 }
