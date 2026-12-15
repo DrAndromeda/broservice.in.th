@@ -577,6 +577,10 @@ header:has(.header-inner) .menu-toggle{display:none !important}
 /* Search guides NOT fixed (Kim 2026-12-14): search box must scroll away with
    the page — never sticky/fixed, no overlay. */
 .infohub-search-box,.infohub-search{position:static !important;top:auto !important;z-index:auto !important}
+/* Search guides toolbar must not stick (Kim 2026-12-15): .infohub-tools is
+   sticky top:8px z:20 at 287px tall on desktop (335px on tablet) and eats a
+   third of the screen while scrolling. Make it scroll away like normal flow. */
+.infohub-tools{position:static !important;top:auto !important;z-index:auto !important}
 
 /* Header alignment (Kim 2026-12-14 screenshot): dark band spans full width, but
    logo row lived in a 961px box starting at x=240 while the orange menu band
