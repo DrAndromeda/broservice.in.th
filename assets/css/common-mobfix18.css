@@ -1013,10 +1013,45 @@ header:has(.header-inner) .menu-toggle{display:none !important}
   header:has(.header-inner) div.container > nav ul{display:flex !important;flex-wrap:nowrap !important;overflow-x:auto !important;justify-content:flex-start !important;gap:2px !important;padding:0 6px !important;height:44px !important;align-items:center !important;scrollbar-width:none !important;margin:0 !important;list-style:none !important}
   header:has(.header-inner) div.container > nav ul::-webkit-scrollbar{display:none !important}
   header:has(.header-inner) div.container > nav li{flex:0 0 auto !important;background:transparent !important;background-image:none !important}
-  header:has(.header-inner) div.container > nav a{display:inline-flex !important;align-items:center !important;height:34px !important;padding:0 9px !important;color:#1f1919 !important;font-weight:700 !important;font-size:13px !important;white-space:nowrap !important;border-radius:0 !important;background:transparent !important;background-image:none !important;text-decoration:none !important}
+  header:has(.header-inner) div.container > nav a{display:inline-flex !important;align-items:center !important;height:34px !important;padding:0 9px !important;color:#1f1919 !important;font-weight:700 !important;font-size:13px !important;white-space:nowrap !important;border-radius:0 !important;border:none !important;background:transparent !important;background-image:none !important;text-decoration:none !important}
   header:has(.header-inner) div.container > nav a:hover,header:has(.header-inner) div.container > nav a:active{background:rgba(255,255,255,.22) !important;background-image:none !important;color:#1f1919 !important}
   header:has(.header-inner) div.container > nav li.active a{background:transparent !important;background-image:none !important;color:#1f1919 !important}
 }
 
 /* MENUBAND SCROLL-START GUARD (Kim screenshot 2026-12-15 21:18: first menu items clipped left) */
 @media (max-width:768px){header:has(.header-inner) div.container > nav ul li{margin-left:0 !important;margin-right:0 !important}}
+/* MOBILE HOME BAND POINTS RESTORED (Kim 2026-12-15 21:30 screenshot: главная —
+   'убрать овалы и вернуть желтую полоску': the DEDUP rule ~line 969
+   (header .nav-shadow nav{display:none}) outranks a plain .nav-shadow nav
+   selector despite being earlier — specificity beats order. Measured live
+   2026-12-15: strip present, nav display:none, links only in drawer.
+   Canon: points sit directly on the yellow band as one scrollable flat row,
+   burger at right. Restore with HIGHER specificity (header .nav-shadow > div
+   nav + :not(:has(.header-inner)) guard so header-inner family untouched),
+   flex-start (centered overflow clips first items), flat dark links radius 0;
+   burger+drawer unchanged. Desktop untouched. */
+@media (max-width:768px){
+  header:not(:has(.header-inner)) .nav-shadow > div nav{display:block !important;flex:1 1 auto !important;min-width:0 !important;order:0 !important}
+  header:not(:has(.header-inner)) .nav-shadow > div nav ul{display:flex !important;flex-wrap:nowrap !important;overflow-x:auto !important;justify-content:flex-start !important;gap:2px !important;padding:0 6px !important;height:44px !important;align-items:center !important;scrollbar-width:none !important;margin:0 !important;list-style:none !important}
+  header:not(:has(.header-inner)) .nav-shadow > div nav ul::-webkit-scrollbar{display:none !important}
+  header:not(:has(.header-inner)) .nav-shadow > div nav li{flex:0 0 auto !important;margin-left:0 !important;margin-right:0 !important;background:transparent !important;background-image:none !important}
+  header:not(:has(.header-inner)) .nav-shadow > div nav a{display:inline-flex !important;align-items:center !important;height:34px !important;padding:0 9px !important;color:#1f1919 !important;font-weight:700 !important;font-size:13px !important;white-space:nowrap !important;border-radius:0 !important;border:none !important;background:transparent !important;background-image:none !important;text-decoration:none !important}
+  header:not(:has(.header-inner)) .nav-shadow > div nav a:hover,header:not(:has(.header-inner)) .nav-shadow > div nav a:active{background:rgba(255,255,255,.22) !important;background-image:none !important;color:#1f1919 !important}
+  header:not(:has(.header-inner)) .nav-shadow > div nav li.active a{background:transparent !important;background-image:none !important;color:#1f1919 !important}
+  .nav-shadow .menu-toggle{order:1 !important;flex:0 0 auto !important;margin-left:auto !important}
+}
+
+/* SINGLE MOBILE MENU: YELLOW BAND ONLY (Kim 2026-12-15 21:31 "тут два
+   меню"): after band4-band7 BOTH the visible yellow-band nav and the
+   burger+drawer show on <=768px — two entry points to identical links
+   (measured live: band 10 links == drawer 10 links + langs). Kim's
+   repeated canon: points sit DIRECTLY on the yellow band, no ovals —
+   keep the BAND, remove the burger button on mobile. The drawer DOM
+   stays off-canvas (its opener is gone; pages without a visible band
+   nav would lose nav entirely — mobile band rules above restore the
+   nav on BOTH header families, so this is safe). Desktop >=769px
+   untouched (burger already display:none there). */
+@media (max-width:768px){
+  header .menu-toggle{display:none !important}
+  header:has(.header-inner) .menu-toggle{display:none !important}
+}
