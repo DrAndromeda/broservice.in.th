@@ -886,3 +886,20 @@ header:has(.header-inner) .menu-toggle{display:none !important}
 @media (min-width:769px){
   main > .content-extension{max-width:960px !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box !important;width:100% !important}
 }
+
+/* MOBILE YELLOW STRIP (Kim 2026-12-15: 'Жёлтую полоску надо вернуть
+   и на мобильном и на десктопном'): desktop band already painted yellow
+   #f5a623->#e88800 above. On mobile the nav is display:none (single-menu
+   rule, burger+drawer) so the strip vanished, except home kept an empty
+   orange inline-gradient band. Paint the same yellow gradient on the
+   strip containers as a PURE DECORATIVE strip at <=768px: home family
+   .nav-shadow > div (already a visible empty band), service family
+   header .container > nav (nav stays display:none — the strip is the
+   empty band shell at the same place/height as desktop, burger+drawer
+   remains the only tappable menu). Fixed 8px height, rounded 7px,
+   shadow like desktop. Drawer untouched, no active highlight anywhere. */
+@media (max-width:768px){
+  .nav-shadow > div{display:block !important;height:8px !important;min-height:8px !important;margin:6px 10px 2px !important;background-image:linear-gradient(180deg,#f5a623,#e88800) !important;background-color:#f5a623 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
+  header .container > nav{display:none !important}
+  header .container{border-bottom:8px solid #f5a623 !important;box-shadow:0 3px 2px #201a1a !important}
+}
