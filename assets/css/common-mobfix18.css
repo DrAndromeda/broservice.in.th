@@ -890,18 +890,17 @@ header:has(.header-inner) .menu-toggle{display:none !important}
 /* MOBILE YELLOW STRIP (Kim 2026-12-15: 'Жёлтую полоску надо вернуть
    и на мобильном и на десктопном'): desktop band already painted yellow
    #f5a623->#e88800 above. On mobile the nav is display:none (single-menu
-   rule, burger+drawer) so the strip vanished, except home kept an empty
-   orange inline-gradient band. Paint the same yellow gradient on the
-   strip containers as a PURE DECORATIVE strip at <=768px: home family
-   .nav-shadow > div (already a visible empty band), service family
-   header .container > nav (nav stays display:none — the strip is the
-   empty band shell at the same place/height as desktop, burger+drawer
-   remains the only tappable menu). Fixed 8px height, rounded 7px,
+   rule, burger+drawer), so paint the same yellow gradient as a visible
+   decorative band shell on both header families: home/info
+   .nav-shadow > div and service header .container > nav. The nav list
+   itself stays hidden, so burger+drawer remains the only tappable
+   menu. 44px high (a real strip, not an 8px hairline), rounded 7px,
    shadow like desktop. Drawer untouched, no active highlight anywhere. */
 @media (max-width:768px){
-  .nav-shadow > div{display:block !important;height:8px !important;min-height:8px !important;margin:6px 10px 2px !important;background-image:linear-gradient(180deg,#f5a623,#e88800) !important;background-color:#f5a623 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
-  header .container > nav{display:none !important}
-  header .container{border-bottom:8px solid #f5a623 !important;box-shadow:0 3px 2px #201a1a !important}
+  .nav-shadow > div{display:block !important;height:44px !important;min-height:44px !important;margin:6px 10px 2px !important;background-image:linear-gradient(180deg,#f5a623,#e88800) !important;background-color:#f5a623 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
+  header .container > nav{display:block !important;height:44px !important;min-height:44px !important;flex:1 1 100% !important;order:4 !important;margin:0 0 8px !important;background-image:linear-gradient(180deg,#f5a623,#e88800) !important;background-color:#f5a623 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
+  header .container > nav ul{display:none !important}
+  header .container{border-bottom:none !important}
 }
 
 /* DESKTOP MENU STATES REFINED (Kim 2026-12-15: 'проведение нажатие
