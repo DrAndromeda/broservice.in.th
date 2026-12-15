@@ -806,7 +806,13 @@ header:has(.header-inner) .menu-toggle{display:none !important}
    wrapper divs. */
 @media (min-width:769px){
   .nav-shadow > div{background-image:linear-gradient(180deg,#e57c00,#c47000) !important;background-color:#e57c00 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
-  header:has(.header-inner) ul.menu{background-image:linear-gradient(180deg,#e57c00,#c47000) !important;background-color:#e57c00 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
+  /* Kim 2026-12-15 'Нет полоски меню исправь на всех страницах' (cleaning):
+     on header-inner templates the brand gradient is painted by the page
+     inline sheet on the PARENT <nav>, while ul.menu stays transparent —
+     the line-746 kill + ul-only band left dark items on the dark header.
+     Paint the band on BOTH nav and ul.menu for this family; the later
+     kill rules above lose to this same-media !important by order. */
+  header:has(.header-inner) nav, header:has(.header-inner) ul.menu{background-image:linear-gradient(180deg,#e57c00,#c47000) !important;background-color:#e57c00 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
   header ul.menu li a{background:transparent !important;background-image:none !important;border:0 !important;border-radius:0 !important;box-shadow:none !important;color:#1f1919 !important}
   header ul.menu li.active{background:transparent !important;background-image:none !important;border:0 !important}
   header ul.menu li.active a{background:transparent !important;background-image:none !important;border:0 !important;border-radius:0 !important;color:#1f1919 !important}
@@ -990,3 +996,27 @@ header:has(.header-inner) .menu-toggle{display:none !important}
 @media (min-width:769px){
   header ul.menu li.active a{color:#fff !important;background:rgba(0,0,0,.18) !important;border-color:rgba(0,0,0,.25) !important}
 }
+
+/* MOBILE BAND FOR HEADER-INNER FAMILY RESTORED (scroll-start fix: ul needs justify-content:flex-start — a centered overflowing flex row clips first items unreachable left, measured live 2026-12-15: Services/Info/Water off-screen at 390px) (Kim 2026-12-15: 'Нет
+   полоски меню исправь на всех страницах' — cleaning page): the DEDUP
+   rule above hides header nav on <=768px for ALL families; old-header
+   pages still show the band because .nav-shadow > div itself is the
+   strip (its nav child is hidden, the gradient div + burger remain).
+   Header-inner pages have no such strip div — their <nav> IS the band,
+   so hiding it removed the mobile strip entirely (dark items on dark
+   header at 390px, measured live). Restore the strip for this family
+   only: nav visible as the brand-gradient band with horizontally
+   scrollable flat items (same look as old-header mobile band);
+   burger + drawer unchanged below it. Desktop rules untouched. */
+@media (max-width:768px){
+  header:has(.header-inner) div.container > nav{display:block !important;height:44px !important;min-height:44px !important;flex:1 1 100% !important;max-width:100% !important;min-width:0 !important;width:auto !important;box-sizing:border-box !important;order:4 !important;margin:0 0 8px !important;background-image:linear-gradient(180deg,#e57c00,#c47000) !important;background-color:#e57c00 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
+  header:has(.header-inner) div.container > nav ul{display:flex !important;flex-wrap:nowrap !important;overflow-x:auto !important;justify-content:flex-start !important;gap:2px !important;padding:0 6px !important;height:44px !important;align-items:center !important;scrollbar-width:none !important;margin:0 !important;list-style:none !important}
+  header:has(.header-inner) div.container > nav ul::-webkit-scrollbar{display:none !important}
+  header:has(.header-inner) div.container > nav li{flex:0 0 auto !important;background:transparent !important;background-image:none !important}
+  header:has(.header-inner) div.container > nav a{display:inline-flex !important;align-items:center !important;height:34px !important;padding:0 9px !important;color:#1f1919 !important;font-weight:700 !important;font-size:13px !important;white-space:nowrap !important;border-radius:0 !important;background:transparent !important;background-image:none !important;text-decoration:none !important}
+  header:has(.header-inner) div.container > nav a:hover,header:has(.header-inner) div.container > nav a:active{background:rgba(255,255,255,.22) !important;background-image:none !important;color:#1f1919 !important}
+  header:has(.header-inner) div.container > nav li.active a{background:transparent !important;background-image:none !important;color:#1f1919 !important}
+}
+
+/* MENUBAND SCROLL-START GUARD (Kim screenshot 2026-12-15 21:18: first menu items clipped left) */
+@media (max-width:768px){header:has(.header-inner) div.container > nav ul li{margin-left:0 !important;margin-right:0 !important}}
