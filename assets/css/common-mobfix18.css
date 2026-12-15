@@ -903,3 +903,26 @@ header:has(.header-inner) .menu-toggle{display:none !important}
   header .container > nav{display:none !important}
   header .container{border-bottom:8px solid #f5a623 !important;box-shadow:0 3px 2px #201a1a !important}
 }
+
+/* DESKTOP MENU STATES REFINED (Kim 2026-12-15: 'проведение нажатие
+   выделения на десктопной надо проработать'): measured live — template
+   sheets paint ul.menu li:hover with a dark rgba(0,0,0,.08-.1) wash and
+   li.active the same, while this sheet paints the <a> white .22 — the
+   hovered item showed a double frame (dark box on li + light box on a),
+   and :focus-visible had no visible style at all. One clean rule set:
+   - li itself NEVER paints (rest/hover/active) — kills the dark patch.
+   - <a> = the only painted layer, flat (radius 0), dark #1f1919 text:
+     rest transparent, hover white .22 wash, press white .34 wash.
+   - active item identical to neighbours in EVERY state (no highlight),
+     per earlier 'без выделения' decision.
+   - :focus-visible gets a real keyboard ring (2px dark outline inset +
+     white .30 wash) so tab navigation is visible; mouse focus unaffected.
+   - cursor:pointer on items (links already pointer; explicit for safety).
+   Desktop >=769px only; mobile drawer untouched. */
+@media (min-width:769px){
+  header ul.menu li, header ul.menu li.active, header ul.menu li:hover, header ul.menu li.active:hover{background:transparent !important;background-image:none !important}
+  header ul.menu li a{cursor:pointer !important}
+  header ul.menu li a:hover, header ul.menu li.active a:hover{background:rgba(255,255,255,.22) !important;background-image:none !important;color:#1f1919 !important}
+  header ul.menu li a:active, header ul.menu li.active a:active{background:rgba(255,255,255,.34) !important;background-image:none !important;color:#1f1919 !important}
+  header ul.menu li a:focus-visible, header ul.menu li.active a:focus-visible{background:rgba(255,255,255,.30) !important;background-image:none !important;color:#1f1919 !important;outline:2px solid #1f1919 !important;outline-offset:-2px !important}
+}
