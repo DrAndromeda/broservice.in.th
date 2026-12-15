@@ -86,6 +86,13 @@ nav a, .menu a { display: inline-block; padding-block: 5px; min-height: 24px; bo
 /* FAQ (details/summary: no JavaScript required, keyboard accessible) */
 .faq-section { max-width: var(--bs-content-width); margin: 0 auto; text-align: left; }
 [dir="rtl"] .faq-section { text-align: right; }
+/* FAQ headings centered on all locales (Kim 2026-12-15 "FAQ съехал вправо"):
+   RTL rule above pinned HE headings to the right edge while cards sat left;
+   localized homepages put the h2 outside .faq-section entirely. Center
+   headings inside FAQ blocks and h2 directly preceding a .faq-section. */
+.faq-section h2,.faq-section h3{text-align:center !important}
+.bs-district-faq h2{text-align:center !important}
+h2:has(+ .faq-section),h3:has(+ .faq-section){text-align:center !important}
 .faq-section { background: #fff8f1; border: 1px solid #f3e2cf; border-radius: 18px; padding: 22px 18px 14px; margin: 34px 0 8px; box-shadow: 0 2px 10px rgba(28,25,23,.05); }
 .faq-details { background: #fff; border: 1px solid #e7e5e4; border-radius: 14px; margin: 0 0 10px; box-shadow: 0 1px 3px rgba(0,0,0,.05); overflow: hidden; }
 .faq-details summary:hover { background: #fffaf5; }
