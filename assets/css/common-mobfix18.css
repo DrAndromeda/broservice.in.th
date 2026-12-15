@@ -757,7 +757,11 @@ header:has(.header-inner) .menu-toggle{display:none !important}
    овалы'): earlier the same rules killed the orange strip and pills sat
    on the dark header. Per Kim, revert to the stable view (commit 3ca19fb,
    verified by eye on a local copy): the per-page inline gradient
-   .nav-shadow > div {linear-gradient(180deg,#e57c00,#c47000)} stands,
+   YELLOW band (Kim 2026-12-15 'желтую как была всегда'): the band is
+   painted by this sheet as linear-gradient(180deg,#f5a623,#e88800),
+   warm yellow-amber, on the .nav-shadow strip AND on the
+   header:has(.header-inner) ul.menu family. Menu items are FLAT DARK
+   (#1f1919) text directly on the yellow band — no ovals, no pills.
    and the menu items are FLAT (no pill background/border/radius) lying
    directly on the orange band. The kills below are removed; the item
    shape is pinned here so other sheets cannot reintroduce ovals.
@@ -768,11 +772,14 @@ header:has(.header-inner) .menu-toggle{display:none !important}
    re-asserted with !important below. The nav-fill kills stay for other
    wrapper divs. */
 @media (min-width:769px){
-  .nav-shadow > div{background-image:linear-gradient(180deg,#e57c00,#c47000) !important;background-color:#e57c00 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
-  header ul.menu li a{background:transparent !important;background-image:none !important;border:0 !important;border-radius:0 !important;box-shadow:none !important}
+  .nav-shadow > div{background-image:linear-gradient(180deg,#f5a623,#e88800) !important;background-color:#f5a623 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
+  header:has(.header-inner) ul.menu{background-image:linear-gradient(180deg,#f5a623,#e88800) !important;background-color:#f5a623 !important;border-radius:7px !important;box-shadow:0 3px 2px #201a1a !important}
+  header ul.menu li a{background:transparent !important;background-image:none !important;border:0 !important;border-radius:0 !important;box-shadow:none !important;color:#1f1919 !important}
   header ul.menu li.active{background:transparent !important;background-image:none !important;border:0 !important}
-  header ul.menu li.active a{background:transparent !important;background-image:none !important;border:0 !important;border-radius:0 !important;color:#e88800 !important}
-  header ul.menu li a:hover{background:transparent !important;background-image:none !important;color:#fff !important}
+  header ul.menu li.active a{background:transparent !important;background-image:none !important;border:0 !important;border-radius:0 !important;color:#1f1919 !important}
+  header ul.menu li a:hover{background:rgba(255,255,255,.22) !important;background-image:none !important;color:#1f1919 !important}
+  header ul.menu li a:active{background:rgba(255,255,255,.34) !important;background-image:none !important;color:#1f1919 !important}
+  header ul.menu li.active a:hover{background:rgba(255,255,255,.22) !important}
   /* Earlier than this sheet, an 14.12 active-pill rule painted the active
      item; keep it flat like its neighbours. */
 }
