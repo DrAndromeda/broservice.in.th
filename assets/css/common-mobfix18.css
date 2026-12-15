@@ -604,6 +604,24 @@ header:has(.header-inner) .menu-toggle{display:none !important}
   .infohub .faq-section{max-width:none !important;width:100% !important;margin-left:0 !important;margin-right:0 !important}
 }
 
+/* FAQAll review (Kim 2026-12-15 "посмотри на всех страницах", desktop
+   >=769px measured live at 2560/1920/1440/1280/1024 across 6 archetypes):
+   1) Service pages: FAQ sat inside .related-services (960px box with its
+      own padding) so the FAQ card was 930px vs the 960px content column.
+      Stretch the FAQ inside .related-services to the full column box:
+      bleed out the wrapper padding (-15px margins) at width 100%.
+   2) Info articles: .bs-faq-full wrapper (972px incl. padding) was wider
+      than the article text column it must match; the section inside was
+      30px narrower than the wrapper. Pin wrapper to the article column
+      (remove its side padding) and section to 100% so edges coincide. */
+@media (min-width:769px){
+  main > .faq-section{max-width:960px !important;width:auto !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box !important}
+}
+@media (min-width:1024px){
+  .bs-faq-full{padding-left:0 !important;padding-right:0 !important;max-width:none !important;width:auto !important;margin-left:0 !important;margin-right:0 !important}
+  .bs-faq-full .faq-section{max-width:none !important;width:100% !important;margin-left:0 !important;margin-right:0 !important}
+}
+
 /* Search guides NOT fixed (Kim 2026-12-14): search box must scroll away with
    the page — never sticky/fixed, no overlay. */
 .infohub-search-box,.infohub-search{position:static !important;top:auto !important;z-index:auto !important}
