@@ -596,6 +596,14 @@ header:has(.header-inner) .menu-toggle{display:none !important}
   .faq-section{box-sizing:border-box !important}
 }
 
+/* FAQHub width (Kim 2026-12-15): the .faq-section inside .infohub was
+   capped at 930px (the global FAQ cap) while the hub content column is
+   1100px wide, so the FAQ card floated narrower than the content.
+   Stretch it to the full hub column on desktop; mobile already full. */
+@media (min-width:769px){
+  .infohub .faq-section{max-width:none !important;width:100% !important;margin-left:0 !important;margin-right:0 !important}
+}
+
 /* Search guides NOT fixed (Kim 2026-12-14): search box must scroll away with
    the page — never sticky/fixed, no overlay. */
 .infohub-search-box,.infohub-search{position:static !important;top:auto !important;z-index:auto !important}
