@@ -871,3 +871,19 @@ header:has(.header-inner) .menu-toggle{display:none !important}
   .mobile-drawer ul li a{color:#fff !important}
   .mobile-drawer ul li.active a{background-color:rgba(255,255,255,.06) !important;background-image:none !important;color:#fff !important}
 }
+
+/* SERVICE PAGE CONTENT-EXTENSION COLUMN (Kim 2026-12-15: 'на сервисе
+   пропал блок содержания, нижние блоки неравномерно по ширине'):
+   .content-extension is a plain <section> with NO width rule on 9 pages
+   (8 service pages + about/contacts/privacy siblings use other shells;
+   class exists only here) — it stretched edge-to-edge (1440px at 1440
+   viewport) while the tables/text inside are pinned to the 960px
+   content column, so the lower blocks read ragged/uneven. Confine the
+   shell itself to the same 960px centred column as .container at
+   >=769px; inner content (tables max-width 930px, copy 700px) then
+   aligns with the rest of the page. Mobile (<=768px) untouched —
+   verified shell already narrower than main there. */
+@media (min-width:769px){
+  main > .content-extension{max-width:960px !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box !important;width:100% !important}
+}
+
