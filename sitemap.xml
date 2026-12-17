@@ -2816,4 +2816,34 @@
     <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/whats-new/"/>
   </url>
+  <url>
+    <loc>https://broservice.in.th/info/4-20-project/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://broservice.in.th/info/4-20-project/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/info/4-20-project/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/4-20-project/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/4-20-project/"/>
+  </url>
+  <url>
+    <loc>https://broservice.in.th/info/forma-architecture/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://broservice.in.th/info/forma-architecture/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/info/forma-architecture/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/forma-architecture/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/forma-architecture/"/>
+  </url>
+  <url>
+    <loc>https://broservice.in.th/info/creativelab-agency/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://broservice.in.th/info/creativelab-agency/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/info/creativelab-agency/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/creativelab-agency/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/creativelab-agency/"/>
+  </url>
 </urlset>

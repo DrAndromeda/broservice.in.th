@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>FORMA — Architecture & Design-Build Koh Phangan — BroService</title>
+<meta name="description" content="FORMA architecture and design-build studio on Koh Phangan: 13 services, villa design, construction, project management and turnkey delivery for 2027. Tropical island architecture specialist.">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="../../assets/images/favicon.ico">
+<style> :root {
+--primary: #e88800;
+--primary-dark: #c47000;
+--dark: #1a1414;
+--dark2: #2b2424;
+--darker: #1f1919;
+--bg: #edeef0;
+--text-light: #8f8b8c;
+--white: #fff;
+}
+html, body { width: 100%; height: 100%; padding: 0; margin: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.65; color: #000; min-width: 100%; background: #1a1414; }
+.main { max-width: 960px; margin: auto; }
+.wrap { overflow: hidden; position: relative; max-width: 961px; margin: auto; }
+a { text-decoration: none; cursor: pointer; }
+a:hover { text-decoration: none; }
+.lang-switch { display: flex; justify-content: center; gap: 8px; padding: 2px 0; font-size: 12px; position: relative; z-index: 100; background: none; }
+.lang-switch a { color: #888; text-decoration: none; padding: 5px 12px; }
+.lang-switch a.active { color: #e88800; border: 2px solid #e88800; border-radius: 4px; font-weight: 700; padding: 5px 12px; }
+a.button { background: #e88800; border-bottom: #000 1px solid; color: #fff; font-size: 12px; line-height: 15px; padding: 12px 30px; display: inline-block; border-radius: 6px; }
+a.button:hover { background: #1f1919; }
+a.link { color: #e88800; }
+.color-1 { font-size: 18px; line-height: 24px; color: #e37700; }
+.top-1 { margin-top: 24px; }
+h1 { font-size: 35px; line-height: 45px; color: #1f1919; font-weight: normal; letter-spacing: -2px; }
+h2 { font-size: 28px; line-height: 36px; color: #1f1919; font-weight: normal; }
+h3 { font-size: 22px; line-height: 30px; color: #e88800; font-weight: normal; }
+ul { margin: 0; padding: 0; }
+ul li { list-style-position: inside; margin-left: 25px; padding: 3px 0; }
+header { width: 100%; background: linear-gradient(180deg, #2b2424, #1f1919); margin: 0 auto; z-index: 100; }
+.linkblock { float: left; margin: 16px 0 10x; font-size: 269%; color: #e98400; font-weight: bold; text-shadow: 1px 1px 2px #555; }
+.linkblock a { color: #d3d3d3; }
+.slogan { font-size: 18px; line-height: 22px; color: #d3d3d3; float: left; border-left: #2f2b2b 1px solid; margin: 14px 0 0 12px; padding: 10px 0 8px 16px; }
+.tooltips { float: right; margin: 20px 30px 0 0; display: flex; gap: 6px; align-items: center; }
+.tooltips a { display: inline-block; }
+.tooltips a:hover { opacity: 0.8; }
+.tooltips a svg { width: 28px; height: 28px; border-radius: 50%; }
+.nav-shadow { padding-top: 10px; margin: 12px 0 0; position: relative; z-index: 100; }
+.nav-shadow > div { background: linear-gradient(180deg, #e57c00, #c47000); border-radius: 7px; box-shadow: 0 3px 2px #201a1a; }
+nav { border-radius: 7px; }
+ul.menu { overflow: hidden; text-align: center; padding: 8px 2px; display: flex; flex-wrap: nowrap; justify-content: center; list-style: none; }
+ul.menu li { display: inline-block; line-height: 18px; margin: 2px 1px; padding: 5px 7px; border-radius: 6px; transition: background 0.2s; }
+ul.menu li:hover { background: rgba(0,0,0,0.1); }
+ul.menu li a { font-size: 14px; line-height: 18px; color: #1f1919; font-weight: bold; white-space: nowrap; }
+ul.menu li.active a { color: #e88800; font-weight: 700; }
+#content { background: #edeef0; width: 100%; padding: 0; }
+.content-subpages { padding-top: 18px !important; }
+.header-content { width: 100%; background: #edeef0; margin: 0 auto; position: relative; z-index: 99; padding-bottom: 25px; }
+.img-radius { border-radius: 7px; }
+#content > div { width: 76%; margin: 0 auto; }
+img { max-width: 100%; height: auto; border-radius: 7px; aspect-ratio: auto; }
+.justifyfull { text-align: justify; }
+footer > .container { max-width: 960px; margin: 0 auto; }
+footer { background: var(--darker); color: #e88800; text-align: center; padding: 20px 0; }
+footer a { color: #e88800; }
+footer a:hover { text-decoration: underline; }
+.footer-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; text-align: left; margin-bottom: 20px; }
+.footer-col h2 { color: #e88800; margin-bottom: 10px; font-size: 15px; }
+.footer-col p, .footer-col li { color: #ccc; font-size: 13px; line-height: 1.8; list-style: none; }
+.footer-col ul { list-style: none; padding: 0; }
+.footer-col ul li a { color: #ccc; font-size: 13px; }
+.footer-col ul li a:hover { color: #e88800; }
+.footer-social { display: flex; gap: 6x; margin-top: 8px; }
+.footer-social a svg { width: 22px; height: 22px; border-radius: 50%; display: block; }
+.footer-bottom { border-top: 1px solid #333; padding-top: 15px; margin-top: 15px; font-size: 12px; color: #888; }
+/* Info card styles */
+.info-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.10); margin: 10px 0; overflow: hidden; transition: transform .18s ease, box-shadow .18s ease; }
+.info-card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+.info-card .card-image { width: 100%; height: 170px; object-fit: cover; display:block; }
+.info-card .card-body { padding: 20px 20px 16px; }
+.info-card .card-category { font-size: 14px; color: #888; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; display: block; }
+.info-card .card-title { font-size: 22px; font-weight: 700; color: #1f1919; margin: 0 0 12px; display: block; }
+.info-card .card-excerpt { font-size: 15px; line-height: 1.6; color: #555; margin: 0 0 20px; }
+.info-card .card-meta { font-size: 13px; color: #888; margin-bottom: 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.info-card .card-btn { display: inline-block; background: var(--primary); color: #fff; padding: 10px 24px; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 700; transition: background .15s; white-space: nowrap; }
+.info-card .card-btn:hover { background: var(--primary-dark); }
+@media only screen and (max-width: 768px) {
+  .info-card .card-image { height: 140px; }
+  .info-card .card-body { padding: 16px 14px; }
+  .info-card .card-title { font-size: 18px; }
+  .info-card .card-excerpt { font-size: 13px; }
+  .info-card .card-meta { font-size: 11px; margin-bottom: 10px; }
+  .info-card .card-btn { padding: 8px 18px; font-size: 12px; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "FORMA — Architecture & Design-Build Koh Phangan",
+  "description": "FORMA architecture and design-build studio on Koh Phangan: 13 services, villa design, construction, project management and turnkey delivery for 2027. Tropical island architecture specialist.",
+  "inLanguage": "en",
+  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://broservice.in.th/info/forma-architecture/"},
+  "author": {"@type": "Organization", "name": "BroService", "url": "https://broservice.in.th/"},
+  "image": "https://broservice.in.th/assets/images/info-cards/forma-architecture.webp"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <!-- Block 1: Hero Header -->
+  <div class="info-card">
+    <div class="card-image" style="background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);"></div>
+    <div class="card-body">
+      <span class="card-category">Architecture</span>
+      <h1 class="card-title">FORMA — Architecture & Design-Build</h1>
+      <p class="card-excerpt">Koh Phangan-based architecture and design-build studio offering 13 services from concept architecture and villa design to construction, project management and turnkey delivery across Koh Phangan, Koh Samui, Koh Tao and Bali for 2027.</p>
+      <div class="card-meta">
+        <span>📍 Koh Phangan, Thailand</span>
+        <span>🌴 Tropical island specialist</span>
+      </div>
+      <a href="#services" class="card-btn">View Services →</a>
+    </div>
+  </div>
+
+  <!-- Block 2: История проекта -->
+  <div class="info-card">
+    <div class="card-image" style="background: #34495e; color: #fff; display: flex; align-items: center; justify-content: center; padding: 20px;"></div>
+    <div class="card-body">
+      <span class="card-category">История</span>
+      <h2 class="card-title">История проекта</h2>
+      <p class="card-excerpt">FORMA was founded in 2021 as a Koh Phangan-based architecture and design-build studio. Our mission is to deliver architecture that feels inevitable on its site — designed around the specific realities of tropical island building: site slope, monsoon timing, material logistics and the climate itself. Unlike mainland assumptions adapted to island conditions, FORMA designs from the island out. Completed projects include ridge villas, bay residences, townhouse renovations and beachfront pavilions.</p>
+      <div class="card-meta">
+        <span>📍 Founded: 2021</span>
+        <span>📍 Projects: 20+ completed</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Block 3: Направления/услуги -->
+  <div class="info-card">
+    <div class="card-image" style="background: #2c3e50; color: #fff; display: flex; align-items: center; justify-content: center; padding: 20px;"></div>
+    <div class="card-body">
+      <span class="card-category">Услуги</span>
+      <h2 class="card-title">Направления и услуги</h2>
+      <ul>
+        <li>🏛️ Architecture — concept-to-construction shaped by site, climate and light</li>
+        <li>🏠 Villa Design — custom villas planned around view, breeze and privacy</li>
+        <li>🛋️ Interior Design — material palette, lighting and joinery coordinated with architecture</li>
+        <li>🏗️ Construction — build delivery with in-house quality control and scheduling</li>
+        <li>🔨 Renovation — assessment-led renovation for existing villas and hospitality properties</li>
+        <li>📋 Project Management — independent coordination of budget, schedule, procurement and contractors</li>
+        <li>🌿 Landscape Design — pools, planting and outdoor living integrated with architecture</li>
+        <li>🏡 Turnkey Projects — architecture, interiors, construction and management as one integrated service</li>
+        <li>👷 Construction Supervision — oversight of quality and schedule</li>
+        <li>🔧 Technical Supervision — technical quality assurance</li>
+        <li>📋 Permits & Planning — assistance with permits and planning approval</li>
+        <li>🌱 Eco Construction — sustainable building practices and materials</li>
+        <li>🏗️ Concrete Construction — specialized concrete work for island conditions</li>
+      </ul>
+      <div class="card-meta">
+        <span>📋 13 service directions</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Block 4: Галерея скриншотов -->
+  <div class="info-card">
+    <div class="card-image" style="background: #7f8c8d; color: #fff; display: flex; align-items: center; justify-content: center; padding: 20px;"></div>
+    <div class="card-body">
+      <span class="card-category">Галерея</span>
+      <h2 class="card-title">Галерея проектов</h2>
+      <p class="card-excerpt">Screenshots of our completed villas, interior designs, landscape projects and construction sites. Each project is scaled to Koh Phangan's tropical climate, site conditions and local building regulations.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 15px;">
+        <div style="background: #ecf0f1; height: 80px; border-radius: 4px;"></div>
+        <div style="background: #ecf0f1; height: 80px; border-radius: 4px;"></div>
+        <div style="background: #ecf0f1; height: 80px; border-radius: 4px;"></div>
+        <div style="background: #ecf0f1; height: 80px; border-radius: 4px;"></div>
+        <div style="background: #ecf0f1; height: 80px; border-radius: 4px;"></div>
+      </div>
+      <div class="card-meta">
+        <span>📸 20+ projects documented</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Block 5: Цены -->
+  <div class="info-card">
+    <div class="card-image" style="background: #9b59b6; color: #fff; display: flex; align-items: center; justify-content: center; padding: 20px;"></div>
+    <div class="card-body">
+      <span class="card-category">Цены</span>
+      <h2 class="card-title">Прайс-лист (2027)</h2>
+      <ul>
+        <li>📋 Concept architecture: 50,000–80,000 THR</li>
+        <li>🏠 Villa design: 80,000–150,000 THR</li>
+        <li>🛋️ Interior design: 40,000–80,000 THR</li>
+        <li>🏗️ Construction (per m²): 15,000–25,000 THR</li>
+        <li>📋 Project management (per month): 20,000–35,000 THR</li>
+        <li>🌿 Landscape design: 30,000–60,000 THR</li>
+      </div>
+      <div class="card-meta">
+        <span>💵 Prices in THB</span>
+        <span>📞 Request quote for exact project</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Block 6: География -->
+  <div class="info-card">
+    <div class="card-image" style="background: #3498db; color: #fff; display: flex; align-items: center; justify-content: center; padding: 20px;"></div>
+    <div class="card-body">
+      <span class="card-category">География</span>
+      <h2 class="card-title">Область покрытия</h2>
+      <p class="card-excerpt">Services available across Koh Phangan, Koh Samui, Koh Tao and Bali. Studio based on Koh Phangan with delivery of architecture and design services across all three islands plus Bali. Project consultation available on-site or via video conference.</p>
+      <div class="card-meta">
+        <span>🗺️ Koh Phangan | Koh Samui | Koh Tao | Bali</span>
+        <span>🚌 Island-wide coverage</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Block 7: Преимущества -->
+  <div class="info-card">
+    <div class="card-image" style="background: #f1c40f; color: #000; display: flex; align-items: center; justify-content: center; padding: 20px;"></div>
+    <div class="card-body">
+      <span class="card-category">Преимущества</span>
+      <h2 class="card-title">Почему выбирают FORMA</h2>
+      <ul>
+        <li>✅ Тропический климат: проектирование с учётом мonson account</li>
+        <li>✅ Рельеф: строительство с учётом склона и дренажа</li>
+        <li>✅ Логистика: доставка материалов на остров учтена</li>
+        <li>✅ Под ключ: от концепции до сдачи объекта</li>
+        <li>✅ Один ответственный исполнитель: вместо нескольких подрядчиков</li>
+        <li>✅ Прозрачность: открытый бюджет и график</li>
+      </ul>
+      <div class="card-meta">
+        <span>🏆 6 ключевых преимуществ</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Block 8: Контакты -->
+  <div class="info-card">
+    <div class="card-image" style="background: #e67e22; color: #fff; display: flex; align-items: center; justify-content: center; padding: 20px;"></div>
+    <div class="card-body">
+      <span class="card-category">Контакты</span>
+      <h2 class="card-title">Свяжитесь с нами</h2>
+      <div class="card-meta">
+        <a href="https://wa.me/66808705704" class="card-btn" style="background: #25d366; color: #000; padding: 10px 20px; border-radius: 6; text-decoration: none; font-size: 14px; font-weight: 700;">WhatsApp: +66 808705704</a>
+        <a href="https://t.me/+66808705704" class="card-btn" style="background: #0088cc; color: #fff; padding: 10px 20px; border-radius: 6; text-decoration: none; font-size: 14px; font-weight: 700;">Telegram: @/+66808705704</a>
+        <a href="mailto:karma8chakra@gmail.com" class="card-btn" style="background: #777777; color: #fff; padding: 10px 20px; border-radius: 6; text-decoration: none; font-size: 14px; font-weight: 700;">Email: karma8chakra@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Block 9: CTA -->
+  <div class="info-card">
+    <div class="card-image" style="background: #9b59b6; color: #fff; display: flex; align-items: center; justify-content: center; padding: 20px;"></div>
+    <div class="card-body">
+      <span class="card-category">CTA</span>
+      <h2 class="card-title">Начните проект</h2>
+      <p class="card-excerpt">Ready to build your dream villa or renovation? Message us on WhatsApp or Telegram for a quick consultation. Our team responds within 24 hours to project inquiries.</p>
+      <a href="https://wa.me/66808705704?text=%5Bref%3Au_site%5D" class="card-btn">WhatsApp →</a>
+    </div>
+  </div>
+
+  <!-- Block 10: Ссылки на другие статьи -->
+  <div class="info-card">
+    <div class="card-image" style="background: #9b59b6; color: #fff; display: flex; align-items: center; justify-content: center; padding: 20px;"></div>
+    <div class="card-body">
+      <span class="card-category">Ссылки</span>
+      <h2 class="card-title">Другие статьи Info Hub</h2>
+      <p class="card-excerpt">Read related guides on our Info Hub:</p>
+      <ul style="padding-left: 20px; margin: 10px 0 0;">
+        <li><a href="/info/4-20-project/">4-20 Project — Cannabis Business</a></li>
+        <li><a href="/info/creativelab-agency/">CreativeLAB — Digital Marketing Agency</a></li>
+        <li><a href="/info/water-activities/">Water Activities & Delivery</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Block 11: Процесс работы -->
+  <div class="info-card">
+    <div class="card-image" style="background: #2c3e50; color: #fff; display: flex; align-items: center; justify-content: center; padding: 20px;"></div>
+    <div class="card-body">
+      <span class="card-category">Процесс</span>
+      <h2 class="card-title">Как мы работаем</h2>
+      <ol>
+        <li>📞 Free consultation (15 min)</li>
+        <li>📋 Site analysis and brief</li>
+        <li>🎨 Concept development</li>
+        <li>📐 Design development</li>
+        <li>👷‍♂️ Construction administration</li>
+        <li>🏁 Handover and warranty</li>
+      </ol>
+      <div class="card-meta">
+        <span>📅 6-8 weeks typical timeline</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Block 12: FAQ -->
+  <div class="info-card">
+    <div class="card-image" style="background: #2c3e50; color: #fff; display: flex; align-items: center; justify-content: center; padding: 20px;"></div>
+    <div class="card-body">
+      <span class="card-category">FAQ</span>
+      <h2 class="card-title">Часто задаваемые вопросы</h2>
+      <details class="faq-details">
+        <summary><span class="faq-q-text">Стоимость проекта?</span></summary>
+        <div class="faq-answer"><p>Зависит от площади, сложности и материалов. Консультация бесплатна.</p></div>
+      </details>
+      <details class="faq-details">
+        <summary><span class="faq-q-text">Сроки строительства?</span></summary>
+        <div class="faq-answer"><p>Типичный дом: 3-4 месяца от концепции до сдачи. rains season могут задержать.</p></div>
+      </details>
+      <details class="faq-details">
+        <summary><span class="faq-q-text">Нужна ли разрешение?</span></summary>
+        <div class="faq-answer"><p>Да, мы помогаем с Permits & Planning как частью сервиса.</p></div>
+      </details>
+    </div>
+  </div>
+
+  <!-- Block 13: Команда -->
+  <div class="info-card">
+    <div class="card-image" style="background: #2c3e50; color: #fff; display: flex; align-items: center; justify-content: center; padding: 20px;"></div>
+    <div class="card-body">
+      <span class="card-category">Команда</span>
+      <h2 class="card-title">Наша команда</h2>
+      <p class="card-expert">Архитекторы и строители с опытом на Таиланде с 2015 года. Мы понимаем специфику тропического климата, рельефа и местных норм.</p>
+      <div class="card-meta">
+        <span>👥 8+ специалистов</span>
+        <span>📅 С 2015</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Block 14: Портфолио -->
+  <div class="info-card">
+    <div class="card-image" style="background: #2c3e50; color: #fff; display: flex; align-items: center; justify-content: center; padding: 20px;"></div>
+    <div class="card-body">
+      <span class="card-category">Портфолио</span>
+      <h2 class="card-title">Выбранные проекты</h2>
+      <p class="card-excerpt">SRI THANU · VILLA, ARCHITECTURE — Ridge House: split-level villa for sunset outlook. CHALOKLUM · VILLA, INTERIOR, LANDSCAPE — Bay View Residence: landscape-led villa for bay plot. THONG SALA · RENOVATION, INTERIOR — Townhouse renovation with improved ventilation.</p>
+      <div class="card-meta">
+        <span>📊 20+ completed projects</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Block 15: CTA внизу -->
+  <div class="info-card" style="background: #e88800; color: #fff; text-align: center;">
+    <div class="card-body" style="padding: 30px 20px;">
+      <h2 style="font-size: 22px; margin: 0 0 20px;">Готовы построить?</h2>
+      <p style="font-size: 16px; margin: 0 0 24px;">Свяжитесь с нами для бесплатной консультации по проекту. Мы отвечаем в течение 24 часов.</p>
+      <a href="https://wa.me/66808705704?text=%5Bref%3Au_site%5D" style="background: #fff; color: #e88800; padding: 15px 30px; border-radius: 6px; text-decoration: none; font-size: 16px; font-weight: 700; display: inline-block;">WhatsApp →</a>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "FORMA — Architecture & Design-Build Koh Phangan",
+  "description": "FORMA architecture and design-build studio on Koh Phangan: 13 services, villa design, construction, project management and turnkey delivery for 2027. Tropical island architecture specialist.",
+  "inLanguage": "en",
+  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://broservice.in.th/info/forma-architecture/"},
+  "author": {"@type": "Organization", "name": "BroService", "url": "https://broservice.in.th/"},
+  "image": "https://broservice.in.th/assets/images/info-cards/forma-architecture.webp"
+}
+</script>
+</body>
+</html>
