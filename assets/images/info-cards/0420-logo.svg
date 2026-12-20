@@ -1,0 +1,12 @@
+<!-- 4-20.in.th Logo -->
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .text { font-family: "Segoe UI", "Roboto", "Helvetica", Arial, sans-serif; font-size: 72px; font-weight: 700; letter-spacing: 8px; }
+    </style>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="90" fill="#e88800" />
+  <!-- Text: 04-20 with hyphen -->
+  <text x="100" y="130" fill="#1a1414" class="text" text-anchor="middle">04-20</text>
+</svg>
