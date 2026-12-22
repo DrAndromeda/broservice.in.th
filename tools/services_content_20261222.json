@@ -1,0 +1,828 @@
+{
+  "well-drilling-koh-phangan": {
+    "en": {
+      "intro_box": "<strong>💧 A reliable well is the difference between a property that works and one that waits for water delivery. BroService coordinates well-drilling teams on Koh Phangan: assessment, drilling, pump and testing.</strong>",
+      "paras_intro": [
+        "Water supply on Koh Phangan is a mix of municipal supply, private truck delivery and groundwater wells. For villas, compounds and agricultural projects, a private well is the foundation of energy independence.",
+        "BroService works with experienced drilling crews who know the island's granite and limestone aquifers. We provide honest preliminary assessments before anyone brings heavy machinery to your land."
+      ],
+      "services_h2": "💧 What We Coordinate",
+      "services_list": [
+        "<strong>Preliminary Hydrogeological Assessment</strong> — water table and rock study for your plot",
+        "<strong>Deep Well Drilling</strong> — rotary and hammer drilling rigs suited for island conditions",
+        "<strong>Casing & Screening</strong> — food-grade PVC or steel casing to protect the borehole",
+        "<strong>Pump Installation</strong> — submersible pumps sized to your well yield and pressure needs",
+        "<strong>Water Testing & Filtration</strong> — lab-certified water quality checks and treatment systems",
+        "<strong>Maintenance & Repair</strong> — diagnosing low yield, silt or pump failures"
+      ],
+      "how_h2": "📋 How the Process Works",
+      "how_steps": [
+        "Send your plot location and water needs to BroService",
+        "Site review — terrain analysis and historical well data nearby",
+        "Quote & terms — transparent depth estimate and equipment specifications",
+        "Drilling execution — professional team, clean setup, secure casing",
+        "Pump setup & testing — flow rate, pressure, and water sample testing"
+      ],
+      "paras_mid": [
+        "Depths on Koh Phangan vary widely: some areas hit water at 30 meters, others require 100+ meters through solid rock. A preliminary study saves you from drilling dry holes.",
+        "What well drilling is not: it is not a 100% guaranteed miracle. Geology has variables, and dishonest promises of 'unlimited water anywhere' are red flags. We give you honest engineering reality."
+      ],
+      "pricing_h2": "💰 Cost and Terms",
+      "pricing_note": "Drilling costs depend on target depth, rock hardness and casing diameter. We provide clear per-meter rates and equipment estimates before work begins; no hidden surprises on site.",
+      "why_h2": "✅ Why Coordinate Through BroService",
+      "why_list": [
+        "<strong>Experienced crews</strong> — vetted local drillers with island track records",
+        "<strong>No guesswork</strong> — honest geological assessments before drilling",
+        "<strong>Complete package</strong> — from permit guidance to pump and filtration",
+        "<strong>Transparent pricing</strong> — clear meter rates and equipment quotes",
+        "<strong>Single point of contact</strong> — coordinate everything in your preferred language"
+      ],
+      "areas_h3": "Service Areas",
+      "areas_p": "Drilling coordination is available across Koh Phangan — including <strong>Thong Sala</strong>, <strong>Srithanu</strong>, <strong>Baan Tai</strong>, <strong>Chaloklum</strong>, <strong>Haad Rin</strong> and interior valley areas.",
+      "cta_h2": "Request Site Assessment",
+      "cta_hours": "Available 8:00 AM — 8:00 PM, 7 days a week",
+      "faq_h2": "Frequently Asked Questions",
+      "faq": [
+        [
+          "How deep do wells go on Koh Phangan?",
+          "Typically between 30 and 120+ meters depending on the geological zone and elevation."
+        ],
+        [
+          "Can you guarantee water before drilling?",
+          "No honest driller guarantees water 100% beforehand. We maximize success through terrain analysis and local hydrogeological experience."
+        ],
+        [
+          "Is the water drinkable?",
+          "Groundwater quality varies. We test post-drilling and recommend appropriate filtration (sediment, UV, RO) for drinking standards."
+        ],
+        [
+          "How long does drilling take?",
+          "A standard residential well takes 2 to 5 days depending on rock hardness and depth."
+        ],
+        [
+          "Do I need permits?",
+          "We advise on local regulations and land rights before starting any ground work."
+        ]
+      ],
+      "bc_name": "Well Drilling on Koh Phangan",
+      "img_alt": "Well drilling rig operating on Koh Phangan"
+    },
+    "ru": {
+      "intro_box": "<strong>💧 Надежная скважина — это разница между работающим объектом и постоянным ожиданием водовоза. BroService координирует команды буровиков на Ко Пхангане: оценка, бурение, насос и проверка воды.</strong>",
+      "paras_intro": [
+        "Водоснабжение на Ко Пхангане строится на комбинации центральных линий, подвоза воды машинами и подземных скважин. Для вилл, комплексов и агро-проектов своя скважина — основа независимости.",
+        "BroService работает с опытными буровыми бригадами, знающими гранитные и известняковые водоносные горизонты острова. Мы проводим честную предварительную оценку до завоза тяжелой техники."
+      ],
+      "services_h2": "💧 Что мы координируем",
+      "services_list": [
+        "<strong>Предварительная гидрогеологическая оценка</strong> — анализ участка и глубины водоносного слоя",
+        "<strong>Бурение глубоких скважин</strong> — роторное и ударно-канатное бурение под геологию острова",
+        "<strong>Обсадка и фильтровые колонны</strong> — пищевой ПВХ или сталь для защиты ствола",
+        "<strong>Установка насосов</strong> — подбор погружного насоса под дебит и давление",
+        "<strong>Анализ воды и фильтрация</strong> — лабораторные тесты и подбор систем очистки",
+        "<strong>Обслуживание и ремонт</strong> — диагностика падения дебита, пескования или поломок"
+      ],
+      "how_h2": "📋 Как проходит процесс",
+      "how_steps": [
+        "Напишите геолокацию участка и потребности в воде в BroService",
+        "Анализ участка — рельеф и данные по соседним скважинам",
+        "Смета и условия — прозрачная цена за метр и спецификация оборудования",
+        "Бурение — профессиональная бригада, аккуратная площадка, крепкая обсадка",
+        "Монтаж насоса и тесты — дебит, давление и пробы воды на анализ"
+      ],
+      "paras_mid": [
+        "Глубины на Пхангане разные: где-то вода на 30 метрах, где-то нужно проходить 100+ метров скалы. Предварительный анализ уберегает от бурения всухую.",
+        "Чем бурение не является: это не стопроцентное чудо по заказу. Геология имеет переменные, и обещания «воды в любой точке без сбоев» — тревожный знак. Мы даем честную инженерную реальность."
+      ],
+      "pricing_h2": "💰 Стоимость и условия",
+      "pricing_note": "Стоимость зависит от глубины, твердости породы и диаметра обсадки. Даем четкие расценки за метр и смету оборудования до начала работ; никаких скрытых доплат на объекте.",
+      "why_h2": "✅ Почему через BroService",
+      "why_list": [
+        "<strong>Опытные бригады</strong> — проверенные мастера с историей работ на острове",
+        "<strong>Без гаданий</strong> — честная оценка геологии до бурения",
+        "<strong>Комплекс под ключ</strong> — от оценки до насоса и фильтров",
+        "<strong>Прозрачные цены</strong> — понятный прайс за метр и оборудование",
+        "<strong>Один контакт</strong> — координация на вашем языке в одном чате"
+      ],
+      "areas_h3": "Зоны обслуживания",
+      "areas_p": "Координация бурения доступна по всему Ко Пхангану — включая <strong>Тонгсала</strong>, <strong>Сритану</strong>, <strong>Баан Тай</strong>, <strong>Чалоклум</strong>, <strong>Хаад Рин</strong> и внутренние районы.",
+      "cta_h2": "Запросить оценку участка",
+      "cta_hours": "Работаем 8:00–20:00, без выходных",
+      "faq_h2": "Вопросы и ответы",
+      "faq": [
+        [
+          "Какая глубина скважин на Пхангане?",
+          "Обычно от 30 до 120+ метров в зависимости от зоны и высоты над уровнем моря."
+        ],
+        [
+          "Гарантируете ли вы воду до бурения?",
+          "Ни один честный буровик не дает 100% гарантию заранее. Мы максимизируем успех анализом рельефа и опытом."
+        ],
+        [
+          "Можно ли пить эту воду?",
+          "Качество разное. Мы делаем тесты после бурения и подбираем фильтрацию (осадок, УФ, обратный осмос) до питьевых стандартов."
+        ],
+        [
+          "Сколько времени занимает бурение?",
+          "Обычно от 2 до 5 дней в зависимости от твердости породы и глубины."
+        ],
+        [
+          "Нужны ли разрешения?",
+          "Мы консультируем по местным правилам и статусу земли до начала любых земельных работ."
+        ]
+      ],
+      "bc_name": "Бурение скважин на воду на Ко Пхангане",
+      "img_alt": "Буровая установка на Ко Пхангане"
+    },
+    "th": {
+      "intro_box": "<strong>💧 บ่อบาดาลที่เชื่อถือได้คือความแตกต่างระหว่างทรัพย์สินที่ใช้งานได้กับการรอรถส่งน้ำ BroService ประสานงานทีมเจาะบ่อบนเกาะพะงัน: ประเมิน เจาะ ปั๊ม และทดสอบน้ำ</strong>",
+      "paras_intro": [
+        "การจัดหาน้ำบนเกาะพะงันมาจากท่อประปา รถส่งน้ำ และบ่อบาดาล สำหรับวิลล่า โครงการ และเกษตรกรรม บ่อส่วนตัวคือรากฐานความมั่นคง",
+        "BroService ทำงานกับทีมเจาะที่มีประสบการณ์ซึ่งเข้าใจชั้นหินแกรนิตและหินปูนบนเกาะ เราให้การประเมินเบื้องต้นอย่างซื่อสัตย์ก่อนนำเครื่องจักรลงพื้นที่"
+      ],
+      "services_h2": "💧 บริการที่เราประสานงาน",
+      "services_list": [
+        "<strong>ประเมินอุทกธรณีวิทยาเบื้องต้น</strong> — ศึกษาชั้นน้ำและหินในแปลงของคุณ",
+        "<strong>เจาะบ่อบาดาลลึก</strong> — เครื่องเจาะโรตารี่และกระแทกเหมาะกับสภาพเกาะ",
+        "<strong>ใส่ท่อกรุและกรอง</strong> — ท่อ PVC เกรดอาหารหรือเหล็กปกป้องหลุมเจาะ",
+        "<strong>ติดตั้งปั๊มน้ำ</strong> — ปั๊มจุ่มขนาดเหมาะสมกับปริมาณน้ำและแรงดัน",
+        "<strong>ทดสอบน้ำและระบบกรอง</strong> — ตรวจสอบคุณภาพน้ำรับรองโดยห้องแล็บและระบบบำบัด",
+        "<strong>บำรุงรักษาและซ่อมแซม</strong> — วินิจฉัยน้ำลด ทรายเข้า หรือปั๊มเสีย"
+      ],
+      "how_h2": "📋 ขั้นตอนการทำงาน",
+      "how_steps": [
+        "ส่งพิกัดแปลงและความต้องการใช้น้ำให้ BroService",
+        "ตรวจสอบหน้างาน — วิเคราะห์ภูมิประเทศและข้อมูลบ่อใกล้เคียง",
+        "ใบเสนอราคาและเงื่อนไข — ราคาต่อเมตรชัดเจนและสเปกอุปกรณ์",
+        "ดำเนินการเจาะ — ทีมงานมืออาชีพ พื้นที่สะอาด ท่อกรุแน่นหนา",
+        "ติดตั้งปั๊มและทดสอบ — อัตราไหล แรงดัน และเก็บตัวอย่างน้ำทดสอบ"
+      ],
+      "paras_mid": [
+        "ความลึกบนเกาะพะงันแตกต่างกันมาก: บางพื้นที่เจอน้ำที่ 30 เมตร บางที่ต้องทะลุหินแข็งกว่า 100 เมตร การประเมินล่วงหน้าช่วยป้องกันการเจาะบ่อแห้ง",
+        "สิ่งที่เราไม่ทำ: ไม่รับประกันปาฏิหาริย์ 100% ล่วงหน้า ธรณีวิทยามีความผันผวน คำสัญญาเกินจริงคือสัญญาณเตือน เราให้ความจริงทางวิศวกรรมที่ซื่อสัตย์"
+      ],
+      "pricing_h2": "💰 ค่าใช้จ่ายและเงื่อนไข",
+      "pricing_note": "ค่าใช้จ่ายขึ้นกับความลึก ความแข็งของหิน และขนาดท่อ เราให้เรตราคาต่อเมตรและประมาณการอุปกรณ์ชัดเจนก่อนเริ่มงาน ไม่มีค่าใช้จ่ายแอบแฝงหน้างาน",
+      "why_h2": "✅ ทำไมต้องประสานงานผ่าน BroService",
+      "why_list": [
+        "<strong>ทีมงานที่มีประสบการณ์</strong> — ช่างเจาะท้องถิ่นที่ตรวจสอบได้",
+        "<strong>ไม่มีการเดา</strong> — ประเมินธรณีวิทยาอย่างซื่อสัตย์ก่อนเจาะ",
+        "<strong>บริการครบวงจร</strong> — ตั้งแต่ประเมินจนถึงปั๊มและระบบกรอง",
+        "<strong>ราคาราคาโปร่งใส</strong> — เรตราคาต่อเมตรและอุปกรณ์ชัดเจน",
+        "<strong>จุดติดต่อเดียว</strong> — ประสานงานทุกขั้นตอนในภาษาที่คุณสะดวก"
+      ],
+      "areas_h3": "พื้นที่ให้บริการ",
+      "areas_p": "ประสานงานการเจาะทั่วเกาะพะงัน — รวมถึง <strong>ทงศาลา</strong> <strong>ศรีทานู</strong> <strong>บ้านใต้</strong> <strong>ฉลอกลุม</strong> <strong>หาดริ้น</strong> และพื้นที่ภายในเกาะ",
+      "cta_h2": "ขอประเมินหน้างาน",
+      "cta_hours": "ให้บริการ 8:00–20:00 ทุกวัน",
+      "faq_h2": "คำถามที่พบบ่อย",
+      "faq": [
+        [
+          "บ่อบนเกาะพะงันต้องลึกแค่ไหน",
+          "ขึ้นกับทำเล: แปลงที่ดินอยู่ราว 30 ถึงกว่า 100 เมตรถึงชั้นน้ำที่เสถียร การประเมินให้ตัวเลขจริงของที่ดินคุณก่อนเริ่มเจาะ"
+        ],
+        [
+          "รับประกันน้ำก่อนเจาะได้ไหม",
+          "ไม่มีผู้เจาะที่ซื่อสุตรคนไหนรับประกันผลก่อนประเมิน สิ่งที่เรารับประกัน: การประเมินที่ถูกต้อง ทีมท้องถิ่นที่มีประสบการณ์ และการทดสอบก่อนส่งมอบบ่อ"
+        ],
+        [
+          "ต้องมีใบอนุญาตไหม",
+          "กฎขึ้นกับพื้นที่และเอกสารที่ดิน เราแนะนำขั้นตอนสำหรับกรณีของคุณ และไม่เริ่มงานบนที่ดินที่เอกสารไม่ชัดเจน"
+        ],
+        [
+          "การเจาะใช้เวลานานไหม",
+          "บ่อทั่วไปใช้หนึ่งถึงหลายวันทำการหลังประเมิน ขึ้นกับความลึก หิน และทางเข้า กำหนดการยืนยันเป็นรายกรณี"
+        ],
+        [
+          "น้ำบ่อดื่มได้ไหม",
+          "เมื่อมีระบบกรองที่เหมาะสม บ่อหลายแห่งบนเกาะใช้ได้ทั้งบ้าน การทดสอบเบื้องต้มรวมในบริการ; สำหรับใบรับรองน้ำดื่มเต็มรูปแบบเราต่อให้ห้องแล็บที่ได้รับการรับรอง"
+        ]
+      ],
+      "bc_name": "เจาะบ่อน้ำบนเกาะพะงัน",
+      "img_alt": "รถเจาะบ่อน้ำบนเกาะพะงัน"
+    },
+    "he": {
+      "intro_box": "<strong>💧 באר אמינה היא ההבדל بين נכס שעובד לנכס שמחכה למים במשלוח. BroService מתאם צוותי קידוח בקופנגן: הערכה, קידוח, משאבה ובדיקה.</strong>",
+      "paras_intro": [
+        "אספקת המים בקופנגן מבוססת על שילוב של קווים עירוניים, משאיות מים ובארות פרטיות. עבור וילות, מתחמים ופרויקטים חקלאיים, באר עצמאית היא בסיס לעצמאות אנרגטית ומים.",
+        "BroService עובד עם צוותי קידוח מנוסים המכירים את השכבות הגרניטיביות והגירניות של האי. אנו מספקים הערכה מוקדמת וכנה לפני הבאת ציוד כבד לקרקע שלכם."
+      ],
+      "services_h2": "💧 מה שאנו מתאמים",
+      "services_list": [
+        "<strong>הערכה הידרוגאולוגית מוקדמת</strong> — בדיקת שכבת המים והקרקע במגרש",
+        "<strong>קידוח בארות עמוקות</strong> — ציוד קידוח רוטרי והלם המותאם לתנאי האי",
+        "<strong>ציפוי וסינון</strong> — צינורות PVC או פלדה בתקן מזון להגנת הבאר",
+        "<strong>התקנת משאבות</strong> — בחירת משאבה טבולה בהתאם לספיקה וללחץ הנדרש",
+        "<strong>בדיקות מעבדה וסינון</strong> — בדיקות איכות מים מוסמכות והתאמת מערכות טהור",
+        "<strong>תחזוקה ותיקונים</strong> — איתור ירידת ספיקה, חול או תקלות במשאבה"
+      ],
+      "how_h2": "📋 תהליך העבודה",
+      "how_steps": [
+        "שלחו את מיקום המגרש וצרכי המים ל-BroService",
+        "סקירת שטח — ניתוח טופוגרפיה ונתוני בארות שכנות",
+        "הצעת מחיר ותנאים — עלות שקופה למטר ומפרט ציוד",
+        "ביצוע קידוח — צוות מקצועי, שטח נקי ודיפון בטוח",
+        "התקנת משאבה ובדיקות — קצב ספיקה, לחץ ובדיקות מעבדה לדגימת המים"
+      ],
+      "paras_mid": [
+        "העומקים בקופנגן משתנים: במקומות מסוימים המים ב-30 מטר, באחרים נדרשים מעל 100 מטר בסלע קשה. הערכה מוקדמת מונעת קידוח מיותר.",
+        "מה שהקידוח אינו: זה אינו נס מובטח מראש. לגאולוגיה יש משתנים, והבטחות ריקות על 'מים אינסופית בכל מקום' הן דגל אדום. אנו מספקים מציאות הנדסית כנה."
+      ],
+      "pricing_h2": "💰 עלות ותנאים",
+      "pricing_note": "עלויות הקידוח תלויות בעומק היעד, קשיות הסלע וקוטר הציפוי. אנו מספקים תעריפים ברורים למטר והערכת ציוד טרם תחילת העבודה; ללא הפתעות נסתרות בשטח.",
+      "why_h2": "✅ למה לתאם דרך BroService",
+      "why_list": [
+        "<strong>צוותים מנוסים</strong> — קודחים מקומיים שנבדקו בשטח",
+        "<strong>ללא ניחושים</strong> — הערכה גאולוגית כנה טרם הקידוח",
+        "<strong>מעטפת מלאה</strong> — מהערכה ועד משאבה ופילטרים",
+        "<strong>מחירים שקופים</strong> — תעריפים ברורים למטר ולציוד",
+        "<strong>כתובת אחת</strong> — תיאום מלא בשפה נוחה"
+      ],
+      "areas_h3": "אזורי שירות",
+      "areas_p": "תיאום קידוחים זמין בכל רחבי קופנגן — כולל <strong>תונג סאלה</strong>, <strong>סריטאנו</strong>, <strong>באן טאי</strong>, <strong>צ'אפלוטום</strong>, <strong>האד רין</strong> ואזורי הפנים.",
+      "cta_h2": "בקשת הערכת שטח",
+      "cta_hours": "זמינים 8:00–20:00, 7 ימים בשבוע",
+      "faq_h2": "שאלות נפוצות",
+      "faq": [
+        [
+          "מה עומק הבארות בקופנגן?",
+          "בדרך כלל בין 30 ל-120+ מטרים בהתאם לאזור הגאולוגי והגובה."
+        ],
+        [
+          "האם אתם מתחייבים למים לפני הקידוח?",
+          "אף קודح ישר אינו מתחייב מראש ב-100%. אנו ממקסמים הצלחה באמצעות ניתוח שטח וניסיון מקומי."
+        ],
+        [
+          "האם המים ראויים לשתייה?",
+          "איכות המים משתנה. אנו בודקים לאחר הקידוח וממליצים על מערכת סינון מתאימה (משקעים, UV, אוסמוזה הפוכה) לתקן שתייה."
+        ],
+        [
+          "כמה זמן לוקח לקדוח?",
+          "קידוח ביתי סטנדרטי נמשך בין 2 ל-5 ימים בהתאם לקשיות הסלע והעומק."
+        ],
+        [
+          "האם נדרשים אישורים?",
+          "אנו מייעצים לגבי תקנות מקומיות ומעמד הקרקע טרם תחילת עבודות עפר."
+        ]
+      ],
+      "bc_name": "קידוח בארות מים בקופנגן",
+      "img_alt": "מכונת קידוח בארות בקופנגן"
+    }
+  },
+  "sound-healing-koh-phangan": {
+    "en": {
+      "intro_box": "<strong>🔔 A sound bath is the island's most accessible deep rest: bowls, gongs and guided breathing that let the nervous system stand down. BroService books vetted practitioners for sessions at your villa or a studio.</strong>",
+      "paras_intro": [
+        "Koh Phangan has a serious wellness scene, and sound healing is one of its pillars: singing bowls, gongs and other instruments used to guide a group or an individual into deep rest. A good session is structured — it begins with a short talk, moves through sound and ends quietly — rather than an improvised concert.",
+        "BroService works with local practitioners whose sessions we or people we trust have attended. We book individual sessions, small private groups and regular weekly practice — at your villa, on the beach at calm hours, or in a studio."
+      ],
+      "services_h2": "🔔 What You Can Book",
+      "services_list": [
+        "<strong>Private Sound Bath</strong> — one-on-one session tuned to your state",
+        "<strong>Group Sessions</strong> — private group sound baths for friends or retreats",
+        "<strong>Villa Sessions</strong> — the practitioner comes to you with the instruments",
+        "<strong>Regular Practice</strong> — weekly or bi-weekly sessions on a schedule",
+        "<strong>Session + Massage Combos</strong> — coordinated with trusted bodyworkers",
+        "<strong>Gift Sessions</strong> — a session arranged as a gift, confirmed with the recipient"
+      ],
+      "how_h2": "📋 How Booking Works",
+      "how_steps": [
+        "Message BroService — goal, participants, preferred place",
+        "We match the practitioner — by style, language and availability",
+        "Confirm time and details — what to bring, how to prepare",
+        "The session — 60–90 minutes as a rule",
+        "Feedback — we stay your contact for the next booking"
+      ],
+      "paras_mid": [
+        "Styles differ: some practitioners work with Himalayan bowls in a meditative format, others with gongs in a more immersive one, others blend breathwork. If it is your first session, tell us — we match a gentle format and explain what to expect, so the experience is rest, not an endurance test.",
+        "What sound healing is not: it is not a medical treatment, and we do not present it as one. It is rest — deep, structured, often very effective rest. If you have a medical condition, keep your doctor in the loop; a sound bath complements care, it does not replace it."
+      ],
+      "pricing_h2": "💰 Cost and Terms",
+      "pricing_note": "Session prices vary by practitioner, format and location — villa sessions cost more than studio ones. We confirm the price when you book; no hidden markups are added on top of the practitioner's rate. BroService books and coordinates; the session is conducted by the practitioner.",
+      "why_h2": "✅ Why Book Through BroService",
+      "why_list": [
+        "<strong>Vetted practitioners</strong> — sessions we or trusted clients have attended",
+        "<strong>Right match</strong> — by style, language and what you actually need",
+        "<strong>Villa logistics</strong> — instruments and setup handled for home sessions",
+        "<strong>Honest framing</strong> — rest and wellbeing, not medical claims",
+        "<strong>One channel</strong> — book, reschedule, repeat in one chat"
+      ],
+      "areas_h3": "Where Sessions Happen",
+      "areas_p": "Practitioners work across the island — <strong>Srithanu</strong> is the wellness heart, and studio or villa sessions are available in <strong>Thong Sala</strong>, <strong>Haad Rin</strong>, <strong>Baan Tai</strong>, <strong>Chaloklum</strong> and the interior.",
+      "cta_h2": "Book a Session",
+      "cta_hours": "Available 8:00 AM — 8:00 PM, 7 days a week",
+      "faq_h2": "Frequently Asked Questions",
+      "faq": [
+        [
+          "What actually happens in a sound bath?",
+          "You lie down or sit comfortably; the practitioner plays bowls and gongs around the room. Most people drop into deep rest quickly — a structured 60–90 minute session with a quiet start and finish."
+        ],
+        [
+          "I have never done this. Is it for me?",
+          "Yes — sound baths require no practice or flexibility. Tell us it is your first time and we will book a gentle format and brief you on what to expect."
+        ],
+        [
+          "Can the session happen at our villa?",
+          "Yes — the practitioner brings the instruments to you. Villa sessions need a quiet space and enough room for participants to lie down."
+        ],
+        [
+          "Is this a medical treatment?",
+          "No. Sound healing is deep rest and wellbeing practice. It does not replace medical care, and we present it honestly as what it is."
+        ],
+        [
+          "How many people can a group session include?",
+          "Private group sessions typically run from two to ten participants; larger retreat formats are coordinated separately with the practitioner."
+        ],
+        [
+          "What should we bring or prepare?",
+          "Comfortable clothes, water, and mats or cushions if the venue does not provide them — we confirm the checklist when booking the specific session."
+        ]
+      ],
+      "bc_name": "Sound Healing on Koh Phangan",
+      "img_alt": "Sound healing session with singing bowls on Koh Phangan"
+    },
+    "ru": {
+      "intro_box": "<strong>🔔 Саунд-бат — самый доступный на острове способ глубокого отдыха: чаши, гонги и направляемое дыхание, которые дают нервной системе остановиться. BroService бронирует проверенных практиков — на вилле или в студии.</strong>",
+      "paras_intro": [
+        "На Ко Пхангане сильная wellness-сцена, и звукотерапия — одна из её опор: поющие чаши, гонги и другие инструменты, которыми ведут группу или одного человека в состояние глубокого покоя. Хороший сеанс выстроен — короткое вступление, затем звук, тихое завершение — а не improvised концерт.",
+        "BroService работает с местными практиками, чьи сеансы посещали мы или люди, которым мы доверяем. Бронируем индивидуальные сеансы, небольшие частные группы и регулярную еженедельную практику — на вашей вилле, на пляже в спокойные часы или в студии."
+      ],
+      "services_h2": "🔔 Что можно забронировать",
+      "services_list": [
+        "<strong>Приватный саунд-бат</strong> — индивидуальный сеанс под ваше состояние",
+        "<strong>Групповые сеансы</strong> — частный саунд-бат для друзей или ретрита",
+        "<strong>Сеансы на вилле</strong> — практик приезжает к вам с инструментами",
+        "<strong>Регулярная практика</strong> — еженедельно или раз в две недели по графику",
+        "<strong>Комбо сеанс+массаж</strong> — совместно с проверенными массажистами",
+        "<strong>Сеанс в подарок</strong> — оформляем как подарок, согласуем с получателем"
+      ],
+      "how_h2": "📋 Как проходит бронирование",
+      "how_steps": [
+        "Напишите BroService — цель, участники, удобное место",
+        "Мы подбираем практика — по стилю, языку и доступности",
+        "Подтверждаем время и детали — что взять, как подготовиться",
+        "Сеанс — обычно 60–90 минут",
+        "Обратная связь — мы остаёмся контактом для следующих броней"
+      ],
+      "paras_mid": [
+        "Стили разные: кто-то работает с гималайскими чашами в медитативном формате, кто-то с гонгами — более погружающе, кто-то добавляет дыхательные практики. Если сеанс первый — скажите: подберём мягкий формат и расскажем, что будет, чтобы это был отдых, а не испытание.",
+        "Чем звукотерапия не является: это не медицинская процедура, и мы так её не подаём. Это отдых — глубокий, структурированный, часто очень действенный отдых. При медицинских состояниях держите врача в курсе: саунд-бат дополняет заботу, не заменяя её."
+      ],
+      "pricing_h2": "💰 Стоимость и условия",
+      "pricing_note": "Цены зависят от практика, формата и места — сеанс на вилле дороже студийного. Цену подтверждаем при бронировании; сверх ставки практика никаких скрытых наценок нет. BroService бронирует и координирует; сеанс проводит практик.",
+      "why_h2": "✅ Почему через BroService",
+      "why_list": [
+        "<strong>Проверенные практики</strong> — сеансы, которые посещали мы или доверенные клиенты",
+        "<strong>Точный подбор</strong> — по стилю, языку и реальной задаче",
+        "<strong>Логистика на вилле</strong> — инструменты и организация на дому",
+        "<strong>Честная подача</strong> — отдых и благополучие, без медицинских обещаний",
+        "<strong>Один канал</strong> — бронь, перенос, повтор в одном чате"
+      ],
+      "areas_h3": "Где проходят сеансы",
+      "areas_p": "Практики работают по всему острову — <strong>Сритану</strong> сердце wellness-сцены, сеансы в студии или на вилле доступны в <strong>Тонгсале</strong>, <strong>Хаад Рине</strong>, <strong>Баан Тай</strong>, <strong>Чалоклуме</strong> и внутренних районах.",
+      "cta_h2": "Забронировать сеанс",
+      "cta_hours": "Работаем 8:00–20:00, без выходных",
+      "faq_h2": "Вопросы и ответы",
+      "faq": [
+        [
+          "Что происходит на саунд-бате?",
+          "Вы лежите или сидите в удобном положении; практик играет на чашах и гонгах вокруг. Большинство быстро уходят в глубокий отдых — сеанс 60–90 минут с тихим началом и завершением."
+        ],
+        [
+          "Никогда не был(а) на таком. Мне подойдёт?",
+          "Да — саунд-бат не требует практики или гибкости. Скажите, что сеанс первый: подберём мягкий формат и предупредим, чего ожидать."
+        ],
+        [
+          "Можно ли у нас на вилле?",
+          "Да — практик привозит инструменты к вам. Для сеанса нужна тихая комната и место, чтобы участники могли лечь."
+        ],
+        [
+          "Это лечебная процедура?",
+          "Нет. Звукотерапия — глубокий отдых и практика благополучия. Она не заменяет медицину, и мы подаём её честно — как то, чем она является."
+        ],
+        [
+          "Сколько человек может быть в группе?",
+          "Частные группы обычно от двух до десяти человек; большие ретрит-форматы согласовываются отдельно с практиком."
+        ],
+        [
+          "Что взять с собой?",
+          "Удобную одежду, воду и коврики/подушки, если площадка их не предоставляет — чек-лист подтверждаем при бронировании конкретного сеанса."
+        ]
+      ],
+      "bc_name": "Звукотерапия на Ко Пхангане",
+      "img_alt": "Сеанс звукотерапии с поющими чашами на Ко Пхангане"
+    },
+    "th": {
+      "intro_box": "<strong>🔔 ซาวด์บาธคือการพักผ่อนที่ลึกที่สุดที่เข้าถึงง่ายที่สุดบนเกาะ: ชาม ฆ้อง และลมหายใจที่มีผู้นำ ที่ให้ระบบประสาทได้พัก BroService จองผู้ปฏิบัติที่ตรวจสอบแล้ว — ที่วิลล่าของคุณหรือในสตูดิโอ</strong>",
+      "paras_intro": [
+        "เกาะพะงันมีฉาก wellness ที่จริงจัง และเสียงรักษาเป็นหนึ่งในเสาหลักของมัน: ชามร้อง ฆ้อง และเครื่องดนตรีอื่นที่ใช้นำกลุ่มหรือบุคคลเข้าสู่การพักผ่อนอย่างลึกซึ้ง เซสชันที่ดีมีโครงสร้าง — เริ่มด้วยคุยสั้น ๆ ตามด้วยเสียง และจบอย่างเงียบสงบ — ไม่ใช่คอนเสิร์ตสดใจคลาย",
+        "BroService ทำงานกับผู้ปฏิบัติท้องถิ่นที่เราหรือคนที่เราไว้ใจเคยเข้าเซสชันมาแล้ว เราจองเซสชันรายบุคคล กลุ่มส่วนตัวเล็ก และการฝึกประจำรายสัปดาห์ — ที่วิลล่าของคุณ ชายหาดช่วงเงียบสงบ หรือในสตูดิโอ"
+      ],
+      "services_h2": "🔔 จองอะไรได้บ้าง",
+      "services_list": [
+        "<strong>ซาวด์บาธส่วนตัว</strong> — เซสชันตัวต่อตัวปรับตามสภาพของคุณ",
+        "<strong>เซสชันกลุ่ม</strong> — ซาวด์บาธกลุ่มส่วนตัวสำหรับเพื่อนหรือรีทรีต",
+        "<strong>เซสชันที่วิลล่า</strong> — ผู้ปฏิบัติมาถึงบ้านคุณพร้อมเครื่องดนตรี",
+        "<strong>ฝึกประจำ</strong> — รายสัปดาห์หรือสองสัปดาห์ครั้งตามตาราง",
+        "<strong>เซสชัน+นวด</strong> — ประสานกับหมอนวดที่น่าเชื่อถือ",
+        "<strong>เซสชันของขวัญ</strong> — จัดเป็นของขวัญ ยืนยันกับผู้รับ"
+      ],
+      "how_h2": "📋 ขั้นตอนการจอง",
+      "how_steps": [
+        "ทัก BroService — เป้าหมาย ผู้เข้าร่วม สถานที่ที่ต้องการ",
+        "เราจับคู่ผู้ปฏิบัติ — ตามสไตล์ ภาษา และเวลาว่าง",
+        "ยืนยันเวลาและรายละเอียด — ต้องเตรียมอะไร",
+        "เซสชัน — ตามปกติ 60–90 นาที",
+        "ฟีดแบ็ก — เราเป็นช่องทางสำหรับการจองครั้งถัดไป"
+      ],
+      "paras_mid": [
+        "สไตล์ต่างกัน: บางคนใช้ชามหิมาลัยในรูปแบบสมาธิ บางคนใช้ฆ้องแบบดื่มด่ำ บางคนผสมการหายใจ ถ้าเป็นเซสชันแรกบอกเรา — เราจับคู่รูปแบบที่อ่อนโยนและอธิบายว่าจะเกิดอะไร เพื่อให้ประสบการณ์เป็นการพัก ไม่ใช่การทดสอบความอดทน",
+        "สิ่งที่เสียงรักษาไม่ใช่: ไม่ใช่การรักษาทางการแพทย์ และเราไม่นำเสนอแบบนั้น มันคือการพัก — ลึก เป็นระบบ มักได้ผลจริง ถ้าคุณมีปัญหาสุขภาพให้แพทย์ของคุณรู้: ซาวด์บาธเสริมการดูแล ไม่ได้แทนที่มัน"
+      ],
+      "pricing_h2": "💰 ค่าใช้จ่ายและเงื่อนไข",
+      "pricing_note": "ราคาแตกต่างตามผู้ปฏิบัติ รูปแบบ และสถานที่ — เซสชันที่วิลล่าแพงกว่าในสตูดิโอ ยืนยันราคาตอนจอง; ไม่มีส่วนเพิ่มแอบแฝงเหนืออัตราของผู้ปฏิบัติ BroService จองและประสาน; เซสชันดำเนินโดยผู้ปฏิบัติ",
+      "why_h2": "✅ ทำไมจองผ่าน BroService",
+      "why_list": [
+        "<strong>ผู้ปฏิบัติที่ตรวจสอบแล้ว</strong> — เซสชันที่เราหรือลูกค้าที่ไว้ใจเคยเข้า",
+        "<strong>จับคู่ให้ตรง</strong> — ตามสไตล์ ภาษา และสิ่งที่คุณต้องการจริง",
+        "<strong>จัดการที่วิลล่า</strong> — เครื่องดนตรีและการจัดเตรียมสำหรับเซสชันบ้าน",
+        "<strong>การนำเสนอที่ซื่อสุตร</strong> — พักผ่อนและสุขภาวะ ไม่ใช่คำสัญญาทางการแพทย์",
+        "<strong>ช่องทางเดียว</strong> — จอง เลื่อน ทำซ้ำ ในแชตเดียว"
+      ],
+      "areas_h3": "เซสชันจัดที่ไหน",
+      "areas_p": "ผู้ปฏิบัติทำงานทั่วเกาะ — <strong>ศรีทานู</strong> คือหัวใจ wellness และเซสชันในสตูดิโอหรือที่วิลล่ามีใน <strong>ทงศาลา</strong> <strong>หาดริ้น</strong> <strong>บ้านใต้</strong> <strong>ฉลอกลุม</strong> และพื้นที่ภายในเกาะ",
+      "cta_h2": "จองเซสชัน",
+      "cta_hours": "ให้บริการ 8:00–20:00 ทุกวัน",
+      "faq_h2": "คำถามที่พบบ่อย",
+      "faq": [
+        [
+          "ในซาวด์บาธเกิดอะไรขึ้น",
+          "คุณนอนหรือนั่งสบาย ๆ; ผู้ปฏิบัติเล่นชามและฆ้องรอบห้อง คนส่วนใหญ่เข้าสู่การพักผ่อนลึกอย่างรวดเร็ว — เซสชัน 60–90 นาทีที่เริ่มและจบอย่างเงียบสงบ"
+        ],
+        [
+          "ไม่เคยทำมาก่อน เหมาะกับฉันไหม",
+          "เหมาะ — ซาวด์บาธไม่ต้องการประสบการณ์หรือความยืดหยุ่น บอกเราว่าเป็นครั้งแรก เราจะจองรูปแบบอ่อนโยนและอธิบายให้ฟัง"
+        ],
+        [
+          "จัดที่วิลล่าเราได้ไหม",
+          "ได้ — ผู้ปฏิบัติพาเครื่องดนตรีมาถึงคุณ เซสชันที่วิลล่าต้องการพื้นที่เงียบและที่เพียงพอให้ผู้เข้าร่วมนอนได้"
+        ],
+        [
+          "นี่คือการรักษาทางการแพทย์หรือไม่",
+          "ไม่ใช่ เสียงรักษาคือการพักผ่อนลึกและการฝึกสุขภาวะ ไม่ได้แทนที่การดูแลทางการแพทย์ และเรานำเสนอมันอย่างซื่อสุตรว่ามันคืออะไร"
+        ],
+        [
+          "กลุ่มได้กี่คน",
+          "กลุ่มส่วนตัวมักสองถึงสิบคน; รูปแบบรีทรีตขนาดใหญ่ประสานแยกกับผู้ปฏิบัติ"
+        ],
+        [
+          "ต้องเตรียมอะไร",
+          "เสื้อผ้าสบาย น้ำดื่ม และเสื่อหรือหมอนถ้าสถานที่ไม่มีให้ — เช็กลิสต์ยืนยันตอนจองเซสชัน"
+        ]
+      ],
+      "bc_name": "เสียงรักษาบนเกาะพะงัน",
+      "img_alt": "เซสชันเสียงรักษากับชามร้องบนเกาะพะงัน"
+    },
+    "he": {
+      "intro_box": "<strong>🔔 אמבט צלילים הוא המנוחה העמוקה והנגישה ביותר באי: קערות, גונגים ונשימה מונחית שנותנים למערכת העצבים לרדת הילך. BroService מתאם מטפלים מוסמכים לוילה או לסטודיו.</strong>",
+      "paras_intro": [
+        "לקופנגן סצנת וולנס חזקה, וריפוי בצלילים הוא אחד מעמודי התווך שלה: קערות טיבטיות, גונגים וכלים נוספים שמכוונים קבוצה או יחיד למנוחה עמוקה. מפגש איכותי מובנה — מתחיל בשיחה קצרה, עובר דרך הצליל ומסתיים בשקט — ולא קונצרט מאולתר.",
+        "BroService עובד עם מטפלים מקומיים שמפגשיהם נבדקו על ידינו או על ידי אנשים שאנו מוקירים. אנו מתאמים מפגשים אישיים, קבוצות פרטיות קטנות ותרגול שבועי קבוע — בוילה שלכם, בחוף בשעות שקטות או בסטודיו."
+      ],
+      "services_h2": "🔔 מה ניתן לתאם",
+      "services_list": [
+        "<strong>אמבט צלילים פרטי</strong> — מפגש אישי המותאם למצבכם הנוכחי",
+        "<strong>מפגשים קבוצתיים</strong> — אמבט צלילים פרטי לקבוצת חברים או ריטריט",
+        "<strong>מפגשים בוילה</strong> — המטפלים מגיעים אליכם עם כל הכלים",
+        "<strong>תרגול קבוע</strong> — מפגשים שבועיים או דו-שבועיים לפי לוח זמנים",
+        "<strong>שילוב סאונד ומסאז'</strong> — מתואם עם מטפלי גוף מוסמכים",
+        "<strong>מפגש במתנה</strong> — מתואם כהפתעה ומאושר מול מקבל המתנה"
+      ],
+      "how_h2": "📋 איך עובד התיאום",
+      "how_steps": [
+        "כתבו ל-BroService — מטרה, משתתפים, מיקום מועדף",
+        "אנו מתאימים את המטפל — לפי סגנון, שפה וזמינות",
+        "תיאום זמן ופרטים — מה להביא, איך להתכונן",
+        "המפגש — בדרך כלל 60–90 דקות",
+        "משוב — אנו כתובת קבועה לתיאומים הבאים"
+      ],
+      "paras_mid": [
+        "הסגנונות שונים: יש מטפלים שעובדים עם קערות הימלאיות במתכונת מדיטטיבית, אחרים עם גונגים במרחב עמוק יותר, ויש המשלבים עבודת נשימה. אם זה המפגש הראשון שלכם — ספרו לנו, ונתאים פורמט עדין.",
+        "מה שריפוי בצלילים אינו: זה אינו הליך רפואי, ואנו לא מציגים אותו ככזה. זו מנוחה — עמוקה ומובنية. אם יש מצב רפואי — שמרו על הרופא בתמונה; סאונד-באט משלים טיפול, לא מחליף אותו."
+      ],
+      "pricing_h2": "💰 עלות ותנאים",
+      "pricing_note": "העלויות משתנות לפי מטפל, פורמט ומיקום — מפגש בוילה יקר יותר מסטודיו. המחיר מאושר בעת התיאום; ללא תוספות נסתרות מעבר לתעריף המטפל. BroService מתאם ומארגן; המפגש מנוהל על ידי המטפל.",
+      "why_h2": "✅ למה לתאם דרך BroService",
+      "why_list": [
+        "<strong>מטפלים שנבדקו</strong> — מפגשים שאנו או לקוחותינו חוו",
+        "<strong>התאמה מדויקת</strong> — לפי סגנון, שפה וצורך אמיתי",
+        "<strong>לוגיסטיקה בוילה</strong> — כלים והכנה למפגש ביתי",
+        "<strong>מסגרת כנה</strong> — מנוחה ורווחה, ללא הבטחות רפואיות",
+        "<strong>ערוץ אחד</strong> — תיאום, שינוי והמשך בצ'אט נוח"
+      ],
+      "areas_h3": "איפה מתקיימים המפגשים",
+      "areas_p": "המטפלים פועלים ברחבי האי — <strong>סריטאנו</strong> הוא לב הוולנס, ומפגשים בסטודיו או בוילה זמינים ב<strong>תונג סאלה</strong>, <strong>האד רין</strong>, <strong>באן טאי</strong>, <strong>צ'אפלוטום</strong> ובאזורי הפנים.",
+      "cta_h2": "תיאום מפגש",
+      "cta_hours": "זמינים 8:00–20:00, 7 ימים בשבוע",
+      "faq_h2": "שאלות נפוצות",
+      "faq": [
+        [
+          "מה קורה באמבט צלילים?",
+          "אתם שוכבים או יושבים בנוחות בזמן שהמטפל מנגן בקערות וגונגים סביב החדר. רוב האנשים צוללים למנוחה עמוקה במהירות."
+        ],
+        [
+          "מעולם לא ניסיתי, זה מתאים לי?",
+          "כן — אמבט צלילים אינו דורש ניסיון או גמישות. ספרו לנו שזה פעם ראשונה ונתאים פורמט עדין."
+        ],
+        [
+          "האם אפשר בוילה שלנו?",
+          "כן — המטפל מביא את הכלים אליכם. נדרש חלל שקט ומספיק מקום לשכיבה."
+        ],
+        [
+          "האם זה טיפול רפואי?",
+          "לא. זו מנוחה עמוקה ותרגול רווחה שאינם מחליפים טיפול רפואי."
+        ],
+        [
+          "כמה משתתפים יכולים להשתתף בקבוצה?",
+          "קבוצות פרטיות מונות בדרך כלל 2 עד 10 משתתפים."
+        ],
+        [
+          "מה להביא?",
+          "בגדים נוחים, מים ומזרן או כרית במידת הצורך — נעדכן בצ'אט התיאום."
+        ]
+      ],
+      "bc_name": "ריפוי בצלילים בקופנגן",
+      "img_alt": "מפגש ריפוי בצלילים עם קערות טיבטיות בקופנגן"
+    }
+  },
+  "private-yoga-koh-phangan": {
+    "en": {
+      "intro_box": "<strong>🧘 Private yoga on Koh Phangan tailored to your schedule and practice level: Hatha, Vinyasa, Yin or restorative sessions at your villa, beachside or in a studio. BroService connects you with verified local teachers.</strong>",
+      "paras_intro": [
+        "Practicing yoga on Koh Phangan is a cornerstone of island life. Whether you want a dynamic Vinyasa flow to start the morning, a gentle Yin practice to unwind after travel, or prenatal sessions, private instruction lets the practice fit your body rather than a class schedule.",
+        "BroService coordinates private yoga teachers across the island. We match you with instructors whose style, language and teaching philosophy fit your goals — for single sessions, couples or private groups."
+      ],
+      "services_h2": "🧘 What You Can Book",
+      "services_list": [
+        "<strong>Private Individual Classes</strong> — one-on-one tailored to your alignment and goals",
+        "<strong>Couples & Family Sessions</strong> — private practice for two or family members",
+        "<strong>Private Group Yoga</strong> — sessions for friends, retreats or special events",
+        "<strong>Villa Practice</strong> — the teacher comes to your villa with props if needed",
+        "<strong>Specialized Styles</strong> — Vinyasa, Hatha, Yin, Restorative, Pranayama and Meditation",
+        "<strong>Regular Schedule</strong> — weekly packages or daily practice during your stay"
+      ],
+      "how_h2": "📋 How Booking Works",
+      "how_steps": [
+        "Tell BroService your preference — style, level, location and schedule",
+        "We match the teacher — experienced professionals suited to your practice",
+        "Confirm details — time, venue, mats and equipment checklist",
+        "The practice — 60 to 90 minutes tailored session",
+        "Ongoing coordination — easy rescheduling or package extensions in chat"
+      ],
+      "paras_mid": [
+        "Teachers vary in lineage and approach: some focus on strong anatomical alignment and dynamic flows, others on deep somatic release and breathwork. Tell us what you are looking for so we can connect you with the right instructor.",
+        "Convenience matters: practicing on your villa terrace or in a quiet beach cove avoids travel hassle and lets you transition straight from Savasana into your day."
+      ],
+      "pricing_h2": "💰 Cost and Terms",
+      "pricing_note": "Rates depend on group size, teacher experience and travel distance to your villa. We confirm the exact price before booking; no hidden fees. BroService acts as the booking and coordination hub.",
+      "why_h2": "✅ Why Book Through BroService",
+      "why_list": [
+        "<strong>Verified instructors</strong> — experienced teachers with solid island reputations",
+        "<strong>Tailored match</strong> — by yoga style, language and personal needs",
+        "<strong>Convenient logistics</strong> — practice at your villa or recommended studios",
+        "<strong>Flexible scheduling</strong> — sessions arranged around your island itinerary",
+        "<strong>One reliable chat</strong> — simple booking, questions and adjustments"
+      ],
+      "areas_h3": "Where Classes Take Place",
+      "areas_p": "Sessions are arranged across Koh Phangan — including <strong>Srithanu</strong> (the yoga hub), <strong>Thong Sala</strong>, <strong>Baan Tai</strong>, <strong>Chaloklum</strong> and private villas island-wide.",
+      "cta_h2": "Book Private Yoga",
+      "cta_hours": "Available 8:00 AM — 8:00 PM, 7 days a week",
+      "faq_h2": "Frequently Asked Questions",
+      "faq": [
+        [
+          "Do I need to have my own mats?",
+          "Not necessarily — teachers can bring mats and props or we can advise based on your villa setup."
+        ],
+        [
+          "Can beginners book private classes?",
+          "Absolutely. Private classes are ideal for beginners to learn proper alignment safely at their own pace."
+        ],
+        [
+          "Can we practice at our villa pool deck?",
+          "Yes, as long as there is a flat, shaded space large enough for your group's mats."
+        ],
+        [
+          "What styles are available?",
+          "Hatha, Vinyasa, Yin, Restorative, Prenatal, and guided meditation or breathwork."
+        ],
+        [
+          "How do I book a regular weekly schedule?",
+          "Just message BroService with your preferred days and times; we set up the recurring schedule with your teacher."
+        ]
+      ],
+      "bc_name": "Private Yoga on Koh Phangan",
+      "img_alt": "Private yoga session on Koh Phangan"
+    },
+    "ru": {
+      "intro_box": "<strong>🧘 Частная йога на Ко Пхангане под ваш уровень и график: хатха, виньяса, инь или восстанавливающие практики на вилле, у моря или в студии. BroService подбирает проверенных преподавателей.</strong>",
+      "paras_intro": [
+        "Практика йоги на Ко Пхангане — важная часть островной жизни. Хотите ли вы динамичную виньясу по утрам, мягкую инь-йогу после дороги или индивидуальный подход — частные занятия подстраиваются под вас, а не под расписание студии.",
+        "BroService координирует частных преподавателей йоги по всему острову. Мы подбираем инструкторов, чей стиль, язык и подход соответствуют вашим задачам — для одного человека, пары или небольшой группы."
+      ],
+      "services_h2": "🧘 Что можно забронировать",
+      "services_list": [
+        "<strong>Индивидуальные занятия</strong> — персональный подход под ваш уровень и задачи",
+        "<strong>Парные и семейные сессии</strong> — практика для двоих или членов семьи",
+        "<strong>Частные группы</strong> — занятия для друзей, ретритов или особых событий",
+        "<strong>Практика на вилле</strong> — преподаватель приедет к вам со всем необходимым",
+        "<strong>Специализации</strong> — виньяса, хатха, инь-йога, пранаяма и медитация",
+        "<strong>Регулярный график</strong> — абонементы или ежедневные практики на время отпуска"
+      ],
+      "how_h2": "📋 Как проходит бронирование",
+      "how_steps": [
+        "Сообщите BroService стиль, уровень, место и удобное время",
+        "Мы подбираем преподавателя — опытного мастера под ваши цели",
+        "Подтверждаем детали — время, место, наличие ковриков и реквизита",
+        "Практика — занятие длительностью 60–90 минут",
+        "Координация — простой перенос или продление пакета занятий в чате"
+      ],
+      "paras_mid": [
+        "Преподаватели отличаются подходами: кто-то фокусируется на отстройке асан и динамичном потоке, кто-то на глубоком расслаблении и дыхании. Скажите, что вы ищете, и мы найдем подходящего инструктора.",
+        "Удобство занятий дома или на террасе виллы избавляет от лишних поездок: вы можете перейти из шавасаны прямо к отдыху."
+      ],
+      "pricing_h2": "💰 Стоимость и условия",
+      "pricing_note": "Ставки зависят от размера группы, опыта преподавателя и удаленности виллы. Точную цену подтверждаем до бронирования; никаких скрытых комиссий. BroService выступает координатором.",
+      "why_h2": "✅ Почему через BroService",
+      "why_list": [
+        "<strong>Проверенные преподаватели</strong> — опытные мастера с хорошей репутацией",
+        "<strong>Точный подбор</strong> — по стилю йоги, языку и личным целям",
+        "<strong>Удобная логистика</strong> — занятия на вилле или в лучших студиях",
+        "<strong>Гибкий график</strong> — подстраиваемся под ваш отпускной ритм",
+        "<strong>Один понятный чат</strong> — бронирование, вопросы и изменения в пару кликов"
+      ],
+      "areas_h3": "Где проходят занятия",
+      "areas_p": "Занятия организуются по всему Ко Пхангану — включая <strong>Сритану</strong> (центр йоги), <strong>Тонгсала</strong>, <strong>Баан Тай</strong>, <strong>Чалоклум</strong> и частные виллы.",
+      "cta_h2": "Забронировать йогу",
+      "cta_hours": "Работаем 8:00–20:00, без выходных",
+      "faq_h2": "Вопросы и ответы",
+      "faq": [
+        [
+          "Нужны ли свои коврики?",
+          "Не обязательно — преподаватель может привезти коврики и реквизит, или мы подскажем по условиям на вашей вилле."
+        ],
+        [
+          "Подходят ли частные уроки для новичков?",
+          "Конечно. Персональные занятия идеальны для безопасного изучения базовых асан в комфортном темпе."
+        ],
+        [
+          "Можно ли заниматься на террасе виллы?",
+          "Да, если там есть ровная и затененная площадка, достаточная для ковриков."
+        ],
+        [
+          "Какие стили доступны?",
+          "Хатха, виньяса, инь, восстанавливающая йога, пранаяма и медитация."
+        ],
+        [
+          "Как настроить регулярный график?",
+          "Просто напишите в BroService удобные дни и время; мы согласуем график с преподавателем."
+        ]
+      ],
+      "bc_name": "Частная йога на Ко Пхангане",
+      "img_alt": "Индивидуальное занятие йогой на Ко Пхангане"
+    },
+    "th": {
+      "intro_box": "<strong>🧘 โยคะส่วนตัวบนเกาะพะงัน ปรับตามตารางและระดับของคุณ: หฐ วินยาสะ หยิน หรือ restorative ที่วิลล่า ริมชายหาด หรือในสตูดิโอ BroService เชื่อมต่อคุณกับครูผู้สอนที่ตรวจสอบแล้ว</strong>",
+      "paras_intro": [
+        "การฝึกโยคะบนเกาะพะงันคือหัวใจสำคัญของชีวิตบนเกาะ ไม่ว่าคุณต้องการวินยาสะยามเช้า หยินโยคะผ่อนคลายหลังเดินทาง หรือโยคะคนท้อง การเรียนส่วนตัวช่วยให้การฝึกเข้ากับร่างกายของคุณมากกว่าตารางคลาส",
+        "BroService ประสานงานครูโยคะส่วนตัวทั่วเกาะ เราจับคู่คุณกับครูผู้สอนที่มีสไตล์ ภาษา และปรัชญาการสอนตรงกับเป้าหมาย — สำหรับเดี่ยว คู่ หรือกลุ่มส่วนตัว"
+      ],
+      "services_h2": "🧘 จองอะไรได้บ้าง",
+      "services_list": [
+        "<strong>โยคะส่วนตัวเดี่ยว</strong> — ตัวต่อตัวปรับตามสรีระและเป้าหมายของคุณ",
+        "<strong>เซสชันคู่และครอบครัว</strong> — ฝึกส่วนตัวสำหรับสองคนหรือสมาชิกครอบครัว",
+        "<strong>โยคะกลุ่มส่วนตัว</strong> — สำหรับเพื่อน รีทรีต หรือโอกาสพิเศษ",
+        "<strong>ฝึกที่วิลล่า</strong> — ครูเดินทางมาพร้อมอุปกรณ์หากจำเป็น",
+        "<strong>สไตล์เฉพาะทาง</strong> — วินยาสะ หฐ หยิน ปราณายามะ และสมาธิ",
+        "<strong>ตารางประจำ</strong> — แพ็กเกจรายสัปดาห์หรือฝึกทุกวันตลอดทริป"
+      ],
+      "how_h2": "📋 ขั้นตอนการจอง",
+      "how_steps": [
+        "แจ้งสไตล์ ระดับ สถานที่ และเวลาที่สะดวกกับ BroService",
+        "เราจับคู่ครูผู้สอน — ผู้เชี่ยวชาญที่มีประสบการณ์ตรง",
+        "ยืนยันรายละเอียด — เวลา สถานที่ และเช็กลิสต์อุปกรณ์",
+        "เริ่มการฝึก — เซสชัน 60–90 นาที",
+        "ประสานงานต่อเนื่อง — เลื่อนนัดหรือต่อแพ็กเกจง่าย ๆ ในแชต"
+      ],
+      "paras_mid": [
+        "ครูผู้สอนมีแนวทางต่างกัน: บางท่านเน้นการจัดตำแหน่งร่างกายและการเคลื่อนไหว dynamic บางท่านเน้นการคลายกล้ามเนื้อลึกและการหายใจ บอกเราว่าคุณมองหาอะไรเพื่อให้เราแนะนำครูที่ใช่",
+        "ความสะดวกสบาย: การฝึกที่ระเบียงวิลล่าหรือชายหาดช่วยลดเวลาเดินทาง และให้คุณพักผ่อนต่อได้ทันทีหลังจบคลาส"
+      ],
+      "pricing_h2": "💰 ค่าใช้จ่ายและเงื่อนไข",
+      "pricing_note": "อัตราค่าบริการขึ้นกับจำนวนคน ประสบการณ์ของครู และระยะทางมาวิลล่า เรายืนยันราคาก่อนจอง ไม่มีค่าใช้จ่ายแอบแฝง BroService เป็นศูนย์กลางการประสานงาน",
+      "why_h2": "✅ ทำไมต้องจองผ่าน BroService",
+      "why_list": [
+        "<strong>ครูผู้สอนที่ตรวจสอบแล้ว</strong> — ผู้เชี่ยวชาญที่มีชื่อเสียงและประสบการณ์",
+        "<strong>จับคู่ได้ตรงจุด</strong> — ตามสไตล์โยคะ ภาษา และความต้องการ",
+        "<strong>จัดการง่าย</strong> — ฝึกที่วิลล่าหรือสตูดิโอแนะนำ",
+        "<strong>ยืดหยุ่น</strong> — จัดตารางให้เข้ากับแผนการเดินทางของคุณ",
+        "<strong>แชตเดียวจบ</strong> — จอง ถามคำถาม และปรับเปลี่ยนได้ง่าย"
+      ],
+      "areas_h3": "สถานที่จัดคลาส",
+      "areas_p": "จัดคลาสทั่วเกาะพะงัน — รวมถึง <strong>ศรีทานู</strong> (ศูนย์กลางโยคะ), <strong>ทงศาลา</strong>, <strong>บ้านใต้</strong>, <strong>ฉลอกลุม</strong> และวิลล่าส่วนตัวทั่วเกาะ",
+      "cta_h2": "จองโยคะส่วนตัว",
+      "cta_hours": "ให้บริการ 8:00–20:00 ทุกวัน",
+      "faq_h2": "คำถามที่พบบ่อย",
+      "faq": [
+        [
+          "ต้องเตรียมเสื่อโยคะเองไหม",
+          "ไม่จำเป็น — ครูสามารถนำเสื่อและอุปกรณ์มาด้วย หรือเราแนะนำตามความเหมาะสมของวิลล่า"
+        ],
+        [
+          "มือใหม่เรียนส่วนตัวได้ไหม",
+          "ได้แน่นอน คลาสส่วนตัวเหมาะมากสำหรับมือใหม่ในการเรียนรู้การจัดท่าอย่างปลอดภัยตามจังหวะของตนเอง"
+        ],
+        [
+          "ฝึกริมสระวิลล่าได้ไหม",
+          "ได้ หากมีพื้นที่ราบและมีร่มเงาเพียงพอสำหรับวางเสื่อของทุกคน"
+        ],
+        [
+          "มีสไตล์อะไรบ้าง",
+          "หฐ วินยาสะ หยิน restorative โยคะคนท้อง และสมาธิ/ปราณายามะ"
+        ],
+        [
+          "จะจัดตารางประจำสัปดาห์อย่างไร",
+          "เพียงส่งวันและเวลาที่สะดวกให้ BroService เราจะจัดตารางประจำกับครูให้คุณ"
+        ]
+      ],
+      "bc_name": "โยคะส่วนตัวบนเกาะพะงัน",
+      "img_alt": "เซสชันโยคะส่วนตัวบนเกาะพะงัน"
+    },
+    "he": {
+      "intro_box": "<strong>🧘 יוגה פרטית בקופנגן המותאמת ללוח הזמנים ולרמה שלך: האטה, ויניאסה, יין או תרגול משקם בוילה, בחוף או בסטודיו. BroService מקשר בינך לבין מורים מנוסים ובדוקים.</strong>",
+      "paras_intro": [
+        "תרגול יוגה בקופנגן הוא לב ליבה של החיים באי. בין אם אתם מחפשים ויניאסה דינמית בבוקר, יין יוגה מרגיעה לאחר נסיעה או שיעורים פרטניים, תרגול פרטי מאפשר ליוגה להתרחש בקצב שלכם ולא לפי לוח זמנים של סטודיו.",
+        "BroService מתאם מורים פרטיים ליוגה ברחבי האי. אנו מתאימים עבורכם מורים שסגנונם, שפתם וגישתם תואמים את המטרות שלכם — למפגש בודד, זוגות או קבוצות פרטיות."
+      ],
+      "services_h2": "🧘 מה ניתן לתאם",
+      "services_list": [
+        "<strong>שיעורים אישיים</strong> — אחד על אחד המותאם למבנה הגוף ולמטרותיך",
+        "<strong>מפגשים זוגיים ומשפחתיים</strong> — תרגול פרטי לשניים או לבני משפחה",
+        "<strong>יוגה לקבוצות פרטיות</strong> — לחברים, ריטריטים או אירועים מיוחדים",
+        "<strong>תרגול בוילה</strong> — המורה מגיע אליכם עם כל הציוד הנדרש",
+        "<strong>התמחויות שונות</strong> — ויניאסה, האטה, יין, פראניאמה ומדיטציה",
+        "<strong>לוח זמנים קבוע</strong> — חבילות שבועיות או תרגול יומי במהלך החופשה"
+      ],
+      "how_h2": "📋 איך עובד התיאום",
+      "how_steps": [
+        "ספרו ל-BroService את ההעדפות — סגנון, רמה, מיקום וזמן",
+        "אנו מתאימים מורה — איש מקצוע מנוסה המתאים בדיוק לצרכים",
+        "תיאום פרטים — שעה, מקום, ציוד ומזרנים",
+        "התרגול — מפגש ממוקד בן 60–90 דקות",
+        "המשך ליווי — שינויים, תיאומים והארכת חבילות בצ'אט נוח"
+      ],
+      "paras_mid": [
+        "למורים גישות שונות: חלקם מתמקדים בדיוק אנטומי וזרימה דינמית, אחרים בשחרור סומטי עמוק ונשימה. ספרו לנו מה אתם מחפשים כדי שנתאים את המורה הנכון.",
+        "נוחות מרבית: תרגול במרפסת הוילה או בחוף שקט חוסך נסיעות ומאפשר מעבר חלק מהתרגול אל שגרת היום."
+      ],
+      "pricing_h2": "💰 עלות ותנאים",
+      "pricing_note": "התעריפים משתנים לפי גודל הקבוצה, ניסיון המורה והמרחק לוילה. המחיר המדויק מאושר טרם ההזמנה; ללא עמלות נסתרות. BroService משמש כמרכז התיאום.",
+      "why_h2": "✅ למה לתאם דרך BroService",
+      "why_list": [
+        "<strong>מורים בדוקים</strong> — אנשי מקצוע מנוסים עם מוניטין מוכח באי",
+        "<strong>התאמה מדויקת</strong> — לפי סגנון יוגה, שפה וצרכים אישיים",
+        "<strong>לוגיסטיקה נוחה</strong> — תרגול בוילה או בסטודיו מומלץ",
+        "<strong>גמישות מלאה</strong> — תיאום לפי לוח הזמנים של החופשה",
+        "<strong>צ'אט אחד אמין</strong> — תיאום, שאלות ושינויים בקלות"
+      ],
+      "areas_h3": "איפה מתקיימים השיעורים",
+      "areas_p": "השיעורים מתואמים ברחבי קופנגן — כולל <strong>סריטאנו</strong> (מרכז היוגה), <strong>תונג סאלה</strong>, <strong>באן טאי</strong>, <strong>צ'אפלוטום</strong> וילות פרטיות בכל רחבי האי.",
+      "cta_h2": "תיאום יוגה פרטית",
+      "cta_hours": "זמינים 8:00–20:00, 7 ימים בשבוע",
+      "faq_h2": "שאלות נפוצות",
+      "faq": [
+        [
+          "האם צריך להביא מזרנים משלנו?",
+          "לא בהכרח — המורה יכול להביא מזרנים ועזרים, או שנעדכן לפי תנאי הוילה."
+        ],
+        [
+          "האם שיעורים פרטיים מתאימים למתחילים?",
+          "בהחלט. שיעורים אישיים אידיאליים למתחילים ללמוד דיוק נכון ובטוח בקצב אישי."
+        ],
+        [
+          "האם אפשר לתרגל ליד בריכת הוילה?",
+          "כן, כל עוד יש משטח שטוח ומוצל מספיק למזרנים של הקבוצה."
+        ],
+        [
+          "אילו סגנונות זמינים?",
+          "האטה, ויניאסה, יין, יוגה משקמת, פראניאמה ומדיטציה."
+        ],
+        [
+          "איך מתאמים לוח זמנים שבועי?",
+          "פשוט שלחו הודעה ל-BroService עם הימים והשעות המועדפים; נסדר זאת מול המורה."
+        ]
+      ],
+      "bc_name": "יוגה פרטית בקופנגן",
+      "img_alt": "שיעור יוגה פרטי בקופנגן"
+    }
+  }
+}
