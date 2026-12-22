@@ -29,3 +29,14 @@
 
 ### Правило
 - Деплой: tar → scp на сервер → chmod 644 → md5 local==server. Сервер: ssh -i ~/.ssh/id_rsa_broservice_nopass -p 740 adfotoco@138.201.10.206, корень /home/adfotoco/public_html/broservice.in.th/
+
+## Дополнение (2026-12-22, 21:16): фото бурения скважин из Facebook
+
+### Статус: ЗАВЕРШЕНО ✅ (live-проверено)
+1. FB-ссылка Кима → фото из альбома Heaven Bar (fbid 1745478345877457), альбом бурения.
+2. Из альбома скачаны 8 полноразмерных фото (1440×810 … 2048×1536) → ~/Downloads/OpenClaw/01-backups/bs-drilling-photos-20261222/
+3. Выбраны 2: буровая установка (2048×1462) + монтаж насоса (1280×960) → 800px JPG+WebP:
+   - assets/images/well-drilling-rig (EN+RU+TH+HE)
+   - assets/images/well-drilling-pump (только EN, 2 фото на странице)
+4. Git: commit 5fc6e51 → push. Сервер: tar+scp+chmod, MD5 4/4 OK.
+5. Live: 4 страницы × 7 ширин — 0 overflow, все фото загружены, 0 JS-ошибок; скриншоты en-drilling-1440/390.
