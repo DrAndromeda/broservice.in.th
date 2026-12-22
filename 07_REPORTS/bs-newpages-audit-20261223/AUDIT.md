@@ -29,3 +29,10 @@
 ## Деплой
 - Git: commit 66c18cb + push origin main
 - Сервер: tar+scp, index.html 644, директории 755
+
+## Доп. находки при финальной live-проверке всех сайтов (2026-12-23)
+- **sitemap.xml BroService был 403** (права 600 после деплоя tar) — исправлен на 644, site-wide sweep: все директории 755, все файлы 644. Sitemap 200, robots 200.
+- Ложная тревога «битые картинки» на BS home и CreativeLAB: lazy-load изображения; после прокрутки загружаются все (BS 12/12, CL 8/8) — 0 реально битых.
+- **Важно: настоящий домен Crystal Water — crystalwater.kiev.ua** (crystal-water.com.ua — чужой сайт «Синяк», не наш; в патруле использовать только kiev.ua). CW RU 200 (title «Доставка воды в Бровары и Киев», h1 «Доставка воды Бровары»), UA 200, robots 200, sitemap.xml 200. sitemap-index.xml 404 (какой файл реально есть: sitemap.xml).
+- CreativeLAB: DNS creativelab.in.th резолвится (104.21.28.26), HTTPS 200, рендер ок, sitemap 200.
+- FORMA: 200, 4-20 Pages: 200.
