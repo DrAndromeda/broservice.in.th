@@ -36,3 +36,10 @@
 - **Важно: настоящий домен Crystal Water — crystalwater.kiev.ua** (crystal-water.com.ua — чужой сайт «Синяк», не наш; в патруле использовать только kiev.ua). CW RU 200 (title «Доставка воды в Бровары и Киев», h1 «Доставка воды Бровары»), UA 200, robots 200, sitemap.xml 200. sitemap-index.xml 404 (какой файл реально есть: sitemap.xml).
 - CreativeLAB: DNS creativelab.in.th резолвится (104.21.28.26), HTTPS 200, рендер ок, sitemap 200.
 - FORMA: 200, 4-20 Pages: 200.
+
+## Кадрированные фото Кима (2026-12-23 01:49, commit 32396de)
+- Ким прислал 2 кадрированных снимка SAMUI DEEP WELL: crop1 944×1086 (новое) и crop2 591×1280 (md5 совпал с уже установленным well-drilling-truck.jpg — дубликат).
+- Crop1 обработан (JPG 82% + WebP 82%) → assets/images/well-drilling-truck2.{jpg,webp}, вставлен на все 4 страницы бурения (EN/RU/TH/HE) сразу после вертикального фото машины, с figcaption на языке страницы.
+- Деплой tar+scp, права 644/755 выставлены сразу после распаковки; MD5 local=server 6/6.
+- Live (Playwright): truck2 загружается на 4/4 (944×1086), битых картинок 0, JS-ошибок 0, overflow 0 на 2560/1920/1440/1280/1024/768/390.
+- УРОК: на сервере нет rsync (bash: rsync: command not found), локальный openrsync не понимает --chmod → деплой только tar+scp + chmod отдельной ssh-командой сразу после распаковки.
