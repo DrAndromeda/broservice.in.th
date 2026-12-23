@@ -36,7 +36,7 @@ CATEGORIES = [
     ["kids", "insurance"],
     ["studio-rental"],
     ["blog", "faq", "pangan-dictionary", "save-equipment", "important", "investments"],
-    ["whats-new", "contacts", "advertising", "donation"],
+    ["whats-new", "contacts", "advertising", "donation", "4-20-project", "forma-architecture", "creativelab-agency"],
 ]
 
 # Service cards in the hub: pages that live OUTSIDE /info/ (site-root service
@@ -360,6 +360,7 @@ def render_hub(lang):
             cards.append(render_service_card(s_slug, SERVICE_CARDS[s_slug], lang, ui, asset_prefix))
             pos_in_cat += 1
         d = datasets[slug]
+        pos_in_cat += 1
         cat_name = ui["cat_names"][ci]
         img = f"{asset_prefix}assets/images/info-cards/{slug}.webp?v=20261212hub"
         desc = (d.get("description") or "").strip()
