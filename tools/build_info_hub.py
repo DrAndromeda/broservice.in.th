@@ -38,6 +38,47 @@ CATEGORIES = [
     ["blog", "faq", "pangan-dictionary", "save-equipment", "important", "investments"],
     ["whats-new", "contacts", "advertising", "donation"],
 ]
+
+# Service cards in the hub: pages that live OUTSIDE /info/ (site-root service
+# pages). Rendered from SERVICE_CARDS data (h1/description per lang), linked
+# with a ../<slug>/ prefix, image from assets/images/<slug>.webp.
+# key: (category index, target page slug relative to locale root)
+SERVICE_CARDS = {
+    "well-drilling-koh-phangan": {
+        "cat": 3,  # Island Life & Community
+        "h1": {
+            "en": "Well Drilling on Koh Phangan",
+            "ru": "Бурение скважины на Ко Пхангане",
+            "th": "เจาะบ่อน้ำบนเกาะพะงัน",
+            "he": "קידוח באר מים בקו פנגן",
+        },
+        "description": {
+            "en": "Well drilling and borehole installation on Koh Phangan: site assessment, drilling depth, water quality and pump setup. BroService coordinates trusted local drillers and checks the result.",
+            "ru": "Бурение скважин на Ко Пхангане: оценка участка, глубина, качество воды, установка насоса. BroService координирует проверенные местные бригады и проверяет результат.",
+            "th": "เจาะบ่อน้ำบนเกาะพะงัน: ประเมินหน้างาน ความลึก คุณภาพน้ำ ติดตั้งปั๊ม BroService ประสานทีมเจาะท้องถิ่นและตรวจผลงาน",
+            "he": "קידוח באר מים בקו פנגן: הערכת אתר, עומק, איכות מים והתקנת משאבה. BroService מתאם צוותי קידוח מקומיים ובודק את התוצאה.",
+        },
+    },
+    "sound-healing-koh-phangan": {
+        "cat": 5,  # Activities & Entertainment
+        "h1": {
+            "en": "Sound Healing on Koh Phangan",
+            "ru": "Звукотерапия на Ко Пхангане",
+            "th": "เสียงรักษาบนเกาะพะงัน",
+            "he": "ריפוי בצלילים בקו פנגן",
+        },
+        "description": {
+            "en": "Sound healing and sound bath sessions on Koh Phangan: singing bowls, gongs and guided relaxation for individuals and groups. Book through BroService.",
+            "ru": "Звукотерапия на Ко Пхангане: поющие чаши, гонги и направляемая релаксация, индивидуально и в группах. Бронирование через BroService.",
+            "th": "เสียงรักษาบนเกาะพะงัน: ชามร้อง ฆ้อง และการผ่อนคลายแบบมีผู้นำ ทั้งรายบุคคลและกลุ่ม จองผ่าน BroService",
+            "he": "ריפוי בצלילים בקו פנגן: קערות זמר, גונגים והרפיה מונחית, אישית ובקבוצות. הזמנה דרך BroService.",
+        },
+    },
+}
+SERVICE_CARD_ORDER = {  # insert position within each category's card list
+    "well-drilling-koh-phangan": (3, 3),  # (category, position) after 'services'
+    "sound-healing-koh-phangan": (5, 5),  # after 'massage-spa'
+}
 SLUG_CAT = {}
 for i, slugs in enumerate(CATEGORIES):
     for s in slugs:
@@ -249,6 +290,30 @@ def depth_prefix(lang):
     return "../" if lang == "en" else "../../"
 
 
+def render_service_card(slug, spec, lang, ui, asset_prefix):
+    """Card for a service page living at the locale root (outside /info/).
+
+    From EN hub (info/) the target is ../<slug>/; from RU/TH/HE hub
+    (<lang>/info/) it is ../../<slug>/ which resolves to the localized service
+    page in the same locale. Image: assets/images/<slug>.webp (site root)."""
+    ci = spec["cat"]
+    cat_name = ui["cat_names"][ci]
+    h1 = spec["h1"][lang]
+    desc = spec["description"][lang]
+    if len(desc) > 170:
+        desc = desc[:167].rsplit(" ", 1)[0] + "…"
+    link = f"../{slug}/"  # resolves within the same locale from <lang>/info/ and from info/ to root
+    img = f"{asset_prefix}assets/images/{slug}.webp?v=20261223hub1"
+    search_blob = " ".join([slug.replace("-", " "), h1, spec["description"][lang], cat_name]).lower()
+    return (
+        f'<a class="info-card" href="{html.escape(link)}" data-cat="{ci}" data-search="{html.escape(search_blob, quote=True)}">'
+        f'<img src="{img}" width="800" height="450" loading="lazy" decoding="async" alt="{html.escape(h1, quote=True)}">'
+        f'<span class="info-card-body"><span class="info-card-cat">{html.escape(cat_name)}</span>'
+        f'<h2>{html.escape(h1)}</h2><p>{html.escape(desc)}</p>'
+        f'<span class="go">{html.escape(ui["open_guide"])} →</span></span></a>'
+    )
+
+
 def render_hub(lang):
     ui = UI[lang]
     datasets = {}
@@ -267,17 +332,34 @@ def render_hub(lang):
         f'<a href="{esc_slug(slug)}/">{html.escape(datasets[slug]["h1"])}</a>'
         for slug in ui["quick"]
     )
-    # initial "all" button + per-category buttons with counts
-    total = len(ALL_SLUGS)
+    # initial "all" button + per-category buttons with counts (service cards
+    # added to their category counts)
+    total = len(ALL_SLUGS) + len(SERVICE_CARDS)
     filter_btns = f'<button type="button" class="active" data-filter="all" aria-pressed="true">{html.escape(ui["all"])} ({total})</button>'
     for i, name in enumerate(ui["cat_names"]):
-        n = len(CATEGORIES[i])
+        n = len(CATEGORIES[i]) + sum(1 for sc in SERVICE_CARDS.values() if sc["cat"] == i)
         filter_btns += f'<button type="button" data-filter="{i}" aria-pressed="false">{html.escape(name)} ({n})</button>'
 
     cards = []
+    # Cards are grouped by category in ALL_SLUGS order. Service cards are
+    # spliced in per SERVICE_CARD_ORDER (cat_index, position_in_cat).
+    svc_by_cat = {}
+    for s_slug, (s_cat, s_pos) in SERVICE_CARD_ORDER.items():
+        svc_by_cat.setdefault(s_cat, []).append((s_pos, s_slug))
+    for i in svc_by_cat:
+        svc_by_cat[i].sort()
+    prev_cat = -1
+    pos_in_cat = 0
     for slug in ALL_SLUGS:
-        d = datasets[slug]
         ci = SLUG_CAT[slug]
+        if ci != prev_cat:
+            pos_in_cat = 0
+            prev_cat = ci
+        while ci in svc_by_cat and svc_by_cat[ci] and svc_by_cat[ci][0][0] <= pos_in_cat:
+            _, s_slug = svc_by_cat[ci].pop(0)
+            cards.append(render_service_card(s_slug, SERVICE_CARDS[s_slug], lang, ui, asset_prefix))
+            pos_in_cat += 1
+        d = datasets[slug]
         cat_name = ui["cat_names"][ci]
         img = f"{asset_prefix}assets/images/info-cards/{slug}.webp?v=20261212hub"
         desc = (d.get("description") or "").strip()
@@ -368,7 +450,7 @@ def build_one(lang, write=True):
     n_cards = doc.count('class="info-card"')
     has_search = 'id="infohub-search"' in doc
     has_filter = 'data-filter="all"' in doc
-    ok = (not problems) and n_cards == len(ALL_SLUGS) and has_search and has_filter
+    ok = (not problems) and n_cards == len(ALL_SLUGS) + len(SERVICE_CARDS) and has_search and has_filter
     print(f"{'OK ' if ok else 'FAIL'} {rel} words~{words} cards={n_cards} search={has_search} filter={has_filter} problems={problems or '-'}")
     if ok and write:
         path.write_text(doc, encoding="utf-8")
