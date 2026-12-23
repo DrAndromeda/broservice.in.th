@@ -3,8 +3,8 @@ Options +FollowSymLinks
 RewriteEngine On
 
 # Well Drilling -> Info Hub 301 redirects (Kim 2026-12-24)
-RewriteRule ^well-drilling-koh-phangan(/index\.html?)?$ /info/well-drilling-koh-phangan/ [R=301,L]
-RewriteRule ^(ru|th|he)/well-drilling-koh-phangan(/index\.html?)?$ /$1/info/well-drilling-koh-phangan/ [R=301,L]
+RewriteRule ^well-drilling-koh-phangan/?(index\.html?)?$ /info/well-drilling-koh-phangan/ [R=301,L]
+RewriteRule ^(ru|th|he)/well-drilling-koh-phangan/?(index\.html?)?$ /$1/info/well-drilling-koh-phangan/ [R=301,L]
 
 
 # Housing v1/v2 -> canonical (Kim 2026-12-15)
