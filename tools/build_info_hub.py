@@ -96,6 +96,8 @@ SERVICE_CARD_ORDER = {  # insert position within each category's card list
     "sound-healing-koh-phangan": (5, 5),  # after 'massage-spa'
     "private-yoga-koh-phangan": (5, 6),  # after sound healing
 }
+# Service pages living INSIDE /info/ (moved 2026-12-24, Kim): linked as siblings.
+INFO_LOCAL_SLUGS = {"well-drilling-koh-phangan"}
 SLUG_CAT = {}
 for i, slugs in enumerate(CATEGORIES):
     for s in slugs:
@@ -490,18 +492,19 @@ def depth_prefix(lang):
 
 
 def render_service_card(slug, spec, lang, ui, asset_prefix):
-    """Card for a service page living at the locale root (outside /info/).
+    """Card for a service page.
 
-    From EN hub (info/) the target is ../<slug>/; from RU/TH/HE hub
-    (<lang>/info/) it is ../../<slug>/ which resolves to the localized service
-    page in the same locale. Image: assets/images/<slug>.webp (site root)."""
+    Pages living INSIDE /info/ (INFO_LOCAL_SLUGS, e.g. well-drilling-koh-phangan,
+    moved 2026-12-24) link as sibling {slug}/ from any hub. Pages at the locale
+    root link with ../<slug>/: from EN hub (info/) to the site root, from
+    <lang>/info/ to the same locale root. Image: assets/images/<slug>.webp (site root)."""
     ci = spec["cat"]
     cat_name = ui["cat_names"][ci]
     h1 = spec["h1"][lang]
     desc = spec["description"][lang]
     if len(desc) > 170:
         desc = desc[:167].rsplit(" ", 1)[0] + "…"
-    link = f"../{slug}/"  # resolves within the same locale from <lang>/info/ and from info/ to root
+    link = f"{slug}/" if slug in INFO_LOCAL_SLUGS else f"../{slug}/"  # info-local sibling vs locale-root service page
     img = f"{asset_prefix}assets/images/{slug}.webp?v=20261223hub1"
     search_blob = " ".join([slug.replace("-", " "), h1, spec["description"][lang], cat_name]).lower()
     return (

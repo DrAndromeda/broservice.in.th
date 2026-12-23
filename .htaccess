@@ -1,6 +1,12 @@
 # BroService.htaccess
 Options +FollowSymLinks
 RewriteEngine On
+
+# Well Drilling -> Info Hub 301 redirects (Kim 2026-12-24)
+RewriteRule ^well-drilling-koh-phangan(/index\.html?)?$ /info/well-drilling-koh-phangan/ [R=301,L]
+RewriteRule ^(ru|th|he)/well-drilling-koh-phangan(/index\.html?)?$ /$1/info/well-drilling-koh-phangan/ [R=301,L]
+
+
 # Housing v1/v2 -> canonical (Kim 2026-12-15)
 RewriteRule ^info/housing-rental-v[12]/?$ /info/housing-rental/ [R=301,L]
 
@@ -57,6 +63,7 @@ RewriteRule ^(.*)$ index.php?q=$1 [L,QSA]
 # Serve WebP when browser supports it
 <IfModule mod_rewrite.c>
   RewriteEngine On
+
   RewriteCond %{HTTP_ACCEPT} image/webp
   RewriteCond %{DOCUMENT_ROOT}/$1.webp -f
   RewriteRule ^(.+)\.(png|jpe?g)$ $1.webp [NC,T=image/webp]
