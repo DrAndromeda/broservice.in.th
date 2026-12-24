@@ -1,0 +1,101 @@
+/* BroService — Private Yoga Koh Phangan (2026-12-25) */
+.yg-wrap{max-width:1000px;margin:0 auto;padding:18px 15px 34px;box-sizing:border-box}
+#content .yg-wrap{text-align:start}
+#content .yg-wrap p,#content .yg-wrap li{max-width:none!important;margin:0 0 12px!important;text-align:start;color:#3f3a3a}
+#content .yg-wrap h2{text-align:start;border-left:4px solid #2f6b57;padding-left:12px;font-size:25px;margin:34px 0 14px;color:#1f2a26}
+#content .yg-wrap h3{text-align:start;color:#2f6b57;font-size:19px;margin:18px 0 8px}
+.yg-lead{font-size:17.5px;line-height:1.55;color:#3b3532!important}
+.yg-cta-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.yg-btn{display:inline-block;box-sizing:border-box;max-width:100%;padding:11px 18px;border-radius:10px;font-size:14.5px;font-weight:700;text-decoration:none!important;text-align:center;line-height:1.2;cursor:pointer}
+.yg-btn-primary{background:#2f6b57;color:#fff!important;border:1px solid #265847}
+.yg-btn-primary:hover{background:#265847}
+.yg-btn-wa{background:#0b7f43;color:#fff!important;border:1px solid #0a6e3a}
+.yg-btn-ghost{background:#fff;color:#2f6b57!important;border:1px solid #c9d8cf}
+.yg-btn-ghost:hover{background:#f1f6f3}
+
+/* Hero */
+main#content section.yg-hero{display:grid;grid-template-columns:1.06fr .94fr;gap:22px;align-items:center;background:#fffdf8!important;border:1px solid #e9e0d2!important;border-radius:22px!important;padding:16px!important;margin:10px 0 18px!important;box-shadow:0 10px 28px rgba(40,30,15,.08)!important}
+.yg-hero-media{margin:0}
+.yg-hero-media img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:15px;display:block}
+.yg-cap{font-size:12px;color:#7a7470;margin-top:6px}
+.yg-hero-copy h1{font-size:clamp(27px,3.3vw,39px);line-height:1.12;margin:0 0 12px}
+
+/* Stats */
+.yg-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0 4px}
+.yg-stat{background:#fff;border:1px solid #e9e0d2;border-radius:12px;padding:12px 10px;text-align:center}
+.yg-stat-v{font:800 20px/1.2 Inter,sans-serif;color:#2f6b57}
+.yg-stat-k{font-size:12.5px;color:#6c6661;margin-top:4px}
+
+/* Sections and cards */
+main#content section.yg-section{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;margin:26px 0!important}
+.yg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.yg-grid-styles{grid-template-columns:repeat(2,1fr)}
+.yg-card{background:#fff;border:1px solid #e9e0d2;border-radius:16px;padding:14px 15px;box-shadow:0 3px 14px rgba(40,30,15,.05)}
+.yg-card h3{margin:8px 0 6px;font-size:17px}
+.yg-card p{font-size:13.5px;margin-bottom:8px!important}
+.yg-style{display:flex;flex-direction:column}
+.yg-style-img img{width:100%;height:auto;border-radius:12px;display:block;background:#fff7ed}
+.yg-meta{font-size:12.5px;color:#6c6661}
+.yg-list{list-style:disc;padding-left:20px;margin:6px 0 10px}
+.yg-list li{margin:4px 0!important;font-size:13.5px}
+.yg-role{font-weight:700;color:#2f6b57;margin-bottom:6px!important}
+
+/* Steps */
+.yg-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.yg-step{background:#f3f8f5;border:1px solid #d7e6dc;border-radius:14px;padding:14px 13px}
+.yg-step-n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#2f6b57;color:#fff;font-weight:800}
+.yg-step h3{margin:8px 0 4px;font-size:16px}
+.yg-step p{font-size:13px!important;margin:0!important}
+
+/* Instructor */
+.yg-instructor{display:grid;grid-template-columns:240px 1fr;gap:18px;background:#fffdf8!important;border:1px solid #e9e0d2!important;border-radius:18px!important;padding:16px!important;margin:10px 0}
+.yg-instructor-photo img{width:100%;height:auto;border-radius:14px;display:block}
+
+/* Table */
+.yg-table-wrap{overflow-x:auto}
+.yg-table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.07)}
+.yg-table th{background:#2f6b57;color:#fff;padding:10px 12px;text-align:start;font-size:14px}
+.yg-table td{padding:9px 12px;border-top:1px solid #eef2ef;font-size:14px;vertical-align:top}
+.yg-table td:last-child{font-weight:700;color:#2f6b57}
+.yg-note{font-size:12.5px;color:#6c6661}
+
+/* FAQ */
+.yg-faq{background:#fff;border:1px solid #e9e0d2;border-radius:10px;margin:8px 0;padding:0 14px}
+.yg-faq summary{cursor:pointer;padding:12px 0;font-weight:700;color:#22302a;list-style:none;position:relative;padding-inline-end:26px}
+.yg-faq summary::-webkit-details-marker{display:none}
+.yg-faq summary::after{content:'+';position:absolute;inset-inline-end:0;top:10px;color:#2f6b57;font-weight:800;font-size:18px}
+.yg-faq[open] summary::after{content:'–'}
+.yg-faq div{padding:0 0 12px}
+
+/* Form */
+.yg-form{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;background:#f7fbf8;border:1px solid #d7e6dc;border-radius:16px;padding:18px}
+.yg-form label{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:700;color:#2a3b33}
+.yg-form input,.yg-form select,.yg-form textarea{font:inherit;font-weight:400;padding:9px 11px;border:1px solid #c8d6cc;border-radius:9px;background:#fff;color:#22302a;width:100%;box-sizing:border-box}
+.yg-form .yg-full{grid-column:1/-1}
+.yg-form-result{margin-top:12px;padding:14px;border-radius:12px;background:#eef7f2;border:1px solid #bfdccb}
+.yg-form-result textarea{width:100%;min-height:120px;margin:8px 0;font:inherit;padding:9px;border-radius:8px;border:1px solid #c8d6cc}
+
+/* Responsive */
+@media(max-width:1024px){
+ main#content section.yg-hero{grid-template-columns:1fr}
+ .yg-grid{grid-template-columns:repeat(2,1fr)}
+ .yg-grid-styles{grid-template-columns:repeat(2,1fr)}
+ .yg-steps{grid-template-columns:repeat(2,1fr)}
+ .yg-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+ .yg-grid,.yg-grid-styles,.yg-steps{grid-template-columns:1fr}
+ .yg-instructor{grid-template-columns:1fr}
+ .yg-form{grid-template-columns:1fr}
+ main#content section.yg-hero{padding:10px!important}
+ .yg-table thead{display:none}
+ .yg-table,.yg-table tbody,.yg-table tr,.yg-table td{display:block;width:100%;box-sizing:border-box}
+ .yg-table tr{border:1px solid #e9e0d2;border-radius:10px;margin:0 0 10px;background:#fff;overflow:hidden}
+ .yg-table td{border:0;border-top:1px solid #f1f4f2;padding:8px 11px;display:flex;gap:10px;justify-content:space-between;text-align:end}
+ .yg-table td::before{content:attr(data-label);font-weight:700;color:#6c6661;text-align:start;flex:0 0 45%}
+ .yg-table td:first-child{border-top:0;display:block;font-weight:800;background:#f3f8f5;text-align:start}
+ .yg-table td:first-child::before{display:none!important;content:none!important}
+ .yg-btn{width:100%}
+ .yg-cta-row{flex-direction:column;align-items:stretch}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}

@@ -1,0 +1,108 @@
+{
+  "title": "Private Yoga Koh Phangan — Personal Yoga Sessions | BroService",
+  "description": "Private yoga on Koh Phangan: one-to-one or couples sessions at your villa, on the beach or in a studio. Choose a style, tell us your level and book a teacher through BroService.",
+  "h1": "Private Yoga Koh Phangan — Personal Yoga Sessions Tailored to You",
+  "lead": "A private yoga session fits the practice to your body, your level and your holiday schedule — not the other way around. On Koh Phangan, BroService connects you with a local teacher for one-to-one, couples or small-group sessions at your villa, on a quiet beach, in a studio or at a retreat space. Tell us the style and the time; we confirm the teacher and the place.",
+  "direct": "BroService coordinates private yoga on Koh Phangan for visitors, couples, families and retreat guests: Hatha, Vinyasa, Yin, Restorative, meditation and more. Sessions are arranged around your level and location — at your villa, at a suitable outdoor spot, or at a studio — with the teacher confirmed before you pay.",
+  "hero_image": {
+    "src": "assets/images/private-yoga-master-2-crop.webp",
+    "alt": "Sekub Aydin — yoga and sound healing facilitator on Koh Phangan",
+    "caption": "Sekub Aydin — yoga and sound healing facilitator on Koh Phangan (photo from the BroService listing)."
+  },
+  "og_image": "assets/images/private-yoga-master-2-crop.webp",
+  "stats": [
+    {"v": "1:1 or couples", "k": "Private sessions for one person or two"},
+    {"v": "Villa · beach · studio", "k": "Location agreed with the teacher"},
+    {"v": "10 styles", "k": "From Hatha to restorative and meditation"},
+    {"v": "EN · RU · TH", "k": "Multilingual teachers and support"}
+  ],
+  "styles": [
+    {"name": "Hatha Yoga", "desc": "Classic postures held with attention to alignment and breath — a steady, grounding practice that suits most bodies.", "for_whom": "For: beginners and anyone who wants a clear, unhurried foundation.", "features": ["Posture-by-posture guidance", "Breath-led transitions", "Time to adjust and ask questions"]},
+    {"name": "Vinyasa Yoga", "desc": "A flowing practice linking breath and movement. The pace can be gentle or strong, depending on your level and energy.", "for_whom": "For: people who enjoy movement and a more dynamic session.", "features": ["Breath-synchronised sequences", "Strength and mobility work", "Adjustable intensity"]},
+    {"name": "Ashtanga Yoga", "desc": "A structured, disciplined sequence practised with focus and repetition. Ideal when you want a clear method to follow.", "for_whom": "For: experienced practitioners or disciplined beginners.", "features": ["Fixed sequence tradition", "Strong breath and focus", "Progress through repetition"]},
+    {"name": "Yin Yoga", "desc": "Long-held, passive poses that target connective tissue. A quiet practice with time to slow down and breathe.", "for_whom": "For: tired travellers, desk workers and anyone needing calm.", "features": ["2–5 minute holds", "Props for support", "Calming, low-intensity pace"]},
+    {"name": "Restorative Yoga", "desc": "Fully supported postures with bolsters and blankets, designed for deep rest and letting the nervous system settle.", "for_whom": "For: people recovering from travel, stress or busy days.", "features": ["Prop-supported postures", "Long relaxation", "Gentle breathwork"]},
+    {"name": "Kundalini Yoga", "desc": "Breath, mantra, movement and meditation combined in a kundalini-style session. Best with a teacher who follows this lineage.", "for_whom": "For: practitioners curious about breath and meditation-led practice.", "features": ["Breath and mantra work", "Dynamic kriyas where suitable", "Meditation and relaxation"]},
+    {"name": "Yoga for Beginners", "desc": "A friendly first session: basic postures, breathing, alignment and simple home practice you can continue after the holiday.", "for_whom": "For: complete beginners or anyone returning after a long break.", "features": ["Step-by-step basics", "Safe alignment", "Home-practice tips"]},
+    {"name": "Meditation & Pranayama", "desc": "Guided sitting meditation and breathing techniques, with no need for prior experience. Includes practical tools for daily life.", "for_whom": "For: anyone who wants calm, focus or better sleep habits.", "features": ["Guided breathing", "Simple meditation technique", "Take-home routine"]},
+    {"name": "Couples Yoga", "desc": "A shared practice for two: partner stretches, assisted poses and breathwork — a calm way to spend time together.", "for_whom": "For: couples or close friends booking a session together.", "features": ["Partner and assisted poses", "Shared relaxation", "Adjusted for both levels"]},
+    {"name": "Therapeutic / Gentle Yoga", "desc": "A slower, adapted session for stiff backs, tight hips, post-travel tension or simply a gentler approach.", "for_whom": "For: anyone needing a careful, modified practice (not medical treatment).", "features": ["Modified postures", "Mobility and stretching", "Teacher works around your limits"]}
+  ],
+  "locations": [
+    {"name": "Private Villa Yoga", "desc": "Practice on your villa terrace, pool deck or garden — mats and props can be arranged. The teacher comes to you. Confirmed when the villa has a flat, shaded space."},
+    {"name": "Beach Yoga", "desc": "A morning or sunset session on a quiet stretch of sand. Depends on weather, tide and a calm, suitable beach spot — we confirm before booking."},
+    {"name": "Outdoor Yoga", "desc": "A garden, a quiet lawn or a shaded deck — an open-air practice with a mat and a little shade. Conditions are checked in advance."},
+    {"name": "Yoga Studio", "desc": "Practice in a proper shala or studio used by local teachers, with mats, blocks and a calm indoor space. Availability depends on the studio timetable."},
+    {"name": "Retreat & Wellness Locations", "desc": "For retreat guests and wellness groups, sessions can be arranged at a centre or resort where the teacher already works. We confirm access first."}
+  ],
+  "audiences": [
+    {"name": "Beginners", "desc": "Learn the basics in private, at your own pace: posture, breath, and a short practice you can keep doing at home."},
+    {"name": "Experienced Practitioners", "desc": "Refine alignment, deepen a specific style or work on a particular goal with a teacher's full attention."},
+    {"name": "Couples", "desc": "Share a calm practice, with poses and stretches that work for two people and two levels."},
+    {"name": "Solo Travelers", "desc": "A private class is an easy way to start on the island and get a teacher who adapts to your travel-weary body."},
+    {"name": "Families", "desc": "Mixed levels can practise together: gentle movement, breathing and simple games for younger participants."},
+    {"name": "Digital Nomads", "desc": "A private session fits around flexible working hours and can be booked weekly while you stay on the island."},
+    {"name": "Wellness & Retreat Guests", "desc": "Add a one-to-one session to your retreat programme, or a private class for your group at the centre."}
+  ],
+  "steps": [
+    {"t": "Choose Your Yoga Style", "d": "Pick a direction from the list — or tell us your goal and we suggest the closest match."},
+    {"t": "Tell Us Your Preferences", "d": "Send your level, goals, number of participants and whether you prefer villa, beach or studio."},
+    {"t": "Confirm Your Session", "d": "We confirm the teacher, place, date and price in chat before you pay."},
+    {"t": "Enjoy Your Practice", "d": "The teacher arrives at the agreed place and time; the session is adapted to you."}
+  ],
+  "instructors": [
+    {"name": "Sekub Aydin", "role": "Yoga & sound healing facilitator on Koh Phangan", "bio": "Sekub leads yoga and sound healing sessions on Koh Phangan, including multilingual yoga classes at Aum Sound Healing Center in Srithanu. His teaching combines movement, breath and a calm, meditative pace.", "langs": "Languages: multilingual classes — confirm the language you need when booking.", "styles": "Styles: Hatha, Vinyasa, Yin, Restorative, meditation & breathwork, sound healing.", "note": "Certification, experience and availability are confirmed with the instructor before your booking is final.", "photo": "assets/images/private-yoga-master-1-crop.webp", "photo_alt": "Sekub Aydin — private yoga instructor on Koh Phangan"}
+  ],
+  "sections": [
+    {"id": "experience", "h2": "The Private Yoga Experience", "paras": ["A private class is not a group class with fewer people. It is a practice built around one person: how you move, what your body needs today, what you want to learn, and how much time you have on the island. The teacher watches, adjusts and explains — you can ask the question you would never ask in a busy room.", "On Koh Phangan the setting matters too. A session on your villa terrace at the cool end of the day, a quiet beach at sunrise, or a shaded studio all change how the practice feels. BroService helps you match the teacher, the style and the place, then keeps the booking simple in one chat."], "bullets": ["Personal approach and a programme made for you", "Adapted to your level — from first class to years of practice", "Flexible schedule around your holiday or workday", "One-to-one, couples or small group", "Villa, studio or suitable outdoor spot — confirmed first"]},
+    {"id": "benefits", "h2": "Benefits of Private Yoga", "paras": ["The first benefit is pace. In a private session nobody rushes you into a pose and nobody holds the class back. You learn at a speed your body can absorb, with time to repeat, rest and try again. That is especially useful for beginners and for anyone returning to practice after a break.", "The second is attention. A teacher can see how you stand, where you compensate and which movement needs support. That makes the practice safer and more useful than following a video. The third is convenience: the teacher comes to your villa or meets you at a beach or studio that suits your day.", "Private yoga is not medical treatment and does not promise to cure anything. It is guided movement and breathing — a way to feel better, move more freely and find some quiet on a busy trip."], "bullets": ["Individual tempo and room to ask questions", "Adapted exercises for your body and limits", "Practice in a place that feels comfortable", "Flexible times — morning, sunset or between plans", "Good for couples and small groups with mixed levels"]},
+    {"id": "retreats", "h2": "Yoga Retreats & Wellness", "paras": ["BroService also helps with yoga for retreats and wellness programmes: individual travellers, couples, small groups, retreat centres, villas and boutique hotels. We can coordinate a teacher for a one-off session, a weekly schedule or a short programme that fits the retreat's timetable.", "If a venue or a group needs a space, we help with the practical side — matching a suitable teacher, confirming the place and arranging times. We do not promise access to a specific venue until the booking is confirmed by the venue itself."], "bullets": ["One-off sessions for retreat guests", "Weekly classes for villas and small hotels", "Teachers matched to the group's language and level", "Coordination with the venue or retreat organiser"]},
+    {"id": "areas", "h2": "Local Yoga on Koh Phangan", "paras": ["Sessions can be arranged across Koh Phangan, including Srithanu — the island's yoga hub — as well as Thong Sala, Baan Tai, Haad Rin, Chaloklum, Haad Yao, Haad Salad and Haad Chao Phao. The practical question is always location and travel time; we confirm whether the teacher can reach your villa or preferred spot before you book.", "If you are staying at a villa on the west coast near Srithanu, a teacher is usually close by. For Haad Rin or the east side, the teacher's travel time may add to the session price — we tell you before confirming."]}
+  ],
+  "price": {
+    "caption": "Private yoga sessions & packages — price guide (THB)",
+    "head": ["Service / package", "Duration & participants", "Price (THB)"],
+    "rows": [
+      ["Private Yoga — 1 person", "60–90 min, one participant", "Request a Quote"],
+      ["Private Yoga — 2 people", "60–90 min, two participants", "Request a Quote"],
+      ["Small Group Yoga", "60–90 min, small group", "Request a Quote"],
+      ["Couples Yoga", "60–90 min, two people", "Request a Quote"],
+      ["Yoga at Villa", "60–90 min at your villa (travel may apply)", "Request a Quote"],
+      ["Multiple Sessions Package", "Several sessions during your stay", "Request a Quote"],
+      ["Weekly Yoga Program", "Weekly schedule (3+ sessions)", "Request a Quote"]
+    ],
+    "note": "Prices are confirmed in THB before booking: they depend on the teacher, session length, number of participants and travel to your location. The previous version of this page showed an orientation figure of about 7,000 THB for a private session — treat that as indicative only; request a current quote."
+  },
+  "faq": [
+    {"q": "How much does private yoga cost on Koh Phangan?", "a": "The price depends on the teacher, the session length, the number of participants and travel to your location. Send a request and BroService confirms the current THB price in chat before you book — no fixed price is promised before the teacher is confirmed."},
+    {"q": "Can I book a private yoga instructor at my villa?", "a": "Yes — villa sessions are one of the most common options. We confirm that the terrace, pool deck or garden has a flat, shaded space large enough for the group, and that the teacher can reach your address."},
+    {"q": "Are private yoga classes suitable for beginners?", "a": "Yes. A private class is often the best place to begin: the teacher starts with the basics, checks alignment and gives you a short home practice you can keep using."},
+    {"q": "Can couples book a private yoga session?", "a": "Yes. Couples sessions can include partner poses, assisted stretches and shared relaxation, adjusted for two people and two levels."},
+    {"q": "How long does a private yoga class last?", "a": "Most sessions are 60–90 minutes. Shorter or longer sessions can be arranged with the teacher, depending on your schedule and the type of practice."},
+    {"q": "Can I choose my yoga style?", "a": "Yes — choose from Hatha, Vinyasa, Ashtanga, Yin, Restorative, Kundalini, beginners, meditation and pranayama, couples or gentle/therapeutic yoga. The exact style depends on the teacher available on your date."},
+    {"q": "Are yoga mats and props provided?", "a": "Teachers can often bring mats and props; this must be confirmed when booking. If you have your own mat, bring it. Tell us what your villa already has."},
+    {"q": "Can I arrange a yoga session on the beach?", "a": "Beach sessions are possible at suitable spots and conditions — morning or sunset. We confirm the beach, tide and weather before booking; not every beach is suitable for every session."},
+    {"q": "Are English-speaking instructors available?", "a": "Yes, English is available. Several teachers also work in other languages; tell us the language you need and we confirm which teacher can deliver the session in it."},
+    {"q": "Can I book multiple sessions?", "a": "Yes. Multiple sessions or a weekly schedule are a good way to build a practice during your stay. Ask for a package when you send your request."},
+    {"q": "Can I arrange yoga for a small group?", "a": "Yes — small groups are possible with a teacher suited to the group size. Tell us the number of people, levels and preferred place."},
+    {"q": "How far in advance should I book?", "a": "At least a day or two ahead is sensible, and earlier in high season or for a specific teacher, style or sunset time slot. Short-notice requests are checked with the teacher."},
+    {"q": "Can I book yoga for a retreat?", "a": "Yes. BroService can coordinate a teacher for retreat guests, a one-off session or a short programme. Tell us the retreat dates, group size and language."},
+    {"q": "Are morning and sunset sessions available?", "a": "Both can be requested. Early morning and sunset are popular times; availability depends on the teacher and the place, so tell us your preferred time when booking."},
+    {"q": "Can the instructor adapt the practice to my level?", "a": "Yes — that is the main reason to book privately. Tell the teacher about injuries, stiffness, pregnancy or limits in advance so the session can be adapted."},
+    {"q": "What should I bring to a private yoga class?", "a": "Comfortable clothes, water, and a mat if you prefer your own. The teacher may bring mats and props — confirm when booking. For outdoor sessions, sun protection is useful."},
+    {"q": "Can I cancel or reschedule a session?", "a": "Cancellation and rescheduling depend on the teacher and how much notice you give. Ask about the terms when you confirm the booking; we will state them clearly before you pay."},
+    {"q": "Which areas of Koh Phangan are covered?", "a": "Sessions can be arranged in Srithanu, Thong Sala, Baan Tai, Haad Rin, Chaloklum, Haad Yao, Haad Salad and Haad Chao Phao — subject to the teacher's location and travel time."},
+    {"q": "How can I pay for my yoga session?", "a": "Payment is arranged with BroService or the teacher — usually cash or bank transfer in THB. Ask when you book; you will know the amount and method before the session."},
+    {"q": "How do I book a private yoga instructor?", "a": "Send the booking form or message BroService on WhatsApp/Telegram with your name, preferred date and time, number of participants, style and location. We confirm the teacher, place and price in chat."}
+  ],
+  "related": [
+    {"kind": "root", "slug": "sound-healing-koh-phangan", "label": "Sound Healing on Koh Phangan — sound bath sessions"},
+    {"kind": "info", "slug": "studio-rental", "label": "Professional Studio Rental on Koh Phangan"},
+    {"kind": "info", "slug": "massage-spa", "label": "Thai Massage, Saunas & SPA on Koh Phangan"},
+    {"kind": "info", "slug": "party-schedule", "label": "Koh Phangan Party Schedule"},
+    {"kind": "root", "slug": "property-rental-koh-phangan", "label": "Villa & Property Rental Koh Phangan"},
+    {"kind": "info", "slug": "", "label": "Koh Phangan Info Hub — all guides"}
+  ],
+  "cta_title": "Ready for a private practice?",
+  "cta_text": "Send your dates, level and preferred place. BroService will confirm a teacher, a time and a price in THB before you commit."
+}
