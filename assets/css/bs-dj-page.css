@@ -1,0 +1,20 @@
+/* BroService — DJ Equipment Rental Koh Phangan (accent overrides on yg-* layout) */
+#content .yg-wrap h2{border-left-color:#6d3fd1}
+#content .yg-wrap h3{color:#542ea8}
+.yg-btn-primary{background:#5b2ea6;border-color:#4a2490}
+.yg-btn-primary:hover{background:#4a2490}
+.yg-btn-ghost{color:#542ea8!important;border-color:#d6c9ef}
+.yg-stat-v{color:#5b2ea6}
+.yg-step{background:#f4f0fb;border-color:#ddd0f2}
+.yg-step-n{background:#5b2ea6}
+.yg-role{color:#5b2ea6}
+.yg-table th{background:#5b2ea6}
+.yg-table td:last-child{color:#542ea8}
+.yg-faq summary::after{color:#5b2ea6}
+.yg-faq summary{color:#221336}
+.yg-form{background:#f7f3fd;border-color:#ddd0f2}
+.yg-form-result{background:#f3ecfd;border-color:#c9b5ea}
+.yg-lead{color:#3a3445!important}
+.yg-hero-media img{aspect-ratio:16/9}
+.yg-card p.yg-meta{font-size:12px;color:#6a5d80}
+@media(max-width:768px){.yg-table td:first-child{background:#f4f0fb}}

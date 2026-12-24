@@ -1,0 +1,152 @@
+{
+  "title": "DJ Equipment Rental Koh Phangan — Controllers, Mixers, PA & Speakers | BroService",
+  "description": "DJ equipment rental on Koh Phangan: DJ controllers, CDJ players, mixers, active speakers, subwoofers, microphones, lighting and complete PA packages. Delivery, setup and availability on request.",
+  "h1": "DJ Equipment Rental Koh Phangan",
+  "lead": "Professional DJ equipment for parties, events, villas and private celebrations on Koh Phangan. BroService arranges controllers, players, mixers, speakers, subwoofers, microphones, lighting and full PA packages — with delivery and setup on request. Tell us the date and the place; we confirm what is available and quote in THB before you book.",
+  "direct": "DJ equipment rental on Koh Phangan covers DJ controllers, CDJ players, mixers, active and passive speakers, subwoofers, stage monitors, wired and wireless microphones, lighting and booths. BroService checks availability with local sound providers, arranges delivery and setup, and confirms the equipment list and price in THB before the event.",
+  "hero_image": {
+    "src": "assets/images/dj/hero.jpg",
+    "alt": "DJ hand on a controller at a night event — illustrative image, not a specific rental unit",
+    "caption": "Illustrative image: a DJ controller in use. Actual rental models, brands and prices are confirmed on request."
+  },
+  "og_image": "assets/images/dj/hero.jpg",
+  "stats": [
+    {"v": "Controllers & PA", "k": "DJ equipment from one source"},
+    {"v": "Delivery + setup", "k": "On request across Koh Phangan"},
+    {"v": "Villas · bars · beach", "k": "Private parties and events"},
+    {"v": "THB quote", "k": "Availability and price confirmed first"}
+  ],
+  "blocks": [
+    {"type": "section", "id": "services", "h2": "DJ Equipment Rental Services", "paras": [
+      "A good party on Koh Phangan depends on more than a playlist. The sound has to fill the space without distorting, the mixer has to be within reach of the DJ, and the cables have to be taped down before the first guest arrives. BroService takes the equipment side of that job off your hands: we check what is available on the island for your date, confirm the list with you, and arrange delivery and setup.",
+      "We do not run a warehouse of our own. We coordinate local sound providers and technicians on the island — the people who know what works outdoors, what survives the sea air, and how much low end a villa will tolerate before the neighbours knock. That is why we confirm models, brands and prices individually: availability on Koh Phangan changes by the week."
+    ], "bullets": [
+      "DJ controllers, CDJ players and mixers",
+      "Active/passive speakers, subwoofers and PA systems",
+      "Wired and wireless microphones",
+      "Lighting, cables, stands and DJ booths",
+      "Delivery, setup, sound check and collection on request"
+    ]},
+    {"type": "cards", "id": "equipment", "h2": "Available DJ Equipment", "cols": 3, "intro": "Categories of equipment we can arrange. Photos are illustrative only; the exact model, brand and price for your date are confirmed on request.", "items": [
+      {"img": "assets/images/dj/controller.jpg", "title": "DJ Controllers", "desc": "Two-channel and four-channel controllers for laptop DJs — decks, jogs, faders and effects in one unit.", "meta": "Model & price: confirm on request"},
+      {"img": "assets/images/dj/hero.jpg", "title": "CDJ Players", "desc": "Standalone media players (CDJ-style) for DJs working without a laptop. Pair with a compatible mixer.", "meta": "Model & price: confirm on request"},
+      {"img": "assets/images/dj/mixer.jpg", "title": "DJ Mixers", "desc": "Two- and four-channel DJ mixers with EQ, cue and effects loops for controllers or CDJs.", "meta": "Model & price: confirm on request"},
+      {"img": "assets/images/dj/booth.jpg", "title": "Turntables (if available)", "desc": "Vinyl turntables can be requested where a local provider has them available for your date.", "meta": "Availability: on request"},
+      {"img": "assets/images/dj/speaker.jpg", "title": "Active Speakers", "desc": "Self-powered full-range speakers for small parties, villas and restaurant sets. Speakon/XLR inputs.", "meta": "Model & price: confirm on request"},
+      {"img": "assets/images/dj/speaker.jpg", "title": "Passive Speakers", "desc": "Passive cabinets for larger setups with an amplifier rack — exact rig depends on the venue.", "meta": "Model & price: confirm on request"},
+      {"img": "assets/images/dj/subwoofer.jpg", "title": "Subwoofers", "desc": "Add low-end weight for dance music, parties and outdoor systems. One or more units by size of space.", "meta": "Model & price: confirm on request"},
+      {"img": "assets/images/dj/speaker.jpg", "title": "PA Systems", "desc": "Complete PA system: speakers, subs, stands, mixer and cabling for a full party or event.", "meta": "Package quote on request"},
+      {"img": "assets/images/dj/mixer.jpg", "title": "DJ Monitors", "desc": "A stage monitor for the DJ to hear the mix clearly without turning up the main room.", "meta": "Model & price: confirm on request"},
+      {"img": "assets/images/dj/mic.jpg", "title": "Wireless Microphones", "desc": "Wireless handheld or lapel microphones for speeches, MCs and hosts.", "meta": "Model & price: confirm on request"},
+      {"img": "assets/images/dj/mic.jpg", "title": "Wired Microphones", "desc": "Dynamic wired microphones with cable and stand for announcements and singing.", "meta": "Model & price: confirm on request"},
+      {"img": "assets/images/dj/lights.jpg", "title": "Lighting Equipment", "desc": "Basic stage lighting and effect lights to brighten the dance floor or set the mood.", "meta": "Model & price: confirm on request"},
+      {"title": "Cables & Stands", "desc": "XLR and audio cables, speaker stands, power distribution and cable covers to keep the floor safe.", "meta": "Included with most packages"},
+      {"img": "assets/images/dj/booth.jpg", "title": "DJ Booths", "desc": "A simple DJ table or booth where the venue does not provide one. Size for a controller or full setup.", "meta": "Model & price: confirm on request"}
+    ]},
+    {"type": "section", "id": "controllers", "h2": "DJ Controllers & Players", "paras": [
+      "A DJ controller is the simplest way to run a party: it combines two decks, a mixer section and effects in one unit connected to a laptop. It suits villas, bars and private parties where the DJ travels light. Tell us whether your DJ works with Serato, rekordbox, Traktor or VirtualDJ, and whether a laptop or controller stand is needed so the equipment list matches the setup.",
+      "Standalone CDJ players are the alternative when the DJ prefers USB sticks and separate decks. They need a matching mixer and more table space. Availability of specific player models on Koh Phangan varies; BroService confirms the exact model before the event. If a particular model matters to you or your DJ, tell us early so we can check it first."
+    ]},
+    {"type": "section", "id": "mixers", "h2": "Professional DJ Mixers", "paras": [
+      "A separate mixer is used with CDJ players, turntables or external effects. Two-channel mixers suit a tight booth; four-channel mixers accommodate more sources. Ask about the number of channels, the microphone input and whether the venue needs balanced XLR outputs for longer cable runs.",
+      "For events with speeches or a host, a mixer with a dedicated mic channel is useful — it keeps the microphone out of the music channels. We check the connections with the provider so the right cables arrive together with the mixer."
+    ]},
+    {"type": "section", "id": "speakers", "h2": "Speakers & PA Systems", "paras": [
+      "The right speaker package is a balance between room size, neighbour distance and how loud the event should be. For a villa terrace, two good active speakers may be enough. For a beach party, a larger system with subwoofers is more appropriate. For a wedding or corporate event, full-range PA with microphones and a mixer is the usual choice.",
+      "Outdoor sound on Koh Phangan also has practical limits: humidity, sea air, uneven ground and often no covered stage. The provider supplies stands, covers where needed and enough cable to place the speakers safely. BroService confirms whether the venue's access and power supply can support the system you want."
+    ]},
+    {"type": "section", "id": "subwoofers", "h2": "Subwoofers", "paras": [
+      "Subwoofers add the low-end punch that dance music needs, but too much bass in a small villa can disturb neighbours or make the room sound muddy. One powered subwoofer is often enough for a villa or small bar; larger events may need two or more, positioned for even coverage.",
+      "For beach and outdoor events, the number and placement of subs depends on the space and the time of day. Local rules on noise and curfew matter too — ask about the event's permitted hours before deciding how much low end is sensible."
+    ]},
+    {"type": "section", "id": "monitors", "h2": "DJ Monitors", "paras": [
+      "A DJ monitor points sound back at the person behind the decks, so they can hear the mix without turning the main system up. It is useful for louder venues where the DJ would otherwise only hear the room from behind. A single powered monitor is usually enough.",
+      "If the DJ booth is tight, the monitor can sit on the floor or on a small stand. We check that there is a spare output on the mixer for it."
+    ]},
+    {"type": "section", "id": "microphones", "h2": "Microphones", "paras": [
+      "Microphones turn a sound system into an event system: speeches, wedding vows, announcements and MCs all need one. Wireless handheld microphones are easiest for roaming speakers; wired microphones are simpler and need no batteries.",
+      "Tell us whether you need one or two microphones, whether they are for speech or singing, and whether the venue has a microphone stand. We confirm the microphone type and the cabling along with the rest of the equipment."
+    ]},
+    {"type": "section", "id": "lighting", "h2": "Lighting & Effects", "paras": [
+      "Lighting changes the mood even when the sound is the same. Basic stage lights or effect lights can turn a plain villa terrace or bar into a party space. A simple set of uplights or moving effects is usually enough for a small event; larger setups can be requested with the sound system.",
+      "We confirm what the venue can safely support: power capacity, rigging options and whether the equipment can be fixed to a wall or ceiling. For outdoor events, lighting needs weather protection — this is agreed before the date."
+    ]},
+    {"type": "section", "id": "booths", "h2": "DJ Booths & Accessories", "paras": [
+      "Not every venue has a proper table for the DJ. A simple booth or sturdy table puts the equipment at the right height and keeps cables away from guests. Accessories include stands, cable covers, power distribution and spare batteries for wireless microphones.",
+      "If the venue already has a booth, we plan around it. If not, tell us the space available and how many people will be behind the decks; the right booth size depends on whether the setup is a controller, CDJs or a full mixer and turntables."
+    ]},
+    {"type": "cards", "id": "packages", "h2": "Equipment Packages", "cols": 2, "intro": "Ready-made arrangements we can put together on request. Exact contents depend on availability; every package is quoted in THB after confirmation.", "items": [
+      {"title": "Small Party DJ Set", "desc": "DJ controller, two active speakers, stands and cables for a villa or small bar. Good for up to around 30–50 guests, depending on the room.", "meta": "Weeks/days: confirm · Price: Request a Quote"},
+      {"title": "Villa Party Sound System", "desc": "Active speakers with one subwoofer, mixer, microphones and stands — for a villa party where neighbours and space set the level.", "meta": "Price: Request a Quote"},
+      {"title": "Professional DJ Setup", "desc": "DJ controller or CDJ players with a separate mixer, DJ monitor and full cabling. For a DJ who brings a laptop or USB set.", "meta": "Price: Request a Quote"},
+      {"title": "Beach Party Sound System", "desc": "A larger speaker and subwoofer setup for the beach — subject to weather, tidal conditions, access and any local permit requirements.", "meta": "Availability & price: on request"},
+      {"title": "Private Event DJ Package", "desc": "DJ equipment plus microphones and lighting for a private celebration, wedding or corporate event. Combined with delivery and setup.", "meta": "Price: Request a Quote"},
+      {"title": "Large Event PA System", "desc": "Full PA with multiple speakers, subwoofers, mixer, microphones and monitoring for a large venue; subject to site and power check.", "meta": "Price: Request a Quote"}
+    ]},
+    {"type": "steps", "id": "delivery", "h2": "Delivery & Setup", "intro": "Delivery, setup and collection are arranged on request. The final scope depends on the venue's access, power and parking.",
+     "items": [
+      {"t": "Delivery", "d": "The provider brings the equipment to your villa, bar, beach or venue at the agreed time."},
+      {"t": "Setup & connection", "d": "Speakers, mixer, microphones and power are set up and cabled safely."},
+      {"t": "Sound check", "d": "Levels, EQ and microphone are tested in the actual space before guests arrive."},
+      {"t": "Equipment check", "d": "We check the full list against the order: controllers, mixers, mics, stands, cables."},
+      {"t": "Event support", "d": "Telephone support during the event; a technician visit can be arranged where needed."},
+      {"t": "Teardown & return", "d": "The provider collects the equipment after the event at the agreed time."}
+     ]},
+    {"type": "section", "id": "areas", "h2": "Delivery Areas on Koh Phangan", "paras": [
+      "Delivery is arranged across Koh Phangan including Thong Sala, Srithanu, Baan Tai, Haad Rin, Chaloklum, Haad Yao, Haad Salad and Haad Chao Phao — depending on the provider and the venue. Travel time and the access road affect the delivery cost; we confirm both in THB before booking.",
+      "For hillside villas, tell us about the gate, the track and where the speakers can be placed. For beach events, describe the exact spot and how close a vehicle can get. These details decide whether a larger system makes sense."
+    ]},
+    {"type": "cards", "id": "events", "h2": "Events & Rental Solutions", "cols": 2, "intro": "Equipment packages can be adapted to the event type. Tell us the size, the place and the mood.", "items": [
+      {"title": "Private Parties", "desc": "Small sound system with a controller — for birthdays, dinners and house parties."},
+      {"title": "Villa Parties", "desc": "A balanced setup for a villa terrace or pool deck, with the volume kept neighbour-friendly."},
+      {"title": "Birthday Celebrations", "desc": "Speakers, DJ controller and a microphone for speeches and music."},
+      {"title": "Beach Events", "desc": "Larger sound with subwoofers, subject to weather, tide, access and local rules."},
+      {"title": "Bars & Restaurants", "desc": "A compact DJ setup that fits the venue and does not overwhelm the room."},
+      {"title": "Clubs & Nightlife", "desc": "Higher-output speakers, subwoofers and monitors for a full dance floor."},
+      {"title": "Weddings", "desc": "PA with microphones for the ceremony and DJ equipment for the evening."},
+      {"title": "Corporate Events", "desc": "Microphones, PA and lighting for presentations, awards and parties."},
+      {"title": "Retreats & Festivals", "desc": "Equipment for retreat spaces, group sessions and festival stages, subject to site check."},
+      {"title": "DJ Performances", "desc": "Rider-style equipment for visiting DJs — controller or CDJs, mixer and monitor."}
+    ]},
+    {"type": "table", "id": "prices", "h2": "Rental Prices", "head": ["Equipment", "Rental Period", "Price (THB)"], "rows": [
+      ["DJ Controller", "Per day", "Request a Quote"],
+      ["DJ Mixer", "Per day", "Request a Quote"],
+      ["Active Speaker", "Per day", "Request a Quote"],
+      ["Subwoofer", "Per day", "Request a Quote"],
+      ["Microphone", "Per day", "Request a Quote"],
+      ["DJ Package", "Per day", "Request a Quote"],
+      ["Complete PA System", "Per day", "Request a Quote"]
+    ], "note": "Prices in THB are confirmed per request and depend on the model, rental duration (several hours, day, multi-day or week), delivery and setup. A deposit, return terms and delivery costs are confirmed before booking. No fixed price is shown until availability and scope are confirmed."},
+    {"type": "section", "id": "terms", "h2": "Rental Terms & Conditions", "paras": [
+      "Rental periods are agreed per booking: hourly (several hours), daily, multi-day or weekly. A deposit may be required, and the equipment must be returned in the same condition with all accessories. Delivery, setup and collection are separate items unless included in a package.",
+      "Cancellations, weather issues, damage and loss are handled under the provider's terms; BroService tells you these terms in writing before you pay. For outdoor events, the sound system may need sheltered placement — wind, rain and salt air are not covered by a normal rental."
+    ]},
+    {"type": "faq", "id": "faq", "h2": "FAQ", "items": [
+      {"q": "How much does DJ equipment rental cost on Koh Phangan?", "a": "The price depends on the equipment, duration, delivery and setup. Send a request with your date and needs and BroService confirms a THB quote — no fixed price is promised before availability is checked."},
+      {"q": "Can you deliver DJ equipment to my villa?", "a": "Yes, delivery and setup can be arranged across Koh Phangan, subject to the villa's access and power. Tell us about the gate, track and where the speakers can go."},
+      {"q": "What equipment is available for rent?", "a": "Controllers, CDJ players, DJ mixers, active and passive speakers, subwoofers, PA systems, DJ monitors, wired and wireless microphones, lighting and booths — availability and exact models are confirmed on request."},
+      {"q": "Do you rent complete PA systems?", "a": "Yes, full PA systems with speakers, subs, stands, mixer and cabling can be arranged. The right size depends on the venue and number of guests."},
+      {"q": "Can I rent a DJ controller without a whole PA system?", "a": "Yes. Tell us your DJ setup (laptop, Serato, rekordbox, Traktor) and whether speakers are needed as well."},
+      {"q": "Are specific brands and models guaranteed?", "a": "No. We confirm the exact model and brand available for your date from local providers. We do not promise a specific model before checking."},
+      {"q": "How far in advance should I book?", "a": "A few days ahead is sensible; earlier in high season or around full-moon periods. Short-notice requests are checked with providers."},
+      {"q": "Is delivery and setup included in the price?", "a": "Usually delivery, setup and collection are separate and quoted clearly. Some packages may include them — ask when requesting a quote."},
+      {"q": "Is a deposit required?", "a": "Providers may ask for a deposit and set return terms. BroService states the deposit, cancellation and damage terms before you confirm."},
+      {"q": "Can I rent equipment for a beach event?", "a": "Beach events are possible at suitable locations and conditions — weather, tide, access, noise and local rules are checked first. We do not promise a beach spot without confirming it."},
+      {"q": "Do you provide DJs or only the equipment?", "a": "This page is about equipment rental. Please ask if you also need a DJ — BroService can check whether a local DJ is available."},
+      {"q": "Are microphones included in the PA package?", "a": "Microphones can be added to any package. Tell us how many and whether they are for speeches, hosting or singing."},
+      {"q": "Can you supply lighting for the event?", "a": "Yes, basic lighting and effect lights can be added. For outdoor events we check power and weather protection."},
+      {"q": "How does payment work?", "a": "Payment is arranged in THB by cash or bank transfer, typically with a deposit. The total and schedule are confirmed before delivery."},
+      {"q": "What if the equipment fails during the event?", "a": "Telephone support is part of the booking; where possible a technician visit or replacement is arranged. Terms depend on the provider."},
+      {"q": "Which areas of Koh Phangan do you cover?", "a": "Thong Sala, Srithanu, Baan Tai, Haad Rin, Chaloklum, Haad Yao, Haad Salad and Haad Chao Phao — subject to provider availability and access."}
+    ]},
+    {"type": "form", "id": "booking", "h2": "Contact & Booking"},
+    {"type": "related", "id": "related", "h2": "Related services", "items": [
+      {"kind": "info", "slug": "party-schedule", "label": "Koh Phangan Party Schedule"},
+      {"kind": "info", "slug": "studio-rental", "label": "Professional Studio Rental on Koh Phangan"},
+      {"kind": "root", "slug": "sound-healing-koh-phangan", "label": "Sound Healing on Koh Phangan"},
+      {"kind": "info", "slug": "massage-spa", "label": "Thai Massage, Saunas & SPA on Koh Phangan"},
+      {"kind": "root", "slug": "property-rental-koh-phangan", "label": "Villa & Property Rental Koh Phangan"},
+      {"kind": "info", "slug": "", "label": "Koh Phangan Info Hub — all guides"}
+    ]}
+  ]
+}

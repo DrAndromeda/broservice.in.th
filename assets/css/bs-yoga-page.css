@@ -99,3 +99,9 @@ main#content section.yg-section{background:transparent!important;border:0!import
  .yg-cta-row{flex-direction:column;align-items:stretch}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* breadcrumbs (shared with info-style pages) */
+nav.breadcrumbs{background:#edeef0!important;background-image:none!important;padding:8px 0 4px}
+nav.breadcrumbs .container{font-size:13px;color:#595959}
+nav.breadcrumbs a{color:#9c5400;text-decoration:none}
+nav.breadcrumbs a:hover{text-decoration:underline}

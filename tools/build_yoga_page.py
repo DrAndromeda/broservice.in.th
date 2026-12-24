@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DOMAIN = "https://broservice.in.th"
 LANGS = ["en", "ru", "th", "he"]
 SLUG = "private-yoga-koh-phangan"
-ASSET_V = "20261225c"
+ASSET_V = "20261225d"
 
 T = {
  "en": dict(home="Home", quote="Book a Private Yoga Session", whatsapp="WhatsApp", explore="Explore Yoga Styles",
