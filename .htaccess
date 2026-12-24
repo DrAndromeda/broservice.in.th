@@ -22,6 +22,8 @@ RewriteCond %{THE_REQUEST} !\s/+((?:[^\s/]+/)*)index\.html?\s [NC]
 RewriteCond %{REQUEST_URI} /index\.html?$ [NC]
 RewriteRule ^((?:[^/]+/)*)index\.html?$ /$1 [R=303,L,NE,QSA]
 
+RewriteRule ^((?:[^/]+/)*)index\.html?/(.*)$ /$1$2 [R=301,L,NE,QSA]
+
 # Main request routing
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
