@@ -264,6 +264,14 @@ footer { background: var(--dark); color: #aaa; padding: 30px 0 20px; }
 <script src="https://cdn.tailwindcss.com"></script>
 <script>tailwind.config = { corePlugins: { preflight: false } };</script>
     <link rel="stylesheet" href="../assets/css/bs-typography-polish.css">
+<style id="ux-contrast-fix">
+span[style*="background:#f0e8e0"]{color:#4a2b00!important}
+p[style*="color:#888"]{color:#5f5f5f!important}
+a[style*="background:#229ED9"],a[style*="background: rgb(34, 158, 217)"],a[style*="background: rgb(38, 165, 228)"]{background:#0b6b93!important}
+a[style*="background: rgb(232, 136, 0)"]{background:#a65a00!important}
+a[style*="background:#e88800"]{background:#a65a00!important}
+a[style*="background:#26A5E4"]{background:#0b6b93!important}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#content">דלג לתוכן</a>
@@ -625,7 +633,7 @@ footer { background: var(--dark); color: #aaa; padding: 30px 0 20px; }
                     </ul>
                 </div>
                 <div class="footer-col">
-                    <h2 role="heading" aria-level="3">Areas</h2>
+                    <h2 role="heading" aria-level="3">אזורים</h2>
                     <ul class="footer-links">
                         <li><a href="../../he/thong-sala-koh-phangan/">📍 Thong Sala</a></li>
                         <li><a href="../../he/srithanu-koh-phangan/">📍 Srithanu</a></li>
