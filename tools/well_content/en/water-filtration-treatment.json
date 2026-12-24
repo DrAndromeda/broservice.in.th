@@ -1,0 +1,117 @@
+{
+  "slug": "water-filtration-treatment",
+  "title": "Water Filtration & Treatment for Wells on Koh Phangan | BroService",
+  "description": "Water filtration and treatment on Koh Phangan: how to test well water, what sediment, carbon, softener, UV and reverse osmosis stages do, and how to choose a system from the test results.",
+  "h1": "Water Filtration & Treatment",
+  "lead": "Well water on Koh Phangan can be clear and sweet, or hard, iron-rich, salty or cloudy after rain. The right treatment is decided by a water test, not by a catalogue. This page explains the common filtration stages, what each one removes and how BroService coordinates testing and installation for homes, villas and resorts.",
+  "direct_answer": [
+    "Water filtration and treatment on Koh Phangan starts with a water sample. The test shows which issues are present — sediment, iron, hardness, salt, bacteria or acidity — and the treatment stages are chosen to address those specific issues. A typical system combines sediment filtration, activated carbon, a water softener, UV disinfection or reverse osmosis in the order the water needs.",
+    "Buying a filter before testing wastes money: a filter that fixes hardness does nothing for bacteria, and a UV unit cannot remove iron. BroService coordinates the sample, reads the result with the owner and specifies a treatment train sized to the household's real flow and pressure."
+  ],
+  "hero_image": {
+    "src": "assets/images/well-cluster/well-filtration.svg",
+    "alt": "Diagram of a four-stage water filtration train: sediment, carbon, softener and UV",
+    "caption": "Schematic: a typical treatment train — sediment filter, carbon, softener and UV — each stage selected after a water test."
+  },
+  "og_image": "assets/images/well-drilling-rig.webp",
+  "service_type": "Water filtration and treatment",
+  "stats": [
+    {"v": "Test first", "k": "Treatment is chosen from a water sample"},
+    {"v": "Sediment → UV", "k": "Common stages, in the order the water needs"},
+    {"v": "RO", "k": "For drinking-quality where salts or metals remain"},
+    {"v": "After the test", "k": "System sized to the household flow"}
+  ],
+  "sections": [
+    {
+      "h2": "Start with a water test, not a filter",
+      "paras": [
+        "Groundwater composition varies across Koh Phangan. A shallow well in one valley can be hard and slightly cloudy; a deep borehole on a ridge can be clear but acidic or high in iron. Rainy-season samples can look different from dry-season samples. Without a test, a filtration system is guesswork.",
+        "A useful sample is taken after the well has been developed and flushed, from a tap or a sample point before any treatment. The lab report gives numbers for parameters such as hardness, iron, manganese, chloride, sulphate, pH, conductivity and bacterial indicators. Those numbers translate directly into which treatment stages are required.",
+        "If the water is intended for drinking, the result should also show whether disinfection is needed. Remember that a treatment system does not fix a contaminated well — if the source is polluted, the first priority is fixing the well itself."
+      ]
+    },
+    {
+      "h2": "The common filtration stages explained",
+      "paras": [
+        "Sediment filtration removes sand, silt and suspended particles. It is usually the first stage and protects the rest of the system — a fine membrane or UV unit can be damaged by sediment. A simple cartridge filter is sized for the flow, and the cartridge is replaced when the pressure drops or on a schedule.",
+        "Activated carbon adsorbs chlorine, odours, colours and some organic compounds. It is used where the water has a smell or a yellowish tint. Carbon does not remove hardness, salt or most metals; it is a polishing stage, not a complete treatment.",
+        "A water softener replaces calcium and magnesium ions with sodium or potassium to reduce hardness. Hard water leaves scale in heaters, kettles and showers and makes soap lather poorly. A softener needs periodic salt or regenerant and a bypass so the owner can still use water during maintenance.",
+        "UV disinfection passes water past a UV lamp that inactivates bacteria and some other microorganisms. It needs clear, low-sediment water to work, so it comes after sediment filtration. RO (reverse osmosis) forces water through a fine membrane to remove salts, heavy metals and much else; it is commonly used to produce drinking-quality water from a separate RO tap rather than for the whole house."
+      ]
+    },
+    {
+      "h2": "Matching the treatment to your water",
+      "paras": [
+        "A typical hard, slightly cloudy well gets: sediment filter → softener → UV (if bacteria are a concern). A well with iron needs an iron-removal stage (oxidation and filtration) before the softener, because iron will foul any softener resin. A slightly salty well near seawater may need RO for drinking water while its lower-salt water can still be used for washing and irrigation.",
+        "The system should be sized for the peak flow and should not add so much pressure drop that showers suffer. Filters placed on a whole-house line must handle the full household flow; a drinking-water RO unit can be a separate small branch at the kitchen tap. The plan should show where each filter, valve and bypass sits.",
+        "Above all, the system needs to be serviceable. Filters that are hard to reach or valves with no access will not be maintained, and an unmaintained filter can become a contamination source. Planning the service access is part of designing the system."
+      ]
+    },
+    {
+      "h2": "Installation and plumbing",
+      "paras": [
+        "A clean, well-installed filtration system uses a bypass line so the owner can keep a water supply while cartridges are changed. Pressure gauges before and after a cartridge show when it needs replacing. Pipework should be supported and labelled; quick-connectors and threaded fittings should not leak.",
+        "The placement matters. UV lamps need power and protection from humidity; softeners need space for the brine tank; sediment filters need room to remove cartridges. On an outdoor wall, sun and rain will destroy plastic quickly. A shaded, ventilated position is far better.",
+        "After installation the system is flushed and the pressure drop is measured. The owner is shown how to change each filter, how often, and what to do if a leak appears. A simple maintenance schedule in writing is more useful than relying on memory."
+      ]
+    },
+    {
+      "h2": "Maintenance: the part that decides whether it works",
+      "paras": [
+        "A filtration system is only as good as its maintenance. Sediment cartridges clog — if not changed they reduce flow and eventually burst. Carbon becomes saturated; a softener runs out of salt; a UV lamp loses intensity after months of use and should be replaced on its rated interval. RO membranes are replaced periodically and need pre-filters in good condition.",
+        "In the tropics, biofilm grows faster inside pipes and housings. Sanitising housings when cartridges are changed, keeping the system out of sunlight, and changing filters on time prevent smells and contamination. If the water has been untreated for a while and tastes or smells stale, sanitise the system before using it again.",
+        "BroService can schedule a maintenance visit together with the well service — for example, a pump check plus filter replacement — so the whole system is reviewed at the same time."
+      ]
+    },
+    {
+      "h2": "Cost and what affects it",
+      "paras": [
+        "Treatment system cost depends on the number of stages, the flow rate, the brand and whether pumps, tanks and pipework are needed. A simple sediment and carbon set is inexpensive; a softener, UV and RO train for a villa costs more. The water test is the smallest part of the cost and saves the largest share of mistakes.",
+        "Quotes should list each stage, the flow capacity, the replacement consumables and the installation work. Ask whether the price includes commissioning, the first set of cartridges, a bypass and the pressure gauges. Comparing a full train with a single cartridge is meaningless.",
+        "If you already have treatment equipment, a service call can check its condition, measure the pressure drop and test the treated water. Sometimes the system is fine and only a cartridge is blocked; sometimes a stage has been installed in the wrong order."
+      ]
+    }
+  ],
+  "images": [
+    {
+      "after_section": 2,
+      "src": "assets/images/well-drilling-rig.webp",
+      "alt": "Well drilling rig at a Koh Phangan site — the water source for a treatment system",
+      "caption": "Treatment follows the well: the water sample taken after drilling decides which filtration stages are needed."
+    }
+  ],
+  "price": {
+    "caption": "Water filtration & treatment — price guide (THB)",
+    "head": ["Service / parameter", "What it covers", "Price (THB)"],
+    "rows": [
+      ["Water sample and lab test", "Sample after well development, lab report with the key parameters", "On request"],
+      ["Sediment and carbon filtration", "Whole-house pre-filter and carbon stage, bypass and gauges", "On request"],
+      ["Water softener", "Hardness removal, brine tank, installation", "On request"],
+      ["UV disinfection", "UV unit after sediment filtration, power and housing", "On request"],
+      ["Reverse osmosis", "Drinking-water RO branch for kitchen / dispensing point", "On request"],
+      ["Maintenance visit", "Cartridge or lamp change, sanitising, pressure check", "On request"]
+    ],
+    "note": "The system is specified after the water test. A written quote lists each stage, flow capacity, consumables and installation; no filter should be bought before the water sample is read."
+  },
+  "faq": [
+    {"q": "What is the first step in water treatment?", "a": "A water test. Before choosing any filter, take a sample and check sediment, hardness, iron, salt and bacteria. Treatment stages are selected to fix the issues the test actually shows."},
+    {"q": "Can I drink well water without a filter?", "a": "Only if the test shows it is safe. Groundwater can contain bacteria, iron, hardness or salt. If you plan to drink it, test first and treat if needed."},
+    {"q": "Does boiling make well water safe?", "a": "Boiling kills bacteria, but it does not remove iron, hardness, salt, heavy metals or chemical contamination. It also concentrates the minerals. A test tells you whether boiling is enough or treatment is needed."},
+    {"q": "What does activated carbon remove?", "a": "Odours, colours, chlorine and some organic compounds. It does not remove hardness, salt or most metals, so it is a polishing stage rather than a complete treatment."},
+    {"q": "Do I need a water softener on Koh Phangan?", "a": "Only if the test shows high hardness. Hard water causes scale in heaters and showers. Some island wells are soft; others are hard enough that a softener is worthwhile."},
+    {"q": "Is UV disinfection safe?", "a": "Yes, when installed correctly after sediment filtration. UV is a physical treatment that inactivates bacteria; it does not add chemicals. It needs clear water and regular lamp replacement."},
+    {"q": "What is reverse osmosis for?", "a": "RO is usually used for drinking water where salts, nitrates or metals remain after other stages. It removes very fine dissolved substances, but it wastes some water and needs proper pre-filtration."},
+    {"q": "How often should filters be changed?", "a": "Depends on the water and the usage. Sediment filters are changed when pressure drops or on a schedule; carbon is replaced periodically; UV lamps on their rated interval; softener salt is refilled regularly."},
+    {"q": "Why does my filtered water smell?", "a": "Often a cartridge left too long, biofilm in the housing, or water sitting in the system. Sanitise the housings, change the filters and check that the system is out of sunlight."},
+    {"q": "Can I install a filter myself?", "a": "A simple cartridge filter may be manageable, but whole-house systems need correct pipe sizing, bypass, electrical connections for UV and proper commissioning. Mistakes can leak or damage the system."}
+  ],
+  "related": [
+    {"href": "../well-drilling-koh-phangan/", "label": "Water Well Drilling Koh Phangan — the full guide"},
+    {"href": "../borehole-installation-casing/", "label": "Borehole Installation & Casing"},
+    {"href": "../pump-installation/", "label": "Pump Installation"},
+    {"href": "../water-tanks-storage/", "label": "Water Tanks & Storage"},
+    {"href": "../well-maintenance-repair/", "label": "Well Maintenance & Repair"}
+  ],
+  "cta_title": "Need your well water tested?",
+  "cta_text": "Send a request to BroService with the well location and a photo of the current filter or wellhead. We will explain how to take the sample and what the results will tell you."
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "well-maintenance-repair",
+  "title": "Well Maintenance & Repair on Koh Phangan | BroService",
+  "description": "Well maintenance and repair on Koh Phangan: pump checks, water quality, low yield, silt and pressure problems — how to diagnose a well that is not performing and what can be repaired.",
+  "h1": "Well Maintenance & Repair",
+  "lead": "A well that worked last year can quietly lose pressure, pump sand or start tasting different. Maintenance catches those changes early; repair fixes them before a pump burns out or a guest complains. This page covers what a well service checks on Koh Phangan and what can be done when the yield or pressure drops.",
+  "direct_answer": [
+    "Well maintenance on Koh Phangan is a periodic check of the pump, cable, pressure controls, water level, water quality and the wellhead. It is usually combined with a filter change and a tank check. If something is wrong — low pressure, sand in the water, a pump that runs non-stop — a service visit diagnoses the cause before parts are replaced.",
+    "Repair can range from a simple pressure-switch adjustment to lifting the pump, repairing a damaged cable or re-developing a silted well. BroService coordinates the inspection with a local crew and tells you honestly whether a repair is worthwhile or whether a new borehole is the better option."
+  ],
+  "hero_image": {
+    "src": "assets/images/well-drilling-site2.webp",
+    "alt": "Drilling and well-service truck at a Koh Phangan site",
+    "caption": "A well service truck at a Koh Phangan site — service visits check the pump, controls and water quality together."
+  },
+  "og_image": "assets/images/well-drilling-rig.webp",
+  "service_type": "Well maintenance and repair",
+  "stats": [
+    {"v": "Once a year", "k": "Recommended check interval for a home well"},
+    {"v": "Yield drop", "k": "Usually a sign to investigate early"},
+    {"v": "Sand", "k": "Screen or pump issue — not normal"},
+    {"v": "Dry-run", "k": "Protected with a low-level control"}
+  ],
+  "sections": [
+    {
+      "h2": "What a well service visit includes",
+      "paras": [
+        "A service visit starts at the wellhead and works inward: the cap, the cable gland, the riser pipe and the pressure controls. The technician measures the water level and the yield, listens to the pump, checks the current draw and looks for signs of corrosion, leaks or damage. The water is sampled if quality has changed.",
+        "At the house end, the pressure tank, switch, filters and tank connections are checked as one system. A “well problem” is often a pressure tank that has lost its air charge, a clogged filter or a valve left half-closed — all of which are quick to fix once identified.",
+        "The visit ends with a short report: what was found, what was adjusted, what parts may need attention, and what the owner should watch. For a villa or resort, the report also helps plan the next service rather than waiting for a breakdown."
+      ]
+    },
+    {
+      "h2": "Symptoms and what they usually mean",
+      "paras": [
+        "Low pressure at the taps can come from a worn pump, a blocked filter, a failing pressure switch or a water level that has dropped below the pump setting. A pump that starts and stops rapidly points to a pressure-tank problem. A pump that runs continuously but gives little water suggests a low-yield well or a leak.",
+        "Sand or grit in the water is not normal. It may mean a damaged screen, a pump set too close to the bottom, or a young well that was not developed properly. It should be checked promptly, because sand erodes the pump impeller and fills tanks.",
+        "Brown or cloudy water after heavy rain can mean surface water is getting into the wellhead — a cracked seal, a damaged cap or a nearby drainage path. A sudden salty taste may mean the pump is drawing from a different zone or the water level has fallen. Both need a site inspection rather than a new filter."
+      ]
+    },
+    {
+      "h2": "Pump and electrical checks",
+      "paras": [
+        "The pump is the most expensive part of most well systems, so service focuses on it. The technician checks the running current against the pump's rating, looks at the control box, tests the pressure switch and verifies the dry-run protection. A pump that is drawing more current than usual is often worn or working against a blockage.",
+        "The cable is a common source of faults: a splice that has taken water, insulation rubbed by the casing, or a damaged gland at the wellhead. A quick insulation test can find the problem before the pump fails. The wellhead should be dry and the cable entry sealed.",
+        "If the pump has to be lifted, the opportunity is used to check the riser pipe, the safety rope and the water level. The pump depth may be adjusted, and the old pump's model and settings are recorded for the future."
+      ]
+    },
+    {
+      "h2": "Low yield and silt: what can be repaired",
+      "paras": [
+        "A drop in yield can be seasonal — the water table falls in the dry season — or a sign that the screen is clogged with iron deposits or fine sediment. A service visit can measure whether the well recovers after pumping stops, and compare the result with the original yield.",
+        "If the screen is clogged, re-development (brushing, surging, jetting or chemical treatment depending on the cause) can restore flow. If the water level has fallen below the pump, lowering the pump may recover supply, provided the pump still has enough submergence. If the well is simply low-yield, a storage tank may be the practical solution: the well fills the tank slowly, and the tank supplies the house.",
+        "When a well is damaged beyond repair — a collapsed casing or a bad contamination path — the honest advice may be to drill a new borehole. BroService explains the options and costs rather than pushing a repair that will not last."
+      ]
+    },
+    {
+      "h2": "Water quality after a few years",
+      "paras": [
+        "Water quality can change over time. Iron bacteria can form a slimy biofilm in the pump and pipes; hardness can scale a heater; a failed well seal can let surface water in. A periodic test is the only reliable way to know whether the water is still safe and whether the treatment is still correct.",
+        "If the water test shows a new problem, the treatment system may need a stage changed or added — not simply a new cartridge. If bacteria appear, the first step is to check the wellhead and the seal before blaming the filter.",
+        "Owners of rental villas often test at the start of each high season. It is a small cost against the risk of a complaint about taste, odour or cloudy water."
+      ]
+    },
+    {
+      "h2": "How to book a service",
+      "paras": [
+        "Send BroService the well location, the last service date if known, and a short description of the problem: low pressure, noise, sand, running non-stop, taste or cloudiness. Photos of the wellhead, pressure tank and filters help. If the pump is working, note whether the problem appears at all taps or only one.",
+        "For routine maintenance, a yearly visit is a sensible baseline for a home; a villa or resort with many guests may want a check before and after the high season. Combining the well service with a filter change, tank inspection and pump check gets the whole system reviewed in one visit.",
+        "If the problem is urgent — no water at all, a pump running dry or a leak — message the same numbers and the team will advise on the quickest safe action."
+      ]
+    }
+  ],
+  "images": [
+    {
+      "after_section": 3,
+      "src": "assets/images/well-drilling-rig.webp",
+      "alt": "Drilling rig and support truck at a Koh Phangan well site",
+      "caption": "A service visit can need the same crane truck as drilling — lifting a pump is a two-person job with proper equipment."
+    }
+  ],
+  "price": {
+    "caption": "Well maintenance & repair — price guide (THB)",
+    "head": ["Service / parameter", "What it covers", "Price (THB)"],
+    "rows": [
+      ["Routine well service", "Wellhead, water level, pump current, pressure controls, visual checks", "On request"],
+      ["Pump lifting and inspection", "Lift the pump, check riser pipe, cable, pump depth", "On request"],
+      ["Low-yield diagnosis", "Yield test, recovery check, re-development assessment", "On request"],
+      ["Well re-development", "Brushing, surging or chemical treatment of the screen", "On request"],
+      ["Water test", "Sample for quality, compared with the previous result", "On request"],
+      ["Emergency call-out", "No water, dry-running pump, visible leak or electrical fault", "On request"]
+    ],
+    "note": "Repair costs depend on what is found. The technician confirms the fault and the price in THB before any parts are ordered or the pump is lifted."
+  },
+  "faq": [
+    {"q": "How often should a well be serviced?", "a": "A yearly check is a sensible baseline for a home. A villa or resort may need a check before and after the high season. More frequent visits are needed if the yield or quality changes."},
+    {"q": "My water pressure dropped — is the well running dry?", "a": "Not necessarily. A blocked filter, a pressure-tank problem, a failing switch or a pump setting can all cause low pressure. A service visit checks the whole chain before blaming the well."},
+    {"q": "Why is there sand in my water?", "a": "It can be a damaged screen, a pump sitting too close to the bottom or a well that was not fully developed. It should be checked quickly because sand wears the pump and fills tanks."},
+    {"q": "My pump runs constantly — is that normal?", "a": "No. A pump that never stops may be pushing into a leak, fighting a clogged line, or not reaching its shut-off pressure. It should be inspected before it overheats."},
+    {"q": "Can a low-yield well be repaired?", "a": "Sometimes. Re-development can clear a clogged screen, or lowering the pump may help if the water level has dropped. If the yield is naturally low, a storage tank often solves the problem better than a new well."},
+    {"q": "How long does a well pump last?", "a": "Life depends on water quality, pump sizing and how often it cycles. A correctly sized pump with dry-run protection usually lasts longer. A pump that is oversized or runs dry fails sooner."},
+    {"q": "What is re-development?", "a": "Cleaning the screen and the fractures near the well — by brushing, surging, jetting or chemical treatment — to restore water flow. It is used when yield falls due to clogging rather than a low water table."},
+    {"q": "Can the wellhead be repaired?", "a": "Yes. A damaged cap, a cracked seal or a loose cable gland can be fixed. The wellhead should be sealed and raised so surface water drains away from the casing."},
+    {"q": "Is a sudden salty taste a problem?", "a": "It can be. Salt water may come from a different zone or from the water level falling. It should be checked — and the water retested before it is used for drinking."},
+    {"q": "What should I send when booking a service?", "a": "The location, photos of the wellhead, pressure tank and filters, the last service date if known, and a description of the symptoms — pressure, noise, sand, taste or a pump that will not stop."}
+  ],
+  "related": [
+    {"href": "../well-drilling-koh-phangan/", "label": "Water Well Drilling Koh Phangan — the full guide"},
+    {"href": "../pump-installation/", "label": "Pump Installation"},
+    {"href": "../borehole-installation-casing/", "label": "Borehole Installation & Casing"},
+    {"href": "../water-filtration-treatment/", "label": "Water Filtration & Treatment"},
+    {"href": "../water-delivery/", "label": "Water Delivery"}
+  ],
+  "cta_title": "Well not performing as it should?",
+  "cta_text": "Send the symptoms and a photo of the wellhead and pump. BroService will arrange an inspection and tell you what can be repaired before any parts are ordered."
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "villa-hotel-water-systems",
+  "title": "Villa & Hotel Water Systems on Koh Phangan | BroService",
+  "description": "Villa and hotel water systems on Koh Phangan: well, storage, booster, filtration and distribution designed together for several bathrooms, guests and high season.",
+  "h1": "Villa & Hotel Water Systems",
+  "lead": "A villa or small hotel is not a house with more taps: it has guests in several buildings, peak hours, high season and a reputation to protect. This page explains how a whole-property water system is designed on Koh Phangan — from the well to the last shower — and how BroService coordinates each part.",
+  "direct_answer": [
+    "A villa or hotel water system on Koh Phangan combines a water source (borehole or delivered water), storage tanks, pumps, filtration and a distribution network sized for several bathrooms and buildings. The design starts with a survey and a water-use estimate, then selects a well, tank volume, pump pressure and treatment to keep water stable through high season.",
+    "BroService coordinates the whole chain: survey, drilling, casing, pump, tanks, filtration and service. For a resort, the plan also covers peak occupancy, backup supply, and the option of a duty/standby pump so a single failure does not stop the property's water."
+  ],
+  "hero_image": {
+    "src": "assets/images/well-cluster/well-villa.svg",
+    "alt": "Diagram of a villa water system: well, tank, pump and main building",
+    "caption": "Schematic: a villa water system — well to tank, pump and treatment, then distribution to the buildings."
+  },
+  "og_image": "assets/images/well-drilling-rig.webp",
+  "service_type": "Villa and hotel water systems",
+  "stats": [
+    {"v": "Whole property", "k": "Well, tanks, pumps, filters and distribution"},
+    {"v": "Peak occupancy", "k": "Sized for high season, not average day"},
+    {"v": "Backup", "k": "Storage and duty/standby options"},
+    {"v": "One team", "k": "Survey, drilling, equipment and service"}
+  ],
+  "sections": [
+    {
+      "h2": "What makes a villa system different",
+      "paras": [
+        "A family home has a fairly predictable demand: a few people, a routine, an empty house during the day. A villa or hotel has guests who arrive and leave, all shower at similar times, use the pool, run the laundry and expect uninterrupted water during their stay. The system has to be designed for those peaks, not for the average.",
+        "The water source also has to be considered differently. A single home can tolerate a weak well with a big tank; a resort needs a more reliable well or a combination of well and delivery. If the site has several buildings at different heights, the distribution has to manage pressure zone by zone, and the pipe diameter must be chosen for the peak flow rather than the average.",
+        "Finally, the service side matters. A villa manager needs a system that is easy to monitor: tanks with visible levels, pumps that are accessible, filters that can be changed without shutting down the property, and a service partner who answers in high season."
+      ]
+    },
+    {
+      "h2": "The design: source, storage, pressure, treatment",
+      "paras": [
+        "The first stage is the source. A borehole is surveyed and drilled to provide the property's base supply. If a well is not possible or not yet ready, delivery and a large storage tank can be the initial source. For very large properties, several smaller wells or a well plus delivery may be more robust than one deep well.",
+        "The second stage is storage. For a resort, the tank volume should cover at least a high-season day and preferably more, so a pump fault or a tanker delay does not reach the guest. Tanks are placed to allow gravity or booster distribution; the pipe route is planned to avoid pressure loss to the farthest building.",
+        "The third stage is pressure and treatment. A booster set can serve several buildings, with pressure zones where the terrain demands. Filtration is specified after the water test: sediment and carbon for whole-property treatment, then softener, UV or RO for the parts of the property that need it. The whole system is built with bypasses so any stage can be serviced without stopping the water."
+      ]
+    },
+    {
+      "h2": "Sizing for guests and peak hours",
+      "paras": [
+        "The calculation starts with the number of rooms, guests per room and the fixtures: showers, toilets, basins, kitchen, laundry, pool top-up and irrigation. Peak-hour demand is usually larger than the average: many guests shower within the same hour before dinner. The pump and pipes must deliver that flow without a pressure drop in the farthest bathroom.",
+        "Storage volume is calculated from daily use and the desired outage reserve. A villa with four bedrooms and a pool may need a different tank size from a six-room resort; the plan should show the numbers. The well yield is compared with the daily need: if the well is weaker than the demand, the tank becomes the buffer and the pump fills it slowly over the day.",
+        "The plan should also consider growth. A property that may add rooms or a second building later should not lock itself into a pipe or tank that cannot be extended. Leaving room for an extra tank and using a larger header pipe at the plant room is a cheap way to prepare."
+      ]
+    },
+    {
+      "h2": "High season, power cuts and backup",
+      "paras": [
+        "High season puts every part of the system under pressure: more guests, more water, pumps running longer, filters loading faster. A planned service before the season — pump check, tank clean, filter change, pressure set verified — is less expensive than an emergency call in the middle of a full week.",
+        "Power cuts are a common island reality. If the property has a generator, the water system should be wired to benefit from it; if not, a storage tank at height can keep gravity supply running during the outage. A backup delivery or a minimum reserve in the tank covers the gap until power returns.",
+        "For larger properties, a duty/standby pump arrangement means a second pump ready to take over. The extra cost is small compared with losing water for a day. The same logic applies to filtration: a bypass lets the property run on untreated water temporarily if a filter housing fails."
+      ]
+    },
+    {
+      "h2": "Service and maintenance for a rental property",
+      "paras": [
+        "A villa or resort should have a service schedule rather than a reaction plan: water test at the start of the season, filter changes, tank cleaning, pump checks and a pressure review. Records of each visit make it easier to spot slow changes — a yield drop, a rising pump current or a change in water quality.",
+        "BroService can coordinate both the installation and the ongoing service, which matters on an island where finding a reliable technician in high season is not easy. For owners abroad, the team can work with the property manager and send a short report with photos after each visit.",
+        "If an urgent problem occurs, the same contact handles it: pump stops, water cloudy, pressure lost, tank overflowing, or a bill that suddenly looks different because a pump is running non-stop."
+      ]
+    },
+    {
+      "h2": "How to plan a villa or hotel water system",
+      "paras": [
+        "Start with a room count, a site plan and the current water source. A survey looks at the plot, access, possible well positions, tank locations and the distribution route. A water-use estimate turns the room count into litres per day and peak flow. From there the plan proposes the well, tank size, pump, filtration and pipe layout with a price basis.",
+        "If the property already has a well or tanks, the plan reviews the existing system first: what can be kept, what is undersized, what is missing. It is often cheaper to add a tank and a booster than to drill a new well.",
+        "Send BroService the location, the number of bedrooms or rooms, a site plan if you have one, and photos of the existing water equipment. We will tell you what the next step is and what information the design needs."
+      ]
+    }
+  ],
+  "images": [
+    {
+      "after_section": 1,
+      "src": "assets/images/well-drilling-rig.webp",
+      "alt": "Drilling rig at a hillside site on Koh Phangan where a villa water system is being built",
+      "caption": "A villa's water system starts with the source — a surveyed borehole, or a storage and delivery plan while the well is being built."
+    }
+  ],
+  "price": {
+    "caption": "Villa & hotel water systems — price guide (THB)",
+    "head": ["Service / parameter", "What it covers", "Price (THB)"],
+    "rows": [
+      ["Water system survey and design", "Site, rooms, water use estimate, source and distribution plan", "On request"],
+      ["Well and storage package", "Borehole, tanks, pumps — combined scope with a price basis", "On request"],
+      ["Booster and pressure zones", "Booster set, pressure controls for multiple buildings or levels", "On request"],
+      ["Whole-property filtration", "Sediment, carbon, softener, UV or RO as the test requires", "On request"],
+      ["Service contract", "Seasonal checks, filter and tank service, reporting", "On request"]
+    ],
+    "note": "Every property is different: room count, buildings, ground and existing equipment change the design. The quote is prepared in THB after the site survey and water-use estimate."
+  },
+  "faq": [
+    {"q": "How much water does a villa need per day?", "a": "It depends on the number of guests and fixtures. A survey makes a room-by-room estimate for peak occupancy, including showers, laundry, kitchen, pool top-up and garden irrigation. The system is sized for daily use plus a reserve."},
+    {"q": "Can one well serve a whole villa or small resort?", "a": "Often yes, if the yield is adequate. A larger tank buffers peak demand and lets a modest well serve a property over the day. The design checks the yield against the daily need before recommending a single well."},
+    {"q": "How big a storage tank does a hotel need?", "a": "At least a full day of high-season use and preferably more, so a pump fault or tanker delay does not reach guests. The plan includes a calculation, not just a tank size."},
+    {"q": "Why do I need a booster pump?", "a": "A tank alone gives pressure only by height. To supply several bathrooms, upper floors or multiple buildings, a booster set creates the flow and pressure needed at the farthest outlet."},
+    {"q": "How do you handle power cuts?", "a": "A tank at height can keep gravity supply running, or a generator can supply the pumps. A reserve in the tank plus a delivery option covers longer outages."},
+    {"q": "What if one pump fails during high season?", "a": "A duty/standby pump arrangement is recommended for larger properties: a second pump ready to take over. A bypass on the filtration also keeps water flowing while a filter is serviced."},
+    {"q": "Can you work with my property manager or villa staff?", "a": "Yes. BroService coordinates with the manager or staff on site and can send a photo report after each service visit for an owner abroad."},
+    {"q": "Do I need a water test for a villa?", "a": "Yes. The water test decides which filtration is actually needed. Many resorts test before high season and after any change in the water."},
+    {"q": "We already have a well — can you just improve the system?", "a": "Yes. A review often finds that adding storage, a booster or a filter stage is enough. It is usually cheaper than drilling a new well."},
+    {"q": "How long does a full system installation take?", "a": "It depends on the scope: a well itself takes days, then tanks, pumps, filtration and pipework follow. The plan sets an order and a schedule after the survey."}
+  ],
+  "related": [
+    {"href": "../well-drilling-koh-phangan/", "label": "Water Well Drilling Koh Phangan — the full guide"},
+    {"href": "../water-tanks-storage/", "label": "Water Tanks & Storage"},
+    {"href": "../pump-installation/", "label": "Pump Installation"},
+    {"href": "../water-filtration-treatment/", "label": "Water Filtration & Treatment"},
+    {"href": "../well-maintenance-repair/", "label": "Well Maintenance & Repair"}
+  ],
+  "cta_title": "Planning water for a villa or resort?",
+  "cta_text": "Send BroService the location, the number of rooms and a site plan if you have one. We will outline the next step: a water-use estimate and a site survey."
+}

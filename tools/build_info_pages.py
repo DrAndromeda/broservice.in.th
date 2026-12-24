@@ -790,7 +790,17 @@ def render_article(data, lang, rel):
     ui = UI[lang]
     out = ['<div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">']
     if slug_of(rel) != "info":
-        out.append('<div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← ' + esc(ui["hub"]) + "</a></div>")
+        if data.get("breadcrumbs"):
+            _home = {"en": "Home", "ru": "Главная", "th": "หน้าหลัก", "he": "דף הבית"}.get(lang, "Home")
+            _depth = len([x for x in str(Path(rel).parent).split("/") if x and x != "."])
+            _pad = "../" * max(1, _depth)
+            out.append(
+                f'<nav class="breadcrumbs" aria-label="Breadcrumb" style="font-size:13px;margin:0 0 14px;color:#595959">'
+                f'<a href="{_pad}">{esc(_home)}</a> › <a href="../">{esc(ui["hub"])}</a> › '
+                f'<span aria-current="page">{esc(data["h1"])}</span></nav>'
+            )
+        else:
+            out.append('<div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← ' + esc(ui["hub"]) + "</a></div>")
     out.append('<article class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-12 mb-10">')
     _pill = {'en':'Koh Phangan Verified Service','ru':'Проверено на Ко Пангане','th':'บริการยืนยันแล้วที่เกาะพะงัน','he':'שירות מאומת בקו פנגן'}.get(lang,'Koh Phangan Verified Service')
     out.append(f'<div class="hero-pill"><span class="pulse-dot"></span> {esc(_pill)}</div>')
@@ -996,6 +1006,21 @@ def article_jsonld(data, rel, lang):
     if _cites:
         obj["citation"] = _cites
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + "</script>\n"
+
+
+def breadcrumb_jsonld(data, rel, lang):
+    if not data.get("breadcrumbs"):
+        return ""
+    canon = DOMAIN + url_path(rel)
+    hub = DOMAIN + ("/info/" if lang == "en" else f"/{lang}/info/")
+    home_name = {"en": "Home", "ru": "Главная", "th": "หน้าหลัก", "he": "דף הבית"}.get(lang, "Home")
+    hub_name = {"en": "Info Hub", "ru": "Инфо-хаб", "th": "ศูนย์ข้อมูล", "he": "מרכז מידע"}.get(lang, "Info Hub")
+    items = [
+        {"@type": "ListItem", "position": 1, "name": home_name, "item": DOMAIN + "/"},
+        {"@type": "ListItem", "position": 2, "name": hub_name, "item": hub},
+        {"@type": "ListItem", "position": 3, "name": data["h1"], "item": canon},
+    ]
+    return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}, ensure_ascii=False) + "</script>\n"
 
 
 def normalize_relative_links(html_text, rel):
@@ -1326,7 +1351,7 @@ def rebuild(rel, data):
 <meta name="twitter:description" content="{esc(data.get('description',''))}">
 <meta name="twitter:image" content="{og_image}">
 {chr(10).join(alt_links)}
-{article_jsonld(data, hub_rel, lang)}{faq_jsonld(data.get("faq", []))}</head>
+{article_jsonld(data, hub_rel, lang)}{faq_jsonld(data.get("faq", []))}{breadcrumb_jsonld(data, rel, lang)}</head>
 <body>
 """
     # normalise language switch inside header: keep as-is (chrome has its own links)

@@ -1,193 +1,200 @@
 {
-  "title": "4-20 — Cannabis Facts, Science & Law Reference | BroService",
-  "description": "4-20 (4-20.in.th) is a multilingual fact-based cannabis reference: cannabinoid and terpene chemistry, cultivation, consumption and legislation, with cited sources. A project in the BroService ecosystem.",
-  "h1": "4-20 — A Fact-Based Cannabis Reference",
-  "direct_answer": [
-    "4-20 (4-20.in.th) is an educational cannabis reference in five languages: Russian, Ukrainian, English, Spanish and Hebrew. It covers cannabinoid and terpene chemistry, botany and cultivation, consumption methods and legal status by country — with verifiable facts and links to research, not marketing claims.",
-    "The project belongs to the same ecosystem as BroService. This page is its presentation profile: what the resource is, who it is for, and how to open it. It is an independent information website, not a shop and not a booking service."
-  ],
-  "sections": [
+ "title": "4-20 — Cannabis Facts, Science & Law Reference | BroService",
+ "description": "4-20 (4-20.in.th) is a multilingual fact-based cannabis reference: cannabinoid and terpene chemistry, cultivation, consumption and legislation, with cited sources. A project in the BroService ecosystem.",
+ "h1": "4-20 — A Fact-Based Cannabis Reference",
+ "direct_answer": [
+  "4-20 (4-20.in.th) is an educational cannabis reference in five languages: Russian, Ukrainian, English, Spanish and Hebrew. It covers cannabinoid and terpene chemistry, botany and cultivation, consumption methods and legal status by country — with verifiable facts and links to research, not marketing claims.",
+  "The project belongs to the same ecosystem as BroService. This page is its presentation profile: what the resource is, who it is for, and how to open it. It is an independent information website, not a shop and not a booking service."
+ ],
+ "sections": [
+  {
+   "h2": "What 4-20 is",
+   "paras": [
+    "4-20 is a structured reference about cannabis as a plant and a subject of law. Instead of scattered forum posts and marketing pages, it collects verified information in one place: how cannabinoids work, what terpenes are, how the plant is grown, how it is consumed and where it is legal. Every material links to cited sources, and the project states openly that it separates evidence from myths.",
+    "The name refers to the well-known cannabis culture shorthand, but the content itself is educational. The reference currently includes 63 articles across five languages, from broad overviews down to specific compounds such as THC, CBD, CBN and myrcene."
+   ],
+   "h3s": [
     {
-      "h2": "What 4-20 is",
-      "paras": [
-        "4-20 is a structured reference about cannabis as a plant and a subject of law. Instead of scattered forum posts and marketing pages, it collects verified information in one place: how cannabinoids work, what terpenes are, how the plant is grown, how it is consumed and where it is legal. Every material links to cited sources, and the project states openly that it separates evidence from myths.",
-        "The name refers to the well-known cannabis culture shorthand, but the content itself is educational. The reference currently includes 63 articles across five languages, from broad overviews down to specific compounds such as THC, CBD, CBN and myrcene."
-      ],
-      "h3s": [
-        {
-          "h3": "Who it is for",
-          "paras": [
-            "Readers who want to understand cannabis without hype: what the science actually says, what the law says in a specific country, and what the numbers mean. The materials are written for general readers, not only specialists, and every claim is traceable to its source."
-          ]
-        }
-      ]
-    },
-    {
-      "h2": "Main sections of the reference",
-      "paras": [
-        "The site is organized into clearly separated sections, each covering one layer of the subject. Together they form a complete picture of the plant — from chemistry to legislation."
-      ],
-      "h3s": [
-        {
-          "h3": "Cannabinoids",
-          "paras": [
-            "How cannabinoids work: the endocannabinoid system, CB1 and CB2 receptors, THCA decarboxylation, the major compounds, the entourage effect and approved drugs. Individual profiles cover THC, CBD, CBN, CBG, THCV and CBC."
-          ]
-        },
-        {
-          "h3": "Terpenes",
-          "paras": [
-            "What terpenes are, why cannabis produces them, the main compounds with their aromas, honest evidence on effects, myths about indica and myrcene, and how storage affects the profile."
-          ]
-        },
-        {
-          "h3": "Growing",
-          "paras": [
-            "An educational overview of cannabis cultivation as horticulture: photoperiodism, growth stages, and practical botany. The section explains how the plant develops — as knowledge, not as instructions to break local law."
-          ]
-        },
-        {
-          "h3": "Consumption",
-          "paras": [
-            "Consumption methods, their mechanics and their harm-reduction context, explained factually. The reference does not promote use; it describes how methods differ where reliable data exists."
-          ]
-        },
-        {
-          "h3": "Law",
-          "paras": [
-            "Legal status of cannabis by country, including detailed pages such as cannabis law in Ukraine. Legal texts change: the reference points to the current rules and their sources rather than giving one fixed global answer."
-          ]
-        },
-        {
-          "h3": "Tools and FAQ",
-          "paras": [
-            "Practical calculators and reference tools — for example a THC calculator — plus a FAQ that answers the most common reader questions directly."
-          ]
-        }
-      ]
-    },
-    {
-      "h2": "Five languages, one standard",
-      "paras": [
-        "The reference publishes in Russian, Ukrainian, English, Spanish and Hebrew. Language is not an afterthought: each version carries the same factual standard, so a reader can switch languages without losing accuracy. This mirrors the multilingual approach BroService itself uses on Koh Phangan — serving speakers of different languages on equal terms."
-      ],
-      "h3s": []
-    },
-    {
-      "h2": "How BroService relates to this project",
-      "paras": [
-        "BroService is a local services company on Koh Phangan. 4-20 is a separate information project owned by the same person. This profile page exists to present the ecosystem honestly: we point to the resource because it is ours, and we describe it exactly as it is — an educational reference with cited sources.",
-        "BroService does not sell cannabis products and this page does not sell anything either. For home services on Koh Phangan — from water delivery to repairs — use the main BroService channels listed below."
-      ],
-      "h3s": []
-    },
-    {
-      "h2": "Editorial approach: evidence over hype",
-      "paras": [
-        "Cannabis is a subject where marketing copy, forum folklore and genuine science are constantly mixed together. The 4-20 reference takes a deliberately boring position in the best sense: it separates what is known, what is suspected, and what is simply repeated myth. Articles explain mechanisms — receptors, decarboxylation, pharmacokinetics — instead of telling readers what to buy or how to feel.",
-        "This approach also shapes tone. Materials avoid both alarmist framing and promotional framing. When evidence is limited, the reference says so directly; when a claim is repeated but unproven — the myrcene sedation story is a classic example — the article walks through what the studies actually show and where the myth pattern-matched beyond the data.",
-        "For island readers and the BroService audience specifically, this matters: Thailand's cannabis rules have shifted repeatedly since 2022, and a reader deciding what is legal, what is safe and what is rumor needs a source that shows its citations rather than a confident voice with none."
-      ],
-      "h3s": [
-        {
-          "h3": "How sources are used",
-          "paras": [
-            "Each article carries links to the studies, legal texts and official documents it relies on. The project states that articles are built on verifiable facts with links to research — readers can follow any claim back to its origin instead of taking the site's word for it."
-          ]
-        },
-        {
-          "h3": "What the reference deliberately does not do",
-          "paras": [
-            "It does not sell products, publish sponsored reviews, give medical prescriptions or hand out legal advice. Where a topic borders on medicine or law, the reference points to the primary sources and recommends professional consultation. That boundary is stated openly on the site rather than blurred."
-          ]
-        }
-      ]
-    },
-    {
-      "h2": "A note on Thailand and the island",
-      "paras": [
-        "Because this profile lives on BroService.in.th, many readers will ask the local question: what about cannabis on Koh Phangan? The honest answer has two parts. Legally, Thai cannabis regulation has been in flux — decriminalization in 2022 was followed by ongoing regulatory changes, age limits and use restrictions that have moved several times. The 4-20 law section tracks the published rules with sources, and that is the right place to check the current state.",
-        "Practically, BroService is a home-services company and stays in its lane: we do not sell cannabis products, do not arrange them, and do not advise on personal use. If a neighbor's advice differs from the law text, trust the law text — and if the law text is unclear, that is exactly the situation where a cited reference like 4-20 is worth more than confident rumor."
-      ],
-      "h3s": []
+     "h3": "Who it is for",
+     "paras": [
+      "Readers who want to understand cannabis without hype: what the science actually says, what the law says in a specific country, and what the numbers mean. The materials are written for general readers, not only specialists, and every claim is traceable to its source."
+     ]
     }
-  ],
-  "table": {
-    "caption": "4-20 at a glance",
-    "head": [
-      "",
-      "Details"
-    ],
-    "rows": [
-      [
-        "Website",
-        "4-20.in.th"
-      ],
-      [
-        "Type",
-        "Educational cannabis reference"
-      ],
-      [
-        "Languages",
-        "RU, UK, EN, ES, HE"
-      ],
-      [
-        "Scope",
-        "Cannabinoids, terpenes, growing, consumption, law, tools"
-      ],
-      [
-        "Content scale",
-        "63 articles, 65 cited sources"
-      ],
-      [
-        "Editorial standard",
-        "Verifiable facts with links to research"
-      ]
-    ]
+   ]
   },
-  "faq": [
+  {
+   "h2": "Main sections of the reference",
+   "paras": [
+    "The site is organized into clearly separated sections, each covering one layer of the subject. Together they form a complete picture of the plant — from chemistry to legislation."
+   ],
+   "h3s": [
     {
-      "q": "Is 4-20 a shop or a dispensary?",
-      "a": "No. 4-20.in.th is an educational reference about cannabis: chemistry, botany, consumption and law. It does not sell products and does not take orders."
+     "h3": "Cannabinoids",
+     "paras": [
+      "How cannabinoids work: the endocannabinoid system, CB1 and CB2 receptors, THCA decarboxylation, the major compounds, the entourage effect and approved drugs. Individual profiles cover THC, CBD, CBN, CBG, THCV and CBC."
+     ]
     },
     {
-      "q": "Which languages is the reference available in?",
-      "a": "Russian, Ukrainian, English, Spanish and Hebrew. All language versions follow the same factual standard."
+     "h3": "Terpenes",
+     "paras": [
+      "What terpenes are, why cannabis produces them, the main compounds with their aromas, honest evidence on effects, myths about indica and myrcene, and how storage affects the profile."
+     ]
     },
     {
-      "q": "Does the site give legal advice?",
-      "a": "It summarizes the legal status of cannabis by country with sources. It is not legal advice — laws change and readers should check current local rules."
+     "h3": "Growing",
+     "paras": [
+      "An educational overview of cannabis cultivation as horticulture: photoperiodism, growth stages, and practical botany. The section explains how the plant develops — as knowledge, not as instructions to break local law."
+     ]
     },
     {
-      "q": "Is cannabis legal in Thailand?",
-      "a": "Thai cannabis rules have changed several times in recent years. The 4-20 law section tracks published regulations with sources; BroService does not give legal advice on this topic."
+     "h3": "Consumption",
+     "paras": [
+      "Consumption methods, their mechanics and their harm-reduction context, explained factually. The reference does not promote use; it describes how methods differ where reliable data exists."
+     ]
     },
     {
-      "q": "How is 4-20 connected to BroService?",
-      "a": "Both projects belong to the same owner's ecosystem. BroService is a home-services company on Koh Phangan; 4-20 is an independent information website. This page presents the connection honestly."
+     "h3": "Law",
+     "paras": [
+      "Legal status of cannabis by country, including detailed pages such as cannabis law in Ukraine. Legal texts change: the reference points to the current rules and their sources rather than giving one fixed global answer."
+     ]
     },
     {
-      "q": "Can BroService deliver cannabis products on Koh Phangan?",
-      "a": "No. BroService delivers water, provides repairs and home services. Cannabis products are not part of its services, and 4-20 does not sell anything either."
+     "h3": "Tools and FAQ",
+     "paras": [
+      "Practical calculators and reference tools — for example a THC calculator — plus a FAQ that answers the most common reader questions directly."
+     ]
     }
-  ],
-  "related": [
+   ]
+  },
+  {
+   "h2": "Five languages, one standard",
+   "paras": [
+    "The reference publishes in Russian, Ukrainian, English, Spanish and Hebrew. Language is not an afterthought: each version carries the same factual standard, so a reader can switch languages without losing accuracy. This mirrors the multilingual approach BroService itself uses on Koh Phangan — serving speakers of different languages on equal terms."
+   ],
+   "h3s": []
+  },
+  {
+   "h2": "How BroService relates to this project",
+   "paras": [
+    "BroService is a local services company on Koh Phangan. 4-20 is a separate information project owned by the same person. This profile page exists to present the ecosystem honestly: we point to the resource because it is ours, and we describe it exactly as it is — an educational reference with cited sources.",
+    "BroService does not sell cannabis products and this page does not sell anything either. For home services on Koh Phangan — from water delivery to repairs — use the main BroService channels listed below."
+   ],
+   "h3s": []
+  },
+  {
+   "h2": "Editorial approach: evidence over hype",
+   "paras": [
+    "Cannabis is a subject where marketing copy, forum folklore and genuine science are constantly mixed together. The 4-20 reference takes a deliberately boring position in the best sense: it separates what is known, what is suspected, and what is simply repeated myth. Articles explain mechanisms — receptors, decarboxylation, pharmacokinetics — instead of telling readers what to buy or how to feel.",
+    "This approach also shapes tone. Materials avoid both alarmist framing and promotional framing. When evidence is limited, the reference says so directly; when a claim is repeated but unproven — the myrcene sedation story is a classic example — the article walks through what the studies actually show and where the myth pattern-matched beyond the data.",
+    "For island readers and the BroService audience specifically, this matters: Thailand's cannabis rules have shifted repeatedly since 2022, and a reader deciding what is legal, what is safe and what is rumor needs a source that shows its citations rather than a confident voice with none."
+   ],
+   "h3s": [
     {
-      "href": "../broservice-project/",
-      "label": "BroService — the ecosystem's core service hub"
+     "h3": "How sources are used",
+     "paras": [
+      "Each article carries links to the studies, legal texts and official documents it relies on. The project states that articles are built on verifiable facts with links to research — readers can follow any claim back to its origin instead of taking the site's word for it."
+     ]
     },
     {
-      "href": "../forma-architecture/",
-      "label": "FORMA — architecture & design-build"
-    },
-    {
-      "href": "../creativelab-agency/",
-      "label": "CreativeLAB — creative marketing agency"
-    },
-    {
-      "href": "../crystalwater-project/",
-      "label": "Crystal Water — water delivery in Brovary & Kyiv"
+     "h3": "What the reference deliberately does not do",
+     "paras": [
+      "It does not sell products, publish sponsored reviews, give medical prescriptions or hand out legal advice. Where a topic borders on medicine or law, the reference points to the primary sources and recommends professional consultation. That boundary is stated openly on the site rather than blurred."
+     ]
     }
+   ]
+  },
+  {
+   "h2": "A note on Thailand and the island",
+   "paras": [
+    "Because this profile lives on BroService.in.th, many readers will ask the local question: what about cannabis on Koh Phangan? The honest answer has two parts. Legally, Thai cannabis regulation has been in flux — decriminalization in 2022 was followed by ongoing regulatory changes, age limits and use restrictions that have moved several times. The 4-20 law section tracks the published rules with sources, and that is the right place to check the current state.",
+    "Practically, BroService is a home-services company and stays in its lane: we do not sell cannabis products, do not arrange them, and do not advise on personal use. If a neighbor's advice differs from the law text, trust the law text — and if the law text is unclear, that is exactly the situation where a cited reference like 4-20 is worth more than confident rumor."
+   ],
+   "h3s": []
+  }
+ ],
+ "table": {
+  "caption": "4-20 at a glance",
+  "head": [
+   "",
+   "Details"
   ],
-  "images": []
+  "rows": [
+   [
+    "Website",
+    "4-20.in.th"
+   ],
+   [
+    "Type",
+    "Educational cannabis reference"
+   ],
+   [
+    "Languages",
+    "RU, UK, EN, ES, HE"
+   ],
+   [
+    "Scope",
+    "Cannabinoids, terpenes, growing, consumption, law, tools"
+   ],
+   [
+    "Content scale",
+    "63 articles, 65 cited sources"
+   ],
+   [
+    "Editorial standard",
+    "Verifiable facts with links to research"
+   ]
+  ]
+ },
+ "faq": [
+  {
+   "q": "Is 4-20 a shop or a dispensary?",
+   "a": "No. 4-20.in.th is an educational reference about cannabis: chemistry, botany, consumption and law. It does not sell products and does not take orders."
+  },
+  {
+   "q": "Which languages is the reference available in?",
+   "a": "Russian, Ukrainian, English, Spanish and Hebrew. All language versions follow the same factual standard."
+  },
+  {
+   "q": "Does the site give legal advice?",
+   "a": "It summarizes the legal status of cannabis by country with sources. It is not legal advice — laws change and readers should check current local rules."
+  },
+  {
+   "q": "Is cannabis legal in Thailand?",
+   "a": "Thai cannabis rules have changed several times in recent years. The 4-20 law section tracks published regulations with sources; BroService does not give legal advice on this topic."
+  },
+  {
+   "q": "How is 4-20 connected to BroService?",
+   "a": "Both projects belong to the same owner's ecosystem. BroService is a home-services company on Koh Phangan; 4-20 is an independent information website. This page presents the connection honestly."
+  },
+  {
+   "q": "Can BroService deliver cannabis products on Koh Phangan?",
+   "a": "No. BroService delivers water, provides repairs and home services. Cannabis products are not part of its services, and 4-20 does not sell anything either."
+  }
+ ],
+ "related": [
+  {
+   "href": "../broservice-project/",
+   "label": "BroService — the ecosystem's core service hub"
+  },
+  {
+   "href": "../forma-architecture/",
+   "label": "FORMA — architecture & design-build"
+  },
+  {
+   "href": "../creativelab-agency/",
+   "label": "CreativeLAB — creative marketing agency"
+  },
+  {
+   "href": "../crystalwater-project/",
+   "label": "Crystal Water — water delivery in Brovary & Kyiv"
+  }
+ ],
+ "images": [],
+ "breadcrumbs": true,
+ "hero_image": {
+  "src": "../../assets/images/info-cards/4-20-project.webp?v=20261225shot",
+  "jpg": "../../assets/images/info-cards/4-20-project.jpg?v=20261225shot",
+  "alt": "4-20.in.th homepage — a fact-based cannabis reference",
+  "caption": "Screenshot of the 4-20.in.th homepage (December 2026)"
+ }
 }

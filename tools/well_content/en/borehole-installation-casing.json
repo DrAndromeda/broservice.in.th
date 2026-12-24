@@ -1,0 +1,115 @@
+{
+  "slug": "borehole-installation-casing",
+  "title": "Borehole Installation & Casing on Koh Phangan | BroService",
+  "description": "Borehole installation and casing on Koh Phangan: PVC or steel casing, well screens, gravel pack, sanitary sealing and development — why they decide how long a well lasts.",
+  "h1": "Borehole Installation & Casing",
+  "lead": "Drilling makes the hole; the casing makes it a well. This page explains how a borehole is lined and sealed on Koh Phangan — casing materials, screens, gravel pack and development — and what to check so the well does not silt up, collapse or draw in surface water.",
+  "direct_answer": [
+    "Borehole installation is the stage after drilling: a PVC or steel casing is lowered into the hole, a screened section is placed where water enters, and a gravel pack is placed around the screen to filter sand. The top of the well is sealed so surface water, insects and runoff cannot get in. The well is then developed — flushed and surcharged until the water runs clear.",
+    "On Koh Phangan, where the ground is often weathered soil over fractured granite or limestone, casing and sealing are what separate a reliable well from a hole that collapses or silts up in the first rainy season. BroService coordinates this stage with the drilling crew and checks it before the pump is installed."
+  ],
+  "hero_image": {
+    "src": "assets/images/well-cluster/well-casing.svg",
+    "alt": "Cross-section diagram of a cased borehole: casing, screen, gravel pack and water level",
+    "caption": "Schematic cross-section: casing protects the borehole, the screen lets water in, a gravel pack filters sand and a surface seal keeps contamination out."
+  },
+  "og_image": "assets/images/well-drilling-rig.webp",
+  "service_type": "Borehole installation and casing",
+  "stats": [
+    {"v": "PVC / steel", "k": "Casing materials chosen for depth and ground"},
+    {"v": "Screen + gravel", "k": "Water enters, sand stays out"},
+    {"v": "Surface seal", "k": "Protection from runoff and contamination"},
+    {"v": "1 season", "k": "Typical time a badly cased well starts to fail"}
+  ],
+  "sections": [
+    {
+      "h2": "What borehole installation involves",
+      "paras": [
+        "A freshly drilled hole in loose ground is fragile. Before it can become a well, the crew lowers a casing string — a column of PVC or steel pipe — from the surface down to the target depth. In the water-bearing zone, the casing is replaced or fitted with a screen: a section with slots or mesh that lets water in but holds back sand and gravel. Around that screen goes a gravel pack, selected for the grain size of the formation.",
+        "Finally, the space between the casing and the ground at the top of the hole is sealed. This sanitary seal is not cosmetic: without it, rainwater, dust, insects and wastewater can travel down the outside of the casing straight into the aquifer. A well is only as clean as the path the water takes to reach it.",
+        "After installation the well is developed. Development removes drilling fines and mud from the fractures around the screen — by flushing, surging or pumping — until the water runs clear and the yield stabilises. Only then can the true yield be measured and the pump chosen."
+      ]
+    },
+    {
+      "h2": "Casing materials: PVC or steel",
+      "paras": [
+        "Both PVC and steel casing are used on Koh Phangan. PVC is corrosion-resistant, light to handle and well suited to many residential wells. Steel is stronger — useful where the hole is deep, the ground is unstable or the casing has to carry more load. Some projects combine a steel upper section with PVC below. The choice is part of the survey and quote, not a default.",
+        "The wall thickness and diameter matter. A thin casing can be damaged while the pump is lowered or serviced; too small a diameter restricts the pump size and makes future maintenance difficult. A properly sized casing leaves room for the submersible pump, the riser pipe, the cable and a water-level sensor if one is planned.",
+        "Every joint in the casing must be clean and properly connected. A single poor joint can leak surface water into the well or let sand in. The crew checks the string as it goes down, and records the final depths — casing, screen and total — so future service visits know what is below ground."
+      ]
+    },
+    {
+      "h2": "Screens, gravel pack and well development",
+      "paras": [
+        "The screen is the part of the well where water actually enters. Its slot size is chosen from the grain size of the aquifer: too narrow and it clogs; too wide and sand follows the water into the pump. Around the screen, a graded gravel pack acts as a filter, allowing water to pass while holding the formation in place.",
+        "Development is the step that owners rarely see but always feel later. Newly drilled fractures are full of rock dust and drilling fluids. If the well is not developed, the first pump pulls that material into the screen and the yield falls. Development flushes the fractures near the borehole and makes the difference between a weak well and a productive one.",
+        "After development, a water sample is taken. The sample matters not only for drinking safety but also for equipment decisions: iron, hardness, salt or sediment will influence which filtration and which pump material are sensible."
+      ]
+    },
+    {
+      "h2": "Sanitary sealing: protecting the aquifer",
+      "paras": [
+        "The top of the well is the easiest place for contamination to enter. A proper seal fills the annulus between the casing and the surrounding ground with a suitable grout or plug, and the wellhead is capped and raised slightly above ground level so surface water drains away rather than pooling around the casing.",
+        "On Koh Phangan, heavy rain can turn a small puddle near the wellhead into a direct path into the ground. Sealing plus a good distance from septic tanks, soakaways and animal areas is the practical protection. This is one of the cheapest parts of a well project and one of the most costly to fix after contamination is found.",
+        "If a well already exists and its top is open, muddy or cracked, a service visit can inspect and repair the seal. It is worth doing before the water quality becomes a problem rather than after."
+      ]
+    },
+    {
+      "h2": "How borehole installation is scheduled",
+      "paras": [
+        "Installation normally follows drilling immediately while the hole is stable. The crew may stop drilling to run casing in stages, or finish the hole and then install the string in one run. The choice depends on the ground: loose layers need support quickly, while rock holes can stay open for a short while.",
+        "Casing, screen and gravel need to be on site before drilling reaches the final depth. A delay of a day or two can allow a loose hole to collapse. This is why the survey includes a quantity estimate for casing and screen, and why the quote lists these materials separately rather than hiding them inside a per-metre rate.",
+        "Once installed and developed, the well is capped and the site is left tidy. The next visit is for the pump, tank and filtration — and those decisions use the yield measured after development."
+      ]
+    },
+    {
+      "h2": "What to check in a well casing quote",
+      "paras": [
+        "Ask what material and diameter the casing is, how deep the casing goes, how long the screen is and whether the gravel pack and sanitary seal are included. Ask whether the quote covers development and a water sample, and whether it states what happens if the casing cannot reach the planned depth because of the ground.",
+        "A well-installed casing is more than a pipe: it is a engineered barrier that keeps the borehole open and the water protected. A cheap casing job can look the same on the surface while costing far more in repairs, lost water or a failed well. BroService compares the plan with what the crew actually installs.",
+        "If your existing well has low yield, sand in the water or a damaged top, an inspection can often tell whether re-development or a repair is possible before considering a new borehole."
+      ]
+    }
+  ],
+  "images": [
+    {
+      "after_section": 0,
+      "src": "assets/images/well-drilling-rig.webp",
+      "alt": "Drilling rig at a Koh Phangan site before casing the borehole",
+      "caption": "Drilling and casing are one sequence: the crew installs the casing while the borehole is stable."
+    }
+  ],
+  "price": {
+    "caption": "Borehole installation & casing — price guide (THB)",
+    "head": ["Service / parameter", "What it covers", "Price (THB)"],
+    "rows": [
+      ["Casing and screen", "PVC or steel casing, screen section, gravel pack", "On request — depends on depth and diameter"],
+      ["Sanitary seal and wellhead", "Annulus seal, cap, raised wellhead", "On request"],
+      ["Well development", "Flushing/surging until clear, yield measurement", "On request"],
+      ["Water sample", "Sample after development for quality testing", "On request"],
+      ["Casing repair or re-development", "For existing wells with sand, low yield or a damaged top", "On request"]
+    ],
+    "note": "Casing length follows the actual borehole depth, so a final THB figure is set after drilling. The quote should list casing, screen, gravel pack, sealing, development and testing explicitly."
+  },
+  "faq": [
+    {"q": "What is borehole casing?", "a": "Casing is the PVC or steel pipe that lines the borehole after drilling. It stops the hole collapsing, protects the water from surface contamination and carries the screen and the pump."},
+    {"q": "Should I use PVC or steel casing?", "a": "Both are used on Koh Phangan. PVC resists corrosion and is common for residential wells; steel is stronger for deeper or less stable ground. The choice is made in the survey based on depth and ground conditions."},
+    {"q": "What is a well screen?", "a": "The screen is the slotted or mesh section of the casing where water enters the well. Its openings are sized to the aquifer so water passes in but sand and gravel stay out."},
+    {"q": "What is a gravel pack?", "a": "A graded layer of clean gravel placed around the screen. It filters fine sand while allowing water to flow, helping to keep the well clear and productive."},
+    {"q": "Why is the top of the well sealed?", "a": "The sanitary seal prevents rainwater, dust, insects and wastewater from entering the aquifer around the casing. It is a cheap protection with a large effect on water quality."},
+    {"q": "What is well development?", "a": "Development cleans the borehole after drilling — flushing or surging to remove rock dust and drilling fluids from the fractures near the well. It improves yield and water clarity before the pump is installed."},
+    {"q": "Can an existing well be re-cased or repaired?", "a": "Sometimes. A damaged top or a shallow collapse can often be repaired. A collapsed casing deep in the borehole is harder; the crew inspects first and gives an honest answer."},
+    {"q": "How long does casing installation take?", "a": "Casing normally goes in straight after drilling — usually hours, not days, depending on depth and site conditions. Delays are avoided because a loose borehole can collapse."},
+    {"q": "Is casing included in the drilling price?", "a": "It should be listed explicitly in the quote. Some low per-metre prices exclude casing, screen, gravel pack and development — ask for the full scope in writing."},
+    {"q": "What is the difference between casing and a borehole?", "a": "The borehole is the hole drilled into the ground. The casing is the pipe installed inside it to keep it open and protected. A well is a borehole plus casing, screen, pack, seal and development."}
+  ],
+  "related": [
+    {"href": "../well-drilling-koh-phangan/", "label": "Water Well Drilling Koh Phangan — the full guide"},
+    {"href": "../deep-well-drilling/", "label": "Deep Well Drilling"},
+    {"href": "../pump-installation/", "label": "Pump Installation"},
+    {"href": "../water-filtration-treatment/", "label": "Water Filtration & Treatment"},
+    {"href": "../well-maintenance-repair/", "label": "Well Maintenance & Repair"}
+  ],
+  "cta_title": "Need casing or a well check?",
+  "cta_text": "Send a description of the hole or the existing well, its depth if known, and photos of the wellhead. BroService will tell you which installation or repair step fits."
+}

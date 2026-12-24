@@ -1,0 +1,115 @@
+{
+  "slug": "pump-installation",
+  "title": "Water Pump Installation on Koh Phangan | BroService",
+  "description": "Water pump installation on Koh Phangan: submersible and booster pumps sized to the well yield, pressure tanks, controls and commissioning — how a pump is chosen and fitted.",
+  "h1": "Pump Installation",
+  "lead": "The right pump turns a borehole into a working water supply; the wrong one burns out, empties the well or gives weak pressure at the shower. This page explains how a pump is chosen and installed on Koh Phangan, what a pressure set includes, and how to avoid the most common mistakes.",
+  "direct_answer": [
+    "Pump installation on Koh Phangan means fitting a submersible pump into the well at the right depth, running the riser pipe and power cable to the surface, and connecting a pressure tank, controller and switch that keep water flowing at a steady pressure. For hillside properties a booster pump may be added after the storage tank.",
+    "The pump must be sized from the measured yield of the well, not bought by horsepower. BroService coordinates pump selection and installation after the well has been developed and tested, sets the pressure to suit the property, and checks the system runs without cycling or drawing the water level down."
+  ],
+  "hero_image": {
+    "src": "assets/images/well-cluster/well-pump.svg",
+    "alt": "Diagram of a submersible pump in a borehole feeding a pressure tank and a house",
+    "caption": "Schematic: submersible pump in the borehole, riser pipe to a pressure tank, then supply to the house."
+  },
+  "og_image": "assets/images/well-drilling-rig.webp",
+  "service_type": "Water pump installation",
+  "stats": [
+    {"v": "Submersible", "k": "Pump sits in the well below the water level"},
+    {"v": "Booster", "k": "Adds pressure after a storage tank on hillsides"},
+    {"v": "Pressure set", "k": "Tank, switch and controller for steady flow"},
+    {"v": "After yield test", "k": "Pump is sized on measured flow, not guessed"}
+  ],
+  "sections": [
+    {
+      "h2": "How a well pump works",
+      "paras": [
+        "A submersible pump is a slim cylinder lowered into the borehole below the water level. It pushes water up a riser pipe to the surface. The cable runs alongside the pipe to a control box, and a pressure tank or float switch tells the pump when to run. When a tap opens, pressure falls, the switch closes and the pump starts; when the tap closes, the tank refills and the pump stops.",
+        "Because the pump sits underwater, it is cooled by the water around it. That is one reason the pump should not be set so deep that it sits in silt, nor so high that the water level drops below it in dry weather. The correct depth and pump size come from the yield test and the standing water level after development.",
+        "For a property with a storage tank and a long pipe run up a slope, a second booster pump may be needed after the tank. The tank feeds the house; the booster creates enough pressure for showers, filters and irrigation. Splitting the system this way protects the well pump from short cycling and gives a simple reserve."
+      ]
+    },
+    {
+      "h2": "Choosing the pump: head, flow and yield",
+      "paras": [
+        "Three numbers decide the pump: how much water the well can give sustainably (yield), how many litres per minute the property needs at peak, and how high the water has to be pushed (the head — from the water level to the highest outlet, plus pipe friction). A pump that is too small gives weak showers; one that is too large empties the well and cycles.",
+        "Single-phase pumps are common for villas and homes. Three-phase pumps may suit larger properties if the supply is available. For a resort, several pumps or a duty/standby arrangement may be sensible so that a single failure does not stop the water.",
+        "The pump material matters in island water. Stainless steel bodies and suitable seals last longer where the water is slightly aggressive. The power supply also needs checking — a dedicated breaker, the right cable cross-section and a stable voltage. These details are part of the installation, not an extra."
+      ]
+    },
+    {
+      "h2": "The pressure set: tank, switch and controls",
+      "paras": [
+        "A pressure set is what makes the pump behave like a mains supply. A pressure tank holds water under pre-charge pressure; a pressure switch starts and stops the pump at set pressure limits; a controller may add dry-run protection, voltage protection and soft start. Set correctly, the pump runs in long, steady cycles instead of switching every few seconds.",
+        "For a hillside house, the pressure needs care. A pressure switch at the tank may read fine while the top-floor shower is weak, because the static height between them eats pressure. A booster after the tank, or a higher pressure setting, solves this — and the pipe diameters need to be checked at the same time so the system is not strangled by a narrow line.",
+        "Dry-run protection is particularly important on Koh Phangan. In the dry season the water level can drop below the pump intake. A control that detects low flow or low current protects the motor from burning out in an empty well. It is one of the cheapest options to add at installation."
+      ]
+    },
+    {
+      "h2": "Installation: step by step",
+      "paras": [
+        "Installation starts with the well test results. The crew measures the water level, the sustainable yield and how quickly the well recovers. Then the pump setting depth is chosen — low enough to draw water, high enough to stay clear of silt and the bottom of the screen.",
+        "The pump, riser pipe and cable are assembled above ground and lowered carefully into the well. The wellhead is completed with a cap and a cable gland. On the surface, the pipe runs to the pressure tank or storage tank; the electrician connects the controller, switch and breaker.",
+        "The system is then commissioned: pressure set, tank pre-charge checked, flow measured at the taps, and dry-run protection tested. The crew watches the pump cycle several times and records the settings. The owner is shown what to do if a breaker trips or a valve is closed."
+      ]
+    },
+    {
+      "h2": "Common mistakes and how to avoid them",
+      "paras": [
+        "The most common failure is a pump sized for a bigger flow than the well can supply. It runs, draws the water level down, runs dry, and after a few weeks overheats. The yield test and a correctly set pump protect against this. Another mistake is placing the pump too close to the bottom where silt collects, or at a level that gets exposed in the dry season.",
+        "Poor cable joints and missing cable protection are also common. A pump cable that rubs on the casing or has a weak splice can fail prematurely. So can a pressure tank with the wrong pre-charge — the pump then starts and stops rapidly. These are installation details, not pump-brand problems.",
+        "Finally, owners sometimes buy the pump before the well is tested because it is on sale or was recommended by a neighbour. A well is a system: the pump should be chosen after the well, and the pressure set after the pump."
+      ]
+    },
+    {
+      "h2": "Maintenance and service",
+      "paras": [
+        "A pump does not need frequent attention in normal use, but it benefits from an occasional check: pressure setting, tank pre-charge, current draw, and a look at the controller and cable. If the water pressure falls, the pump is noisy, or the pump runs without stopping, a service visit should diagnose the cause before it fails.",
+        "When a pump has to be replaced, the service involves lifting the pump, checking the riser pipe and cable, and often a simple cleaning of the wellhead. The old pump model and depth settings are recorded so the replacement matches the well.",
+        "BroService coordinates pump installation and service together with the drilling and filtration stages, so the same team knows the well and the whole system. If you already have a well and need a pump, send us the depth, water level and a photo of the existing installation."
+      ]
+    }
+  ],
+  "images": [
+    {
+      "after_section": 1,
+      "src": "assets/images/well-drilling-rig.webp",
+      "alt": "Well drilling rig at a Koh Phangan site — the well a pump is later installed in",
+      "caption": "A pump is installed after the well is drilled and tested — the rig leaves, the water system follows."
+    }
+  ],
+  "price": {
+    "caption": "Pump installation — price guide (THB)",
+    "head": ["Service / parameter", "What it covers", "Price (THB)"],
+    "rows": [
+      ["Pump selection and yield review", "Match the pump to the measured yield, head and household demand", "On request"],
+      ["Submersible pump installation", "Pump, riser pipe, cable, controller, lowering and commissioning", "On request"],
+      ["Pressure tank and switch", "Tank, switch, pressure setting and dry-run protection", "On request"],
+      ["Booster pump for a storage tank", "Second pump for hillside / long pipe runs after the tank", "On request"],
+      ["Pump service or replacement", "Diagnosis, lifting the existing pump, checking cable and setting", "On request"]
+    ],
+    "note": "Pump prices depend on flow, head, brand and power supply, so they are quoted after the yield test. A written offer lists the pump model, cable, pipe and controls so the scope can be compared."
+  },
+  "faq": [
+    {"q": "How do you choose a well pump?", "a": "From three numbers: the well's sustainable yield, the property's peak demand and the head (push height plus pipe friction). Choosing by horsepower alone is the most common cause of mistakes."},
+    {"q": "Submersible or surface pump — which do I need?", "a": "A well normally uses a submersible pump lowered inside the borehole. A surface booster pump is used after a storage tank, for example to boost pressure to a hillside house."},
+    {"q": "Where should the pump sit in the well?", "a": "Low enough to stay below the water level in dry weather, high enough to stay clear of silt and the bottom of the screen. The yield test and water-level measurements decide the depth."},
+    {"q": "Why does my pump start and stop every few seconds?", "a": "That is short cycling — often caused by the wrong pressure-tank pre-charge, a failing pressure switch or a tank that is too small. It should be checked; it wears out the pump quickly."},
+    {"q": "What is dry-run protection?", "a": "A control that stops the pump if the well water level falls below the intake, preventing the motor from burning out when the well is empty. It is strongly advised in the dry season on Koh Phangan."},
+    {"q": "Can a pump burn out if the well is dry?", "a": "Yes. A submersible pump is cooled by the water around it. If it runs dry, it overheats and can fail. Dry-run protection avoids this."},
+    {"q": "Why is my shower pressure weak if the pump is strong?", "a": "Pressure is lost in the height between the tank and the shower and in narrow pipes. A booster after the tank or a higher pressure setting may be needed, and the pipe sizes should be checked."},
+    {"q": "How long does a pump installation take?", "a": "A standard pump installation is typically a working day, depending on pipe runs, cable and controls. If a storage tank or new power line is added, more time is needed."},
+    {"q": "Can I replace my old pump myself?", "a": "It is not recommended. A submersible pump sits in the water and carries power; lifting it safely and making watertight cable joints needs the right tools and experience."},
+    {"q": "Does the pump need a separate breaker?", "a": "Yes — a dedicated breaker and the right cable cross-section are part of a proper installation. A marginal supply and a thin cable shorten pump life."}
+  ],
+  "related": [
+    {"href": "../well-drilling-koh-phangan/", "label": "Water Well Drilling Koh Phangan — the full guide"},
+    {"href": "../borehole-installation-casing/", "label": "Borehole Installation & Casing"},
+    {"href": "../water-tanks-storage/", "label": "Water Tanks & Storage"},
+    {"href": "../water-filtration-treatment/", "label": "Water Filtration & Treatment"},
+    {"href": "../well-maintenance-repair/", "label": "Well Maintenance & Repair"}
+  ],
+  "cta_title": "Pump not keeping up, or need one installed?",
+  "cta_text": "Send the well depth, water level and a photo of the current pump or tank. BroService will suggest the right size and a scope for installation or service."
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "water-tanks-storage",
+  "title": "Water Tanks & Storage Installation on Koh Phangan | BroService",
+  "description": "Water tanks and storage on Koh Phangan: how to size a tank, choose a location, build a base, connect fill and overflow, and combine a tank with a well pump for steady pressure and reserve.",
+  "h1": "Water Tanks & Storage",
+  "lead": "A storage tank is the buffer that keeps a villa's water flowing when the well pump is off, guests are all showering at once or the power drops. This page explains how tanks are sized, where they should sit, how they connect to a well and how to avoid the common installation mistakes on Koh Phangan.",
+  "direct_answer": [
+    "Water tanks and storage on Koh Phangan give a property a reserve and steady pressure. A tank is sized from daily water use, the well yield and how long an outage should be covered. It is placed on a firm, level base, plumbed with inlet, outlet, overflow and a drain, and connected to a pump or float valve that refills it automatically.",
+    "A tank is not a substitute for a well test — it is the part of the system that makes a well practical. BroService coordinates tank selection and installation together with the pump and filtration so the whole chain works together instead of fighting itself."
+  ],
+  "hero_image": {
+    "src": "assets/images/well-cluster/well-tanks.svg",
+    "alt": "Diagram of two water storage tanks on a base connected to a pump and a house",
+    "caption": "Schematic: storage tanks on a base, an automatic fill from the well pump, and gravity or boosted supply to the house."
+  },
+  "og_image": "assets/images/well-drilling-site2.webp",
+  "service_type": "Water tanks and storage installation",
+  "stats": [
+    {"v": "Daily use", "k": "Sizing starts with litres per person per day"},
+    {"v": "Reserve", "k": "A tank covers outages and peak hours"},
+    {"v": "Auto-fill", "k": "Float valve or level switch refills the tank"},
+    {"v": "Gravity + boost", "k": "Tanks can supply by height or with a booster"}
+  ],
+  "sections": [
+    {
+      "h2": "Why a storage tank matters on Koh Phangan",
+      "paras": [
+        "Many island properties depend on a pump, a tanker or both. Without storage, a power cut stops the water immediately and a busy morning drains the system. With a tank, the house keeps working: there is water for showers and the kitchen until power returns or the pump is serviced.",
+        "A tank also protects the pump. If the pump feeds the house directly, every tap that opens and closes changes the flow. A tank decouples the two: the pump fills the tank at a steady rate, and the house draws from the tank. The pump runs longer and less often, which is better for the motor and the well.",
+        "For a property on a slope, a tank can be placed high enough to give gravity pressure to parts of the house, or at ground level with a booster pump. The choice depends on the layout, the height difference and how much pressure the outlets need."
+      ]
+    },
+    {
+      "h2": "How to size a water tank",
+      "paras": [
+        "Sizing starts with the daily demand: how many people live or stay in the property, how many bathrooms, whether there is a garden, a pool or laundry, and whether a back-up supply is needed during the dry season. A family home usually needs less than a villa with several rooms and guests changing every week.",
+        "The second factor is the well: how much the pump can deliver and how fast the well recovers. A tank that is far too large for a weak well simply takes longer to fill and leaves the pump running for long periods. A tank that is too small gives no buffer. The sensible approach is to size for at least a day of peak use and, where there is space, for two or three.",
+        "The third factor is how the tank is used. If it is the buffer before a booster pump, its volume and the pump's start frequency are linked. If it supplies plumbing by gravity, its height matters more than its volume. These combinations are worked out in the survey rather than guessed from a catalogue."
+      ]
+    },
+    {
+      "h2": "Where and how to place a tank",
+      "paras": [
+        "A tank is heavy when full: one cubic metre of water is a tonne. The base must be firm, level and able to carry the full weight without settling. On Koh Phangan, a reinforced concrete slab is a common solution; a thin concrete pad on soft soil can crack and tilt the tank. A tilted tank stresses its connections and can eventually fail.",
+        "The location should allow access for delivery and maintenance, room to check the valves, and a drain path for overflow. Placing the tank close to the house shortens the pipe run and reduces pressure loss. Placing it downhill may change the gravity pressure available to the upper floors.",
+        "Tropical sun heats a tank quickly. A shaded or insulated tank keeps water cooler and reduces algal growth. The tank should be covered — a lid that fits, not an open top — and vented with a screened vent so dust and insects cannot get in. All openings should be mosquito-proof."
+      ]
+    },
+    {
+      "h2": "Plumbing a tank: inlet, outlet, overflow, drain",
+      "paras": [
+        "A proper tank installation uses separate connections for the inlet, outlet, overflow and drain. The outlet sits slightly above the bottom so that sediment is not drawn into the house line. The overflow is larger than the inlet and runs to a safe drain point; if it discharges near the base, the foundation can be undermined over time.",
+        "An automatic fill can use a float valve (mechanical, simple) or a level switch connected to the well pump (more control, can add dry-run protection). A float valve is easy but should be the right size for the inlet pressure; a level switch lets the pump fill the tank on demand and stop before the tank overflows.",
+        "If the tank feeds the house by gravity, the outlet pipe needs to be sized for the flow; if it feeds a booster, the tank should have a low-level cut-out that protects the booster from running dry. A non-return valve prevents water from flowing back into the tank or the well."
+      ]
+    },
+    {
+      "h2": "Combining tanks with a well and a pump",
+      "paras": [
+        "A typical whole-property system looks like this: well → submersible pump → storage tanks → booster (if needed) → filtration → house. The submersible fills the tanks; a level switch tells it when to stop. The house draws from the tanks through a booster or gravity, and the filters sit on that line.",
+        "The order matters. If filtration is before the tank, filtered water is stored and the filter works constantly; if filtration is after the tank, the filter is sized for the house flow. Water tanks are not filters — sediment will settle in the tank, which is one reason the outlet is above the bottom and the tank needs periodic cleaning.",
+        "For a resort or villa with several buildings, a central tank can feed more than one building, or each building can have a small local tank. A central tank simplifies the treatment and pumping but needs a distribution pipe designed for the flow. The right choice depends on distances and pressure."
+      ]
+    },
+    {
+      "h2": "Maintenance and common mistakes",
+      "paras": [
+        "Tanks need occasional cleaning — sediment settles at the bottom, and a faint film can form on the walls. In a warm climate, algae and mosquito breeding in an open tank are a health risk. A sealed lid, screened vent and periodic inspection avoid most problems.",
+        "The common mistakes are a pad too thin for the filled weight, an overflow that drains nowhere, an outlet placed too low so sand enters the house, and a float valve that is the wrong size or set so the tank overflows. None of these is expensive to do right at installation; all are annoying to fix later.",
+        "If the water is supplied by a tanker, the tank also needs a safe filling point: a dedicated inlet with a lid, not an open manhole where the hose is stuffed in. Markings showing the tank capacity and the fill points help the driver and reduce spillage."
+      ]
+    }
+  ],
+  "images": [
+    {
+      "after_section": 2,
+      "src": "assets/images/well-drilling-site2.webp",
+      "alt": "Drilling truck at a Koh Phangan site where a water system will be built",
+      "caption": "A water system is planned as a whole: the well, the tanks and the pump are sized together."
+    }
+  ],
+  "price": {
+    "caption": "Water tanks & storage — price guide (THB)",
+    "head": ["Service / parameter", "What it covers", "Price (THB)"],
+    "rows": [
+      ["Tank sizing and system review", "Daily use, well yield, reserve and pressure check", "On request"],
+      ["Tank and base installation", "Tank placement, reinforced base, inlet/outlet/overflow/drain", "On request"],
+      ["Automatic fill", "Float valve or level switch linked to the well pump", "On request"],
+      ["Booster and pressure set", "For hillside or multi-floor supply after the tank", "On request"],
+      ["Tank cleaning or repair", "Cleaning, lid/screen repair, valve replacement", "On request"]
+    ],
+    "note": "Tank cost depends on volume, material, foundation and pipe route. A written quote in THB lists the tank, base, valves, pipe and pump connection separately."
+  },
+  "faq": [
+    {"q": "What size water tank do I need?", "a": "Start with daily demand — people, bathrooms, garden, laundry — and add a reserve for dry-season interruptions. A tank for at least a full day of peak use is typical; two or three days is better where there is space."},
+    {"q": "Can I use a tank without a well?", "a": "Yes. Many properties on Koh Phangan fill tanks from a tanker or a municipal supply. A tank gives a reserve and allows a booster pump to provide steady pressure."},
+    {"q": "Where should the tank be placed?", "a": "On a firm, level base near the house, accessible for filling and service, with a drain for overflow. Shade or insulation keeps the water cooler. The height matters if you plan gravity supply."},
+    {"q": "What base does a tank need?", "a": "A base that can carry the full weight — water weighs one tonne per cubic metre. A reinforced concrete slab is common. Thin pads or soft soil can settle and tilt the tank."},
+    {"q": "Why is my tank overflowing?", "a": "Usually a float valve that is the wrong size, poorly set or blocked by debris. An overflow that is too small or blocked can also cause it. A level switch linked to the pump gives more control."},
+    {"q": "Do I need a booster pump with a tank?", "a": "Only if the tank height does not provide enough pressure for the outlets. A hillside villa or a tall house usually needs a booster after the tank."},
+    {"q": "Can a tank be used for drinking water?", "a": "Yes, if it is covered, cleaned periodically and the water is treated or tested. An open tank is a risk because of algae, insects and dust."},
+    {"q": "How often should a tank be cleaned?", "a": "Periodically — at least once a year, and sooner if the water is turbid or the tank was open for a while. A sealed tank with treated water needs less frequent attention."},
+    {"q": "Can I fill the tank from a water truck?", "a": "Yes. A dedicated filling inlet with a lid is safer than stuffing a hose into an open manhole. The tank should be sized to accept the truck delivery without overflowing."},
+    {"q": "Are plastic tanks suitable for the tropics?", "a": "Food-grade plastic tanks are common on the island. They should be UV-stable, covered and placed on a proper base. Heat and sunlight can affect the water and the tank material over time."}
+  ],
+  "related": [
+    {"href": "../well-drilling-koh-phangan/", "label": "Water Well Drilling Koh Phangan — the full guide"},
+    {"href": "../pump-installation/", "label": "Pump Installation"},
+    {"href": "../water-filtration-treatment/", "label": "Water Filtration & Treatment"},
+    {"href": "../villa-hotel-water-systems/", "label": "Villa & Hotel Water Systems"},
+    {"href": "../water-delivery/", "label": "Water Delivery"}
+  ],
+  "cta_title": "Need a tank or a bigger reserve?",
+  "cta_text": "Tell BroService how many people or rooms use the water, how the property is currently supplied and send photos of the planned tank spot. We will propose a size and a scope."
+}

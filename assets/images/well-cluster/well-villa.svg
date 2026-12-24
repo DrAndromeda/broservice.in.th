@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img"><rect width="800" height="500" fill="#fffaf3"/>
+<rect x="0" y="360" width="800" height="140" fill="#e9e2d6"/>
+<rect x="70" y="250" width="150" height="110" rx="12" fill="#fff" stroke="#c9b28e" stroke-width="4"/>
+<rect x="92" y="285" width="106" height="40" rx="6" fill="#8fd0ff" opacity=".5"/>
+<rect x="300" y="280" width="90" height="80" rx="10" fill="#fff" stroke="#c9b28e" stroke-width="4"/>
+<rect x="540" y="130" width="220" height="230" rx="8" fill="#fff" stroke="#c9b28e" stroke-width="5"/>
+<path d="M540 130 L650 60 L760 130" fill="#e88800" opacity=".85"/>
+<g fill="#8fd0ff" opacity=".55"><rect x="562" y="160" width="40" height="50"/><rect x="620" y="160" width="40" height="50"/><rect x="678" y="160" width="40" height="50"/><rect x="562" y="240" width="40" height="50"/><rect x="620" y="240" width="40" height="50"/><rect x="678" y="240" width="40" height="50"/></g>
+<path d="M220 300 H300" stroke="#8fd0ff" stroke-width="8"/>
+<path d="M390 320 H540" stroke="#8fd0ff" stroke-width="8"/>
+<path d="M300 320 V300" stroke="#8fd0ff" stroke-width="8"/>
+<circle cx="260" cy="300" r="13" fill="#e88800"/>
+</svg>
