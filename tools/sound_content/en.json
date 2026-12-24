@@ -1,0 +1,100 @@
+{
+  "title": "Sound Healing Koh Phangan — Sound Baths & Private Sessions | BroService",
+  "description": "Sound healing on Koh Phangan: private sound baths, group sessions and villa sessions with singing bowls, gongs and guided breathing. BroService matches you with a local practitioner.",
+  "h1": "Sound Healing Koh Phangan — Sound Baths & Private Sessions",
+  "lead": "A sound bath is one of the island's most accessible ways to rest deeply: singing bowls, gongs and guided breathing that let the nervous system stand down. BroService matches you with a local practitioner for a private session, a group sound bath or a regular practice — at your villa, in a studio or at a suitable quiet place.",
+  "direct": "Sound healing on Koh Phangan is a structured rest session with singing bowls, gongs, chimes and guided breathing. BroService books vetted local practitioners for private sound baths, group sessions, villa visits and regular practice, and confirms the format, place and price before booking.",
+  "hero_image": {
+    "src": "assets/images/sound-healing-session-crop.webp",
+    "alt": "A group sound healing session on Koh Phangan — people listening to singing bowls",
+    "caption": "A real group sound bath on Koh Phangan (photo from the BroService listing)."
+  },
+  "og_image": "assets/images/sound-healing-session-crop.webp",
+  "stats": [
+    {"v": "60–90 min", "k": "A typical session length"},
+    {"v": "1:1 or group", "k": "Private sessions, couples and small groups"},
+    {"v": "Villa · studio", "k": "At your place or a local studio"},
+    {"v": "Rest, not medicine", "k": "Honest framing — no medical claims"}
+  ],
+  "styles": [
+    {"name": "Private Sound Bath", "img": "assets/images/sound/style-1.svg", "desc": "A one-to-one session tuned to your state: a short talk, bowls and gongs, then quiet rest.", "for_whom": "For: anyone who wants a deeply restful session at their own pace.", "features": ["Short consultation before the sound", "Bowls, gongs and chimes", "Quiet space and time to settle"]},
+    {"name": "Group Sound Bath", "img": "assets/images/sound/style-2.svg", "desc": "A shared sound bath for friends, small groups or retreat guests, with instruments arranged around the room.", "for_whom": "For: friends, retreat groups and small gatherings.", "features": ["Group setting (small groups)", "Live instruments", "Guided start and finish"]},
+    {"name": "Villa Sessions", "img": "assets/images/sound/style-3.svg", "desc": "The practitioner comes to your villa with the instruments and sets up in a quiet room, terrace or shaded area.", "for_whom": "For: guests who prefer not to travel after the session.", "features": ["Practitioner brings instruments", "Setup at your villa", "Quiet, comfortable place"]},
+    {"name": "Regular Practice", "img": "assets/images/sound/style-4.svg", "desc": "Weekly or twice-weekly sound sessions on a schedule — a way to build rest into your stay or your routine.", "for_whom": "For: residents, long-stay guests and retreat programmes.", "features": ["Agreed schedule", "Same practitioner where possible", "Booked as a series"]},
+    {"name": "Session + Massage Combos", "img": "assets/images/sound/style-5.svg", "desc": "A sound session coordinated with a trusted bodyworker — two calming treatments in one visit.", "for_whom": "For: guests who want a full reset in one appointment.", "features": ["Coordinated with a massage therapist", "Sequenced for relaxation", "Confirmed as a package"]},
+    {"name": "Gift Sessions", "img": "assets/images/sound/style-6.svg", "desc": "A sound bath arranged as a gift for someone else, with the details confirmed with the recipient.", "for_whom": "For: birthdays, thank-yous and thoughtful surprises.", "features": ["Booked on someone's behalf", "Date and place agreed", "Gift details confirmed"]}
+  ],
+  "locations": [
+    {"name": "Private Villa", "desc": "A quiet room, terrace or shaded garden at your villa. We confirm there is a calm space big enough for the group and that the practitioner can reach your address."},
+    {"name": "Studio", "desc": "A local studio or shala used by practitioners, with mats, cushions and a calm indoor space. Availability depends on the studio timetable."},
+    {"name": "Beach (calm hours)", "desc": "A session on a quiet beach at a calm hour — early morning or sunset. Depends on weather, tide and a suitable quiet spot; confirmed before booking."},
+    {"name": "Outdoor / Garden", "desc": "A shaded garden, lawn or deck where the group can lie comfortably. Conditions are checked in advance."},
+    {"name": "Retreat & Wellness Venues", "desc": "For retreat guests and wellness groups, sessions can be arranged at a centre or resort where the practitioner works. Access is confirmed first."}
+  ],
+  "audiences": [
+    {"name": "First-timers", "desc": "A gentle introduction with a short explanation before the sound — no experience needed."},
+    {"name": "Stressed or sleep-deprived", "desc": "A structured hour of rest and deep listening — a break from a busy trip or a busy head."},
+    {"name": "Couples", "desc": "Share a quiet session together; a calm way to spend an evening or a slow morning."},
+    {"name": "Solo travelers", "desc": "An easy way to slow down on the island and try something restorative."},
+    {"name": "Small groups", "desc": "Friends or family can share a group sound bath, with room for different levels of experience."},
+    {"name": "Retreat guests", "desc": "Add a sound bath to a retreat programme or a wellness week."},
+    {"name": "Long-stay residents", "desc": "A regular practice that fits a weekly routine — book a series and keep the same slot."}
+  ],
+  "steps": [
+    {"t": "Message BroService", "d": "Tell us your goal, the number of participants and the preferred place."},
+    {"t": "We match a practitioner", "d": "By format, language and availability for your date."},
+    {"t": "Confirm the details", "d": "Time, place, what to bring and how to prepare."},
+    {"t": "The session", "d": "Usually 60–90 minutes of structured sound and rest."},
+    {"t": "Feedback and next booking", "d": "We stay your contact for the next session or a series."}
+  ],
+  "instructors": [
+    {"name": "Sekub Aydin", "role": "Yoga & sound healing facilitator on Koh Phangan", "bio": "Sekub leads yoga and sound healing sessions on Koh Phangan, including multilingual classes at Aum Sound Healing Center in Srithanu. His sessions combine singing bowls, gong, breath and a calm, meditative pace.", "langs": "Languages: multilingual sessions — confirm the language you need when booking.", "styles": "Formats: sound bath, gong, guided breathing and meditation.", "note": "Certification, experience and availability are confirmed with the practitioner before your booking is final.", "photo": "assets/images/sound-healing-master-crop.webp", "photo_alt": "Sekub Aydin — sound healing practitioner on Koh Phangan"}
+  ],
+  "sections": [
+    {"id": "what", "h2": "What a sound bath is", "paras": ["A sound bath is a structured session with singing bowls, gongs, chimes and other acoustic instruments. It begins with a short talk, moves through sound and ends quietly — not an improvised concert. Participants usually lie down or sit comfortably while the practitioner plays, and the sound does the rest.", "On Koh Phangan the wellness scene is serious, and sound healing is one of its pillars. Sessions can be one-to-one or in a small group. A good practitioner will ask what you need, explain what will happen, and let you settle before the first bowl is struck.", "BroService books practitioners whose sessions we or people we trust have attended. We arrange private sessions, small private groups and regular weekly practice — at your villa, on the beach at calm hours, or in a studio."], "bullets": ["Structured, not improvised", "Singing bowls, gongs and chimes", "Short consultation before the sound", "Quiet rest at the end"]},
+    {"id": "not", "h2": "What sound healing is not", "paras": ["Sound healing is not a medical treatment, and we do not present it as one. It is deep, structured rest — often very effective rest — but it does not replace care from a doctor.", "If you have a medical condition, are pregnant or have hearing sensitivity, tell us before booking and keep your doctor in the loop. A sound session complements care; it does not substitute for it."]},
+    {"id": "benefits", "h2": "What to expect and how to prepare", "paras": ["Most sessions last 60–90 minutes. You will be asked to lie down or sit comfortably; cushions and blankets are usually available. Wear comfortable clothes and bring water. Arrive a few minutes early so you can settle without rushing.", "After the session, many people feel relaxed, sleepy or unusually clear. Give yourself a slow transition: a glass of water, a quiet walk, no immediate meetings. If you feel emotional during a session, that is common — tell the practitioner if it becomes uncomfortable."], "bullets": ["Comfortable clothes and water", "Arrive a few minutes early", "Tell the practitioner about medical limits", "Give yourself a slow transition afterwards"]},
+    {"id": "areas", "h2": "Sound healing across Koh Phangan", "paras": ["Sessions can be arranged across the island, including Srithanu — the wellness heart — as well as Thong Sala, Baan Tai, Haad Rin, Chaloklum, Haad Yao, Haad Salad and Haad Chao Phao. The practical question is location and travel time; we confirm whether the practitioner can reach your villa or preferred spot before you book.", "For a villa on the west coast near Srithanu, a practitioner is usually close by. For Haad Rin or the east side, travel time may add to the session price — we tell you before confirming."]}
+  ],
+  "price": {
+    "caption": "Sound healing sessions — price guide (THB)",
+    "head": ["Session / format", "Duration & participants", "Price (THB)"],
+    "rows": [
+      ["Private Sound Bath", "60–90 min, one participant", "Request a Quote"],
+      ["Group Sound Bath", "60–90 min, small group", "Request a Quote"],
+      ["Villa Session", "60–90 min at your villa (travel may apply)", "Request a Quote"],
+      ["Regular Practice", "Weekly or twice-weekly schedule", "Request a Quote"],
+      ["Session + Massage Combo", "Sound session + trusted bodyworker", "Request a Quote"],
+      ["Gift Session", "Arranged for someone else", "Request a Quote"]
+    ],
+    "note": "Prices are confirmed in THB before booking: they depend on the practitioner, format, session length and travel. The previous version of this page showed an orientation figure of about 10,500 THB for a private session — treat that as indicative only; request a current quote."
+  },
+  "faq": [
+    {"q": "How much does a sound healing session cost on Koh Phangan?", "a": "The price depends on the practitioner, the format, the length and travel. Send a request and BroService confirms the current THB price in chat before you book."},
+    {"q": "What happens in a sound bath?", "a": "A short talk, then singing bowls, gongs and chimes while you lie or sit comfortably, then a quiet finish. Most sessions last 60–90 minutes."},
+    {"q": "Do I need experience to join?", "a": "No. Most participants are first-timers. Tell the practitioner it is your first session and they will explain what will happen."},
+    {"q": "Can you arrange a session at my villa?", "a": "Yes — villa sessions are common. We confirm there is a quiet space and the practitioner can reach your address."},
+    {"q": "Can I book a private group sound bath?", "a": "Yes, for small groups. Tell us the number of people, the date and the place; we match a practitioner and format."},
+    {"q": "Are instruments provided?", "a": "Yes, the practitioner brings the instruments. For villa sessions we confirm the setup and space beforehand."},
+    {"q": "What should I bring?", "a": "Comfortable clothes and water. Cushions and blankets are usually available; bring your own if you prefer."},
+    {"q": "Is sound healing a medical treatment?", "a": "No. It is deep rest and relaxation, not medical care. If you have a health condition, tell your doctor and the practitioner."},
+    {"q": "Can I book a regular weekly session?", "a": "Yes. Weekly or twice-weekly sessions can be arranged as a series; tell us your preferred days and times."},
+    {"q": "Can I combine sound healing with a massage?", "a": "Yes, we can coordinate a sound session with a trusted bodyworker as a combo. Ask when booking."},
+    {"q": "Can I book a session on the beach?", "a": "Beach sessions are possible at a quiet spot and calm hour — early morning or sunset. Weather, tide and noise are checked first."},
+    {"q": "How far in advance should I book?", "a": "A day or two ahead is sensible; earlier in high season for a specific practitioner or sunset time. Short-notice requests are checked with the practitioner."},
+    {"q": "Which areas of Koh Phangan are covered?", "a": "Srithanu, Thong Sala, Baan Tai, Haad Rin, Chaloklum, Haad Yao, Haad Salad and Haad Chao Phao — subject to the practitioner's location and travel time."},
+    {"q": "What languages are available?", "a": "English is available; several practitioners work in other languages. Tell us the language you need and we confirm."},
+    {"q": "Can I book a gift session for someone else?", "a": "Yes — tell us the recipient's date and place, and we confirm details with them (or with you) before the session."},
+    {"q": "How can I pay?", "a": "Payment is arranged with BroService or the practitioner — usually cash or bank transfer in THB. The amount and method are confirmed before the session."}
+  ],
+  "related": [
+    {"kind": "root", "slug": "private-yoga-koh-phangan", "label": "Private Yoga Koh Phangan — personal sessions"},
+    {"kind": "info", "slug": "massage-spa", "label": "Thai Massage, Saunas & SPA on Koh Phangan"},
+    {"kind": "info", "slug": "studio-rental", "label": "Professional Studio Rental on Koh Phangan"},
+    {"kind": "info", "slug": "party-schedule", "label": "Koh Phangan Party Schedule"},
+    {"kind": "root", "slug": "property-rental-koh-phangan", "label": "Villa & Property Rental Koh Phangan"},
+    {"kind": "info", "slug": "", "label": "Koh Phangan Info Hub — all guides"}
+  ],
+  "cta_title": "Ready for deep rest?",
+  "cta_text": "Send your dates, group size and preferred place. BroService will confirm a practitioner, a time and a THB price before you book."
+}
