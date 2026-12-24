@@ -11,6 +11,7 @@ for f in sorted(glob.glob("**/index.html", recursive=True), key=lambda p: (p.cou
     robots = re.search(r'<meta name="robots" content="([^"]*)"', t)
     if robots and "noindex" in robots.group(1): continue
     c = re.search(r'<link rel="canonical" href="([^"]+)"', t).group(1)
+    if "/housing-rental-v1/" in c or "/housing-rental-v2/" in c: continue
     alts = re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', t)
     pages.append((c, alts))
 pages.sort(key=lambda x: (x[0] != "https://broservice.in.th/", x[0].count("/"), x[0]))
