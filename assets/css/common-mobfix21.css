@@ -1207,3 +1207,12 @@ header:has(.header-inner) .menu-toggle{display:none !important}
   header:has(.header-inner)>.container{width:100%!important;max-width:100%!important}
   header:has(.header-inner)>.lang-switch{width:100%!important}
 }
+
+/* BREADCRUMBS (Kim 2026-12-25): unified visible breadcrumb style for info pages.
+   Existing well/yoga pages had these rules locally; now every nav.breadcrumbs uses it. */
+nav.breadcrumbs { display:block!important; background:#edeef0!important; background-image:none!important; padding:8px 0 4px; font-size:13px; color:#595959; }
+nav.breadcrumbs .container { font-size:13px; color:#595959; overflow-wrap:anywhere; margin-left:auto!important; margin-right:auto!important; padding-left:15px!important; padding-right:15px!important; box-sizing:border-box; }
+body:has(.bs-layout) nav.breadcrumbs .container { max-width:1180px; }
+nav.breadcrumbs a { color:#9c5400; text-decoration:none; }
+nav.breadcrumbs a:hover { text-decoration:underline; }
+@media (max-width:768px){ nav.breadcrumbs { padding:6px 0 2px; } nav.breadcrumbs .container { line-height:1.45; } }
