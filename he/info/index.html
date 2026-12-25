@@ -146,6 +146,41 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a { color:#aaa; font-weight:600; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
+
+/* OpenClaw 2026-12-25: Info Hub mobile/layout fixes.
+   Override global #content section/h2/p rules that were flattening the hero and cards. */
+main#content .infohub > section.infohub-hero{background:linear-gradient(135deg,#e88800,#c47000)!important;color:#fff!important;border:0!important;border-radius:24px!important;padding:32px 24px 26px!important;margin:18px 0 22px!important;box-shadow:0 8px 24px rgba(196,112,0,.35)!important}
+main#content .infohub > section.infohub-hero h1{color:#fff!important;text-align:center!important;border:0!important;padding:0!important;margin:0 0 10px!important;font-size:clamp(28px,5vw,42px)!important;line-height:1.12!important}
+main#content .infohub > section.infohub-hero p{color:rgba(255,255,255,.96)!important;text-align:center!important;margin:0 auto 18px!important;max-width:760px!important;font-size:clamp(15px,2.4vw,18px)!important;line-height:1.55!important}
+main#content .infohub .infohub-quick .qlabel{color:rgba(255,255,255,.9)!important}
+main#content .infohub .infohub-quick a{background:rgba(255,255,255,.16)!important;border:1px solid rgba(255,255,255,.45)!important;color:#fff!important;border-radius:999px!important;padding:9px 16px!important;font-size:14px!important;font-weight:700!important;text-decoration:none!important}
+main#content .infohub .infohub-quick a:hover{background:#fff!important;color:#9a3412!important}
+main#content .infohub > section.infohub-legacy{background:#fff!important;border:1px solid #e7e5e4!important;border-radius:20px!important;padding:26px 24px 10px!important;margin:30px 0 8px!important;box-shadow:0 2px 10px rgba(0,0,0,.05)!important;text-align:start!important}
+main#content .infohub > section.infohub-bottom{background:#fff!important;border:1px solid #e7e5e4!important;border-radius:20px!important;padding:28px 24px!important;margin:30px 0 8px!important;box-shadow:0 2px 10px rgba(0,0,0,.05)!important;text-align:start!important}
+main#content .infohub > section.infohub-bottom h2,
+main#content .infohub > section.infohub-legacy h2{text-align:start!important;border:0!important;padding:0!important;color:#1c1917!important}
+main#content .infohub .info-card{border-radius:18px!important;overflow:hidden!important}
+main#content .infohub .info-card-body{text-align:start!important;align-items:stretch!important}
+main#content .infohub .info-card-cat{align-self:flex-start!important;text-align:start!important}
+main#content .infohub .info-card h2{display:block!important;text-align:start!important;border:0!important;padding:0!important;margin:0!important;color:#1c1917!important;font-size:16.5px!important;line-height:1.3!important}
+main#content .infohub .info-card p{display:block!important;text-align:start!important;margin:0!important;max-width:none!important;color:#57534e!important;font-size:13.5px!important;line-height:1.5!important}
+main#content .infohub .info-card .go{display:block!important;text-align:start!important;margin-top:2px!important;color:#c47000!important;font-size:13.5px!important}
+main#content .infohub .infohub-tools{text-align:start!important}
+main#content .infohub .infohub-tools label{text-align:start!important}
+main#content .infohub .infohub-count{text-align:start!important}
+@media (max-width:720px){
+ main#content .infohub .infohub-filters{scrollbar-width:none!important}
+ main#content .infohub .infohub-tools{padding:10px 12px!important}
+}
+@media (max-width:520px){
+ main#content .infohub .infohub-grid{grid-template-columns:1fr!important;gap:10px!important}
+ main#content .infohub .info-card{flex-direction:row!important;min-height:0!important;border-radius:14px!important}
+ main#content .infohub .info-card img{width:104px!important;height:auto!important;min-height:112px!important;flex:0 0 104px!important;align-self:stretch!important;border-radius:0!important;object-fit:cover!important}
+ main#content .infohub .info-card-body{padding:10px 12px!important;gap:3px!important}
+ main#content .infohub .info-card h2{font-size:14.5px!important;line-height:1.25!important}
+ main#content .infohub .info-card p{font-size:12.5px!important;line-height:1.35!important;display:-webkit-box!important;-webkit-line-clamp:3!important;-webkit-box-orient:vertical!important;overflow:hidden!important;flex:0 1 auto!important}
+ main#content .infohub .info-card .go{font-size:12.5px!important;margin-top:2px!important}
+}
 </style>
 <link rel="stylesheet" href="/assets/css/broservice-core-20261225i.css?v=20261225i">
 <link rel="stylesheet" href="../../bs-advanced.css?v=20261213brand3">
@@ -233,7 +268,7 @@ h1 { font-size: 170%; }
 </div>
 </div>
 </div>
-<div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="../../info//">EN</a> <a href="../../ru/info//">RU</a> <a href="../../th/info//">TH</a> <a href="./">HE</a></div></header>
+<div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="../../info/">EN</a> <a href="../../ru/info/">RU</a> <a href="../../th/info/">TH</a> <a href="./">HE</a></div></header>
 <nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><a href="../">דף הבית</a> › <span aria-current="page">מרכז מידע</span></div></nav>
 <main id="content">
 
@@ -295,10 +330,10 @@ h1 { font-size: 170%; }
     <div class="infohub-quick"><span class="qlabel">התחילו כאן</span><a href="emergency/">עזרת חירום ואנשי קשר שימושיים בקו פננגן</a><a href="visas/">ויזות לתאילנד וקו פננגן ב-2027</a><a href="ferries/">מעבורות לקו פננגן: מסלולים, רציפים וטיפים מעשיים</a><a href="bike-rental/">השכרת קטנוע ואופנוע בקו פננגן</a></div>
   </section>
   <div class="infohub-tools">
-    <label for="infohub-search">חיפוש במדריכים… למשל: מעבורת, ויזה, אופנוע</label>
-    <input id="infohub-search" class="infohub-search" type="search" placeholder="חיפוש במדריכים… למשל: מעבורת, ויזה, אופנוע" autocomplete="off">
+    <label for="infohub-search">חיפוש במדריכים</label>
+    <input id="infohub-search" class="infohub-search" type="search" placeholder="מעבורת, ויזה, אופנוע…" autocomplete="off">
     <div class="infohub-filters" role="group" aria-label="Categories"><button type="button" class="active" data-filter="all" aria-pressed="true">הכול (51)</button><button type="button" data-filter="0" aria-pressed="false">מידע חיוני (7)</button><button type="button" data-filter="1" aria-pressed="false">תחבורה והשכרות (3)</button><button type="button" data-filter="2" aria-pressed="false">מגורים ונדל״ן (2)</button><button type="button" data-filter="3" aria-pressed="false">חיים על האי וקהילה (7)</button><button type="button" data-filter="4" aria-pressed="false">מקומות וחופים (4)</button><button type="button" data-filter="5" aria-pressed="false">פעילויות ובידור (9)</button><button type="button" data-filter="6" aria-pressed="false">משפחה ובריאות (3)</button><button type="button" data-filter="7" aria-pressed="false">עסקים וחללים יצירתיים (1)</button><button type="button" data-filter="8" aria-pressed="false">מדריכים ומאמרים (6)</button><button type="button" data-filter="9" aria-pressed="false">על BroService (9)</button></div>
-    <div id="infohub-count" class="infohub-count" data-word="מדריכים">46 מדריכים</div>
+    <div id="infohub-count" class="infohub-count" data-word="מדריכים">51 מדריכים</div>
   </div>
   <div id="infohub-noresults" class="infohub-noresults">לא נמצאו מדריכים התואמים את החיפוש. נסו מילה או קטגוריה אחרת.</div>
   <div id="infohub-grid" class="infohub-grid">
@@ -536,6 +571,6 @@ h1 { font-size: 170%; }
 })();
 </script>
 <script src="https://broservice.in.th/assets/js/bs-agency2.js?v=20261214strip2" defer></script>
-<script src="../../bs-advanced.js?v=20261214floatkill5" defer></script>
+<script src="../../../../bs-advanced-20261225.js?v=20261225infohub" defer></script>
 </body>
 </html>
