@@ -183,8 +183,8 @@ footer { background: var(--dark); color: #aaa; padding: 30px 0 20px; }
 <style>
 @media(max-width:768px){
  header{position:relative}
- header:has(.header-inner) div.container > nav.menu-open > ul.menu{display:flex!important;flex-direction:column;height:auto!important;position:absolute;left:0;right:0;top:100%;z-index:2000;background:#1f1919;padding:8px 0;box-shadow:0 12px 24px rgba(0,0,0,.35);max-height:70vh;overflow:auto;width:100%}
- header:has(.header-inner) div.container > nav.menu-open > ul.menu li a{display:block!important;padding:10px 16px!important;color:#fff!important;background:transparent!important}
+ header:has(.header-inner) div.container > nav.menu-open > ul.menu{display:flex!important;flex-direction:column;height:auto!important;position:absolute;left:0;right:0;top:100%;z-index:2000;background:#1f1919;padding:6px 0;border-radius:14px;align-items:stretch!important;box-shadow:0 14px 30px rgba(0,0,0,.45);max-height:70vh;overflow:auto}
+ header:has(.header-inner) div.container > nav.menu-open > ul.menu li a{display:flex!important;align-items:center!important;gap:10px!important;text-align:start!important;justify-content:flex-start!important;padding:11px 18px!important;color:#fff!important;background:transparent!important}
 }
 </style>
 </head>
@@ -332,6 +332,6 @@ footer { background: var(--dark); color: #aaa; padding: 30px 0 20px; }
 <button type="button" class="toTopBtn" aria-label="Back to top">↑</button>
 <style>.toTopBtn{position:fixed;right:16px;bottom:20px;z-index:2500;width:44px;height:44px;border-radius:50%;border:0;background:#e88800;color:#fff;font-size:22px;line-height:44px;text-align:center;display:none;box-shadow:0 6px 18px rgba(0,0,0,.28);cursor:pointer}.toTopBtn.show{display:block}</style>
 <script>document.addEventListener('scroll',function(){var b=document.querySelector('.toTopBtn'); if(b) b.classList.toggle('show',window.scrollY>500);}); document.addEventListener('click',function(e){var b=e.target.closest('.toTopBtn'); if(!b) return; window.scrollTo({top:0,behavior:'smooth'});});</script>
-<script>(function(){var b=document.getElementById('menuToggle'); if(!b)return; b.addEventListener('click',function(e){e.preventDefault(); var n=b.closest('nav'); if(!n)return; n.classList.toggle('menu-open'); var ul=n.querySelector('ul.menu'); if(n.classList.contains('menu-open')&&ul){var r=document.querySelector('header').getBoundingClientRect(); ul.style.position='fixed'; ul.style.top=Math.max(0,r.bottom)+'px'; ul.style.left='0'; ul.style.right='0';} b.setAttribute('aria-expanded', n.classList.contains('menu-open')?'true':'false');});})();</script>
+<script>(function(){var b=document.getElementById('menuToggle'); if(!b)return; b.addEventListener('click',function(e){e.preventDefault(); var n=b.closest('nav'); if(!n)return; n.classList.toggle('menu-open'); var ul=n.querySelector('ul.menu'); if(n.classList.contains('menu-open')&&ul){var r=document.querySelector('header').getBoundingClientRect(); ul.style.position='fixed'; ul.style.top=Math.max(0,r.bottom)+'px'; ul.style.left='auto'; ul.style.right='8px'; ul.style.width='min(340px,86vw)';} b.setAttribute('aria-expanded', n.classList.contains('menu-open')?'true':'false');});})();</script>
 </body>
 </html>
