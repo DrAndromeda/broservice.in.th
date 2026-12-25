@@ -228,7 +228,6 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/sound-healing-koh-phangan/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/sound-healing-koh-phangan/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/sound-healing-koh-phangan/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/sound-healing-koh-phangan/"/>
   </url>
   <url>
     <loc>https://broservice.in.th/srithanu-koh-phangan/</loc>
@@ -458,7 +457,6 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/sound-healing-koh-phangan/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/sound-healing-koh-phangan/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/sound-healing-koh-phangan/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/sound-healing-koh-phangan/"/>
   </url>
   <url>
     <loc>https://broservice.in.th/he/srithanu-koh-phangan/</loc>
@@ -865,6 +863,17 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/money-exchange/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/money-exchange/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/money-exchange/"/>
+  </url>
+  <url>
+    <loc>https://broservice.in.th/info/nanny-koh-phangan/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://broservice.in.th/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/nanny-koh-phangan/"/>
   </url>
   <url>
     <loc>https://broservice.in.th/info/pangan-dictionary/</loc>
@@ -1358,7 +1367,6 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/sound-healing-koh-phangan/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/sound-healing-koh-phangan/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/sound-healing-koh-phangan/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/sound-healing-koh-phangan/"/>
   </url>
   <url>
     <loc>https://broservice.in.th/ru/srithanu-koh-phangan/</loc>
@@ -1588,7 +1596,6 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/sound-healing-koh-phangan/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/sound-healing-koh-phangan/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/sound-healing-koh-phangan/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/sound-healing-koh-phangan/"/>
   </url>
   <url>
     <loc>https://broservice.in.th/th/srithanu-koh-phangan/</loc>
@@ -1984,6 +1991,17 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/money-exchange/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/money-exchange/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/money-exchange/"/>
+  </url>
+  <url>
+    <loc>https://broservice.in.th/he/info/nanny-koh-phangan/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://broservice.in.th/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/nanny-koh-phangan/"/>
   </url>
   <url>
     <loc>https://broservice.in.th/he/info/pangan-dictionary/</loc>
@@ -2645,6 +2663,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/money-exchange/"/>
   </url>
   <url>
+    <loc>https://broservice.in.th/ru/info/nanny-koh-phangan/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://broservice.in.th/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/nanny-koh-phangan/"/>
+  </url>
+  <url>
     <loc>https://broservice.in.th/ru/info/pangan-dictionary/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -3302,6 +3331,17 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/money-exchange/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/money-exchange/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/money-exchange/"/>
+  </url>
+  <url>
+    <loc>https://broservice.in.th/th/info/nanny-koh-phangan/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://broservice.in.th/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/nanny-koh-phangan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/nanny-koh-phangan/"/>
   </url>
   <url>
     <loc>https://broservice.in.th/th/info/pangan-dictionary/</loc>

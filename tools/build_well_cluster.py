@@ -30,7 +30,7 @@ CHILDREN = [
 ]
 ALL_SLUGS = [PARENT] + CHILDREN
 CONTENT_DIR = ROOT / "tools" / "well_content"
-ASSET_V = "20261225b"
+ASSET_V = "20261225c"
 
 T = {
     "en": dict(pill="Koh Phangan Verified Service", home="Home", hub="Info Hub", quick="Quick answer", onpage="On this page",

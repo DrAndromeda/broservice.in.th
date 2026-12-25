@@ -46,6 +46,7 @@
 
     steps.forEach(function (li, i) {
       li.addEventListener('click', function () { stop(); apply(i + 1); start(); });
+      li.addEventListener('pointerdown', function () { stop(); apply(i + 1); start(); });
       li.addEventListener('mouseenter', function () { stop(); apply(i + 1); });
       li.addEventListener('mouseleave', function () { start(); });
     });
@@ -56,7 +57,7 @@
           visible = e.isIntersecting;
           if (visible) { apply(sec.__stage || 1); start(); } else stop();
         });
-      }, { threshold: 0.25 });
+      }, { threshold: 0.05, rootMargin: '0px 0px -5% 0px' });
       io.observe(sec);
     } else {
       visible = true; start();
