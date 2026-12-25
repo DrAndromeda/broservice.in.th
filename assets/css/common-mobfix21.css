@@ -1197,3 +1197,13 @@ header:has(.header-inner) .menu-toggle{display:none !important}
 @media (min-width:769px){
   header:has(.header-inner) ul.menu{background-image:none !important;background-color:transparent !important;box-shadow:none !important;border-radius:0 !important}
 }
+
+/* MOBILE HEADER-INNER WIDTH FIX (Kim 2026-12-25: "меню узкое, страница выглядит съехавшая")
+   header{grid-template-columns:1fr auto} squeezed the container to 338px (nav 308px)
+   because .lang-switch sat in the auto column. On <=768px make header a column so the
+   container and nav span the full width (360px at 390 viewport). */
+@media (max-width:768px){
+  header:has(.header-inner){display:flex!important;flex-direction:column!important;align-items:stretch!important}
+  header:has(.header-inner)>.container{width:100%!important;max-width:100%!important}
+  header:has(.header-inner)>.lang-switch{width:100%!important}
+}
