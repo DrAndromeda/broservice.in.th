@@ -265,7 +265,11 @@ h1 { font-size: 170%; }
 #content .psv-meta{margin:6px 0 2px;font-size:.76rem;color:#334155;line-height:1.35}
 .psv-meta .ps-meta-label{color:#64748b;font-weight:800}
 .psv-reviews{margin:8px 0 2px;padding:8px 10px;background:#fff7ed;border:1px solid #fed7aa;border-radius:10px}
-.psv-reviews>summary{font-weight:800;color:#9a3412;cursor:pointer;font-size:.85rem}
+.psv-reviews>summary{font-weight:800;color:#9a3412;cursor:pointer;font-size:.85rem;list-style:none!important}
+.psv-reviews>summary::-webkit-details-marker{display:none!important}
+.psv-reviews>summary::marker{content:'';display:none}
+.psv-reviews>summary::after{content:'+';float:right;font-weight:800;color:#9a3412}
+.psv-reviews[open]>summary::after{content:'–'}
 .psv-reviews blockquote{margin:8px 0 0;padding:0}
 .psv-reviews blockquote:last-child{margin-bottom:0}
 .psv-reviews p{margin:0;color:#7c2d12;font-size:.85rem;line-height:1.4}
