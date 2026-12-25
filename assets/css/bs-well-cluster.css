@@ -121,7 +121,8 @@ main#content section.wc-process, .wc-process { margin: 30px 0 6px; padding: 20px
 .wc-faq { margin-top: 30px; }
 .wc-faq-item { background: #fff; border: 1px solid #ece4d9; border-radius: 10px; margin: 8px 0; padding: 0 14px; }
 .wc-faq-item summary { cursor: pointer; padding: 12px 0; font-weight: 700; color: #2a2421; list-style: none; position: relative; padding-right: 26px; }
-.wc-faq-item summary::-webkit-details-marker { display: none; }
+.wc-faq-item summary::-webkit-details-marker { display: none !important; }
+.wc-faq-item summary::marker { content: ''; display: none; list-style: none; }
 .wc-faq-item summary::after { content: '+'; position: absolute; inset-inline-end: 0; top: 10px; color: #c47000; font-weight: 800; font-size: 18px; }
 .wc-faq-item[open] summary::after { content: '–'; }
 .wc-faq-a { padding: 0 0 12px; }

@@ -61,8 +61,9 @@ main#content section.yg-section{background:transparent!important;border:0!import
 
 /* FAQ */
 .yg-faq{background:#fff;border:1px solid #e9e0d2;border-radius:10px;margin:8px 0;padding:0 14px}
-.yg-faq summary{cursor:pointer;padding:12px 0;font-weight:700;color:#2b2424;list-style:none;position:relative;padding-inline-end:26px}
-.yg-faq summary::-webkit-details-marker{display:none}
+.yg-faq summary{list-style:none!important;cursor:pointer;padding:12px 0;font-weight:700;color:#2b2424;list-style:none;position:relative;padding-inline-end:26px}
+.yg-faq summary::-webkit-details-marker{display:none!important}
+.yg-faq summary::marker{content:'';display:none;list-style:none}
 .yg-faq summary::after{content:'+';position:absolute;inset-inline-end:0;top:10px;color:#e88800;font-weight:800;font-size:18px}
 .yg-faq[open] summary::after{content:'–'}
 .yg-faq div{padding:0 0 12px}
