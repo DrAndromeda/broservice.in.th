@@ -23,4 +23,6 @@ for c, alts in pages:
     out.append("  </url>")
 out.append("</urlset>")
 open("sitemap.xml", "w", encoding="utf-8").write("\n".join(out) + "\n")
+idx = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', "  <sitemap>", "    <loc>https://broservice.in.th/sitemap.xml</loc>", f"    <lastmod>{lastmod}</lastmod>", "  </sitemap>", "</sitemapindex>"]
+open("sitemap-index.xml", "w", encoding="utf-8").write("\n".join(idx) + "\n")
 print(len(pages), "urls written")
