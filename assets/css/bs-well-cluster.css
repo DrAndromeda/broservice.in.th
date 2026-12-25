@@ -21,14 +21,14 @@ nav.breadcrumbs a:hover { text-decoration: underline; }
 .wc-hero { display: grid; grid-template-columns: 1.08fr .92fr; gap: 22px; align-items: center; background: #fff; border: 1px solid #e7e0d6; border-radius: 20px; padding: 16px; box-shadow: 0 8px 26px rgba(30, 20, 10, .07); margin: 8px 0 18px; }
 .wc-hero-media { margin: 0; }
 .wc-hero-media img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; display: block; }
-.wc-hero-media figcaption { font-size: 12px; color: #7a7470; margin-top: 6px; }
+.wc-hero-media figcaption { font-size: 12px; color: #6b635c; margin-top: 6px; }
 .wc-hero-copy .hero-pill { margin: 0 0 8px; }
 .wc-hero-copy h1 { font-size: clamp(26px, 3.4vw, 38px); line-height: 1.13; margin: 0 0 12px; }
 .wc-lead { font-size: 17px; line-height: 1.55; color: #3b3532 !important; margin: 0 0 16px !important; }
 .wc-cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .wc-btn { display: inline-block; padding: 11px 18px; border-radius: 9px; font-size: 14.5px; font-weight: 700; text-decoration: none !important; text-align: center; line-height: 1.2; }
-.wc-btn-primary { background: #e88800; color: #fff !important; border: 1px solid #d07b00; }
-.wc-btn-primary:hover { background: #c47000; }
+.wc-btn-primary { background: #b45309; color: #fff !important; border: 1px solid #92400e; }
+.wc-btn-primary:hover { background: #92400e; }
 .wc-btn-wa { background: #0b7f43; color: #fff !important; border: 1px solid #0a6e3a; }
 .wc-btn-wa:hover { background: #0a6e3a; }
 .wc-center { text-align: center; margin-top: 10px; }
@@ -38,7 +38,7 @@ nav.breadcrumbs a:hover { text-decoration: underline; }
 .wc-da-title { border-left: 0 !important; padding-left: 0 !important; font-size: 19px !important; margin: 0 0 6px !important; }
 .wc-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 16px 0 6px; }
 .wc-stat { background: #fff; border: 1px solid #ece4d9; border-radius: 12px; padding: 12px 10px; text-align: center; }
-.wc-stat-v { font: 800 20px/1.2 Inter, sans-serif; color: #c47000; }
+.wc-stat-v { font: 800 20px/1.2 Inter, sans-serif; color: #9c5400; }
 .wc-stat-k { font-size: 12.5px; color: #6c6661; margin-top: 4px; }
 
 /* TOC chips */
@@ -54,7 +54,7 @@ nav.breadcrumbs a:hover { text-decoration: underline; }
 .wc-card img { width: 100%; aspect-ratio: 5/3; object-fit: cover; display: block; border-radius: 0 !important; }
 .wc-card h3 { margin: 10px 12px 4px; font-size: 16px; color: #1f1919; }
 .wc-card p { font-size: 13px; margin: 0 12px 10px !important; color: #5b5550; }
-.wc-card-go { margin: auto 12px 12px; font-size: 12.5px; font-weight: 700; color: #c47000; }
+.wc-card-go { margin: auto 12px 12px; font-size: 12.5px; font-weight: 700; color: #9c5400; }
 
 /* Process animation */
 main#content section.wc-process, .wc-process { margin: 30px 0 6px; padding: 20px 18px 16px; background: #1f1919 !important; color: #fff; border-radius: 18px; border: 1px solid #2b2424 !important; box-shadow: none !important; }

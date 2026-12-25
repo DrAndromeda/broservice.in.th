@@ -3,14 +3,14 @@
 #content .yg-wrap{text-align:start}
 #content .yg-wrap p,#content .yg-wrap li{max-width:none!important;margin:0 0 12px!important;text-align:start;color:#3f3a3a}
 #content .yg-wrap h2{text-align:start;border-left:4px solid #e88800;padding-left:12px;font-size:25px;margin:34px 0 14px;color:#1f1919}
-#content .yg-wrap h3{text-align:start;color:#e88800;font-size:19px;margin:18px 0 8px}
+#content .yg-wrap h3{text-align:start;color:#9c5400;font-size:19px;margin:18px 0 8px}
 .yg-lead{font-size:17.5px;line-height:1.55;color:#3b3532!important}
 .yg-cta-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
 .yg-btn{display:inline-block;box-sizing:border-box;max-width:100%;padding:11px 18px;border-radius:10px;font-size:14.5px;font-weight:700;text-decoration:none!important;text-align:center;line-height:1.2;cursor:pointer}
-.yg-btn-primary{background:#e88800;color:#fff!important;border:1px solid #c47000}
-.yg-btn-primary:hover{background:#c47000}
+.yg-btn-primary{background:#b45309;color:#fff!important;border:1px solid #92400e}
+.yg-btn-primary:hover{background:#92400e}
 .yg-btn-wa{background:#0b7f43;color:#fff!important;border:1px solid #0a6e3a}
-.yg-btn-ghost{background:#fff;color:#e88800!important;border:1px solid #e7d0b5}
+.yg-btn-ghost{background:#fff;color:#9c5400!important;border:1px solid #e7d0b5}
 .yg-btn-ghost:hover{background:#fffaf3}
 
 /* Hero */
@@ -23,7 +23,7 @@ main#content section.yg-hero{display:grid;grid-template-columns:1.06fr .94fr;gap
 /* Stats */
 .yg-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0 4px}
 .yg-stat{background:#fff;border:1px solid #e9e0d2;border-radius:12px;padding:12px 10px;text-align:center}
-.yg-stat-v{font:800 20px/1.2 Inter,sans-serif;color:#e88800}
+.yg-stat-v{font:800 20px/1.2 Inter,sans-serif;color:#9c5400}
 .yg-stat-k{font-size:12.5px;color:#6c6661;margin-top:4px}
 
 /* Sections and cards */
@@ -38,12 +38,12 @@ main#content section.yg-section{background:transparent!important;border:0!import
 .yg-meta{font-size:12.5px;color:#6c6661}
 .yg-list{list-style:disc;padding-left:20px;margin:6px 0 10px}
 .yg-list li{margin:4px 0!important;font-size:13.5px}
-.yg-role{font-weight:700;color:#e88800;margin-bottom:6px!important}
+.yg-role{font-weight:700;color:#9c5400;margin-bottom:6px!important}
 
 /* Steps */
 .yg-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .yg-step{background:#fff7ed;border:1px solid #f3dcc2;border-radius:14px;padding:14px 13px}
-.yg-step-n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#e88800;color:#fff;font-weight:800}
+.yg-step-n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#b45309;color:#fff;font-weight:800}
 .yg-step h3{margin:8px 0 4px;font-size:16px}
 .yg-step p{font-size:13px!important;margin:0!important}
 
@@ -54,9 +54,9 @@ main#content section.yg-section{background:transparent!important;border:0!import
 /* Table */
 .yg-table-wrap{overflow-x:auto}
 .yg-table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.07)}
-.yg-table th{background:#e88800;color:#fff;padding:10px 12px;text-align:start;font-size:14px}
+.yg-table th{background:#b45309;color:#fff;padding:10px 12px;text-align:start;font-size:14px}
 .yg-table td{padding:9px 12px;border-top:1px solid #f3ece3;font-size:14px;vertical-align:top}
-.yg-table td:last-child{font-weight:700;color:#e88800}
+.yg-table td:last-child{font-weight:700;color:#9c5400}
 .yg-note{font-size:12.5px;color:#6c6661}
 
 /* FAQ */
@@ -64,7 +64,7 @@ main#content section.yg-section{background:transparent!important;border:0!import
 .yg-faq summary{list-style:none!important;cursor:pointer;padding:12px 0;font-weight:700;color:#2b2424;list-style:none;position:relative;padding-inline-end:26px}
 .yg-faq summary::-webkit-details-marker{display:none!important}
 .yg-faq summary::marker{content:'';display:none;list-style:none}
-.yg-faq summary::after{content:'+';position:absolute;inset-inline-end:0;top:10px;color:#e88800;font-weight:800;font-size:18px}
+.yg-faq summary::after{content:'+';position:absolute;inset-inline-end:0;top:10px;color:#9c5400;font-weight:800;font-size:18px}
 .yg-faq[open] summary::after{content:'–'}
 .yg-faq div{padding:0 0 12px}
 
@@ -106,3 +106,6 @@ nav.breadcrumbs{background:#edeef0!important;background-image:none!important;pad
 nav.breadcrumbs .container{font-size:13px;color:#595959}
 nav.breadcrumbs a{color:#9c5400;text-decoration:none}
 nav.breadcrumbs a:hover{text-decoration:underline}
+
+/* Accessibility: accessible link contrast on light cards */
+.yg-list a{color:#9c5400}

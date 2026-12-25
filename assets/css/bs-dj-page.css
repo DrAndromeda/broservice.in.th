@@ -18,3 +18,5 @@
 .yg-hero-media img{aspect-ratio:16/9}
 .yg-card p.yg-meta{font-size:12px;color:#6a5d80}
 @media(max-width:768px){.yg-table td:first-child{background:#f4f0fb}}
+/* Accessibility: related links on light grey sections need darker contrast */
+#related .yg-list a{color:#9c5400!important}
