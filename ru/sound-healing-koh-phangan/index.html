@@ -329,5 +329,8 @@ footer { background: var(--dark); color: #aaa; padding: 30px 0 20px; }
         </div>
     </footer>
 <script src="../../assets/js/bs-yoga-form.js?v=20261225a" defer></script>
+<button type="button" class="toTopBtn" aria-label="Back to top">↑</button>
+<style>.toTopBtn{position:fixed;right:16px;bottom:20px;z-index:2500;width:44px;height:44px;border-radius:50%;border:0;background:#e88800;color:#fff;font-size:22px;line-height:44px;text-align:center;display:none;box-shadow:0 6px 18px rgba(0,0,0,.28);cursor:pointer}.toTopBtn.show{display:block}</style>
+<script>document.addEventListener('scroll',function(){var b=document.querySelector('.toTopBtn'); if(b) b.classList.toggle('show',window.scrollY>500);}); document.addEventListener('click',function(e){var b=e.target.closest('.toTopBtn'); if(!b) return; window.scrollTo({top:0,behavior:'smooth'});});</script>
 </body>
 </html>
