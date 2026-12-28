@@ -147,12 +147,23 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="/assets/css/broservice-core-20261226f.css?v=20261226f">
-<link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
+<style>
+details.faq-accordion { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 12px; padding: 16px 20px; transition: all 0.3s ease; }
+details.faq-accordion[open] { background: rgba(255,255,255,0.06); border-color: rgba(0,180,255,0.3); }
+summary.faq-summary { font-weight: 600; cursor: pointer; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary.faq-summary::-webkit-details-marker { display: none; }
+summary.faq-summary::after { content: '+'; font-size: 1.4rem; font-weight: 300; color: #00b4ff; transition: transform 0.3s; }
+details.faq-accordion[open] summary.faq-summary::after { transform: rotate(45deg); }
+.faq-content { margin-top: 12px; color: rgba(255,255,255,0.85); line-height: 1.6; }
+.expandable-text { max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease; }
+.expandable-text.expanded { max-height: none; }
+.read-more-btn { background: none; border: none; color: #00b4ff; cursor: pointer; font-weight: 600; margin-top: 8px; padding: 0; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../../..//assets/css/broservice-core-20261226f.css?v=20261226f"><link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/ru/info/ferries/">
 <meta property="og:title" content="Паромы на Ко Панган 2027 — маршруты, пирсы и советы — BroService">
 <meta property="og:description" content="Паромы на Ко Панган в 2027 году: маршруты из Сураттхани, Чумпхона и Ко Самуи, выбор пирса, автомобильные паромы, сезоны штормового моря и советы по бронированию.">
-<meta property=" /><meta property="og:type" content="article">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://broservice.in.th/ru/info/ferries/">
 <meta property="og:image" content="https://broservice.in.th/assets/images/info-cards/ferries.webp?v=20261211hub">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,7 +245,6 @@ h1 { font-size: 170%; }
 </div>
 </div>
 <div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="../../../info/ferries/">EN</a> <a href="./">RU</a> <a href="../../../th/info/ferries/">TH</a> <a href="../../../he/info/ferries/">HE</a></div></header>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><a href="../../">Главная</a> › <a href="../">Инфо-хаб</a> › <span aria-current="page">Паромы на Ко Панган: маршруты, пирсы и практические советы</span></div></nav>
 <main id="content">
 <div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
 <div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← Инфо-хаб</a></div>
@@ -314,7 +324,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 .bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
 @media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
 </style>
-<figure class="iv2-hero"><picture><source srcset="https://broservice.in.th/assets/images/info-cards/ferries.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="https://broservice.in.th/assets/images/info-cards/ferries.jpg?v=20261211hub" alt="Скоростные лодки рядом с пристанью Хад Рин на острове Пханган" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Хад Рин Квин совершает регулярные рейсы ежедневно на Самуй (ферries от 199 ТХБ)</figcaption></figure>
+<figure class="iv2-hero"><picture><source srcset="../../../assets/images/info-cards/ferries.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="../../../assets/images/info-cards/ferries.jpg?v=20261211hub" alt="Скоростные лодки рядом с пристанью Хад Рин на острове Пханган" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Хад Рин Квин совершает регулярные рейсы ежедневно на Самуй (ферries от 199 ТХБ)</figcaption></figure>
 <div class="direct-answer-box">
 <h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ Краткий ответ</h2>
 <p style="margin:0 0 8px">На Ко Панган можно добраться на пароме из Сураттхани (пирс Донсак), Чумпхона или с Ко Самуи. Паромы с материка идут около 2,5–4 часов; переходы с Самуи занимают 20–60 минут. Тхонгсала — главный пирс прибытия для большинства маршрутов.</p>
@@ -322,15 +332,15 @@ main#content a:hover, article a:hover{color:#9a3412}
 </div>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/ferries-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/ferries-01.webp?v=2" alt="Область пристани Тонг Сала на острове Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/ferries-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/ferries-01.webp?v=2" alt="Область пристани Тонг Сала на острове Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Тонг Сала — основной причал прибытия для маршрутов на материк и остров Самуй.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/ferries-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/ferries-02.webp?v=2" alt="Бухта Чалоклум на северном побережье КоПханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/ferries-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/ferries-02.webp?v=2" alt="Бухта Чалоклум на северном побережье КоПханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Чалоклум — здесь отправляются лодки в Бутылочный пляж.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/ferries-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/ferries-03.webp?v=2" alt="Бан Тай, побережье острова Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/ferries-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/ferries-03.webp?v=2" alt="Бан Тай, побережье острова Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Бан Тай — закатное побережье рядом с пассажирскими причалами.</figcaption>
 </figure>
 </div>
@@ -360,7 +370,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <p class="text-slate-700 leading-relaxed mb-4">Чумпхон — меньшие материковые ворота, популярны у путешественников из Бангкока поездом. Катамараны из Чумпхона (Lomprayah) сейчас идут через Ко Тао с пересадкой — около 3,5–4,5 часа от пирса Thung Makham Noi — и чувствительнее к погоде, чем большие паромы из Дон Сака. Если важна стыковка — рейс, передача аренды, срок визы — большие суда из Сураттхани надёжнее.</p>
 <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">Как выбрать материковый пирс</h3>
 <p class="text-slate-700 leading-relaxed mb-4">Летите или едьте поездом в Сураттхани, если хотите максимальное число рейсов и провоз транспорта. Выбирайте Чумпхон, если расписание поезда из Бангкока вам подходит и вы путешествуете налегке. В любом случае покупайте сквозной билет с трансферами; собирать отдельные отрезки «автобус и катер» на пирсе в день прибытия отнимает больше времени, чем экономит.</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/ferries-04.webp" alt="Район пирса Тхонгсала на Ко Пангане" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../../assets/images/topic-photos/webp/ferries-04.webp" alt="Район пирса Тхонгсала на Ко Пангане" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Тхонгсала — главный пирс прибытия материковых паромов и паромов с Самуи.</figcaption>
 </figure>
 </section>
@@ -369,7 +379,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <p class="text-slate-700 leading-relaxed mb-4">У Хаад Рин свой пирс скоростных катеров, и Haad Rin Queen выполняет ежедневные рейсы на Самуи по расписанию (около 25–50 минут; паромы от 199฿, скоростные катера 495฿), а также обслуживает ночи Full Moon Party и трансферы курортов. В плохую погоду подтверждайте обратный рейс — доступность зависит от моря. Для обычной поездки Тхонгсала остаётся надёжным узлом с такси, сонгтхэу и арендой у пирса.</p>
 <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">На какой пирс вам лучше прибывать?</h3>
 <p class="text-slate-700 leading-relaxed mb-4">Тхонгсала удобна для большинства вариантов: центр, банки, супермаркеты и транспорт дальше. Прибытие в Хаад Рин удобно для проживания в Хаад Рине в неделю вечеринки. Если курорт на тихом западном берегу обещал встречу на пирсе, подтвердите точный пирс письменно — прибытие не туда в шторм превращает короткую поездку в дорогую.</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/ferries-05.webp" alt="Скоростные катера у пирса Хаадрин на Ко Пангане" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../../assets/images/topic-photos/webp/ferries-05.webp" alt="Скоростные катера у пирса Хаадрин на Ко Пангане" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Скоростные катера Хаадрина ходят главным образом в неделю Full Moon и для трансферов в курорты.</figcaption>
 </figure>
 </section>
@@ -408,17 +418,17 @@ main#content a:hover, article a:hover{color:#9a3412}
 </ul>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Паромные маршруты на Ко Панган вкратце</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)" class="bs-cards">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
 <thead><tr style="background:#e88800;color:#fff">
 <th style="padding:10px;text-align:left">Маршрут</th>
 <th style="padding:10px;text-align:left">Типичный переход</th>
 <th style="padding:10px;text-align:left">Лучше всего для</th>
 </tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Маршрут">Донсак (Сураттхани) → Тхонгсала</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Типичный переход">Около 2,5–3 часов на пассажирском судне</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Больше всего рейсов; вариант с автомобильным паромом</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Маршрут">Чумпхон (Thung Makham Noi) → Тхонгсала</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Типичный переход">≈3,5–4,5 часа через Ко Тао (пересадка)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Путешественники поездом из Бангкока; лёгкий багаж</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Маршрут">Nathon / Банграк у Биг Будды (Самуи) → Тхонгсала</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Типичный переход">20–60 минут</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Островные переезды и рейсы с Самуи</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Маршрут">Хаад Рин → Самуи (Haad Rin Queen)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Типичный переход">25–50 минут, рейсы по расписанию ежедневно</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Неделя Full Moon и трансферы курортов; подтверждайте обратный рейс</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Маршрут">Автомобильный паром, Донсак</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Типичный переход">Более долгий рейс, ранняя регистрация</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Автомобили и грузы; бронируйте место заранее</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Донсак (Сураттхани) → Тхонгсала</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Около 2,5–3 часов на пассажирском судне</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Больше всего рейсов; вариант с автомобильным паромом</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Чумпхон (Thung Makham Noi) → Тхонгсала</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">≈3,5–4,5 часа через Ко Тао (пересадка)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Путешественники поездом из Бангкока; лёгкий багаж</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Nathon / Банграк у Биг Будды (Самуи) → Тхонгсала</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">20–60 минут</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Островные переезды и рейсы с Самуи</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Хаад Рин → Самуи (Haad Rin Queen)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">25–50 минут, рейсы по расписанию ежедневно</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Неделя Full Moon и трансферы курортов; подтверждайте обратный рейс</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Автомобильный паром, Донсак</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Более долгий рейс, ранняя регистрация</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Автомобили и грузы; бронируйте место заранее</td></tr>
 </tbody></table></div>
 <section class="iv2-sources">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">Источники</h2>

@@ -147,12 +147,23 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="/assets/css/broservice-core-20261226f.css?v=20261226f">
-<link rel="stylesheet" href="../../bs-advanced.css?v=20261213brand3">
+<style>
+details.faq-accordion { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 12px; padding: 16px 20px; transition: all 0.3s ease; }
+details.faq-accordion[open] { background: rgba(255,255,255,0.06); border-color: rgba(0,180,255,0.3); }
+summary.faq-summary { font-weight: 600; cursor: pointer; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary.faq-summary::-webkit-details-marker { display: none; }
+summary.faq-summary::after { content: '+'; font-size: 1.4rem; font-weight: 300; color: #00b4ff; transition: transform 0.3s; }
+details.faq-accordion[open] summary.faq-summary::after { transform: rotate(45deg); }
+.faq-content { margin-top: 12px; color: rgba(255,255,255,0.85); line-height: 1.6; }
+.expandable-text { max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease; }
+.expandable-text.expanded { max-height: none; }
+.read-more-btn { background: none; border: none; color: #00b4ff; cursor: pointer; font-weight: 600; margin-top: 8px; padding: 0; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../..//assets/css/broservice-core-20261226f.css?v=20261226f"><link rel="stylesheet" href="../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/info/money-exchange/">
 <meta property="og:title" content="Money, ATMs &amp; Currency Exchange Guide — BroService">
 <meta property="og:description" content="Practical money guide for Koh Phangan: cash vs cards, ATMs and fees, exchange booths, banking, transfers and paying rent — what works on the island in 2027.">
-<meta property=" /><meta property="og:type" content="article">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://broservice.in.th/info/money-exchange/">
 <meta property="og:image" content="https://broservice.in.th/assets/images/info-cards/money-exchange.webp?v=20261211uniq1">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,7 +245,6 @@ h1 { font-size: 170%; }
 </div>
 </div>
 <div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="./">EN</a> <a href="../../ru/info/money-exchange/">RU</a> <a href="../../th/info/money-exchange/">TH</a> <a href="../../he/info/money-exchange/">HE</a></div></header>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><a href="../../">Home</a> › <a href="../">Info Hub</a> › <span aria-current="page">Money, ATMs &amp; Currency Exchange Guide</span></div></nav>
 <main id="content">
 <div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
 <div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← Info Hub</a></div>
@@ -314,7 +324,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 .bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
 @media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
 </style>
-<figure class="iv2-hero"><picture><source srcset="https://broservice.in.th/assets/images/info-cards/money-exchange.webp?v=20261211uniq1" type="image/webp"><img class="iv2-hero-img" src="https://broservice.in.th/assets/images/info-cards/money-exchange.jpg?v=20261211uniq1" alt="Thong Sala pier area with bank branches, Koh Phangan" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Thong Sala — bank branches and booths around the pier.</figcaption></figure>
+<figure class="iv2-hero"><picture><source srcset="../../assets/images/info-cards/money-exchange.webp?v=20261211uniq1" type="image/webp"><img class="iv2-hero-img" src="../../assets/images/info-cards/money-exchange.jpg?v=20261211uniq1" alt="Thong Sala pier area with bank branches, Koh Phangan" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Thong Sala — bank branches and booths around the pier.</figcaption></figure>
 <div class="direct-answer-box">
 <h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ Quick Answer</h2>
 <p style="margin:0 0 8px">Baht cash still runs island life: markets, songthaews, beach bars and many landlords expect it. Cards work at supermarkets, hotels and bigger restaurants; ATMs charge about 220 THB per foreign-card withdrawal; and the main exchange booths sit in Thong Sala and Haad Rin.</p>
@@ -322,15 +332,15 @@ main#content a:hover, article a:hover{color:#9a3412}
 </div>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/money-exchange-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/money-exchange-01.webp?v=2" alt="Haad Rin street counters, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/topic-photos/webp/money-exchange-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/topic-photos/webp/money-exchange-01.webp?v=2" alt="Haad Rin street counters, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Haad Rin — cash rules on Full Moon nights.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/money-exchange-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/money-exchange-02.webp?v=2" alt="Srithanu shops on the west coast, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/topic-photos/webp/money-exchange-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/topic-photos/webp/money-exchange-02.webp?v=2" alt="Srithanu shops on the west coast, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Srithanu — village shops run on cash and QR.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/money-exchange-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/money-exchange-03.webp?v=2" alt="Ban Tai coast shops, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/topic-photos/webp/money-exchange-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/topic-photos/webp/money-exchange-03.webp?v=2" alt="Ban Tai coast shops, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Ban Tai — clinics and shops along the sunset road.</figcaption>
 </figure>
 </div>
@@ -358,7 +368,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <section id="s1"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">Cash first: how island payments actually work</h2>
 <p class="text-slate-700 leading-relaxed mb-4">Koh Phangan runs on three payment speeds. Cash (baht) settles everything, everywhere, instantly — the market stall, the boat captain, the massage therapist. Cards work in the formal layer: Big C, Makro, hotels, dive shops, car rentals. PromptPay QR codes increasingly bridge the two for residents with Thai accounts.</p>
 <p class="text-slate-700 leading-relaxed mb-4">Visitors who plan around cash have the smoothest stays: withdraw enough for several days, keep small notes for daily spending, and treat card acceptance as a bonus rather than the system. The island&#x27;s power cuts and the pier&#x27;s weekend queues both punish card-only travellers.</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/money-exchange-04.webp" alt="Thong Sala banks and exchange booths" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../assets/images/topic-photos/webp/money-exchange-04.webp" alt="Thong Sala banks and exchange booths" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Thong Sala — the island&#x27;s banking and exchange centre.</figcaption>
 </figure>
 </section>
@@ -404,17 +414,17 @@ main#content a:hover, article a:hover{color:#9a3412}
 </ul>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Getting and using money on Koh Phangan</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)" class="bs-cards">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
 <thead><tr style="background:#e88800;color:#fff">
 <th style="padding:10px;text-align:left">Method</th>
 <th style="padding:10px;text-align:left">Best for</th>
 <th style="padding:10px;text-align:left">Cost notes</th>
 </tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Method">ATM withdrawal</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Best for">Daily baht cash</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Cost notes">~220 THB fee (checked Dec 2026) + home bank fee; decline conversion</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Method">Exchange booth</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Best for">USD/EUR/GBP cash conversion</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Cost notes">Best walk-in rates; keep receipt</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Method">Cards</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Best for">Supermarkets, hotels, rentals</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Cost notes">Contactless common; carry backup cash</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Method">Wise → Thai bank</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Best for">Salary, rent, transfers</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Cost notes">Low % fee; same/next business day</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Method">PromptPay QR</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Best for">Residents with Thai accounts</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Cost notes">Markets and shops increasingly QR-friendly</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ATM withdrawal</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Daily baht cash</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">~220 THB fee (checked Dec 2026) + home bank fee; decline conversion</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Exchange booth</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">USD/EUR/GBP cash conversion</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Best walk-in rates; keep receipt</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Cards</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Supermarkets, hotels, rentals</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Contactless common; carry backup cash</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Wise → Thai bank</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Salary, rent, transfers</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Low % fee; same/next business day</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">PromptPay QR</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Residents with Thai accounts</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Markets and shops increasingly QR-friendly</td></tr>
 </tbody></table></div>
 <section class="iv2-sources">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">Sources</h2>

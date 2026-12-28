@@ -147,12 +147,23 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="/assets/css/broservice-core-20261226f.css?v=20261226f">
-<link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
+<style>
+details.faq-accordion { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 12px; padding: 16px 20px; transition: all 0.3s ease; }
+details.faq-accordion[open] { background: rgba(255,255,255,0.06); border-color: rgba(0,180,255,0.3); }
+summary.faq-summary { font-weight: 600; cursor: pointer; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary.faq-summary::-webkit-details-marker { display: none; }
+summary.faq-summary::after { content: '+'; font-size: 1.4rem; font-weight: 300; color: #00b4ff; transition: transform 0.3s; }
+details.faq-accordion[open] summary.faq-summary::after { transform: rotate(45deg); }
+.faq-content { margin-top: 12px; color: rgba(255,255,255,0.85); line-height: 1.6; }
+.expandable-text { max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease; }
+.expandable-text.expanded { max-height: none; }
+.read-more-btn { background: none; border: none; color: #00b4ff; cursor: pointer; font-weight: 600; margin-top: 8px; padding: 0; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../../..//assets/css/broservice-core-20261226f.css?v=20261226f"><link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/th/info/interesting/">
 <meta property="og:title" content="น่าสนใจ — บันทึกและเรื่องน่าสนใจของเกาะพะงัน — BroService">
 <meta property="og:description" content="เรื่องน่าสนใจของเกาะพะงัน: ประวัติเกาะ, วัฒนธรรมมะพร้าว, สถานที่ถ่ายภาพยนตร์, ข้อเท็จจริงแปลกๆ และเรื่องเล่าที่คนท้องถิ่นเล่าให้นักท่องเที่ยว — เป็นการอ่านเบาๆ.">
-<meta property=" /><meta property="og:type" content="article">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://broservice.in.th/th/info/interesting/">
 <meta property="og:image" content="https://broservice.in.th/assets/images/info-cards/interesting.webp?v=20261211hub">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,7 +245,6 @@ h1 { font-size: 170%; }
 </div>
 </div>
 <div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="../../../info/interesting/">EN</a> <a href="../../../ru/info/interesting/">RU</a> <a href="./">TH</a> <a href="../../../he/info/interesting/">HE</a></div></header>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><a href="../../">หน้าหลัก</a> › <a href="../">ศูนย์ข้อมูล</a> › <span aria-current="page">น่าสนใจ — บันทึกและเรื่องน่าสนใจของเกาะพะงัน</span></div></nav>
 <main id="content">
 <div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
 <div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← ศูนย์ข้อมูล</a></div>
@@ -314,7 +324,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 .bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
 @media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
 </style>
-<figure class="iv2-hero"><picture><source srcset="https://broservice.in.th/assets/images/info-cards/interesting.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="https://broservice.in.th/assets/images/info-cards/interesting.jpg?v=20261211hub" alt="สะพานปลาชาโลคลุ่มตอนเช้า เกาะพงัน" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">ตอนเช้าที่ชาโลคลุ่ม — เรือประมงถลำเข้ามาเพื่อขนถ่ายสินค้าของวัน</figcaption></figure>
+<figure class="iv2-hero"><picture><source srcset="../../../assets/images/info-cards/interesting.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="../../../assets/images/info-cards/interesting.jpg?v=20261211hub" alt="สะพานปลาชาโลคลุ่มตอนเช้า เกาะพงัน" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">ตอนเช้าที่ชาโลคลุ่ม — เรือประมงถลำเข้ามาเพื่อขนถ่ายสินค้าของวัน</figcaption></figure>
 <div class="direct-answer-box">
 <h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ คำตอบโดยย่อ</h2>
 <p style="margin:0 0 8px">เกาะพะงันให้รางวัลกับความอยากรู้ ฐานแบ็คแพ็คเกอร์ยุค 1980 ที่เติบโตกลายเป็นเกาะปาร์ตี้และ wellness โดยไม่ปูทับเสน่ห์; เศรษฐกิจมะพร้าวใต้พุ่มไม้ป่า; สันเขาหินแกรนิตที่มีน้ำตกซ่อนอยู่ระหว่างอ่าวต่างๆ หน้านี้รวบรวมเรื่องราว, ข้อเท็จจริงแปลก และสิ่งมหัศจรรย์เล็กๆ ของเกาะสำหรับนักเดินทางที่มีบ่ายอันช้าๆ</p>
@@ -322,15 +332,15 @@ main#content a:hover, article a:hover{color:#9a3412}
 </div>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/interesting-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/interesting-01.webp?v=2" alt="ถนนภายในป่า เกาะพงัน" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/interesting-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/interesting-01.webp?v=2" alt="ถนนภายในป่า เกาะพงัน" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">ถนนภายใน — เศรษฐกิจมะพร้าวและยางพาราภายใต้ร่มไม้</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/interesting-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/interesting-02.webp?v=2" alt="ทะเลอ่าวตะวันออก ถังซาเด็ต เกาะพงัน" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/interesting-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/interesting-02.webp?v=2" alt="ทะเลอ่าวตะวันออก ถังซาเด็ต เกาะพงัน" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">ถังซาเด็ต — ประเทศน้ำตกชายฝั่งตะวันออก</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/interesting-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/interesting-03.webp?v=2" alt="ถนนภูเขา บ้านใต้ เกาะพงัน" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/interesting-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/interesting-03.webp?v=2" alt="ถนนภูเขา บ้านใต้ เกาะพงัน" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">ถนนแนวสันเกาะระหว่างอ่าวต่าง ๆ</figcaption>
 </figure>
 </div>
@@ -358,7 +368,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <section id="s1"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">ประวัติสั้นๆ ของอารมณ์เกาะ</h2>
 <p class="text-slate-700 leading-relaxed mb-4">ตลอดชีวิตที่บันทึกไว้ส่วนใหญ่ เกาะพะงันเป็นเกาะประมงและมะพร้าว: เรือสำเภาจีนจอดที่ท้องศาลา (Thong Sala), ครอบครัวกดเนื้อมะพร้าวแห้งใต้ต้นปาล์ม และภายในเกาะคงเป็นป่าและสวน รัชกาลที่ 5 เสด็จในปี 1888 และเรื่องเล่าความเชื่อมโยงกับราชวงศ์ของเกาะยังคงหมุนเวียน; ถนนรอบชายฝั่งเส้นแรกมาถึงภายในความจำของปู่ย่าตายายที่จำการเดินทางด้วยเรืออย่างเดียวได้</p>
 <p class="text-slate-700 leading-relaxed mb-4">ยุคนักแบ็คแพ็คเกอร์เริ่มในปลายทศวรรษ 1980 ด้วยนักเดินทางหยิบมือที่นอนบนชายหาดหาดริ้น (Haad Rin) Full Moon Party เติบโตจากงานขอบคุณเล็กๆ สำหรับวันเกิด กลายเป็นหนึ่งในค่ำคืนอันโด่งดังของเอเชีย — การเปลี่ยนแปลงของเกาะจากท่ามะพร้าวแห้งเป็นชื่อชายหาดระดับโลกเกิดขึ้นภายในหนึ่งรุ่น และผู้อยู่อาศัยรุ่นเก่าจำเกาะทั้งสองใบได้</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/interesting-04.webp" alt="หมู่บ้านประมงโฉลกลำ เกาะพะงัน" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../../assets/images/topic-photos/webp/interesting-04.webp" alt="หมู่บ้านประมงโฉลกลำ เกาะพะงัน" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">โฉลกลำ — หมู่บ้านประมงที่ยังคงดำเนินด้วยเรือรุ่งสาง</figcaption>
 </figure>
 </section>
@@ -400,17 +410,17 @@ main#content a:hover, article a:hover{color:#9a3412}
 </ul>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">รายการเรื่องอยากรู้สั้นๆ ของเกาะพะงัน</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)" class="bs-cards">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
 <thead><tr style="background:#e88800;color:#fff">
 <th style="padding:10px;text-align:left">เรื่องอยากรู้</th>
 <th style="padding:10px;text-align:left">ที่ไหน</th>
 <th style="padding:10px;text-align:left">เพลิดเพลินอย่างไร</th>
 </tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เรื่องอยากรู้">น้ำตกภาพยนตร์ The Beach</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="ที่ไหน">พื้นที่ธารเสด็จ ฝั่งตะวันออก</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เพลิดเพลินอย่างไร">ไปทางถนนถึงทางเข้า; แอ่งเส้นทางด้านบน (ตามฤดูกาล)</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เรื่องอยากรู้">จุดสูงสุด เขาหล</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="ที่ไหน">สันเกาะ ใจกลาง</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เพลิดเพลินอย่างไร">เดินป่าเช้าตรู่หรือกับไกด์; วิวรุ่งสาง</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เรื่องอยากรู้">รุ่งสางหมู่บ้านประมง</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="ที่ไหน">ท่าเรือโฉลกลำ</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เพลิดเพลินอย่างไร">พระอาทิตย์ขึ้นที่ท่าเรือ; อาหารทะเลประจำวันมื้อกลางวัน</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เรื่องอยากรู้">เศรษฐกิจมะพร้าวและยางพารา</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="ที่ไหน">ถนนภายในเกาะ</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เพลิดเพลินอย่างไร">เยี่ยมสวนกับไกด์ท้องถิ่น</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เรื่องอยากรู้">เกาะไม่มีไฟจราจร</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="ที่ไหน">ทุกที่</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เพลิดเพลินอย่างไร">มารยาทสกู๊ตเตอร์คือระบบจราจร</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">น้ำตกภาพยนตร์ The Beach</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">พื้นที่ธารเสด็จ ฝั่งตะวันออก</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ไปทางถนนถึงทางเข้า; แอ่งเส้นทางด้านบน (ตามฤดูกาล)</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">จุดสูงสุด เขาหล</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">สันเกาะ ใจกลาง</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">เดินป่าเช้าตรู่หรือกับไกด์; วิวรุ่งสาง</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">รุ่งสางหมู่บ้านประมง</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ท่าเรือโฉลกลำ</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">พระอาทิตย์ขึ้นที่ท่าเรือ; อาหารทะเลประจำวันมื้อกลางวัน</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">เศรษฐกิจมะพร้าวและยางพารา</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ถนนภายในเกาะ</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">เยี่ยมสวนกับไกด์ท้องถิ่น</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">เกาะไม่มีไฟจราจร</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ทุกที่</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">มารยาทสกู๊ตเตอร์คือระบบจราจร</td></tr>
 </tbody></table></div>
 <section class="iv2-sources">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">แหล่งที่มา</h2>

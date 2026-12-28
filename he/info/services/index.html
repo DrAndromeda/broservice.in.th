@@ -147,12 +147,23 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="/assets/css/broservice-core-20261226f.css?v=20261226f">
-<link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
+<style>
+details.faq-accordion { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 12px; padding: 16px 20px; transition: all 0.3s ease; }
+details.faq-accordion[open] { background: rgba(255,255,255,0.06); border-color: rgba(0,180,255,0.3); }
+summary.faq-summary { font-weight: 600; cursor: pointer; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary.faq-summary::-webkit-details-marker { display: none; }
+summary.faq-summary::after { content: '+'; font-size: 1.4rem; font-weight: 300; color: #00b4ff; transition: transform 0.3s; }
+details.faq-accordion[open] summary.faq-summary::after { transform: rotate(45deg); }
+.faq-content { margin-top: 12px; color: rgba(255,255,255,0.85); line-height: 1.6; }
+.expandable-text { max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease; }
+.expandable-text.expanded { max-height: none; }
+.read-more-btn { background: none; border: none; color: #00b4ff; cursor: pointer; font-weight: 600; margin-top: 8px; padding: 0; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../../..//assets/css/broservice-core-20261226f.css?v=20261226f"><link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/he/info/services/">
 <meta property="og:title" content="שירותים ופתרונות תיווך בקו פננגן — BroService">
 <meta property="og:description" content="שירותי אי מוסברים: כיצד BroService עובד, מה שירותים מקומיים עולים ומכסים, וכיצד לבצע דברים בקו פננגן בלי החיכוך האי הרגיל.">
-<meta property=" /><meta property="og:type" content="article">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://broservice.in.th/he/info/services/">
 <meta property="og:image" content="https://broservice.in.th/assets/images/info-cards/services.webp?v=20261211uniq1">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,7 +245,6 @@ h1 { font-size: 170%; }
 </div>
 </div>
 <div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="../../../info/services/">EN</a> <a href="../../../ru/info/services/">RU</a> <a href="../../../th/info/services/">TH</a> <a href="./">HE</a></div></header>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><a href="../../">דף הבית</a> › <a href="../">מרכז מידע</a> › <span aria-current="page">BroService — מדריך שירותי אי</span></div></nav>
 <main id="content">
 <div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
 <div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← מרכז מידע</a></div>
@@ -314,7 +324,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 .bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
 @media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
 </style>
-<figure class="iv2-hero"><picture><source srcset="https://broservice.in.th/assets/images/info-cards/services.webp?v=20261211uniq1" type="image/webp"><img class="iv2-hero-img" src="https://broservice.in.th/assets/images/info-cards/services.jpg?v=20261211uniq1" alt="טכנאי חכם בعمل עלเกาะ קוף פנגאן" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">טכנאי ותקלות — תמצית צילום בטלגרם, טיפול בזיהוי ביום-אותו לפגמים חירומים.</figcaption></figure>
+<figure class="iv2-hero"><picture><source srcset="../../../assets/images/info-cards/services.webp?v=20261211uniq1" type="image/webp"><img class="iv2-hero-img" src="../../../assets/images/info-cards/services.jpg?v=20261211uniq1" alt="טכנאי חכם בعمل עלเกาะ קוף פנגאן" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">טכנאי ותקלות — תמצית צילום בטלגרם, טיפול בזיהוי ביום-אותו לפגמים חירומים.</figcaption></figure>
 <div class="direct-answer-box">
 <h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ תשובה קצרה</h2>
 <p style="margin:0 0 8px">BroService היא שכבת התיקון של האי: ניקיון, תיקוני איש תחזוקה, שירות אופניים, עבודות מזגן, משלוחי פרחים ומים, ועזרת תיאום להזמנות, מסמכים ובקשות דחופות — מופעלים על ידי אנשים החיים באי שהם משרתים.</p>
@@ -322,15 +332,15 @@ main#content a:hover, article a:hover{color:#9a3412}
 </div>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/cleaning.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/cleaning.jpg?v=2" alt="שירות ניקיון בungalows עלเกาะ קוף פנגאן" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/cleaning.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/cleaning.jpg?v=2" alt="שירות ניקיון בungalows עלเกาะ קוף פנגאן" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">ניקיון — וילות, בתים ומעברות ל렌탈.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/ac-service.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/ac-service-o1.jpg" alt="שירות מזגן עלเกาะ פנגאן" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/ac-service.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/ac-service.jpg?v=2" alt="שירות מזגן עלเกาะ פנגאן" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">שירות מזגן — רישום לפני עונת החום; תקלות בהסברים ראשונים.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/services-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/services-03.webp?v=2" alt="שירות סקוטר עלเกาะ פנגאן" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/services-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/services-03.webp?v=2" alt="שירות סקוטר עלเกาะ פנגאן" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">שירות אופניים — גומי,煞車, חשמל בקצב חודשי.</figcaption>
 </figure>
 </div>
@@ -359,7 +369,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <p class="text-slate-700 leading-relaxed mb-4">שירותי בית מעגנים את ההיצע: ניקיון מתוזמן וחד־פעמי לווילות, בתים והשכרות; תיקוני איש תחזוקה מברזים דולפים ועד הרכבת רהיטים; שירות ותיקון מזגן באקלים שבו מזגן הוא תשתית, לא מותרות. צוותים מקומיים, נבדקים ומנוהלים — ההבדל בין מספר טלפון מלוח מודעות לשירות העונה ב-9 בערב.</p>
 <p class="text-slate-700 leading-relaxed mb-4">משלוחים מכסים קצבי היומיום של האי: מים בבקבוקים וגז עד נקודת השימוש, פרחים לווילות, אירועים והתנצלויות, ריצות מכולת ושוק להגעות. שירות אופניים שומר את קו החיים התחבורתי של האי מתגלגל — צמיגים, בלמים, שרשראות והרעשים החשמליים המסתוריים שקטנועים מפתחים באוויר מלח.</p>
 <p class="text-slate-700 leading-relaxed mb-4">תיאום הוא הליבה השקטה: הזמנות שהתפוצצו, בעלי דירות שנעלמו, תרגומים למשרדים, נהגים וסירות המסודרים בשעות מוזרות. כשמשימה חורגת מהצוות שלנו — מבנה משפטי, תיקי הגירה, בנייה גדולה — אנו אומרים זאת ומצביעים לאיש המקצוע הנכון.</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/services-04.webp" alt="עיירת השירותים Thong Sala בקו פננגן" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../../assets/images/topic-photos/webp/services-04.webp" alt="עיירת השירותים Thong Sala בקו פננגן" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Thong Sala — צוותים, סדנאות ומרכז תיאום.</figcaption>
 </figure>
 </section>
@@ -403,17 +413,17 @@ main#content a:hover, article a:hover{color:#9a3412}
 </ul>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">שירותי האי של BroService במבט חטוף</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)" class="bs-cards">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
 <thead><tr style="background:#e88800;color:#fff">
 <th style="padding:10px;text-align:left">שירות</th>
 <th style="padding:10px;text-align:left">מכסה</th>
 <th style="padding:10px;text-align:left">הטוב ביותר להזמנה</th>
 </tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שירות">ניקיון</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="מכסה">ווילות, בתים, תחלופות השכרה</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר להזמנה">שבועי חוזר; תחלופות יום מראש</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שירות">איש תחזוקה ותיקונים</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="מכסה">אינסטלציה, רהיטים, עבודות קטנות</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר להזמנה">תדריך תמונה בהודעה; מיון דחוף באותו יום</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שירות">שירות ותיקון מזגן</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="מכסה">מערכות מפוצלות, ניקויים עמוקים, תקלות</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר להזמנה">לפני עונה חמה; תקלות בסימנים ראשונים</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שירות">שירות אופניים</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="מכסה">קטנועים: צמיגים, בלמים, חשמל</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר להזמנה">קצב בדיקה חודשי לתושבים</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שירות">מים, גז ופרחים</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="מכסה">משלוחים בכל האי</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר להזמנה">הזמנות עומדות מנצחות תורי שבוע־סערה</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ניקיון</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ווילות, בתים, תחלופות השכרה</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">שבועי חוזר; תחלופות יום מראש</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">איש תחזוקה ותיקונים</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">אינסטלציה, רהיטים, עבודות קטנות</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">תדריך תמונה בהודעה; מיון דחוף באותו יום</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">שירות ותיקון מזגן</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">מערכות מפוצלות, ניקויים עמוקים, תקלות</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">לפני עונה חמה; תקלות בסימנים ראשונים</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">שירות אופניים</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">קטנועים: צמיגים, בלמים, חשמל</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">קצב בדיקה חודשי לתושבים</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">מים, גז ופרחים</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">משלוחים בכל האי</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">הזמנות עומדות מנצחות תורי שבוע־סערה</td></tr>
 </tbody></table></div>
 <section class="iv2-sources">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">מקורות</h2>

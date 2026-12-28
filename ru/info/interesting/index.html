@@ -147,12 +147,23 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="/assets/css/broservice-core-20261226f.css?v=20261226f">
-<link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
+<style>
+details.faq-accordion { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 12px; padding: 16px 20px; transition: all 0.3s ease; }
+details.faq-accordion[open] { background: rgba(255,255,255,0.06); border-color: rgba(0,180,255,0.3); }
+summary.faq-summary { font-weight: 600; cursor: pointer; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary.faq-summary::-webkit-details-marker { display: none; }
+summary.faq-summary::after { content: '+'; font-size: 1.4rem; font-weight: 300; color: #00b4ff; transition: transform 0.3s; }
+details.faq-accordion[open] summary.faq-summary::after { transform: rotate(45deg); }
+.faq-content { margin-top: 12px; color: rgba(255,255,255,0.85); line-height: 1.6; }
+.expandable-text { max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease; }
+.expandable-text.expanded { max-height: none; }
+.read-more-btn { background: none; border: none; color: #00b4ff; cursor: pointer; font-weight: 600; margin-top: 8px; padding: 0; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../../..//assets/css/broservice-core-20261226f.css?v=20261226f"><link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/ru/info/interesting/">
 <meta property="og:title" content="Интересное — заметки и курьёзы Ко Пангана — BroService">
 <meta property="og:description" content="Курьёзы Ко Пангана: история острова, кокосовая культура, места съёмок фильмов, странные факты и истории, которые местные рассказывают посетителям, — лёгкое чтение.">
-<meta property=" /><meta property="og:type" content="article">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://broservice.in.th/ru/info/interesting/">
 <meta property="og:image" content="https://broservice.in.th/assets/images/info-cards/interesting.webp?v=20261211hub">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,7 +245,6 @@ h1 { font-size: 170%; }
 </div>
 </div>
 <div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="../../../info/interesting/">EN</a> <a href="./">RU</a> <a href="../../../th/info/interesting/">TH</a> <a href="../../../he/info/interesting/">HE</a></div></header>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><a href="../../">Главная</a> › <a href="../">Инфо-хаб</a> › <span aria-current="page">Интересное — заметки и курьёзы Ко Пангана</span></div></nav>
 <main id="content">
 <div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
 <div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← Инфо-хаб</a></div>
@@ -314,7 +324,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 .bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
 @media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
 </style>
-<figure class="iv2-hero"><picture><source srcset="https://broservice.in.th/assets/images/info-cards/interesting.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="https://broservice.in.th/assets/images/info-cards/interesting.jpg?v=20261211hub" alt="Пристань для рыбалки Чалоклум на рассвете, КоФанган" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Рассвет в Чалоклуме — лодки для рыбалки доставляют улов дня.</figcaption></figure>
+<figure class="iv2-hero"><picture><source srcset="../../../assets/images/info-cards/interesting.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="../../../assets/images/info-cards/interesting.jpg?v=20261211hub" alt="Пристань для рыбалки Чалоклум на рассвете, КоФанган" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Рассвет в Чалоклуме — лодки для рыбалки доставляют улов дня.</figcaption></figure>
 <div class="direct-answer-box">
 <h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ Краткий ответ</h2>
 <p style="margin:0 0 8px">Ко Панган вознаграждает любопытство. Аванпост бэкпекеров 1980-х, выросший в остров вечеринок и оздоровления без заасфальтированного очарования; кокосовая экономика под пологом джунглей; гранитный горный хребет с водопадами, спрятанными между бухтами. Эта страница собирает истории острова, странные факты и маленькие чудеса для путешественников с медленным днём.</p>
@@ -322,15 +332,15 @@ main#content a:hover, article a:hover{color:#9a3412}
 </div>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/interesting-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/interesting-01.webp?v=2" alt="Внутренняя дорога в джунглях, КоФанган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/interesting-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/interesting-01.webp?v=2" alt="Внутренняя дорога в джунглях, КоФанган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Внутренние дороги — экономика кокосовых орехов и резины под кроной деревьев.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/interesting-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/interesting-02.webp?v=2" alt="Бухта Тонг Садет, восточное побережье, остров Ко Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/interesting-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/interesting-02.webp?v=2" alt="Бухта Тонг Садет, восточное побережье, остров Ко Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Тонг Садет — страна водопадов восточного побережья.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/interesting-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/interesting-03.webp?v=2" alt="Дорога на холмах Бан Тай, остров Ко Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/interesting-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/interesting-03.webp?v=2" alt="Дорога на холмах Бан Тай, остров Ко Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Дороги, соединяющие бухты, по хребту острова.</figcaption>
 </figure>
 </div>
@@ -358,7 +368,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <section id="s1"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">Краткая история настроения острова</h2>
 <p class="text-slate-700 leading-relaxed mb-4">Большую часть своей записанной жизни Ко Панган был рыболовно-кокосовым островом: китайские торговые джонки заходили в Тхонгсалу, семьи давили копру под пальмами, а интерьер оставался джунглями и садами. Король Рама V посетил остров в 1888 году, и истории о королевской связи до сих пор циркулируют; первая дорога вдоль побережья появилась в пределах живой памяти дедушек и бабушек, помнящих путешествия только лодкой.</p>
 <p class="text-slate-700 leading-relaxed mb-4">Эра бэкпекеров началась в конце 1980-х с горстки путешественников, спящих на пляже Хаадрина. Full Moon Party выросла от маленького благодарственного собрания по случаю дня рождения до одной из знаменитых ночей Азии — превращение острова из копрового порта в глобальное пляжное имя произошло в пределах одного поколения, и старшие резиденты помнят оба острова.</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/interesting-04.webp" alt="Рыбацкая деревня Чалоклум Ко Панган" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../../assets/images/topic-photos/webp/interesting-04.webp" alt="Рыбацкая деревня Чалоклум Ко Панган" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Чалоклум — рыбацкая деревня, до сих пор живущая по рассветным лодкам.</figcaption>
 </figure>
 </section>
@@ -400,17 +410,17 @@ main#content a:hover, article a:hover{color:#9a3412}
 </ul>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Краткий список курьёзов Ко Пангана</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)" class="bs-cards">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
 <thead><tr style="background:#e88800;color:#fff">
 <th style="padding:10px;text-align:left">Курьёз</th>
 <th style="padding:10px;text-align:left">Где</th>
 <th style="padding:10px;text-align:left">Как получить удовольствие</th>
 </tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Курьёз">Водопад из фильма «Пляж»</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Где">Район Тхан Садет, восточное побережье</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Как получить удовольствие">Визит по дороге к входу; бассейны тропы выше (сезонно)</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Курьёз">Высшая точка Кхао Ра</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Где">Хребет острова, центр</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Как получить удовольствие">Ранний подъём или с гидом; рассветные виды</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Курьёз">Рассвет рыбацкой деревни</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Где">Пирс Чалоклума</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Как получить удовольствие">Восход на пирсах; улов дня на обед</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Курьёз">Кокосово-каучуковая экономика</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Где">Дороги интерьера острова</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Как получить удовольствие">Визиты в сады с местными гидами</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Курьёз">Остров без светофоров</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Где">Везде</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Как получить удовольствие">Скутерный этикет — это и есть дорожная система</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Водопад из фильма «Пляж»</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Район Тхан Садет, восточное побережье</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Визит по дороге к входу; бассейны тропы выше (сезонно)</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Высшая точка Кхао Ра</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Хребет острова, центр</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Ранний подъём или с гидом; рассветные виды</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Рассвет рыбацкой деревни</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Пирс Чалоклума</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Восход на пирсах; улов дня на обед</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Кокосово-каучуковая экономика</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Дороги интерьера острова</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Визиты в сады с местными гидами</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Остров без светофоров</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Везде</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Скутерный этикет — это и есть дорожная система</td></tr>
 </tbody></table></div>
 <section class="iv2-sources">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">Источники</h2>

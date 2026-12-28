@@ -147,12 +147,23 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="/assets/css/broservice-core-20261226f.css?v=20261226f">
-<link rel="stylesheet" href="../../bs-advanced.css?v=20261213brand3">
+<style>
+details.faq-accordion { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 12px; padding: 16px 20px; transition: all 0.3s ease; }
+details.faq-accordion[open] { background: rgba(255,255,255,0.06); border-color: rgba(0,180,255,0.3); }
+summary.faq-summary { font-weight: 600; cursor: pointer; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary.faq-summary::-webkit-details-marker { display: none; }
+summary.faq-summary::after { content: '+'; font-size: 1.4rem; font-weight: 300; color: #00b4ff; transition: transform 0.3s; }
+details.faq-accordion[open] summary.faq-summary::after { transform: rotate(45deg); }
+.faq-content { margin-top: 12px; color: rgba(255,255,255,0.85); line-height: 1.6; }
+.expandable-text { max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease; }
+.expandable-text.expanded { max-height: none; }
+.read-more-btn { background: none; border: none; color: #00b4ff; cursor: pointer; font-weight: 600; margin-top: 8px; padding: 0; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../..//assets/css/broservice-core-20261226f.css?v=20261226f"><link rel="stylesheet" href="../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/info/cafes/">
 <meta property="og:title" content="Best Cafes &amp; Restaurants on Koh Phangan — BroService Koh Phangan">
 <meta property="og:description" content="Cafes and restaurants on Koh Phangan in 2027 by area: laptop-friendly spots in Srithanu, beach dining in Haad Rin and Chaloklum, and island food worth seeking out.">
-<meta property=" /><meta property="og:type" content="article">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://broservice.in.th/info/cafes/">
 <meta property="og:image" content="https://broservice.in.th/assets/images/info-cards/cafes.webp?v=20261211hub">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,7 +245,6 @@ h1 { font-size: 170%; }
 </div>
 </div>
 <div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="./">EN</a> <a href="../../ru/info/cafes/">RU</a> <a href="../../th/info/cafes/">TH</a> <a href="../../he/info/cafes/">HE</a></div></header>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><a href="../../">Home</a> › <a href="../">Info Hub</a> › <span aria-current="page">Best Cafes &amp; Restaurants on Koh Phangan</span></div></nav>
 <main id="content">
 <div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
 <div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← Info Hub</a></div>
@@ -314,7 +324,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 .bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
 @media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
 </style>
-<figure class="iv2-hero"><picture><source srcset="https://broservice.in.th/assets/images/info-cards/cafes.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="https://broservice.in.th/assets/images/info-cards/cafes.jpg?v=20261211hub" alt="Café terrace on the Srithanu coast, Koh Phangan" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Srithanu café coast — laptop workdays and sunset dinners.</figcaption></figure>
+<figure class="iv2-hero"><picture><source srcset="../../assets/images/info-cards/cafes.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="../../assets/images/info-cards/cafes.jpg?v=20261211hub" alt="Café terrace on the Srithanu coast, Koh Phangan" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Srithanu café coast — laptop workdays and sunset dinners.</figcaption></figure>
 <div class="direct-answer-box">
 <h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ Quick Answer</h2>
 <p style="margin:0 0 8px">Koh Phangan eats well at every budget, but the right place depends on the job: a quiet table with power sockets in Srithanu, a seafood lunch in Chaloklum fishing village, a sunset table on Haad Yuan, or a cheap and excellent Thai curry shop near Thong Sala pier that no visitor guide mentions. Location and season decide the shortlist more than any ranking.</p>
@@ -322,15 +332,15 @@ main#content a:hover, article a:hover{color:#9a3412}
 </div>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/cafes-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/cafes-01.webp?v=2" alt="Chaloklum fishing village restaurants, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/topic-photos/webp/cafes-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/topic-photos/webp/cafes-01.webp?v=2" alt="Chaloklum fishing village restaurants, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Chaloklum — seafood lunch by the boats.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/cafes-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/cafes-02.webp?v=2" alt="Thong Sala bakery and market street, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/topic-photos/webp/cafes-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/topic-photos/webp/cafes-02.webp?v=2" alt="Thong Sala bakery and market street, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Thong Sala — everyday Thai food and bakeries.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/cafes-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/cafes-03.webp?v=2" alt="Haad Rin beachfront restaurants, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/topic-photos/webp/cafes-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/topic-photos/webp/cafes-03.webp?v=2" alt="Haad Rin beachfront restaurants, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Haad Rin — grills and late breakfasts in party week.</figcaption>
 </figure>
 </div>
@@ -360,7 +370,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <p class="text-slate-700 leading-relaxed mb-4">The Saturday walking street through the centre is the town&#x27;s weekly dining event. Stalls grill skewers, press sugarcane juice, fry banana pancakes and sell regional Thai dishes that rarely appear on restaurant menus. Go hungry and early, bring small notes, and accept that seating is improvised; the point is grazing in a crowd of neighbours rather than a table with a reservation.</p>
 <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">Practical basics in town</h3>
 <p class="text-slate-700 leading-relaxed mb-4">Most Thong Sala kitchens accept cards, but market stalls and the smallest curry shops run on cash. Parking near the pier fills around ferry arrivals, so a scooter or a short walk from the junction beats circling the waterfront with luggage. Kitchens generally close between lunch and dinner services later than mainland towns expect — a 15:00 arrival can mean a bakery counter rather than a hot menu.</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/cafes-04.webp" alt="Calm west-coast cafe area near Srithanu, Koh Phangan" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../assets/images/topic-photos/webp/cafes-04.webp" alt="Calm west-coast cafe area near Srithanu, Koh Phangan" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Srithanu — quiet cafes, power sockets and a sunset that ends the working day.</figcaption>
 </figure>
 </section>
@@ -374,7 +384,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <li>Ask before using wall sockets for a full workstation setup all day.</li>
 <li>Close the laptop at sunset; the beach is why you chose the west coast.</li>
 </ul>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/cafes-05.webp" alt="Fishing boats at Chaloklum on Koh Phangan&#x27;s north coast" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../assets/images/topic-photos/webp/cafes-05.webp" alt="Fishing boats at Chaloklum on Koh Phangan&#x27;s north coast" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Chaloklum&#x27;s boats land the catch that its seafood restaurants grill the same day.</figcaption>
 </figure>
 </section>
@@ -406,19 +416,19 @@ main#content a:hover, article a:hover{color:#9a3412}
 </ul>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Where to eat on Koh Phangan — matching the place to the occasion</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)" class="bs-cards">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
 <thead><tr style="background:#e88800;color:#fff">
 <th style="padding:10px;text-align:left">Area</th>
 <th style="padding:10px;text-align:left">Best for</th>
 <th style="padding:10px;text-align:left">Watch out for</th>
 </tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Area">Thong Sala</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Best for">Everyday Thai food, bakery, market day</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Watch out for">Kitchen gaps mid-afternoon; pier parking</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Area">Srithanu and Haad Chao Phao</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Best for">Laptop workdays and sunset dinners</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Watch out for">Sunset tables fill an hour early in dry season</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Area">Haad Rin</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Best for">Late breakfasts, grills, party-week energy</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Watch out for">Highest prices; slow service right after Full Moon</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Area">Chaloklum</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Best for">Seafood lunch where the boats land</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Watch out for">Confirm fish price by weight before grilling</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Area">Bottle Beach by boat</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Best for">Beach-day seafood and shakes</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Watch out for">Return-boat time ends your lunch</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Area">Ban Tai (south coast)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Best for">Fisherman’s seafood; Bubba’s and Hundred Islands coffee</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Watch out for">Sage name-collision with Srithanu ‘Seasalt and Sage’; Hundred Islands closed Mondays</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Area">Srithanu vegan/cafe set</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Best for">Kia Ora, Eat.co, Orion Cafe, Deli Devi, Indigo (Hin Kong)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Watch out for">Kia Ora closed Wednesdays; daytime hours vary</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Thong Sala</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Everyday Thai food, bakery, market day</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Kitchen gaps mid-afternoon; pier parking</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Srithanu and Haad Chao Phao</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Laptop workdays and sunset dinners</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Sunset tables fill an hour early in dry season</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Haad Rin</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Late breakfasts, grills, party-week energy</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Highest prices; slow service right after Full Moon</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Chaloklum</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Seafood lunch where the boats land</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Confirm fish price by weight before grilling</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Bottle Beach by boat</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Beach-day seafood and shakes</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Return-boat time ends your lunch</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Ban Tai (south coast)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Fisherman’s seafood; Bubba’s and Hundred Islands coffee</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Sage name-collision with Srithanu ‘Seasalt and Sage’; Hundred Islands closed Mondays</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Srithanu vegan/cafe set</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Kia Ora, Eat.co, Orion Cafe, Deli Devi, Indigo (Hin Kong)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Kia Ora closed Wednesdays; daytime hours vary</td></tr>
 </tbody></table></div>
 <section class="iv2-sources">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">Sources</h2>

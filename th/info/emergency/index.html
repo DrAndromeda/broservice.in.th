@@ -147,12 +147,23 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="/assets/css/broservice-core-20261226f.css?v=20261226f">
-<link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
+<style>
+details.faq-accordion { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 12px; padding: 16px 20px; transition: all 0.3s ease; }
+details.faq-accordion[open] { background: rgba(255,255,255,0.06); border-color: rgba(0,180,255,0.3); }
+summary.faq-summary { font-weight: 600; cursor: pointer; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary.faq-summary::-webkit-details-marker { display: none; }
+summary.faq-summary::after { content: '+'; font-size: 1.4rem; font-weight: 300; color: #00b4ff; transition: transform 0.3s; }
+details.faq-accordion[open] summary.faq-summary::after { transform: rotate(45deg); }
+.faq-content { margin-top: 12px; color: rgba(255,255,255,0.85); line-height: 1.6; }
+.expandable-text { max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease; }
+.expandable-text.expanded { max-height: none; }
+.read-more-btn { background: none; border: none; color: #00b4ff; cursor: pointer; font-weight: 600; margin-top: 8px; padding: 0; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../../..//assets/css/broservice-core-20261226f.css?v=20261226f"><link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/th/info/emergency/">
 <meta property="og:title" content="ช่วยเหลือฉุกเฉินและติดต่อบนเกาะพะงัน (Koh Phangan) — BroService">
 <meta property="og:description" content="หมายเลขฉุกเฉินและขั้นตอนบนเกาะพะงัน: โรงพยาบาล, ตำรวจ, กู้ภัยทางทะเล, สถานทูต และความช่วยเหลือเร่งด่วนจาก BroService — บันทึกไว้ก่อนที่คุณจะต้องการ">
-<meta property=" /><meta property="og:type" content="article">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://broservice.in.th/th/info/emergency/">
 <meta property="og:image" content="https://broservice.in.th/assets/images/info-cards/emergency.webp?v=20261211hub">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,7 +245,6 @@ h1 { font-size: 170%; }
 </div>
 </div>
 <div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="../../../info/emergency/">EN</a> <a href="../../../ru/info/emergency/">RU</a> <a href="./">TH</a> <a href="../../../he/info/emergency/">HE</a></div></header>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><a href="../../">หน้าหลัก</a> › <a href="../">ศูนย์ข้อมูล</a> › <span aria-current="page">ความช่วยเหลือฉุกเฉินและติดต่อที่เป็นประโยชน์บนเกาะพะงัน</span></div></nav>
 <main id="content">
 <div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
 <div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← ศูนย์ข้อมูล</a></div>
@@ -314,7 +324,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 .bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
 @media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
 </style>
-<figure class="iv2-hero"><picture><source srcset="https://broservice.in.th/assets/images/info-cards/emergency.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="https://broservice.in.th/assets/images/info-cards/emergency.jpg?v=20261211hub" alt="พื้นที่เมืองท้องศาลาและโรงพยาบาล จังหวัดเกาะพงัน" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">ท้องศาลา — กลุ่มโรงพยาบาลและคลินิกอยู่ที่นี่</figcaption></figure>
+<figure class="iv2-hero"><picture><source srcset="../../../assets/images/info-cards/emergency.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="../../../assets/images/info-cards/emergency.jpg?v=20261211hub" alt="พื้นที่เมืองท้องศาลาและโรงพยาบาล จังหวัดเกาะพงัน" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">ท้องศาลา — กลุ่มโรงพยาบาลและคลินิกอยู่ที่นี่</figcaption></figure>
 <div class="direct-answer-box">
 <h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ คำตอบโดยย่อ</h2>
 <p style="margin:0 0 8px">ในกรณีฉุกเฉินที่อันตรายถึงชีวิตบนเกาะพะงัน ให้โทร 1669 (รถพยาบาลฉุกเฉิน) หรือ 191 (ตำรวจ) ก่อน โรงพยาบาลของเกาะอยู่ที่ท้องศาลา (Thong Sala); ฉุกเฉินทางทะเลจะผ่านตำรวจท่องเที่ยวและเครือข่ายท่าเรือ บันทึก BroService บน Telegram (@BroService_kpg_bot) ไว้สำหรับปัญหาด่วนแต่ไม่ถึงขั้นต้องใช้รถพยาบาล: การจองหาย, ยานพาหนะเสีย, ปัญหาเอกสารตอนเที่ยงคืน</p>
@@ -322,15 +332,15 @@ main#content a:hover, article a:hover{color:#9a3412}
 </div>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/emergency-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/emergency-01.webp?v=2" alt="ถนนชายฝั่งบ้านไทย เกาะพะงัน" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/emergency-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/emergency-01.webp?v=2" alt="ถนนชายฝั่งบ้านไทย เกาะพะงัน" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">บ้านท้าย — โรงพยาบาลนานาชาติพงัน (เอกชน 24 ชม. BDMS)</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/emergency-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/emergency-02.webp?v=2" alt="หาดรินตอนกลางคืน เกาะพงัน" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/emergency-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/emergency-02.webp?v=2" alt="หาดรินตอนกลางคืน เกาะพงัน" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">หาดริน — คลินิก Takecare 24 ชั่วโมงครอบคลุมคืนเต็มดวง</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/emergency-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/emergency-03.webp?v=2" alt="หมู่บ้านฝั่งตะวันตก Srithanu เกาะพงัน" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/emergency-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/emergency-03.webp?v=2" alt="หมู่บ้านฝั่งตะวันตก Srithanu เกาะพงัน" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Srithanu — คลินิกหมู่บ้าน; กรณีร้ายแรงให้ไปที่ท้องศาลา/สุมาई</figcaption>
 </figure>
 </div>
@@ -360,7 +370,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <p class="text-slate-700 leading-relaxed mb-4">เมื่อคุณโทร ให้บอกสามอย่างก่อน: คุณอยู่ที่ไหน (ท่าเรือ, ชายหาดที่มีชื่อ, แยกถนน — ที่อยู่บนเกาะใช้ไม่ได้ผล), เกิดอะไรขึ้น และหมายเลขโทรกลับ การปักหมุดใน Google Maps หรือ LINE ช่วยแก้ปัญหา &#x27;อยู่ที่ไหน&#x27; ได้ทันที; ฝึกแชร์ตำแหน่งสดของคุณไว้ก่อนที่คุณจะต้องการใช้จริง</p>
 <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">ความช่วยเหลือเร่งด่วนจาก BroService</h3>
 <p class="text-slate-700 leading-relaxed mb-4">สำหรับปัญหาที่ด่วนแต่ไม่ถึงขั้นรถพยาบาล — เรือเฟอร์รี่ถูกยกเลิกตอนเที่ยงคืน, วิลล่าถูกล็อกข้างนอก, สกู๊ตเตอร์เสียบนฝั่งตะวันออก, เอกสารที่แปลให้โต๊ะโรงพยาบาลไม่ได้ — ส่งข้อความหา @BroService_kpg_bot บน Telegram เราประสานงานคนขับรถบนเกาะ, กัปตันเรือ, ร้านซ่อม และนักแปล และเราจะเปลี่ยนเส้นทางคุณไปยังบริการฉุกเฉินทันทีเมื่อใดก็ตามที่สถานการณ์ต้องการ</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/emergency-04.webp" alt="พื้นที่โรงพยาบาลท้องศาลา เกาะพะงัน" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../../assets/images/topic-photos/webp/emergency-04.webp" alt="พื้นที่โรงพยาบาลท้องศาลา เกาะพะงัน" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">ท้องศาลา — โรงพยาบาล, สถานีตำรวจ และเมืองบริการหลัก</figcaption>
 </figure>
 </section>
@@ -405,20 +415,20 @@ main#content a:hover, article a:hover{color:#9a3412}
 </ul>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">ช่องทางติดต่อฉุกเฉินสำหรับเกาะพะงัน</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)" class="bs-cards">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
 <thead><tr style="background:#e88800;color:#fff">
 <th style="padding:10px;text-align:left">บริการ</th>
 <th style="padding:10px;text-align:left">หมายเลข / ที่ไหน</th>
 <th style="padding:10px;text-align:left">เมื่อใด</th>
 </tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="บริการ">รถพยาบาลฉุกเฉิน</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="หมายเลข / ที่ไหน">1669</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เมื่อใด">บาดเจ็บหรือป่วยที่อันตรายถึงชีวิต</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="บริการ">ตำรวจเหตุด่วนเหตุร้าย</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="หมายเลข / ที่ไหน">191</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เมื่อใด">อาชญากรรม, อุบัติเหตุ, อันตราย</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="บริการ">ตำรวจท่องเที่ยว</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="หมายเลข / ที่ไหน">1155</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เมื่อใด">ช่วยเหลือผู้มาเยือน, แจ้งความ, ทรัพย์สินสูญหาย</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="บริการ">โรงพยาบาลเกาะพะงัน</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="หมายเลข / ที่ไหน">ตัวเมืองท้องศาลา</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เมื่อใด">ฉุกเฉิน, ผู้ป่วยนอก, ส่งตัวผู้ป่วย</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="บริการ">Phangan International Hospital</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="หมายเลข / ที่ไหน">บ้านใต้ — เอกชน 24 ชม. (กลุ่ม BDMS)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เมื่อใด">ประกันภัยและการส่งต่อสมุย; ยืนยันความคุ้มครองก่อน</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="บริการ">Thai International Hospital</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="หมายเลข / ที่ไหน">ท้องศาลา — เอกชน 24 ชม. โทร. 077 377 474</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เมื่อใด">แบรนด์ต่างกันตามไกด์ — ตรวจสอบป้ายหน้างาน</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="บริการ">Takecare Clinic (หาดริน)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="หมายเลข / ที่ไหน">24 ชม. — โทร. 080 575 7779</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เมื่อใด">การดูแล 24 ชม. เพียงแห่งเดียวในหาดริน / คืนฟูลมูน</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="บริการ">ความช่วยเหลือเร่งด่วน BroService</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="หมายเลข / ที่ไหน">@BroService_kpg_bot (Telegram)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="เมื่อใด">โลจิสติกส์บนเกาะ, การจอง, การแปล, การประสานงาน</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">รถพยาบาลฉุกเฉิน</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">1669</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">บาดเจ็บหรือป่วยที่อันตรายถึงชีวิต</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ตำรวจเหตุด่วนเหตุร้าย</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">191</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">อาชญากรรม, อุบัติเหตุ, อันตราย</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ตำรวจท่องเที่ยว</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">1155</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ช่วยเหลือผู้มาเยือน, แจ้งความ, ทรัพย์สินสูญหาย</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">โรงพยาบาลเกาะพะงัน</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ตัวเมืองท้องศาลา</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ฉุกเฉิน, ผู้ป่วยนอก, ส่งตัวผู้ป่วย</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Phangan International Hospital</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">บ้านใต้ — เอกชน 24 ชม. (กลุ่ม BDMS)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ประกันภัยและการส่งต่อสมุย; ยืนยันความคุ้มครองก่อน</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Thai International Hospital</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ท้องศาลา — เอกชน 24 ชม. โทร. 077 377 474</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">แบรนด์ต่างกันตามไกด์ — ตรวจสอบป้ายหน้างาน</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Takecare Clinic (หาดริน)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">24 ชม. — โทร. 080 575 7779</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">การดูแล 24 ชม. เพียงแห่งเดียวในหาดริน / คืนฟูลมูน</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ความช่วยเหลือเร่งด่วน BroService</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">@BroService_kpg_bot (Telegram)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">โลจิสติกส์บนเกาะ, การจอง, การแปล, การประสานงาน</td></tr>
 </tbody></table></div>
 <section class="iv2-sources">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">แหล่งที่มา</h2>

@@ -840,7 +840,18 @@ def render_article(data, lang, rel):
                 _toc_out.append(f'<li><a href="#iv2-prices">{esc(ui.get("price_t", "Prices & fees"))}</a></li>')
             if data.get("steps"):
                 _toc_out.append(f'<li><a href="#iv2-steps">{esc(ui.get("steps_t", "How it works"))}</a></li>')
-        for i, s in enumerate(data.get("sections", []), 1):
+        
+    # Inject live rain radar for weather page
+    if slug_of(rel) == "weather":
+        out.append("""<div class="weather-radar-container my-6" style="border-radius: 16px; overflow: hidden; border: 1px solid #e2e8f0; background: #f8fafc; padding: 16px;">
+  <h3 style="margin-top: 0; margin-bottom: 12px; font-size: 18px; font-weight: 700; color: #1e293b;">🛰️ Live Rain Radar & Precipitation Map</h3>
+  <p style="font-size: 14px; color: #64748b; margin-bottom: 12px;">Real-time rain radar for Koh Phangan and the Gulf of Thailand powered by RainViewer.</p>
+  <div style="position: relative; width: 100%; min-height: 22rem;">
+    <iframe src="https://www.rainviewer.com/map.html?loc=9.74,100.03,8&oCS=1&oAP=0&c=3&o=83&lm=1&layer=radar&sm=1&sn=1" title="Live rain radar map of Koh Phangan" loading="eager" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen" class="block w-full border-0 rounded-xl" style="height:min(34rem, 56svh); min-height:22rem;"></iframe>
+  </div>
+</div>""")
+
+    for i, s in enumerate(data.get("sections", []), 1):
             _toc_out.append(f'<li><a href="#s{i}">{esc(s["h2"])}</a></li>')
         if _iv2_on and data.get("checklist"):
             _toc_out.append(f'<li><a href="#iv2-checklist">{esc(ui.get("check_t", "Checklist"))}</a></li>')
@@ -891,6 +902,17 @@ def render_article(data, lang, rel):
         out.append(f'<p class="ps-note ps-cal-note">{esc(data["calendar_note"])}</p>')
     img_i = 0
     images = data.get("images", [])
+    
+    # Inject live rain radar for weather page
+    if slug_of(rel) == "weather":
+        out.append("""<div class="weather-radar-container my-6" style="border-radius: 16px; overflow: hidden; border: 1px solid #e2e8f0; background: #f8fafc; padding: 16px;">
+  <h3 style="margin-top: 0; margin-bottom: 12px; font-size: 18px; font-weight: 700; color: #1e293b;">🛰️ Live Rain Radar & Precipitation Map</h3>
+  <p style="font-size: 14px; color: #64748b; margin-bottom: 12px;">Real-time rain radar for Koh Phangan and the Gulf of Thailand powered by RainViewer.</p>
+  <div style="position: relative; width: 100%; min-height: 22rem;">
+    <iframe src="https://www.rainviewer.com/map.html?loc=9.74,100.03,8&oCS=1&oAP=0&c=3&o=83&lm=1&layer=radar&sm=1&sn=1" title="Live rain radar map of Koh Phangan" loading="eager" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen" class="block w-full border-0 rounded-xl" style="height:min(34rem, 56svh); min-height:22rem;"></iframe>
+  </div>
+</div>""")
+
     for i, s in enumerate(data.get("sections", []), 1):
         out.append(f'<section id="s{i}"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">{esc(s["h2"])}</h2>')
         _html_blocks = s.get("html_blocks") or []

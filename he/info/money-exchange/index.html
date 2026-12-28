@@ -147,12 +147,23 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="/assets/css/broservice-core-20261226f.css?v=20261226f">
-<link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
+<style>
+details.faq-accordion { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 12px; padding: 16px 20px; transition: all 0.3s ease; }
+details.faq-accordion[open] { background: rgba(255,255,255,0.06); border-color: rgba(0,180,255,0.3); }
+summary.faq-summary { font-weight: 600; cursor: pointer; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary.faq-summary::-webkit-details-marker { display: none; }
+summary.faq-summary::after { content: '+'; font-size: 1.4rem; font-weight: 300; color: #00b4ff; transition: transform 0.3s; }
+details.faq-accordion[open] summary.faq-summary::after { transform: rotate(45deg); }
+.faq-content { margin-top: 12px; color: rgba(255,255,255,0.85); line-height: 1.6; }
+.expandable-text { max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease; }
+.expandable-text.expanded { max-height: none; }
+.read-more-btn { background: none; border: none; color: #00b4ff; cursor: pointer; font-weight: 600; margin-top: 8px; padding: 0; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../../..//assets/css/broservice-core-20261226f.css?v=20261226f"><link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/he/info/money-exchange/">
 <meta property="og:title" content="מדריך כסף, כספומטים והמרת מטבע — BroService">
 <meta property="og:description" content="מדריך כסף מעשי לקו פננגן: מזומן מול כרטיסים, כספומטים ועמלות, דוכני החלפה, בנקאות, העברות ותשלום שכירות — מה עובד באי ב-2027.">
-<meta property=" /><meta property="og:type" content="article">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://broservice.in.th/he/info/money-exchange/">
 <meta property="og:image" content="https://broservice.in.th/assets/images/info-cards/money-exchange.webp?v=20261211uniq1">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,7 +245,6 @@ h1 { font-size: 170%; }
 </div>
 </div>
 <div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="../../../info/money-exchange/">EN</a> <a href="../../../ru/info/money-exchange/">RU</a> <a href="../../../th/info/money-exchange/">TH</a> <a href="./">HE</a></div></header>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><a href="../../">דף הבית</a> › <a href="../">מרכז מידע</a> › <span aria-current="page">מדריך כסף, כספומטים והמרת מטבע</span></div></nav>
 <main id="content">
 <div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
 <div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← מרכז מידע</a></div>
@@ -314,7 +324,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 .bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
 @media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
 </style>
-<figure class="iv2-hero"><picture><source srcset="https://broservice.in.th/assets/images/info-cards/money-exchange.webp?v=20261211uniq1" type="image/webp"><img class="iv2-hero-img" src="https://broservice.in.th/assets/images/info-cards/money-exchange.jpg?v=20261211uniq1" alt="אזור נמל טונג סאלה עם ענפים של בנקים, קהה פנגאן" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">טונג סאלה — ענפים וקונטרות של בנקים סביב הנמל</figcaption></figure>
+<figure class="iv2-hero"><picture><source srcset="../../../assets/images/info-cards/money-exchange.webp?v=20261211uniq1" type="image/webp"><img class="iv2-hero-img" src="../../../assets/images/info-cards/money-exchange.jpg?v=20261211uniq1" alt="אזור נמל טונג סאלה עם ענפים של בנקים, קהה פנגאן" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">טונג סאלה — ענפים וקונטרות של בנקים סביב הנמל</figcaption></figure>
 <div class="direct-answer-box">
 <h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ תשובה קצרה</h2>
 <p style="margin:0 0 8px">מזומן בהאט עדיין מנהל את חיי האי: שווקים, סונגטהו, ברי חוף ובעלי דירות־רבים מצפים לו. כרטיסים עובדים בסופרמרקטים, בתי מלון ומסעדות גדולות יותר; כספומטים גובים כ-220 THB למשיכה בכרטיס זר; ודוכני ההחלפה הראשיים יושבים ב-Thong Sala וב-Haad Rin.</p>
@@ -322,15 +332,15 @@ main#content a:hover, article a:hover{color:#9a3412}
 </div>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/money-exchange-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/money-exchange-01.webp?v=2" alt="סניפים בشارט האד רין, קהה פנגאן" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/money-exchange-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/money-exchange-01.webp?v=2" alt="סניפים בشارט האד רין, קהה פנגאן" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">האד רין — מזומן משלט בלילה ל满月.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/money-exchange-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/money-exchange-02.webp?v=2" alt="סריטנוא — חנויות על החוף המערבי, קה פנגאן" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/money-exchange-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/money-exchange-02.webp?v=2" alt="סריטנוא — חנויות על החוף המערבי, קה פנגאן" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">סריטנוא — חנויות ביבוא מזומן וקוד תצוגה.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/money-exchange-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/money-exchange-03.webp?v=2" alt="בנטאי חנויות החוף, קה פנגאן" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/money-exchange-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/money-exchange-03.webp?v=2" alt="בנטאי חנויות החוף, קה פנגאן" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">בנטאי — מחלקות רפואיות וחנויות לאורך הדרך לשקיעה.</figcaption>
 </figure>
 </div>
@@ -358,7 +368,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <section id="s1"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">מזומן תחילה: כיצד תשלומי אי באמת עובדים</h2>
 <p class="text-slate-700 leading-relaxed mb-4">קו פננגן רץ על שלוש מהירויות תשלום. מזומן (בהאט) מסדר הכל, בכל מקום, מיד — דוכן השוק, קפטן הסירה, המטפל בעיסוי. כרטיסים עובדים בשכבה הפורמלית: Big C, Makro, בתי מלון, חנויות צלילה, השכרות רכב. קודי QR של PromptPay מגשרים יותר ויותר בין השניים לתושבים עם חשבונות תאילנדיים.</p>
 <p class="text-slate-700 leading-relaxed mb-4">מבקרים המתכננים סביב מזומן חווים שהיות חלקות ביותר: משכו מספיק לכמה ימים, שמרו שטרות קטנים להוצאה יומיומית, והתייחסו לקבלת כרטיס כבונוס ולא למערכת. הפסקות החשמל של האי ותורי סוף־שבוע ברציף מענישים שניהם מטיילים תלויי־כרטיס בלבד.</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/money-exchange-04.webp" alt="בנקים ודוכני החלפה ב-Thong Sala" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../../assets/images/topic-photos/webp/money-exchange-04.webp" alt="בנקים ודוכני החלפה ב-Thong Sala" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Thong Sala — מרכז הבנקאות וההחלפה של האי.</figcaption>
 </figure>
 </section>
@@ -404,17 +414,17 @@ main#content a:hover, article a:hover{color:#9a3412}
 </ul>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">קבלת כסף ושימוש בו בקו פננגן</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)" class="bs-cards">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
 <thead><tr style="background:#e88800;color:#fff">
 <th style="padding:10px;text-align:left">שיטה</th>
 <th style="padding:10px;text-align:left">הטוב ביותר ל-</th>
 <th style="padding:10px;text-align:left">הערות עלות</th>
 </tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שיטה">משיכת כספומט</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר ל-">מזומן בהאט יומיומי</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הערות עלות">עמלה ~220 THB (עמלת כספומט תאילנדית סטנדרטית לכרטיס זר, נבדקה בדצ׳ 2026 — אשרו במכונה) + עמלת בנק ביתי; סרבו המרה</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שיטה">דוכן החלפה</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר ל-">המרת מזומן USD/EUR/GBP</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הערות עלות">שערי כניסה־חופשית טובים ביותר; שמרו קבלה</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שיטה">כרטיסים</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר ל-">סופרמרקטים, בתי מלון, השכרות</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הערות עלות">ללא מגע נפוץ; שאו מזומן גיבוי</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שיטה">Wise ← בנק תאילנדי</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר ל-">משכורת, שכירות, העברות</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הערות עלות">עמלת % נמוכה; אותו/יום עסקים הבא</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שיטה">QR של PromptPay</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר ל-">תושבים עם חשבונות תאילנדיים</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הערות עלות">שווקים וחנויות נעשים ידידותיים־QR יותר ויותר</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">משיכת כספומט</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">מזומן בהאט יומיומי</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">עמלה ~220 THB (עמלת כספומט תאילנדית סטנדרטית לכרטיס זר, נבדקה בדצ׳ 2026 — אשרו במכונה) + עמלת בנק ביתי; סרבו המרה</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">דוכן החלפה</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">המרת מזומן USD/EUR/GBP</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">שערי כניסה־חופשית טובים ביותר; שמרו קבלה</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">כרטיסים</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">סופרמרקטים, בתי מלון, השכרות</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ללא מגע נפוץ; שאו מזומן גיבוי</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Wise ← בנק תאילנדי</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">משכורת, שכירות, העברות</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">עמלת % נמוכה; אותו/יום עסקים הבא</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">QR של PromptPay</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">תושבים עם חשבונות תאילנדיים</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">שווקים וחנויות נעשים ידידותיים־QR יותר ויותר</td></tr>
 </tbody></table></div>
 <section class="iv2-sources">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">מקורות</h2>

@@ -147,12 +147,23 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="/assets/css/broservice-core-20261226f.css?v=20261226f">
-<link rel="stylesheet" href="../../bs-advanced.css?v=20261213brand3">
+<style>
+details.faq-accordion { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 12px; padding: 16px 20px; transition: all 0.3s ease; }
+details.faq-accordion[open] { background: rgba(255,255,255,0.06); border-color: rgba(0,180,255,0.3); }
+summary.faq-summary { font-weight: 600; cursor: pointer; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary.faq-summary::-webkit-details-marker { display: none; }
+summary.faq-summary::after { content: '+'; font-size: 1.4rem; font-weight: 300; color: #00b4ff; transition: transform 0.3s; }
+details.faq-accordion[open] summary.faq-summary::after { transform: rotate(45deg); }
+.faq-content { margin-top: 12px; color: rgba(255,255,255,0.85); line-height: 1.6; }
+.expandable-text { max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease; }
+.expandable-text.expanded { max-height: none; }
+.read-more-btn { background: none; border: none; color: #00b4ff; cursor: pointer; font-weight: 600; margin-top: 8px; padding: 0; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../..//assets/css/broservice-core-20261226f.css?v=20261226f"><link rel="stylesheet" href="../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/info/pangan-dictionary/">
 <meta property="og:title" content="Koh Phangan Glossary: Island Words &amp; Thai Terms — BroService">
 <meta property="og:description" content="Koh Phangan glossary: Thai place words (koh, haad), transport (songthaew), and everyday community slang — with pronunciation notes for newcomers.">
-<meta property=" /><meta property="og:type" content="article">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://broservice.in.th/info/pangan-dictionary/">
 <meta property="og:image" content="https://broservice.in.th/assets/images/info-cards/pangan-dictionary.webp?v=20261211hub">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,7 +245,6 @@ h1 { font-size: 170%; }
 </div>
 </div>
 <div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="./">EN</a> <a href="../../ru/info/pangan-dictionary/">RU</a> <a href="../../th/info/pangan-dictionary/">TH</a> <a href="../../he/info/pangan-dictionary/">HE</a></div></header>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><a href="../../">Home</a> › <a href="../">Info Hub</a> › <span aria-current="page">Koh Phangan glossary</span></div></nav>
 <main id="content">
 <div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
 <div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← Info Hub</a></div>
@@ -314,7 +324,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 .bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
 @media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
 </style>
-<figure class="iv2-hero"><picture><source srcset="https://broservice.in.th/assets/images/info-cards/pangan-dictionary.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="https://broservice.in.th/assets/images/info-cards/pangan-dictionary.jpg?v=20261211hub" alt="Beach sign at Haad Rin, Koh Phangan" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Haad Rin — ‘Haad’ means beach; the name is the directions.</figcaption></figure>
+<figure class="iv2-hero"><picture><source srcset="../../assets/images/info-cards/pangan-dictionary.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="../../assets/images/info-cards/pangan-dictionary.jpg?v=20261211hub" alt="Beach sign at Haad Rin, Koh Phangan" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Haad Rin — ‘Haad’ means beach; the name is the directions.</figcaption></figure>
 <div class="direct-answer-box">
 <h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ Quick Answer</h2>
 <p style="margin:0 0 8px">Koh Phangan speech mixes Thai place words, everyday island English and community slang. Koh means island and haad means beach — Haad Rin is &#x27;Rin Beach&#x27;. A songthaew is a shared pickup taxi with benches in the back. When locals on the island talk about being &#x27;in the flow&#x27; or &#x27;in transformation&#x27;, they usually mean their wellbeing practice or life reset, not anything official.</p>
@@ -322,15 +332,15 @@ main#content a:hover, article a:hover{color:#9a3412}
 </div>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/pangan-dictionary-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/pangan-dictionary-01.webp?v=2" alt="Thong Sala walking street market, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/topic-photos/webp/pangan-dictionary-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/topic-photos/webp/pangan-dictionary-01.webp?v=2" alt="Thong Sala walking street market, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Talad — Thong Sala walking-street market mornings.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/pangan-dictionary-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/pangan-dictionary-02.webp?v=2" alt="Srithanu village sign, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/topic-photos/webp/pangan-dictionary-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/topic-photos/webp/pangan-dictionary-02.webp?v=2" alt="Srithanu village sign, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Village names repeat — always add a landmark or pin.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/pangan-dictionary-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/pangan-dictionary-03.webp?v=2" alt="Chaloklum fishing village sign, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/topic-photos/webp/pangan-dictionary-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/topic-photos/webp/pangan-dictionary-03.webp?v=2" alt="Chaloklum fishing village sign, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Chaloklum — north-coast names worth saying slowly.</figcaption>
 </figure>
 </div>
@@ -358,7 +368,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <section id="s1"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">Place words you will see on every sign</h2>
 <p class="text-slate-700 leading-relaxed mb-4">Thai place names are built from a small set of words. Learn these and the map of Koh Phangan suddenly reads itself: koh (เกาะ) = island, haad (หาด) = beach, nam tok (น้ำตก) = waterfall, tham (ถ้ำ) = cave, wat (วัด) = temple, ban (บ้าน) = village, moo ban (หมู่บ้าน) = neighbourhood. Thong Sala (ท้องศาลา) is the main town and ferry port — &#x27;thong&#x27; relates to gold/brass and &#x27;sala&#x27; to a pavilion, a leftover from the town&#x27;s trading-post past.</p>
 <p class="text-slate-700 leading-relaxed mb-4">Direction and geography words matter in listings: tai (ใต้) = south, nuea (เหนือ) = north, talay (ทะเล) = sea, phrao (พร้าว) = coconut — Haad Yuan, Haad Tien and the coconut-grove bays explain themselves once you know the pattern. Chaloklum&#x27;s name is often mispronounced by newcomers; locals say chal-lok-LUM, stress on the last syllable.</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/pangan-dictionary-04.webp" alt="Haad Rin beach sign area" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../assets/images/topic-photos/webp/pangan-dictionary-04.webp" alt="Haad Rin beach sign area" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Haad = beach: Haad Rin is literally &#x27;Rin Beach&#x27;.</figcaption>
 </figure>
 </section>
@@ -402,17 +412,17 @@ main#content a:hover, article a:hover{color:#9a3412}
 </ul>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Most useful Koh Phangan words at a glance</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)" class="bs-cards">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
 <thead><tr style="background:#e88800;color:#fff">
 <th style="padding:10px;text-align:left">Word</th>
 <th style="padding:10px;text-align:left">Meaning</th>
 <th style="padding:10px;text-align:left">Example</th>
 </tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Word">Koh</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Meaning">Island</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Example">Koh Phangan, Koh Tao</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Word">Haad</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Meaning">Beach</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Example">Haad Rin, Haad Yuan</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Word">Songthaew</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Meaning">Shared pickup taxi</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Example">Thong Sala → Haad Rin</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Word">Sabaai</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Meaning">Comfortable / fine</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Example">Sabaai dee — I&#x27;m fine</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Word">Talad</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Meaning">Market</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Example">Thong Sala night market</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Koh</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Island</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Koh Phangan, Koh Tao</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Haad</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Beach</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Haad Rin, Haad Yuan</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Songthaew</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Shared pickup taxi</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Thong Sala → Haad Rin</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Sabaai</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Comfortable / fine</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Sabaai dee — I&#x27;m fine</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Talad</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Market</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Thong Sala night market</td></tr>
 </tbody></table></div>
 <section class="iv2-sources">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">Sources</h2>

@@ -147,8 +147,19 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="/assets/css/broservice-core-20261226f.css?v=20261226f">
-<link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
+<style>
+details.faq-accordion { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 12px; padding: 16px 20px; transition: all 0.3s ease; }
+details.faq-accordion[open] { background: rgba(255,255,255,0.06); border-color: rgba(0,180,255,0.3); }
+summary.faq-summary { font-weight: 600; cursor: pointer; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary.faq-summary::-webkit-details-marker { display: none; }
+summary.faq-summary::after { content: '+'; font-size: 1.4rem; font-weight: 300; color: #00b4ff; transition: transform 0.3s; }
+details.faq-accordion[open] summary.faq-summary::after { transform: rotate(45deg); }
+.faq-content { margin-top: 12px; color: rgba(255,255,255,0.85); line-height: 1.6; }
+.expandable-text { max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease; }
+.expandable-text.expanded { max-height: none; }
+.read-more-btn { background: none; border: none; color: #00b4ff; cursor: pointer; font-weight: 600; margin-top: 8px; padding: 0; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../../..//assets/css/broservice-core-20261226f.css?v=20261226f"><link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/he/info/forma-architecture/">
 <meta property="og:title" content="FORMA — סטודיו אדריכלות ועיצוב-בנייה בקו פנגן | BroService">
 <meta property="og:description" content="FORMA (forma.in.th) הוא סטודיו אדריכלות ועיצוב-בנייה בקו פנגן: תכנון וילות, בנייה, עיצוב פנים וניהול פרויקטים לפרויקטים באיים טרופיים. פרויקט באקוסיסטם של BroService.">
@@ -241,7 +252,6 @@ h1 { font-size: 170%; }
 <article class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-12 mb-10">
 <div class="hero-pill"><span class="pulse-dot"></span> שירות מאומת בקו פנגן</div>
 <h1 class="gradient-h1" style="font-size:2rem;font-weight:900;letter-spacing:-.02em;line-height:1.15;margin:0 0 14px">FORMA — אדריכלות ועיצוב-בנייה בקו פנגן</h1>
-<div style="margin:0 0 16px"><a href="https://forma.in.th" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:7px;padding:10px 20px;border-radius:999px;background:#1f2937;color:#fff;font-weight:700;font-size:14px;text-decoration:none;box-shadow:0 2px 8px rgba(15,23,42,.22)">לאתר forma.in.th ↗</a></div>
 <style>
 .iv2-hero{margin:0 0 16px}
 .iv2-hero-img{width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;border-radius:14px;display:block}
@@ -359,17 +369,17 @@ main#content a:hover, article a:hover{color:#9a3412}
 <p class="text-slate-700 leading-relaxed mb-4">שאלו גם מה קורה אחרי המסירה: אילו מערכות דורשות תחזוקה מתוכננת, באילו מרווחים, ומי יכול לבצע אותן באי. וילה מוגמרת היא תחילתו של מחזור תחזוקה, וסטודיו שמתכנן עם תחזוקה בראש — פאנלים נפתחים, חלקים בני החלפה, בחירות חומרים הגיוניות — חוסך ללקוח שנים של חיכוכים.</p>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">FORMA במבט-על</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)" class="bs-cards">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
 <thead><tr style="background:#e88800;color:#fff">
 <th style="padding:10px;text-align:left"></th>
 <th style="padding:10px;text-align:left">פרטים</th>
 </tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="">אתר</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="פרטים">forma.in.th</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="">סוג</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="פרטים">סטודיו אדריכלות ועיצוב-בנייה</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="">בסיס</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="פרטים">קו פנגן, תאילנד</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="">שירותים</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="פרטים">תכנון וילות, בנייה, עיצוב פנים, ניהול פרויקט</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="">מיקוד</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="פרטים">פרויקטים טרופיים באיים</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="">ערוץ פנייה מומלץ</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="פרטים">טופס יצירת קשר ב-forma.in.th</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">אתר</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">forma.in.th</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">סוג</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">סטודיו אדריכלות ועיצוב-בנייה</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">בסיס</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">קו פנגן, תאילנד</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">שירותים</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">תכנון וילות, בנייה, עיצוב פנים, ניהול פרויקט</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">מיקוד</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">פרויקטים טרופיים באיים</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ערוץ פנייה מומלץ</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">טופס יצירת קשר ב-forma.in.th</td></tr>
 </tbody></table></div>
 <style>
 .iv2-hero{margin:0 0 16px}

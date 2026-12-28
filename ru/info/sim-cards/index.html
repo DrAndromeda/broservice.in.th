@@ -147,12 +147,23 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="/assets/css/broservice-core-20261226f.css?v=20261226f">
-<link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
+<style>
+details.faq-accordion { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 12px; padding: 16px 20px; transition: all 0.3s ease; }
+details.faq-accordion[open] { background: rgba(255,255,255,0.06); border-color: rgba(0,180,255,0.3); }
+summary.faq-summary { font-weight: 600; cursor: pointer; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary.faq-summary::-webkit-details-marker { display: none; }
+summary.faq-summary::after { content: '+'; font-size: 1.4rem; font-weight: 300; color: #00b4ff; transition: transform 0.3s; }
+details.faq-accordion[open] summary.faq-summary::after { transform: rotate(45deg); }
+.faq-content { margin-top: 12px; color: rgba(255,255,255,0.85); line-height: 1.6; }
+.expandable-text { max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease; }
+.expandable-text.expanded { max-height: none; }
+.read-more-btn { background: none; border: none; color: #00b4ff; cursor: pointer; font-weight: 600; margin-top: 8px; padding: 0; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../../..//assets/css/broservice-core-20261226f.css?v=20261226f"><link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/ru/info/sim-cards/">
 <meta property="og:title" content="SIM-карты и мобильный интернет на Ко Пангане в 2027 — BroService">
 <meta property="og:description" content="SIM-карты на Koh Phangan в 2027 году: туристические SIM AIS, True и dtac, настройка eSIM, пакеты данных, покрытие по районам и как оставаться на связи по всему.">
-<meta property=" /><meta property="og:type" content="article">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://broservice.in.th/ru/info/sim-cards/">
 <meta property="og:image" content="https://broservice.in.th/assets/images/info-cards/sim-cards.webp?v=20261211hub">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,7 +245,6 @@ h1 { font-size: 170%; }
 </div>
 </div>
 <div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="../../../info/sim-cards/">EN</a> <a href="./">RU</a> <a href="../../../th/info/sim-cards/">TH</a> <a href="../../../he/info/sim-cards/">HE</a></div></header>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><a href="../../">Главная</a> › <a href="../">Инфо-хаб</a> › <span aria-current="page">SIM-карты и мобильный интернет на Ко Пангане</span></div></nav>
 <main id="content">
 <div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
 <div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← Инфо-хаб</a></div>
@@ -314,7 +324,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 .bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
 @media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
 </style>
-<figure class="iv2-hero"><picture><source srcset="https://broservice.in.th/assets/images/info-cards/sim-cards.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="https://broservice.in.th/assets/images/info-cards/sim-cards.jpg?v=20261211hub" alt="Контрольный стол в магазине телефонов в Тонг Сала, КоФанган" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Магазины бренда Тонг Сала — активация с использованием паспорта и сканирования лица занимает минуты.</figcaption></figure>
+<figure class="iv2-hero"><picture><source srcset="../../../assets/images/info-cards/sim-cards.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="../../../assets/images/info-cards/sim-cards.jpg?v=20261211hub" alt="Контрольный стол в магазине телефонов в Тонг Сала, КоФанган" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Магазины бренда Тонг Сала — активация с использованием паспорта и сканирования лица занимает минуты.</figcaption></figure>
 <div class="direct-answer-box">
 <h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ Краткий ответ</h2>
 <p style="margin:0 0 8px">Купите тайскую SIM по прибытии или активируйте eSIM до посадки. AIS, True и dtac продают туристические и месячные пакеты в аэропортах и фирменных магазинах в Тхонгсале; объёмы данных щедрые, а цены низки по европейским меркам.</p>
@@ -322,15 +332,15 @@ main#content a:hover, article a:hover{color:#9a3412}
 </div>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/sim-cards-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/sim-cards-01.webp?v=2" alt="Село Сритьану с волоконно-оптическим интернетом, КоФанган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/sim-cards-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/sim-cards-01.webp?v=2" alt="Село Сритьану с волоконно-оптическим интернетом, КоФанган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Сритхану — волоконно-оптические кабели и покрытие 5G охватывают побережье кафе.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/sim-cards-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/sim-cards-02.webp?v=2" alt="Тонг Сала, остров Ко Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/sim-cards-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/sim-cards-02.webp?v=2" alt="Тонг Сала, остров Ко Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Тонг Сала — магазины операторов вокруг пристани.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/sim-cards-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/sim-cards-03.webp?v=2" alt="Чалоклум, деревня, северный берег Ко Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/sim-cards-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/sim-cards-03.webp?v=2" alt="Чалоклум, деревня, северный берег Ко Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Чалоклум — покрытие «героя» варьируется на территории; проверьте сигнал у дома.</figcaption>
 </figure>
 </div>
@@ -360,7 +370,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <p class="text-slate-700 leading-relaxed mb-4">Туристические SIM для коротких поездок объединяют трафик, минуты и срок действия — внимательно читайте срок и условия fair-use/ограничения скорости; текущие туристические пакеты AIS и True продаются как безлимитные на максимальной скорости, но условия пакетов часто меняются. Ежемесячные postpaid- и prepaid-пакеты дают больший объём и более плавное продление. Сотрудники фирменных магазинов активируют и пополняют SIM за минуты по вашему паспорту. 7-Eleven продаёт пополнение для обеих сетей, но саму туристическую SIM покупайте в фирменном магазине или в аэропорту, а не рассчитывайте на круглосуточный магазин.</p>
 <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">eSIM против физической SIM</h3>
 <p class="text-slate-700 leading-relaxed mb-4">eSIM можно купить онлайн до прибытия и активировать по посадке — удобно для немедленных карт и координации поездок. Проверьте, что телефон разблокирован и поддерживает eSIM, поскольку некоторым дорожным роутерам и старым аппаратам нужна физическая карта. Держите физический слот свободным или используйте dual-SIM: тайские данные на одной линии, домашние банковские SMS — на другой.</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/sim-extra.webp" alt="Путешественник настраивает SIM-карту телефона на Koh Phangan" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../../assets/images/topic-photos/webp/sim-extra.webp" alt="Путешественник настраивает SIM-карту телефона на Koh Phangan" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Регистрируйте SIM по паспорту и держите банковские коды на активной линии.</figcaption>
 </figure>
 </section>
@@ -369,7 +379,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <p class="text-slate-700 leading-relaxed mb-4">Названия пакетов и скорости меняются часто, поэтому сравнивайте текущее предложение в магазине, а не полагайтесь на старые блогпосты. Для удалённой работы спрашивайте конкретно о тарифах с безлимитными данными, лимите точки доступа и ограничениях fair-use. Если ваша работа связана с видеозвонками, тестируйте скорость загрузки за своим столом: план, отлично стримящий на пляже, может задыхаться от длительных звонков в бетонном доме.</p>
 <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">Как сохранить номер живым</h3>
 <p class="text-slate-700 leading-relaxed mb-4">Номера предоплатных SIM истекают при неиспользовании. Пополните небольшую сумму или продлите обычный (не туристический) пакет перед долгими поездками, чтобы сбросить срок действия, и сохраняйте скриншоты номера и даты истечения пакета. Если уезжаете из Таиланда на месяцы, ожидайте, что номер перевыпустят, — настройте двухфакторную аутентификацию через почту или приложение-аутентификатор, а не полагайтесь на тайскую SMS-линию в долгую.</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/sim-cards-05.webp" alt="Западная деревня на Koh Phangan с мобильным покрытием" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../../assets/images/topic-photos/webp/sim-cards-05.webp" alt="Западная деревня на Koh Phangan с мобильным покрытием" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Тестируйте сигнал в вашем реальном доме — покрытие различается от деревни к деревне.</figcaption>
 </figure>
 </section>
@@ -408,17 +418,17 @@ main#content a:hover, article a:hover{color:#9a3412}
 </ul>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Варианты мобильной связи на Koh Phangan</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)" class="bs-cards">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
 <thead><tr style="background:#e88800;color:#fff">
 <th style="padding:10px;text-align:left">Вариант</th>
 <th style="padding:10px;text-align:left">Где получить</th>
 <th style="padding:10px;text-align:left">Лучше всего для</th>
 </tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Вариант">Туристическая SIM (AIS/True/dtac)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Где получить">Аэропорты, фирменные магазины (7-Eleven — пополнение)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Короткие пребывания; быстрая активация по паспорту</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Вариант">Пакет eSIM для путешествий</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Где получить">Онлайн до прибытия</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Немедленные данные по посадке; телефоны dual-SIM</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Вариант">Месячные безлимитные данные</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Где получить">Магазины операторов в Тхонгсале</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Удалённые работники; проверяйте условия ограничения</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Вариант">Оптоволокно до дома</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Где получить">Устанавливается в объекте</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Стабильный домашний офис, где доступно</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Вариант">5G-роутер + внешняя антенна</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Где получить">Магазины операторов / магазины электроники</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Рассредоточенные дома вне зоны оптоволокна</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Туристическая SIM (AIS/True/dtac)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Аэропорты, фирменные магазины (7-Eleven — пополнение)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Короткие пребывания; быстрая активация по паспорту</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Пакет eSIM для путешествий</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Онлайн до прибытия</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Немедленные данные по посадке; телефоны dual-SIM</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Месячные безлимитные данные</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Магазины операторов в Тхонгсале</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Удалённые работники; проверяйте условия ограничения</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Оптоволокно до дома</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Устанавливается в объекте</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Стабильный домашний офис, где доступно</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">5G-роутер + внешняя антенна</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Магазины операторов / магазины электроники</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Рассредоточенные дома вне зоны оптоволокна</td></tr>
 </tbody></table></div>
 <section class="iv2-sources">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">Источники</h2>

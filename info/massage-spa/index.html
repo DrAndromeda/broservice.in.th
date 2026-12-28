@@ -147,12 +147,23 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="/assets/css/broservice-core-20261226f.css?v=20261226f">
-<link rel="stylesheet" href="../../bs-advanced.css?v=20261213brand3">
+<style>
+details.faq-accordion { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 12px; padding: 16px 20px; transition: all 0.3s ease; }
+details.faq-accordion[open] { background: rgba(255,255,255,0.06); border-color: rgba(0,180,255,0.3); }
+summary.faq-summary { font-weight: 600; cursor: pointer; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary.faq-summary::-webkit-details-marker { display: none; }
+summary.faq-summary::after { content: '+'; font-size: 1.4rem; font-weight: 300; color: #00b4ff; transition: transform 0.3s; }
+details.faq-accordion[open] summary.faq-summary::after { transform: rotate(45deg); }
+.faq-content { margin-top: 12px; color: rgba(255,255,255,0.85); line-height: 1.6; }
+.expandable-text { max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease; }
+.expandable-text.expanded { max-height: none; }
+.read-more-btn { background: none; border: none; color: #00b4ff; cursor: pointer; font-weight: 600; margin-top: 8px; padding: 0; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../..//assets/css/broservice-core-20261226f.css?v=20261226f"><link rel="stylesheet" href="../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/info/massage-spa/">
 <meta property="og:title" content="Traditional Thai Massage, Saunas &amp; SPA — BroService">
 <meta property="og:description" content="Thai massage and spa on Koh Phangan: types, prices, etiquette and how to choose — from beachfront foot massage to serious therapeutic work and sauna culture.">
-<meta property=" /><meta property="og:type" content="article">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://broservice.in.th/info/massage-spa/">
 <meta property="og:image" content="https://broservice.in.th/assets/images/info-cards/massage-spa.webp?v=20261211hub">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,7 +245,6 @@ h1 { font-size: 170%; }
 </div>
 </div>
 <div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="./">EN</a> <a href="../../ru/info/massage-spa/">RU</a> <a href="../../th/info/massage-spa/">TH</a> <a href="../../he/info/massage-spa/">HE</a></div></header>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><a href="../../">Home</a> › <a href="../">Info Hub</a> › <span aria-current="page">Traditional Thai Massage, Saunas &amp; SPA</span></div></nav>
 <main id="content">
 <div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
 <div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← Info Hub</a></div>
@@ -314,7 +324,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 .bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
 @media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
 </style>
-<figure class="iv2-hero"><picture><source srcset="https://broservice.in.th/assets/images/info-cards/massage-spa.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="https://broservice.in.th/assets/images/info-cards/massage-spa.jpg?v=20261211hub" alt="Massage shala terrace in Srithanu, Koh Phangan" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Srithanu wellness circuit — from 200 THB beach rubs to therapeutic bodywork.</figcaption></figure>
+<figure class="iv2-hero"><picture><source srcset="../../assets/images/info-cards/massage-spa.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="../../assets/images/info-cards/massage-spa.jpg?v=20261211hub" alt="Massage shala terrace in Srithanu, Koh Phangan" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Srithanu wellness circuit — from 200 THB beach rubs to therapeutic bodywork.</figcaption></figure>
 <div class="direct-answer-box">
 <h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ Quick Answer</h2>
 <p style="margin:0 0 8px">Massage on Koh Phangan ranges from 200-baht beach foot rubs to serious therapeutic bodywork in Srithanu&#x27;s wellness circuit. Traditional Thai massage works the body&#x27;s sen lines with pressure, stretching and joint mobilisation; oil massage and spa treatments fill the gentler end of the menu.</p>
@@ -322,15 +332,15 @@ main#content a:hover, article a:hover{color:#9a3412}
 </div>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/massage-spa-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/massage-spa-01.webp?v=2" alt="Beachfront foot massage, Haad Rin, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/topic-photos/webp/massage-spa-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/topic-photos/webp/massage-spa-01.webp?v=2" alt="Beachfront foot massage, Haad Rin, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Haad Rin foot reflexology — 30–60 min evening staple.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/massage-spa-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/massage-spa-02.webp?v=2" alt="Sunset oil massage terrace, Ban Tai, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/topic-photos/webp/massage-spa-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/topic-photos/webp/massage-spa-02.webp?v=2" alt="Sunset oil massage terrace, Ban Tai, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Sunset oil massage along the south-west coast.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/massage-spa-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/massage-spa-03.webp?v=2" alt="Thai massage shop, Thong Sala, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../assets/images/topic-photos/webp/massage-spa-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../assets/images/topic-photos/webp/massage-spa-03.webp?v=2" alt="Thai massage shop, Thong Sala, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Town massage shops — mat work, loose clothes, stretching.</figcaption>
 </figure>
 </div>
@@ -358,7 +368,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <section id="s1"><h2 class="text-xl font-bold text-slate-900 mt-8 mb-3">Traditional Thai massage: what it is and what to expect</h2>
 <p class="text-slate-700 leading-relaxed mb-4">Nuad Boran, traditional Thai massage, is a therapy system as much as a massage: the practitioner works along the sen (energy) lines with thumbs, palms, elbows and knees, applies rhythmic compression, and guides the body through stretches borrowed from yoga. A proper session leaves you worked on, stretched out and oddly energized — &#x27;yoga for lazy people&#x27; is the local shorthand.</p>
 <p class="text-slate-700 leading-relaxed mb-4">Expect to change into loose clothes on the mat, to be asked about injuries and pressure, and to keep conversation minimal while the therapist concentrates. Sunburn, recent surgery and specific medical conditions change the protocol — say something before the session, not during the elbow work.</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/massage-spa-04.webp" alt="Srithanu wellness area Koh Phangan" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../assets/images/topic-photos/webp/massage-spa-04.webp" alt="Srithanu wellness area Koh Phangan" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Srithanu — the island&#x27;s wellness and massage circuit.</figcaption>
 </figure>
 </section>
@@ -405,18 +415,18 @@ main#content a:hover, article a:hover{color:#9a3412}
 </ul>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Koh Phangan massage types compared</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)" class="bs-cards">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
 <thead><tr style="background:#e88800;color:#fff">
 <th style="padding:10px;text-align:left">Type</th>
 <th style="padding:10px;text-align:left">Good for</th>
 <th style="padding:10px;text-align:left">Setting</th>
 </tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Type">Traditional Thai massage</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Good for">Tension, flexibility, energy</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Setting">Mat work, loose clothes, stretching</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Type">Oil massage</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Good for">Relaxation, sleep, skin</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Setting">Table-based, coconut oil standard</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Type">Foot reflexology</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Good for">Evenings, tired legs</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Setting">Seated, 30–60 min, beachfront ubiquitous</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Type">Therapeutic bodywork / wellness centres</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Good for">Injuries, posture, chronic pain; drop-in yoga &amp; recovery</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Setting">Orion (Srithanu, Dec 2026 timetable) &amp; Samma Karuna (Haad Chao Phao, year-round); Wonderland is retreat guests only — no drop-ins</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Type">Thai massage course (learn it)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Good for">3-hour taster to month-long training</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Setting">C&amp;M Vocational School, Srithanu (since 2011); seasonal small-group intensives — check dates</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Type">Sauna / ice bath</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Good for">Recovery, training, detox adjunct</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Setting">Wellness centres around Srithanu</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Traditional Thai massage</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Tension, flexibility, energy</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Mat work, loose clothes, stretching</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Oil massage</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Relaxation, sleep, skin</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Table-based, coconut oil standard</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Foot reflexology</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Evenings, tired legs</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Seated, 30–60 min, beachfront ubiquitous</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Therapeutic bodywork / wellness centres</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Injuries, posture, chronic pain; drop-in yoga &amp; recovery</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Orion (Srithanu, Dec 2026 timetable) &amp; Samma Karuna (Haad Chao Phao, year-round); Wonderland is retreat guests only — no drop-ins</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Thai massage course (learn it)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">3-hour taster to month-long training</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">C&amp;M Vocational School, Srithanu (since 2011); seasonal small-group intensives — check dates</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Sauna / ice bath</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Recovery, training, detox adjunct</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Wellness centres around Srithanu</td></tr>
 </tbody></table></div>
 <section class="iv2-sources">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">Sources</h2>

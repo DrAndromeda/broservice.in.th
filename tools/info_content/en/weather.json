@@ -1,0 +1,76 @@
+{
+  "title": "Weather on Koh Phangan & Live Rain Radar — BroService",
+  "description": "Current weather on Koh Phangan, air and water temperature, humidity, wind, and live interactive rain radar map.",
+  "h1": "Koh Phangan Weather & Live Rain Radar",
+  "direct_answer": [
+    "Koh Phangan features a tropical climate with consistent temperatures of +28…+33°C year-round. Gulf of Thailand water stays around +28…+30°C.",
+    "This page features a live interactive rain radar map to track rain clouds and precipitation around the island in real time."
+  ],
+  "sections": [
+    {
+      "h2": "Live Interactive Rain Radar",
+      "paras": [
+        "Track rain fronts and showers in real time. The radar displays precipitation intensity and movement around Koh Phangan.",
+        "You can zoom in, pan the map, and preview next-hour precipitation forecasts."
+      ]
+    },
+    {
+      "h2": "Seasonal Climate Overview",
+      "paras": [
+        "December to April: Dry and sunny high season with calm seas and minimal rain.",
+        "May to October: Tropical season with refreshing breezes and occasional passing showers.",
+        "November to early December: Monsoon transition period with occasional heavier rain and eastern swells."
+      ]
+    }
+  ],
+  "table": {
+    "caption": "Average Monthly Climate Indicators",
+    "head": [
+      "Season",
+      "Air Temp",
+      "Water Temp",
+      "Rainfall"
+    ],
+    "rows": [
+      [
+        "High Season (Dec - Apr)",
+        "+30…+33°C",
+        "+28…+30°C",
+        "Minimal"
+      ],
+      [
+        "Summer Season (May - Aug)",
+        "+31…+34°C",
+        "+29…+31°C",
+        "Passing showers"
+      ],
+      [
+        "Monsoon (Sep - Nov)",
+        "+28…+30°C",
+        "+28°C",
+        "Higher chance"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Where can I view the live rain radar?",
+      "a": "A live interactive rain radar map is embedded directly on this page."
+    },
+    {
+      "q": "When is the best time to visit Koh Phangan?",
+      "a": "December to April offers dry, sunny weather with optimal beach and outdoor conditions."
+    }
+  ],
+  "related": [
+    {
+      "href": "../useful/",
+      "label": "Useful Info"
+    },
+    {
+      "href": "../beaches/",
+      "label": "Best Beaches"
+    }
+  ],
+  "images": []
+}

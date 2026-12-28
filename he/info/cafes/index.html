@@ -147,12 +147,23 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="/assets/css/broservice-core-20261226f.css?v=20261226f">
-<link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
+<style>
+details.faq-accordion { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 12px; padding: 16px 20px; transition: all 0.3s ease; }
+details.faq-accordion[open] { background: rgba(255,255,255,0.06); border-color: rgba(0,180,255,0.3); }
+summary.faq-summary { font-weight: 600; cursor: pointer; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary.faq-summary::-webkit-details-marker { display: none; }
+summary.faq-summary::after { content: '+'; font-size: 1.4rem; font-weight: 300; color: #00b4ff; transition: transform 0.3s; }
+details.faq-accordion[open] summary.faq-summary::after { transform: rotate(45deg); }
+.faq-content { margin-top: 12px; color: rgba(255,255,255,0.85); line-height: 1.6; }
+.expandable-text { max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease; }
+.expandable-text.expanded { max-height: none; }
+.read-more-btn { background: none; border: none; color: #00b4ff; cursor: pointer; font-weight: 600; margin-top: 8px; padding: 0; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../../..//assets/css/broservice-core-20261226f.css?v=20261226f"><link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/he/info/cafes/">
 <meta property="og:title" content="בתי הקפה והמסעדות הטובים ביותר בקו פננגן — BroService קו פננגן">
 <meta property="og:description" content="בתי קפה ומסעדות בקו פננגן ב-2027 לפי אזור ושימוש: מקומות ידידותיים למחשב נייד ב-Srithanu וב-Thong Sala, אוכל חוף ב-Haad Rin וב-Chaloklum, אוכל אי ששווה לחפש, ושעות.">
-<meta property=" /><meta property="og:type" content="article">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://broservice.in.th/he/info/cafes/">
 <meta property="og:image" content="https://broservice.in.th/assets/images/info-cards/cafes.webp?v=20261211hub">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,7 +245,6 @@ h1 { font-size: 170%; }
 </div>
 </div>
 <div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="../../../info/cafes/">EN</a> <a href="../../../ru/info/cafes/">RU</a> <a href="../../../th/info/cafes/">TH</a> <a href="./">HE</a></div></header>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><a href="../../">דף הבית</a> › <a href="../">מרכז מידע</a> › <span aria-current="page">בתי הקפה והמסעדות הטובים ביותר בקו פננגן</span></div></nav>
 <main id="content">
 <div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
 <div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← מרכז מידע</a></div>
@@ -314,7 +324,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 .bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
 @media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
 </style>
-<figure class="iv2-hero"><picture><source srcset="https://broservice.in.th/assets/images/info-cards/cafes.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="https://broservice.in.th/assets/images/info-cards/cafes.jpg?v=20261211hub" alt="טרסי קפה על החוף של סריธนาו, קהו פנגאן" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">חוף קפה סריธนาו — ימי עבודה עם מחשב וعشשות לשמש</figcaption></figure>
+<figure class="iv2-hero"><picture><source srcset="../../../assets/images/info-cards/cafes.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="../../../assets/images/info-cards/cafes.jpg?v=20261211hub" alt="טרסי קפה על החוף של סריธนาו, קהו פנגאן" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">חוף קפה סריธนาו — ימי עבודה עם מחשב וعشשות לשמש</figcaption></figure>
 <div class="direct-answer-box">
 <h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ תשובה קצרה</h2>
 <p style="margin:0 0 8px">קו פננגן אוכלת טוב בכל תקציב, אבל המקום הנכון תלוי במשימה: שולחן שקט עם שקעי חשמל ב-Srithanu, ארוחת צהריים עם פירות ים בכפר הדייגים Chaloklum, שולחן שקיעה בחוף Haad Yuan, או חנות קארי תאילנדית זולה ומצוינת ליד רציף Thong Sala שאף מדריך מבקרים לא מזכיר. מיקום ועונה קובעים את הרשימה הקצרה יותר מכל דירוג.</p>
@@ -322,15 +332,15 @@ main#content a:hover, article a:hover{color:#9a3412}
 </div>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/cafes-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/cafes-01.webp?v=2" alt="מסעדות הכפר הanglingי של צלקלום, קהו פנגאן" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/cafes-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/cafes-01.webp?v=2" alt="מסעדות הכפר הanglingי של צלקלום, קהו פנגאן" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Chaloklum — seafood lunch by the boats.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/cafes-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/cafes-02.webp?v=2" alt="Thong Sala bakery and market street, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/cafes-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/cafes-02.webp?v=2" alt="Thong Sala bakery and market street, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Thong Sala — everyday Thai food and bakeries.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/cafes-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/cafes-03.webp?v=2" alt="Haad Rin beachfront restaurants, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/cafes-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/cafes-03.webp?v=2" alt="Haad Rin beachfront restaurants, Koh Phangan" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Haad Rin — grills and late breakfasts in party week.</figcaption>
 </figure>
 </div>
@@ -360,7 +370,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <p class="text-slate-700 leading-relaxed mb-4">רחוב ההליכה של יום שבת במרכז הוא אירוע האוכל השבועי של העיירה. דוכנים צולים שיפודים, סוחטים מיץ קנה סוכר, מטגנים פנקייקי בננה ומוכרים מאכלים תאילנדיים אזוריים שבקושי מופיעים בתפריטי מסעדות. לכו רעבים ומוקדם, הביאו שטרות קטנים, וקבלו שישיבה מאולתרת; הנקודה היא לנשנש בהמון שכנים ולא שולחן בהזמנה.</p>
 <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">יסודות מעשיים בעיירה</h3>
 <p class="text-slate-700 leading-relaxed mb-4">רוב המטבחים ב-Thong Sala מקבלים כרטיסים, אבל דוכני שוק וחנויות הקארי הקטנות ביותר רצות על מזומן. חנייה ליד הרציף מתמלאת סביב הגעות מעבורת, כך שקטנוע או הליכה קצרה מהצומת מנצחים סיבוב בטיילת עם מזוודות. מטבחים בדרך כלל נסגרים בין שירות הצהריים לארוחת הערב מאוחר יותר ממה שעיירות יבשת מצפות — הגעה ב-15:00 יכולה למצוא דלפק מאפייה ולא תפריט חם.</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/cafes-04.webp" alt="אזור בית קפה שקט בחוף המערבי ליד Srithanu, קו פננגן" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../../assets/images/topic-photos/webp/cafes-04.webp" alt="אזור בית קפה שקט בחוף המערבי ליד Srithanu, קו פננגן" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Srithanu — בתי קפה שקטים, שקעי חשמל ושקיעה שמסיימת את יום העבודה.</figcaption>
 </figure>
 </section>
@@ -374,7 +384,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <li>שאלו לפני השימוש בשקעי קיר לסידור תחנת עבודה מלא ליום שלם.</li>
 <li>סגרו את המחשב הנייד בשקיעה; החוף הוא הסיבה שבחרתם בחוף המערבי.</li>
 </ul>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/cafes-05.webp" alt="סירות דייגים ב-Chaloklum בחוף הצפוני של קו פננגן" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../../assets/images/topic-photos/webp/cafes-05.webp" alt="סירות דייגים ב-Chaloklum בחוף הצפוני של קו פננגן" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">הסירות של Chaloklum נוחתות את השלל שמסעדות פירות הים שלה צולות באותו יום.</figcaption>
 </figure>
 </section>
@@ -406,19 +416,19 @@ main#content a:hover, article a:hover{color:#9a3412}
 </ul>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">היכן לאכול בקו פננגן — התאמת המקום לאירוע</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)" class="bs-cards">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
 <thead><tr style="background:#e88800;color:#fff">
 <th style="padding:10px;text-align:left">אזור</th>
 <th style="padding:10px;text-align:left">הטוב ביותר ל-</th>
 <th style="padding:10px;text-align:left">שימו לב ל-</th>
 </tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="אזור">Thong Sala</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר ל-">אוכל תאילנדי יומיומי, מאפייה, יום שוק</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שימו לב ל-">פערי מטבח באמצע אחר הצהריים; חניית רציף</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="אזור">Srithanu ו-Haad Chao Phao</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר ל-">ימי עבודה במחשב וארוחות שקיעה</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שימו לב ל-">שולחנות שקיעה מתמלאים שעה מוקדם בעונה היבשה</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="אזור">Haad Rin</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר ל-">ארוחות בוקר מאוחרות, גרילים, אנרגיית שבוע מסיבות</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שימו לב ל-">מחירים גבוהים ביותר; שירות איטי מיד אחרי ירח מלא</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="אזור">Chaloklum</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר ל-">ארוחת צהריים עם פירות ים היכן שהסירות נוחתות</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שימו לב ל-">אשרו מחיר דג לפי משקל לפני הצלייה</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="אזור">Bottle Beach בסירה</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר ל-">פירות ים וייקים של יום חוף</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שימו לב ל-">זמן סירת החזרה מסיים את ארוחת הצהריים שלכם</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="אזור">Ban Tai (החוף הדרומי)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר ל-">פירות ים של Fisherman’s; קפה Bubba’s ו־Hundred Islands</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שימו לב ל-">התנגשות שם Sage עם ׳Seasalt and Sage׳ של Srithanu; Hundred Islands סגור בימי שני</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="אזור">סט הטבעוני/קפה של Srithanu</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="הטוב ביותר ל-">Kia Ora, Eat.co, Orion Cafe, Deli Devi, Indigo (Hin Kong)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="שימו לב ל-">Kia Ora סגור בימי רביעי; שעות יום משתנות</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Thong Sala</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">אוכל תאילנדי יומיומי, מאפייה, יום שוק</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">פערי מטבח באמצע אחר הצהריים; חניית רציף</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Srithanu ו-Haad Chao Phao</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ימי עבודה במחשב וארוחות שקיעה</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">שולחנות שקיעה מתמלאים שעה מוקדם בעונה היבשה</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Haad Rin</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ארוחות בוקר מאוחרות, גרילים, אנרגיית שבוע מסיבות</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">מחירים גבוהים ביותר; שירות איטי מיד אחרי ירח מלא</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Chaloklum</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">ארוחת צהריים עם פירות ים היכן שהסירות נוחתות</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">אשרו מחיר דג לפי משקל לפני הצלייה</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Bottle Beach בסירה</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">פירות ים וייקים של יום חוף</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">זמן סירת החזרה מסיים את ארוחת הצהריים שלכם</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Ban Tai (החוף הדרומי)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">פירות ים של Fisherman’s; קפה Bubba’s ו־Hundred Islands</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">התנגשות שם Sage עם ׳Seasalt and Sage׳ של Srithanu; Hundred Islands סגור בימי שני</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">סט הטבעוני/קפה של Srithanu</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Kia Ora, Eat.co, Orion Cafe, Deli Devi, Indigo (Hin Kong)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Kia Ora סגור בימי רביעי; שעות יום משתנות</td></tr>
 </tbody></table></div>
 <section class="iv2-sources">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">מקורות</h2>

@@ -147,12 +147,23 @@ h1 { font-size: 170%; }
     .mobile-drawer .drawer-lang a.active-lang { color:var(--primary); }
 }
 </style>
-<link rel="stylesheet" href="/assets/css/broservice-core-20261226f.css?v=20261226f">
-<link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
+<style>
+details.faq-accordion { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-bottom: 12px; padding: 16px 20px; transition: all 0.3s ease; }
+details.faq-accordion[open] { background: rgba(255,255,255,0.06); border-color: rgba(0,180,255,0.3); }
+summary.faq-summary { font-weight: 600; cursor: pointer; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary.faq-summary::-webkit-details-marker { display: none; }
+summary.faq-summary::after { content: '+'; font-size: 1.4rem; font-weight: 300; color: #00b4ff; transition: transform 0.3s; }
+details.faq-accordion[open] summary.faq-summary::after { transform: rotate(45deg); }
+.faq-content { margin-top: 12px; color: rgba(255,255,255,0.85); line-height: 1.6; }
+.expandable-text { max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease; }
+.expandable-text.expanded { max-height: none; }
+.read-more-btn { background: none; border: none; color: #00b4ff; cursor: pointer; font-weight: 600; margin-top: 8px; padding: 0; display: inline-block; }
+</style>
+<link rel="stylesheet" href="../../..//assets/css/broservice-core-20261226f.css?v=20261226f"><link rel="stylesheet" href="../../../bs-advanced.css?v=20261213brand3">
 <link rel="canonical" href="https://broservice.in.th/ru/info/currency-exchange/">
 <meta property="og:title" content="Обмен валюты и крипта на Ко Пангане — BroService">
 <meta property="og:description" content="Где обменять деньги на Ко Пангане в 2027 году: банки, обменные пункты, банкоматы, Wise и вывод криптовалюты, с комиссиями, часами работы и советами по безопасности.">
-<meta property=" /><meta property="og:type" content="article">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://broservice.in.th/ru/info/currency-exchange/">
 <meta property="og:image" content="https://broservice.in.th/assets/images/info-cards/currency-exchange.webp?v=20261211hub">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,7 +245,6 @@ h1 { font-size: 170%; }
 </div>
 </div>
 <div class="lang-switch" style="text-align:center;padding:5px;font-size:12px;"><a href="../../../info/currency-exchange/">EN</a> <a href="./">RU</a> <a href="../../../th/info/currency-exchange/">TH</a> <a href="../../../he/info/currency-exchange/">HE</a></div></header>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><a href="../../">Главная</a> › <a href="../">Инфо-хаб</a> › <span aria-current="page">Обмен валюты и крипта на Ко Пангане</span></div></nav>
 <main id="content">
 <div class="bs-layout"><div class="bs-maincol"><div class="wrap" style="padding: 30px 15px; text-align: left; width: 100%; box-sizing: border-box;">
 <div class="mb-6"><a href="../" class="text-xs font-bold hover:underline" style="color:#b45309">← Инфо-хаб</a></div>
@@ -314,7 +324,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 .bs-faq-full{max-width:1280px;margin:6px auto 10px;padding:0 15px;box-sizing:border-box}.bs-faq-full .faq-section{max-width:none !important;width:100%}
 @media(min-width:1024px){.bs-related-full{grid-column:1 / -1}.bs-faq-full{grid-column:1 / -1;max-width:none;margin:6px 0 10px;padding:0}}
 </style>
-<figure class="iv2-hero"><picture><source srcset="https://broservice.in.th/assets/images/info-cards/currency-exchange.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="https://broservice.in.th/assets/images/info-cards/currency-exchange.jpg?v=20261211hub" alt="Улица Тонг Сала с банками и точками обмена, остров Ко Пханган" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Ряд банков Тонг Сала — киоски, отделения и банкоматы в одном прогулке</figcaption></figure>
+<figure class="iv2-hero"><picture><source srcset="../../../assets/images/info-cards/currency-exchange.webp?v=20261211hub" type="image/webp"><img class="iv2-hero-img" src="../../../assets/images/info-cards/currency-exchange.jpg?v=20261211hub" alt="Улица Тонг Сала с банками и точками обмена, остров Ко Пханган" width="800" height="533" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture><figcaption class="iv2-cap">Ряд банков Тонг Сала — киоски, отделения и банкоматы в одном прогулке</figcaption></figure>
 <div class="direct-answer-box">
 <h2 style="font-size:1.05rem;font-weight:800;color:#0f5f96;margin:0 0 6px">⚡ Краткий ответ</h2>
 <p style="margin:0 0 8px">На Ко Пангане наличные обменивают в отделениях банков в Тонгсале, лицензионных обменных пунктах и банкоматах. Тайский бат (THB) используется повсюду; доллары США и евро обменивают широко, другие валюты — реже. Для крупных сумм сравните курс обменника с курсом банкомата после комиссий и сохраните чек об обмене.</p>
@@ -322,15 +332,15 @@ main#content a:hover, article a:hover{color:#9a3412}
 </div>
 <div class="ps-gallery">
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/currency-exchange-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/currency-exchange-01.webp?v=2" alt="Пешеходная улица Хад Рин, остров Ко Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/currency-exchange-01.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/currency-exchange-01.webp?v=2" alt="Пешеходная улица Хад Рин, остров Ко Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Хаад Рин — павильоны и банкоматы рядом с дорогой к причалу.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/currency-exchange-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/currency-exchange-02.webp?v=2" alt="Сритану, центр деревни, остров Ко Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/currency-exchange-02.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/currency-exchange-02.webp?v=2" alt="Сритану, центр деревни, остров Ко Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Сритану — меньше павильонов; планируйте наличные до заката.</figcaption>
 </figure>
 <figure class="ps-gallery-item">
-<picture><source srcset="https://broservice.in.th/assets/images/topic-photos/webp/currency-exchange-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="https://broservice.in.th/assets/images/topic-photos/webp/currency-exchange-03.webp?v=2" alt="Чалоклум, деревня, северный берег Ко Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
+<picture><source srcset="../../../assets/images/topic-photos/webp/currency-exchange-03.webp?v=2" type="image/webp"><img class="ps-gallery-img" src="../../../assets/images/topic-photos/webp/currency-exchange-03.webp?v=2" alt="Чалоклум, деревня, северный берег Ко Пханган" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;"></picture>
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Чалоклум — минимаркеты и банкоматы в деревне покрывают основные нужды.</figcaption>
 </figure>
 </div>
@@ -362,7 +372,7 @@ main#content a:hover, article a:hover{color:#9a3412}
 <h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">Какую валюту брать с собой</h3>
 <p class="text-slate-700 leading-relaxed mb-4">Берите USD или EUR чистыми, неповреждёнными купюрами; крупные номиналы (50 и 100) обычно получают лучший курс. Фунты стерлингов принимают в Тонгсале и Хаад Рине. Австралийские доллары, сингапурские доллары и малайзийские ринггиты иногда берут, но по худшему курсу. Российские рубли, гривны и большинство других валют на острове не обменивают ни в одном обменнике — конвертируйте до приезда или полагайтесь на карты и банкоматы.</p>
 <p class="text-slate-700 leading-relaxed mb-4">Держите немного наличных бат на сонгтхэу, паромы, рынки и пляжные бары: многие из них не принимают карты, а ближайший банкомат может быть в стороне от маршрута.</p>
-<figure class="my-6"><img src="https://broservice.in.th/assets/images/topic-photos/webp/currency-exchange-04.webp" alt="Улица Тонгсалы на Ко Пангане" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
+<figure class="my-6"><img src="../../../assets/images/topic-photos/webp/currency-exchange-04.webp" alt="Улица Тонгсалы на Ко Пангане" loading="lazy" style="width:100%;height:auto;border-radius:12px;">
 <figcaption style="font-size:.85rem;color:#64748b;margin-top:.4rem">Тонгсала — банки и обменные пункты сгруппированы вокруг пирса и главного перекрёстка.</figcaption>
 </figure>
 </section>
@@ -404,18 +414,18 @@ main#content a:hover, article a:hover{color:#9a3412}
 </ul>
 </section>
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-3">Где получить баты на Ко Пангане — краткое сравнение</h2>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)" class="bs-cards">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1)">
 <thead><tr style="background:#e88800;color:#fff">
 <th style="padding:10px;text-align:left">Канал</th>
 <th style="padding:10px;text-align:left">Лучше всего для</th>
 <th style="padding:10px;text-align:left">Типичная стоимость</th>
 <th style="padding:10px;text-align:left">Примечания</th>
 </tr></thead><tbody>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Канал">Лицензионный обменник</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Наличные USD/EUR/GBP</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Типичная стоимость">Спред к среднему рынку; без фиксированной комиссии</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Примечания">Лучшие курсы в будни; сохраняйте чек</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Канал">Отделение банка</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Крупные/экзотические суммы</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Типичная стоимость">Официальный курс; нужен паспорт</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Примечания">Рабочие часы в будни; проверяйте купюры лично</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Канал">Банкомат (иностранная карта)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Счёт в любой валюте</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Типичная стоимость">~220 THB (стандартная комиссия тайских банкоматов для иностранных карт, проверено в дек. 2026 — уточняйте на экране банкомата) комиссии + комиссия домашнего банка</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Примечания">Отказывайтесь от конвертации в банкомате ради лучшего курса</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Канал">Wise → тайский банк</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Зарплата / регулярные переводы</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Типичная стоимость">Низкий % комиссии, курс близко к среднему рынку</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Примечания">В тот же/следующий рабочий день</td></tr>
-<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Канал">Вывод криптовалюты</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Лучше всего для">Держатели USDT/BTC</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Типичная стоимость">Широкие спреды в островном P2P</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9" data-label="Примечания">Используйте регулируемые биржи; встречайтесь безопасно</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Лицензионный обменник</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Наличные USD/EUR/GBP</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Спред к среднему рынку; без фиксированной комиссии</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Лучшие курсы в будни; сохраняйте чек</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Отделение банка</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Крупные/экзотические суммы</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Официальный курс; нужен паспорт</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Рабочие часы в будни; проверяйте купюры лично</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Банкомат (иностранная карта)</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Счёт в любой валюте</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">~220 THB (стандартная комиссия тайских банкоматов для иностранных карт, проверено в дек. 2026 — уточняйте на экране банкомата) комиссии + комиссия домашнего банка</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Отказывайтесь от конвертации в банкомате ради лучшего курса</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Wise → тайский банк</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Зарплата / регулярные переводы</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Низкий % комиссии, курс близко к среднему рынку</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">В тот же/следующий рабочий день</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Вывод криптовалюты</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Держатели USDT/BTC</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Широкие спреды в островном P2P</td><td style="padding:9px 10px;border-top:1px solid #f1f5f9">Используйте регулируемые биржи; встречайтесь безопасно</td></tr>
 </tbody></table></div>
 <section class="iv2-sources">
 <h2 class="text-xl font-bold text-slate-900 mt-10 mb-2">Источники</h2>
