@@ -30,7 +30,7 @@ LANGS = bip.LANGS
 CATEGORIES = [
     ["emergency", "visas", "visa-assistance", "ferries", "sim-cards", "currency-exchange", "money-exchange"],
     ["bike-rental", "car-rental", "taxi"],
-    ["housing-rental", "real-estate"],
+    ["housing-rental", "real-estate", "hostel-koh-phangan"],
     ["telegram-chats", "useful", "services", "shops", "cafes", "cleaning", "companies"],
     ["places", "beaches", "interesting", "cameras"],
     ["water-activities", "sports-games", "parties", "party-schedule", "calendar", "massage-spa"],
