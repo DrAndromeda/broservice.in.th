@@ -851,10 +851,10 @@ def render_article(data, lang, rel):
   </div>
 </div>""")
 
-    for i, s in enumerate(data.get("sections", []), 1):
-            _toc_out.append(f'<li><a href="#s{i}">{esc(s["h2"])}</a></li>')
-        if _iv2_on and data.get("checklist"):
-            _toc_out.append(f'<li><a href="#iv2-checklist">{esc(ui.get("check_t", "Checklist"))}</a></li>')
+    for i, s in enumerate(data.get('sections', []), 1):
+        _toc_out.append(f'<li><a href="#s{i}">{esc(s["h2"])}</a></li>')
+    if _iv2_on and data.get('checklist'):
+        _toc_out.append(f'<li><a href="#iv2-checklist">{esc(ui.get("check_t", "Checklist"))}</a></li>')
         _toc_out.append("</ul>")
         _toc_out.append("</nav>")
         _toc_out.append("""<script>(function(){var links=[].slice.call(document.querySelectorAll('nav.toc a[href^="#"]'));if(!links.length)return;var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});var secs=Object.keys(map).map(function(id){return document.getElementById(id);}).filter(Boolean);function setActive(id){links.forEach(function(a){a.classList.remove('is-active');a.removeAttribute('aria-current');});var a=map[id];if(a){a.classList.add('is-active');a.setAttribute('aria-current','true');}}if(!('IntersectionObserver' in window)){window.addEventListener('scroll',function(){var y=scrollY+160,cur=null;secs.forEach(function(s){if(s.getBoundingClientRect().top+scrollY<=y)cur=s.id;});if(cur)setActive(cur);},{passive:true});return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setActive(e.target.id);});},{rootMargin:'-120px 0px -55% 0px',threshold:0});secs.forEach(function(s){io.observe(s);});})();</script>""")
