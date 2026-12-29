@@ -10,7 +10,9 @@ for f in sorted(glob.glob("**/index.html", recursive=True), key=lambda p: (p.cou
     t = open(f, encoding="utf-8").read()
     robots = re.search(r'<meta name="robots" content="([^"]*)"', t)
     if robots and "noindex" in robots.group(1): continue
-    c = re.search(r'<link rel="canonical" href="([^"]+)"', t).group(1)
+    mc = re.search(r'<link rel="canonical" href="([^"]+)"', t)
+    if not mc: continue
+    c = mc.group(1)
     if "/housing-rental-v1/" in c or "/housing-rental-v2/" in c: continue
     alts = re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', t)
     pages.append((c, alts))
