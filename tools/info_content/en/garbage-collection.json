@@ -1,0 +1,54 @@
+{
+  "title": "Garbage Collection & Waste Removal on Koh Phangan — BroService",
+  "description": "Complete guide to garbage disposal, recycling, bin locations, and bulk waste removal services on Koh Phangan.",
+  "h1": "Garbage Collection & Waste Removal on Koh Phangan",
+  "sections": [
+    {
+      "h2": "How Waste Disposal Works on the Island",
+      "paras": [
+        "Koh Phangan uses municipal drop-off points and private pickup services. Dumping waste illegally in nature or empty lots carries severe fines and harms the tropical environment.",
+        "Most residential areas and villas rely on local municipality pickup schedules or private waste removal contracts for larger volumes."
+      ]
+    },
+    {
+      "h2": "Sorting and Recycling",
+      "paras": [
+        "Separating organic food waste, plastics, glass, and hazardous materials (batteries, electronics) helps keep the island clean. Dedicated recycling drop-offs operate near major towns like Thong Sala and Baan Tai."
+      ]
+    }
+  ],
+  "table": {
+    "head": [
+      "Service Type",
+      "Frequency / Scope",
+      "Estimated Cost"
+    ],
+    "rows": [
+      [
+        "Municipality Bins",
+        "Daily drop-off at designated stations",
+        "Free / Municipal"
+      ],
+      [
+        "Private Villa Pickup",
+        "Weekly scheduled collection",
+        "500 - 1,500 THB / month"
+      ],
+      [
+        "Bulk / Construction Waste",
+        "On-demand truck removal",
+        "1,200 - 3,000 THB / load"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Where are the main garbage drop-off points?",
+      "a": "Major municipal bins are located along main roads near Thong Sala, Baan Tai, Srithanu, and Chaloklum."
+    },
+    {
+      "q": "How do I dispose of old furniture or large appliances?",
+      "a": "Contact BroService for on-demand bulk waste pickup and truck hauling directly from your property."
+    }
+  ]
+}

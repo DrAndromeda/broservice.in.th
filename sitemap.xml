@@ -656,6 +656,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/gaming-zone/"/>
   </url>
   <url>
+    <loc>https://broservice.in.th/info/garbage-collection/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://broservice.in.th/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/garbage-collection/"/>
+  </url>
+  <url>
     <loc>https://broservice.in.th/info/hostel-koh-phangan/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -1806,6 +1817,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/gaming-zone/"/>
   </url>
   <url>
+    <loc>https://broservice.in.th/he/info/garbage-collection/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://broservice.in.th/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/garbage-collection/"/>
+  </url>
+  <url>
     <loc>https://broservice.in.th/he/info/hostel-koh-phangan/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -2520,6 +2542,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/gaming-zone/"/>
   </url>
   <url>
+    <loc>https://broservice.in.th/ru/info/garbage-collection/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://broservice.in.th/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/garbage-collection/"/>
+  </url>
+  <url>
     <loc>https://broservice.in.th/ru/info/hostel-koh-phangan/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -3232,6 +3265,17 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/gaming-zone/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/gaming-zone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/gaming-zone/"/>
+  </url>
+  <url>
+    <loc>https://broservice.in.th/th/info/garbage-collection/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://broservice.in.th/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://broservice.in.th/ru/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://broservice.in.th/th/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://broservice.in.th/he/info/garbage-collection/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://broservice.in.th/info/garbage-collection/"/>
   </url>
   <url>
     <loc>https://broservice.in.th/th/info/hostel-koh-phangan/</loc>
