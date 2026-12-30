@@ -12,3 +12,16 @@
 <p>เสียงดังคือข้อแลกเปลี่ยนอีกข้อ เนินด้านหลังหาดรินนอกส่งเสียงเบสไปได้ไกลกว่าที่คาด หากการนอนหลับสำคัญกว่าค็อกเทลพระอาทิตย์ตก ให้เลือกหาดรินในหรือฝั่งบ้านใต้ของหัวแหลม และตรวจดูว่าบ้านไม่ได้อยู่เหนือถนนบาร์โดยตรง ในแง่ดี หาดรินมีอาหารดึกดื่นที่ดีที่สุดของเกาะและคลินิกที่ทำงานตามเวลาปาร์ตี้ — ความสะดวกภาคปฏิบัติเมื่อเกาะว่างลงหลังจันทร์เพ็ญ</p>
 <ul style="max-width:640px;margin:10px auto 16px;text-align:left;padding-left:20px;"><li style="margin:5px 0;"><strong>ที่อุดหู:</strong> ประกันราคาถูกในช่วงสัปดาห์ปาร์ตี้ แม้อยู่บนเนิน</li><li style="margin:5px 0;"><strong>รองเท้าเดินชายหาด:</strong> หาดรินนอกมีเปลือกหอยและเม่นทะเลเป็นครั้งคราวใกล้หินตอนน้ำลง</li><li style="margin:5px 0;"><strong>เงินสด:</strong> ตู้ ATM ต่อคิวในช่วงวันปาร์ตี้ — กดเงินก่อนวันที่ 14/15 ของเดือน</li><li style="margin:5px 0;"><strong>รูปถ่ายตอนเช็กเอาต์:</strong> ถ่ายรูปห้องเมื่อคุณออกไป มันยุติข้อถกเถียงเรื่องเงินมัดจำทันที</li></ul>
 <p>ไม่ว่าคุณต้องการอะไรในหาดริน — ก๊อกน้ำรั่ว สกู๊ตเตอร์สตาร์ตไม่ติด ทำความสะอาดเชิงลึกวิลล่าก่อนแขกใหม่มาถึง หรือเพียงคำแนะนำว่าใครทำอะไรดีที่สุด — ส่งข้อความเดียวมาพร้อมรูปและหมุดตำแหน่งของคุณ เราตอบกลับภายในไม่กี่นาทีในเวลากลางวัน ยืนยันความพร้อมและราคา และส่งผู้เชี่ยวชาญท้องถิ่นที่ไว้ใจได้มาตรงถึงหน้าประตูคุณ นั่นคือบริการทั้งหมด: ไม่ต้องไล่ตามหาจากกลุ่มแชต ไม่ต้องเดาว่าเดือนนี้ใครไว้ใจได้</p>
+
+<button id="bs-totop" aria-label="Back to top" title="Top" style="position:fixed;right:20px;bottom:30px;z-index:999;width:44px;height:44px;border-radius:50%;background:#e88800;color:#fff;border:none;cursor:pointer;display:none;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,0.3);font-size:20px;">↑</button>
+<script>
+window.addEventListener('scroll', function() {
+    var b = document.getElementById('bs-totop');
+    if (b) { b.style.display = window.scrollY > 400 ? 'flex' : 'none'; }
+});
+document.addEventListener('click', function(e) {
+    if (e.target && (e.target.id === 'bs-totop' || e.target.closest('#bs-totop'))) {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+});
+</script>

@@ -12,3 +12,16 @@
 <p>เมืองยังเป็นศูนย์กลางโลจิสติกส์ของเกาะ วัสดุก่อสร้าง ถังแก๊ส การส่งน้ำดื่ม รถบรรทุกเฟอร์นิเจอร์ — ทุกอย่างมาลงที่ท้องศาลา หากคุณกำลังสร้างหรือปรับปรุงที่ใดบนเกาะ การจัดส่งจะผ่านที่นี่ และผู้ประสานงานท้องถิ่นที่รู้จักลานวัสดุและตารางรถบรรทุกมีมูลค่าจริง ส่งข้อความมาหาเราก่อนสั่งของก้อนใหญ่ครั้งแรก แล้วเราจะจัดการผู้ขาย เวลาจัดส่ง และการส่งถึงหน้างานให้ครบจบ</p>
 <ul style="max-width:640px;margin:10px auto 16px;text-align:left;padding-left:20px;"><li style="margin:5px 0;"><strong>ถนนคนเดินวันเสาร์:</strong> มาด้วยท้องว่าง หมูกระทะและข้าวเหนียวมะม่วงคุ้มค่าแน่นอน</li><li style="margin:5px 0;"><strong>ตลาดเช้า:</strong> ตลาดสดประจำวันใกล้ท่าเรือ — เงินสดเท่านั้น ดีที่สุดก่อนเวลา 09:00</li><li style="margin:5px 0;"><strong>เรือเฟอร์รี่ + แท็กซี่:</strong> เราพบเรือทุกเที่ยวพร้อมคนขับถือป้ายชื่อของคุณได้</li><li style="margin:5px 0;"><strong>เคล็ดลับ ATM:</strong> ตู้ ATM ในเมืองเติมเงินทุกวัน ตู้ ATM หมู่บ้านชายหาดอาจหมดในวันหยุดปาร์ตี้</li></ul>
 <p>ไม่ว่าคุณต้องการอะไรในท้องศาลา — ก๊อกน้ำรั่ว สกู๊ตเตอร์สตาร์ตไม่ติด ทำความสะอาดเชิงลึกวิลล่าก่อนแขกใหม่มาถึง หรือเพียงคำแนะนำว่าใครทำอะไรดีที่สุด — ส่งข้อความเดียวมาพร้อมรูปและหมุดตำแหน่งของคุณ เราตอบกลับภายในไม่กี่นาทีในเวลากลางวัน ยืนยันความพร้อมและราคา และส่งผู้เชี่ยวชาญท้องถิ่นที่ไว้ใจได้มาตรงถึงหน้าประตูคุณ นั่นคือบริการทั้งหมด: ไม่ต้องไล่ตามหาจากกลุ่มแชต ไม่ต้องเดาว่าเดือนนี้ใครไว้ใจได้</p>
+
+<button id="bs-totop" aria-label="Back to top" title="Top" style="position:fixed;right:20px;bottom:30px;z-index:999;width:44px;height:44px;border-radius:50%;background:#e88800;color:#fff;border:none;cursor:pointer;display:none;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,0.3);font-size:20px;">↑</button>
+<script>
+window.addEventListener('scroll', function() {
+    var b = document.getElementById('bs-totop');
+    if (b) { b.style.display = window.scrollY > 400 ? 'flex' : 'none'; }
+});
+document.addEventListener('click', function(e) {
+    if (e.target && (e.target.id === 'bs-totop' || e.target.closest('#bs-totop'))) {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+});
+</script>

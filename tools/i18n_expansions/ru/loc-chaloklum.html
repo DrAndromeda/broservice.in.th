@@ -13,3 +13,16 @@
 <p>Сервисы здесь персональные. Один и тот же механик может обслуживать ваш скутер годами; один и тот же уборщик знает ваш дом. Именно эту преемственность организует BroService: мы ведём записи о вашем доме, вашем байке и ваших предпочтениях, чтобы каждый визит был быстрее, а цена оставалась стабильной. Если вы арендуете в Чалоклуме долгосрочно, скажите нам при заселении — мы зарегистрируем дом (номера счётчиков, расположение электрощитка, резервуар воды), и жизнь станет проще с первого дня.</p>
 <ul style="max-width:640px;margin:10px auto 16px;text-align:left;padding-left:20px;"><li style="margin:5px 0;"><strong>Рассвет — время рынка:</strong> лучшая рыба и самый тихий пирс до 09:00.</li><li style="margin:5px 0;"><strong>Погода для лодок:</strong> спросите нас перед бронированием длиннохвостки — мы ежедневно проверяем ветер и состояние моря.</li><li style="margin:5px 0;"><strong>Давление воды:</strong> дома на холмах над Чалоклумом иногда нуждаются в повысительном насосе; мы их устанавливаем.</li><li style="margin:5px 0;"><strong>Наблюдение за звёздами:</strong> на северном побережье самое тёмное небо на острове — стоит одной ясной ночи под открытым небом.</li></ul>
 <p>Что бы вам ни понадобилось в Чалоклуме — протекающий кран, скутер, который не заводится, глубокая уборка виллы перед новыми гостями или просто совет, кто лучше всех делает то или иное, — пришлите нам одно сообщение с фото и вашей геометкой. Мы отвечаем в течение нескольких минут днём, подтверждаем наличие и цену и отправляем к вашей двери проверенного местного специалиста. В этом весь сервис: не нужно рыться в чатах и гадать, кто надёжен в этом месяце.</p>
+
+<button id="bs-totop" aria-label="Back to top" title="Top" style="position:fixed;right:20px;bottom:30px;z-index:999;width:44px;height:44px;border-radius:50%;background:#e88800;color:#fff;border:none;cursor:pointer;display:none;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,0.3);font-size:20px;">↑</button>
+<script>
+window.addEventListener('scroll', function() {
+    var b = document.getElementById('bs-totop');
+    if (b) { b.style.display = window.scrollY > 400 ? 'flex' : 'none'; }
+});
+document.addEventListener('click', function(e) {
+    if (e.target && (e.target.id === 'bs-totop' || e.target.closest('#bs-totop'))) {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+});
+</script>

@@ -13,3 +13,16 @@
 <p>השירותים כאן אישיים. אותו מכונאי שביצע שירות לקטנוע שלכם שנים; אותה מנקה מכירה את הבית שלכם. הרציפות הזו היא בדיוק מה ש־BroService מארגנת: אנו שומרים רישומים של הבית שלכם, האופנוע וההעדפות שלכם, כך שכל ביקור מהיר יותר והמחיר נשאר יציב. אם אתם שוכרים לטווח ארוך בצ'לוקלום, ספרו לנו עם המעבר — נרשום את הבית (מספרי מונה, מיקום ארון חשמל, מכל מים) והחיים יהפכו פשוטים יותר מיום אחד.</p>
 <ul style="max-width:640px;margin:10px auto 16px;text-align:left;padding-left:20px;"><li style="margin:5px 0;"><strong>שחר הוא זמן שוק:</strong> הדגים הטובים ביותר והמזח השקט ביותר לפני 09:00.</li><li style="margin:5px 0;"><strong>מזג אוויר לסירה:</strong> שאלו אותנו לפני הזמנת לונגטייל — אנו בודקים רוח ומצב ים מדי יום.</li><li style="margin:5px 0;"><strong>לחץ מים:</strong> בתים במדרון מעל צ'לוקלום לפעמים זקוקים למשאבת האצה; אנו מתקינים אותן.</li><li style="margin:5px 0;"><strong>צפייה בכוכבים:</strong> בחוף הצפוני יש את השמיים החשוכים ביותר באי — שווה לילה בהיר אחד בחוץ.</li></ul>
 <p>מה שלא תצטרכו בצ'לוקלום — ברז נוזל, קטנוע שלא מתניע, ניקוי עמוק לוילה לפני אורחים חדשים, או פשוט ייעוץ מי עושה מה הכי טוב — שלחו לנו הודעה אחת עם תמונה ונעילת המיקום שלכם. אנו משיבים תוך דקות במהלך היום, מאשרים זמינות ומחיר, ושולחים מומחה מקומי אמין לדלתכם. זה כל השירות: בלי לחפש בקבוצות צ'אט, בלי לנחש מי אמין החודש.</p>
+
+<button id="bs-totop" aria-label="Back to top" title="Top" style="position:fixed;right:20px;bottom:30px;z-index:999;width:44px;height:44px;border-radius:50%;background:#e88800;color:#fff;border:none;cursor:pointer;display:none;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,0.3);font-size:20px;">↑</button>
+<script>
+window.addEventListener('scroll', function() {
+    var b = document.getElementById('bs-totop');
+    if (b) { b.style.display = window.scrollY > 400 ? 'flex' : 'none'; }
+});
+document.addEventListener('click', function(e) {
+    if (e.target && (e.target.id === 'bs-totop' || e.target.closest('#bs-totop'))) {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+});
+</script>

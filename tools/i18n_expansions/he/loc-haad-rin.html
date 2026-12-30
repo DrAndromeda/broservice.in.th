@@ -13,3 +13,16 @@
 <p>רעש הוא הפשרה האחרת. הגבעות מאחורי האד רין נוק נושאות בסים רחוק יותר ממה שאתם מצפים. אם שינה חשובה יותר מקוקטיילים בשקיעה, בחרו בהאד רין נאי או בצד באן טאי של היבשה, ובדקו שהבית אינו ממש מעל רחוב ברים. בצד החיובי, להאד רין יש את האוכל הלילי הטוב ביותר באי ומרפאה שעובדת בשעות מסיבה — נוחות מעשית כאשר האי מתרוקן אחרי הירח.</p>
 <ul style="max-width:640px;margin:10px auto 16px;text-align:left;padding-left:20px;"><li style="margin:5px 0;"><strong>אטמי אוזניים:</strong> ביטוח זול במהלך שבוע המסיבה, אפילו בגבעות.</li><li style="margin:5px 0;"><strong>נעלי מים:</strong> בחוף הזריחה יש צדפים וקיפודי ים מדי פעם ליד הסלעים בשפל.</li><li style="margin:5px 0;"><strong>מזומן:</strong> כספומטים בתור בימי מסיבה — משכו לפני ה־14/15 בחודש.</li><li style="margin:5px 0;"><strong>צילומי צ'ק־אאוט:</strong> צלמו את החדר כשאתם עוזבים; זה מסיים ויכוחי פיקדון מיד.</li></ul>
 <p>מה שלא תצטרכו בהאד רין — ברז נוזל, קטנוע שלא מתניע, ניקוי עמוק לוילה לפני אורחים חדשים, או פשוט ייעוץ מי עושה מה הכי טוב — שלחו לנו הודעה אחת עם תמונה ונעילת המיקום שלכם. אנו משיבים תוך דקות במהלך היום, מאשרים זמינות ומחיר, ושולחים מומחה מקומי אמין לדלתכם. זה כל השירות: בלי לחפש בקבוצות צ'אט, בלי לנחש מי אמין החודש.</p>
+
+<button id="bs-totop" aria-label="Back to top" title="Top" style="position:fixed;right:20px;bottom:30px;z-index:999;width:44px;height:44px;border-radius:50%;background:#e88800;color:#fff;border:none;cursor:pointer;display:none;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,0.3);font-size:20px;">↑</button>
+<script>
+window.addEventListener('scroll', function() {
+    var b = document.getElementById('bs-totop');
+    if (b) { b.style.display = window.scrollY > 400 ? 'flex' : 'none'; }
+});
+document.addEventListener('click', function(e) {
+    if (e.target && (e.target.id === 'bs-totop' || e.target.closest('#bs-totop'))) {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+});
+</script>

@@ -12,3 +12,16 @@
 <p>ไฟฟ้าดับเกิดขึ้นทุกพื้นที่ของเกาะ รวมถึงบ้านใต้ด้วย มักเกิดเมื่อพายุพัดต้นไม้ล้มทับสายไฟ ไฟฉายพื้นฐาน เพาเวอร์แบงก์ และน้ำดื่มบรรจุขวดช่วยแก้ไฟดับได้ 95% ของกรณี หากไฟดับนานกว่าสองสามชั่วโมง ให้ส่งข้อความมาหาเรา เราติดตามข้อมูลอัปเดตจาก PEA (การไฟฟ้าส่วนภูมิภาค) และมักบอกได้ว่าถนนของคุณอยู่ในรายชื่อซ่อมหรือไม่ หรือจุดเสียอยู่ที่ตู้เบรกเกอร์ของคุณเอง</p>
 <ul style="max-width:640px;margin:10px auto 16px;text-align:left;padding-left:20px;"><li style="margin:5px 0;"><strong>น้ำ:</strong> น้ำประปาใช้สำหรับอาบน้ำและแปรงฟันด้วยความระมัดระวัง — บ้านส่วนใหญ่ใช้น้ำดื่มแบบส่งถึงบ้านหรือเครื่องกรอง เราจัดการทั้งสองอย่างให้ได้</li><li style="margin:5px 0;"><strong>อินเทอร์เน็ต:</strong> ครอบคลุมไฟเบอร์ดีตามถนนสายหลัก ถามผู้ให้เช่าของคุณถึงชื่อผู้ให้บริการก่อนเซ็นสัญญา</li><li style="margin:5px 0;"><strong>สัตว์เลี้ยง:</strong> มีสัตวแพทย์หลายรายมาเกาะทุกสัปดาห์ คลินิกในบ้านใต้ดูแลการฉีดวัคซีนและงานพื้นฐาน</li><li style="margin:5px 0;"><strong>เวลาเงียบ:</strong> ชีวิตหมู่บ้านเริ่มแต่เช้า — เตรียมตัวรับเสียงไก่ ไม่ใช่เสียงไนต์คลับ</li></ul>
 <p>ไม่ว่าคุณต้องการอะไรในบ้านใต้ — ก๊อกน้ำรั่ว สกู๊ตเตอร์สตาร์ตไม่ติด ทำความสะอาดเชิงลึกวิลล่าก่อนแขกใหม่มาถึง หรือเพียงคำแนะนำว่าใครทำอะไรดีที่สุด — ส่งข้อความเดียวมาพร้อมรูปและหมุดตำแหน่งของคุณ เราตอบกลับภายในไม่กี่นาทีในเวลากลางวัน ยืนยันความพร้อมและราคา และส่งผู้เชี่ยวชาญท้องถิ่นที่ไว้ใจได้มาตรงถึงหน้าประตูคุณ นั่นคือบริการทั้งหมด: ไม่ต้องไล่ตามหาจากกลุ่มแชต ไม่ต้องเดาว่าเดือนนี้ใครไว้ใจได้</p>
+
+<button id="bs-totop" aria-label="Back to top" title="Top" style="position:fixed;right:20px;bottom:30px;z-index:999;width:44px;height:44px;border-radius:50%;background:#e88800;color:#fff;border:none;cursor:pointer;display:none;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,0.3);font-size:20px;">↑</button>
+<script>
+window.addEventListener('scroll', function() {
+    var b = document.getElementById('bs-totop');
+    if (b) { b.style.display = window.scrollY > 400 ? 'flex' : 'none'; }
+});
+document.addEventListener('click', function(e) {
+    if (e.target && (e.target.id === 'bs-totop' || e.target.closest('#bs-totop'))) {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+});
+</script>
